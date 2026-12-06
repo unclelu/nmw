@@ -1473,7 +1473,12 @@ def main():
                 disp = ctg_base.copy()
                 disp['name'] = ctg_disp[ctg]
                 if not payload: disp['proxies'] = ['REJECT']
-                else: disp['proxies'] = [_['name'] for _ in payload]
+                else:
+                    disp['proxies'] = [_['name'] for _ in payload]
+                    disp['type'] = 'url-test'
+                    disp['url'] = 'https://www.google.com/'
+                    disp['interval'] = 300
+                    disp['tolerance'] = 20
                 conf['proxy-groups'].append(disp)
                 ctg_selects.append(disp['name'])
     try:
@@ -1504,7 +1509,12 @@ def main():
                 disp = ctg_base.copy()
                 disp['name'] = ctg_disp[ctg]
                 if not payload: disp['proxies'] = ['REJECT']
-                else: disp['proxies'] = [_['name'] for _ in payload]
+                else:
+                    disp['proxies'] = [_['name'] for _ in payload]
+                    disp['type'] = 'url-test'
+                    disp['url'] = 'https://www.google.com/'
+                    disp['interval'] = 300
+                    disp['tolerance'] = 20
                 conf['proxy-groups'].append(disp)
                 ctg_selects.append(disp['name'])
     if dns_mode:
