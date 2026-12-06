@@ -28,6 +28,7 @@ from types import FunctionType as function
 from typing import Set, List, Dict, Union, Callable, Any, Optional, Iterable, cast
 from typing_extensions import TypedDict, Self
 from classifier import classify
+from grouping import build_category_groups
 
 class TYPE_FETCH_CONFIG(TypedDict):
     stop: bool
@@ -1459,38 +1460,10 @@ def main():
             del group['include-all']
             group['proxies'] = names_clash
     if CATEGORIES:
-        conf['proxy-groups'][-1]['proxies'] = []
-        ctg_selects: List[str] = conf['proxy-groups'][-1]['proxies']
         ctg_disp: Dict[str, str] = FETCH_CONFIG['categories_disp']
-        for ctg, payload in ctg_nodes.items():
-            if ctg in ctg_disp:
-                disp = ctg_base.copy()
-                disp['name'] = ctg_disp[ctg]
-                if not payload: disp['proxies'] = ['REJECT']
-                else:
-                    disp['proxies'] = [_['name'] for _ in payload]
-                    disp['type'] = 'url-test'
-                    disp['url'] = 'https://www.google.com/'
-                    disp['interval'] = 300
-                    disp['tolerance'] = 20
-                conf['proxy-groups'].append(disp)
-                ctg_selects.append(disp['name'])
-        # AI 分组:全部节点去掉 CN/HK/RU (含未分类节点)
-        ai_exclude = (set([_['name'] for _ in ctg_nodes.get('CN', [])])
-                      | set([_['name'] for _ in ctg_nodes.get('HK', [])])
-                      | set([_['name'] for _ in ctg_nodes.get('RU', [])]))
-        ai_nodes = [n for n in names_clash if n not in ai_exclude]
-        disp = ctg_base.copy()
-        disp['name'] = '🤖 AI'
-        if not ai_nodes: disp['proxies'] = ['REJECT']
-        else:
-            disp['proxies'] = ai_nodes
-            disp['type'] = 'url-test'
-            disp['url'] = 'https://www.google.com/'
-            disp['interval'] = 300
-            disp['tolerance'] = 20
-        conf['proxy-groups'].append(disp)
-        ctg_selects.append(disp['name'])
+        ctg_groups, ctg_selects = build_category_groups(ctg_nodes, names_clash, ctg_base, ctg_disp)
+        conf['proxy-groups'][-1]['proxies'] = ctg_selects
+        conf['proxy-groups'].extend(ctg_groups)
     try:
         dns_mode: Optional[str] = conf['dns']['enhanced-mode']
     except:
@@ -1511,38 +1484,10 @@ def main():
             del group['include-all']
             group['proxies'] = names_clash_meta
     if CATEGORIES:
-        conf['proxy-groups'][-1]['proxies'] = []
-        ctg_selects: List[str] = conf['proxy-groups'][-1]['proxies']
-        ctg_disp: Dict[str, str] = FETCH_CONFIG['categories_disp']
-        for ctg, payload in ctg_nodes_meta.items():
-            if ctg in ctg_disp:
-                disp = ctg_base.copy()
-                disp['name'] = ctg_disp[ctg]
-                if not payload: disp['proxies'] = ['REJECT']
-                else:
-                    disp['proxies'] = [_['name'] for _ in payload]
-                    disp['type'] = 'url-test'
-                    disp['url'] = 'https://www.google.com/'
-                    disp['interval'] = 300
-                    disp['tolerance'] = 20
-                conf['proxy-groups'].append(disp)
-                ctg_selects.append(disp['name'])
-        cn_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('CN', [])])
-        hk_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('HK', [])])
-        ru_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('RU', [])])
-        ai_exclude_meta = cn_names_meta | hk_names_meta | ru_names_meta
-        ai_nodes_meta = [n for n in names_clash_meta if n not in ai_exclude_meta]
-        disp = ctg_base.copy()
-        disp['name'] = '🤖 AI'
-        if not ai_nodes_meta: disp['proxies'] = ['REJECT']
-        else:
-            disp['proxies'] = ai_nodes_meta
-            disp['type'] = 'url-test'
-            disp['url'] = 'https://www.google.com/'
-            disp['interval'] = 300
-            disp['tolerance'] = 20
-        conf['proxy-groups'].append(disp)
-        ctg_selects.append(disp['name'])
+        conf_meta_disp: Dict[str, str] = FETCH_CONFIG['categories_disp']
+        meta_groups, meta_selects = build_category_groups(ctg_nodes_meta, names_clash_meta, ctg_base, conf_meta_disp)
+        conf['proxy-groups'][-1]['proxies'] = meta_selects
+        conf['proxy-groups'].extend(meta_groups)
     if dns_mode:
         conf['dns']['enhanced-mode'] = dns_mode
     with open("list.meta.yml", 'w', encoding="utf-8") as f:
