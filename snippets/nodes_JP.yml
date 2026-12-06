@@ -11,3 +11,50 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
+- name: 🇯🇵 日本 | JPN 3
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 4
+  password: NJpH2C2BFTiRi56XH3yc-OMc
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 5
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 6
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 7
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇯🇵 日本 | JPN #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-jp5.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan

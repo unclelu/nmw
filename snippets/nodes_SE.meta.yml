@@ -16,3 +16,11 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- name: '🇸🇪 瑞典 | SWE #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-se.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2

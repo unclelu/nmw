@@ -31,6 +31,556 @@ proxies:
   sni: www.microsoft.com
   type: hysteria2
   udp: true
+- name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: 54.213.89.22
+  skip-cert-verify: true
+  sni: vk.com
+  tls: false
+  type: hysteria2
+- name: '@vasl_bashim'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 171.22.183.158
+  skip-cert-verify: false
+  sni: 171.22.183.158
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
+- name: '@VPsave'
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: ✅1@oneclickvpnkeys
+  password: 2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5
+  port: 8443
+  server: 89.105.219.106
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
+- name: Telegram:@v2rayng3
+  obfs: salamander
+  obfs-password: uw9b2qq5rx
+  password: 6aab8efdf13945829ae3699c342be406
+  port: 443
+  server: 31.76.80.69
+  skip-cert-verify: false
+  sni: fiproxy1.lockdwn.com
+  tls: false
+  type: hysteria2
+- name: '@v2ray_phoenix'
+  obfs: salamander
+  obfs-password: ovhugc2itg9w5jyx
+  password: 71rv8razg7dylovi
+  port: 30000
+  server: 128.140.7.223
+  skip-cert-verify: false
+  sni: dash.mahdighofran.xyz
+  tls: false
+  type: hysteria2
+- name: '@appsooner کانال تلگرام 🕊️'
+  obfs: salamander
+  obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
+  password: 74bec046f0004aa5bc280ecc4ab50465
+  port: 443
+  server: 216.73.157.142
+  skip-cert-verify: false
+  sni: 216.73.157.142
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #1'
+  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
+  port: 443
+  server: 48.102.229.114
+  sni: der.substituteme.space
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #2'
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
+  port: 443
+  server: 94.183.170.54
+  sni: w2y31bt.codyone.ru
+  tls: false
+  type: hysteria2
+- name: '@VPsave #1'
+  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
+  port: 443
+  server: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: ✅68@oneclickvpnkeys
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  port: 443
+  server: 138.124.241.81
+  sni: media.embrofree.org
+  tls: false
+  type: hysteria2
+- name: '@vasl_bashim #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.113
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '@OutlineReleasedKey #3'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.190
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #4'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.38
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '@OutlineReleasedKey #5'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: true
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '@VPsave #2'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: pl.alderfield.apruxdomain.xyz
+  sni: pl.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- name: 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: 🩵+@Azarakhsh_Proxy+🩷
+  obfs: salamander
+  obfs-password: KevinZakarian
+  password: KevinZakarian
+  port: 8443
+  server: 179.61.132.96
+  skip-cert-verify: true
+  sni: 179.61.132.96
+  tls: false
+  type: hysteria2
+- name: ✅9@oneclickvpnkeys
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  port: 443
+  server: 48.102.130.17
+  sni: de2.substituteme.space
+  tls: false
+  type: hysteria2
+- name: Telegram@vpnjey
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: Telegram-vpnjey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #1'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: Telegram
+  port: 443
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #2'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJEY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #3'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #4'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #5'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #6'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VPNJey
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #7'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpNJEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #8'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpNJEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 🇹🇼238272 | ⚡️Telegram = t.me/S...
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: 103.246.219.152
+  sni: sky1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #3'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  sni: 00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '@VPsave #4'
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  port: 443
+  server: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  skip-cert-verify: true
+  sni: b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  - h3
+  name: '@V2rayNPVTConfig #2'
+  obfs: salamander
+  obfs-password: 3o2w8n0teyh0syjs
+  password: ai8f50xzr51p6qwn
+  port: 31229
+  server: itxa1poj.zibayeman.com
+  skip-cert-verify: false
+  sni: itxa1poj.zibayeman.com
+  tls: false
+  type: hysteria2
+- name: '@KAFING_2'
+  obfs: salamander
+  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
+  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
+  port: 35000
+  server: 181.214.99.162
+  skip-cert-verify: true
+  sni: api.kermanshahi.org
+  tls: false
+  type: hysteria2
+- name: '@KAFING_2 #2'
+  obfs: salamander
+  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
+  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
+  port: 35000
+  server: 5.175.249.174
+  skip-cert-verify: true
+  sni: api.kermanshahi.org
+  tls: false
+  type: hysteria2
+- name: ✅65@oneclickvpnkeys
+  password: b8e72dea-29f0-41a5-94b0-b2be79085a67
+  port: 443
+  server: 135.126.21.63
+  sni: berlin.stopurban.ru
+  tls: false
+  type: hysteria2
+- name: ✅4@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: rmPifBmgj3g17UcS
+  password: capadm402393c2
+  port: 443
+  server: 51.89.194.151
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
+  type: hysteria2
+- name: ✅11@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: lBMApke34h6s7Lsb
+  password: capadm541bb988
+  port: 443
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
+  type: hysteria2
+- name: ✅45@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: BRSoROSPGCIHlaUB
+  password: capadm912be8e6
+  port: 443
+  server: 212.227.235.66
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
+  type: hysteria2
+- name: ✅8@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: 4ZK10qYjPHLxpNwQ
+  password: capadma26f24cf
+  port: 443
+  server: 51.77.217.70
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: false
+  type: hysteria2
+- name: ✅34@oneclickvpnkeys
+  password: cdbba358-d0aa-4177-b21c-a5fa7f3eefa5
+  port: 65534
+  server: dea1.xn--9kq85xcu6b.com
+  skip-cert-verify: true
+  sni: mirror.dogado.de
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #6'
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: promo.betust.net
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: ✅62@oneclickvpnkeys
+  password: dongtaiwang.com
+  port: 443
+  server: 2001:bc8:32d7:17b::6
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- name: '@ConfigV2RayNG 🇭🇰'
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
+  skip-cert-verify: false
+  sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
+- name: ✅74@oneclickvpnkeys
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  port: 50160
+  server: 129.159.156.109
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '@OutlineReleasedKey #7'
+  password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
+  port: 443
+  server: 5.35.89.180
+  sni: 5-35-89-180.sslip.io
+  tls: false
+  type: hysteria2
+- name: 'Channel : @Daily_Configs'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 29571
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: 'Channel : @Daily_Configs #1'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 52819
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: '@confiig_hub #1'
+  obfs: salamander
+  obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
+  password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
+  port: 443
+  server: 130.49.161.70
+  skip-cert-verify: false
+  sni: hy2.aspidnet.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '@ConfigV2RayNG'
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  port: 8443
+  server: 49.12.106.247
+  skip-cert-verify: false
+  sni: 49.12.106.247
+  tls: false
+  type: hysteria2
+- name: '@MigMigVPNSHOP #1'
+  obfs: salamander
+  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
+  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
+  port: 8443
+  server: 49.12.106.247
+  skip-cert-verify: false
+  sni: 49.12.106.247
+  tls: false
+  type: hysteria2
+- name: 🇺🇸238269 | ⚡️Telegram = t.me/S...
+  password: self
+  port: 443
+  server: vps.wannian.fun
+  sni: vps.wannian.fun
+  tls: false
+  type: hysteria2
+- name: 🇯🇵238246 | ⚡️Telegram = t.me/S...
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #9'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #10'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vPNJey
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #11'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJEy
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #12'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJEy
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #13'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #14'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #15'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #16'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnjey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
 - name: 🏳[www.v2nodes.com] vless-
   network: ws
   port: 14430
@@ -760,7 +1310,7 @@ proxies:
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -772,13 +1322,13 @@ proxies:
   server: 202.50.253.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  name: '🇮🇹 意大利 | ITA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  name: '🇮🇹 意大利 | ITA #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
@@ -796,11 +1346,12 @@ proxies:
   server: 202.50.253.90
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  name: 🇮🇹 意大利 | ITA 3
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -993,13 +1544,17 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🏳[www.v2nodes.com] trojan- #1'
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #3'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
   skip-cert-verify: true
   sni: hk.catxstar.com
+  tls: true
   type: trojan
+  udp: true
 - name: 🇬🇧[www.v2nodes.com] trojan-GB-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -1101,59 +1656,993 @@ proxies:
   type: anytls
   udp: true
 - auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 🇹🇼 台湾4|@ripaojiedian
+  name: 台湾4|@ripaojiedian
   password: kmFFq58o-3S3CApfRMdeNjnA
   port: 443
   server: sky2.tw.fastline0927.com
   skip-cert-verify: true
   sni: sky2.tw.fastline0927.com
+  tls: false
   type: hysteria2
   udp: true
 - auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 🇹🇼 台湾7|@ripaojiedian
+  name: 台湾7|@ripaojiedian
   password: VY9hhRzFmJB5-lsWGx7BZwop
   port: 443
   server: se1.tw.fastline0927.com
   skip-cert-verify: true
   sni: se1.tw.fastline0927.com
+  tls: false
   type: hysteria2
   udp: true
 - auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 🇹🇼 台湾9|@ripaojiedian
+  name: 台湾9|@ripaojiedian
   password: APvw2anQUzbMc2SW8xa4dlyC
   port: 443
   server: xw600.tw.fastinterbf.com
   skip-cert-verify: true
   sni: xw600.tw.fastinterbf.com
+  tls: false
   type: hysteria2
   udp: true
 - auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 🇺🇸 美国2|@ripaojiedian
+  name: 美国2|@ripaojiedian
   password: Bo9mapZ4CC6Xb4JQyWIWsyoF
   port: 443
   server: ra1.us.fastinterbf.com
   skip-cert-verify: true
   sni: ra1.us.fastinterbf.com
+  tls: false
   type: hysteria2
   udp: true
 - auth: N1_cT1DWTo8QV5q0GckpOynd
-  name: 🇲🇾 马来西亚2|@ripaojiedian
+  name: 马来西亚2|@ripaojiedian
   password: N1_cT1DWTo8QV5q0GckpOynd
   port: 443
   server: 156.59.62.115
   skip-cert-verify: true
   sni: my.zen.fastline0927.com
+  tls: false
   type: hysteria2
   udp: true
 - auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 🇰🇷 韩国2|@ripaojiedian
+  name: 韩国2|@ripaojiedian
   password: N9kW-AdFjlHU9gmKKqGa0bxN
   port: 443
   server: se1.kr.fastline0927.com
   skip-cert-verify: true
   sni: se1.kr.fastline0927.com
+  tls: false
   type: hysteria2
   udp: true
+- auth: Hy2@66.154.102.29#Secure
+  name: 🇨🇦 加拿大 | CAN
+  password: Hy2@66.154.102.29#Secure
+  port: 8444
+  server: 66.154.102.29
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_3|1.0MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- fingerprint: ''
+  name: 🇫🇷FR_1|1.0MB/s
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com
+- down: ''
+  fingerprint: ''
+  name: '🇩🇪 德国 | DEU #1'
+  obfs: ''
+  obfs-password: ''
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: 177.3.221.167
+  skip-cert-verify: true
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+  up: ''
+- auth: NJpH2C2BFTiRi56XH3yc-OMc
+  name: 🇧🇷 巴西 | BRA
+  password: NJpH2C2BFTiRi56XH3yc-OMc
+  port: 443
+  server: starlink-br.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: 🇨🇦 加拿大 | CAN 2
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-ca.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: 🇨🇱 智利 | CHL
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-cl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: 🇨🇴 哥伦比亚 | COL
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-co.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: 🇩🇪 德国 | DEU
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-de2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇩🇪 德国 | DEU 2
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-de1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: 🇩🇪 德国 | DEU 3
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-de2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: 🇫🇷 法国 | FRA
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-fr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇫🇷 法国 | FRA 2
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-fr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇬🇧 英国 | GBR
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-uk.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: H0HtGAr01NqMADjEdV3NZg0k
+  name: 🇭🇰 香港 | HKG
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇭🇰 香港 | HKG 2
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: eoVTZqnEizU6AT5poBZD2DHI
+  name: 🇭🇰 香港 | HKG 3
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: fozIZtH5Plx3_baKO2REFvHq
+  name: 🇭🇰 香港 | HKG 4
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: 🇮🇳 印度 | IND
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-in2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: G56238Q0EQESm3j5LFzql2DR
+  name: 🇮🇳 印度 | IND 2
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-in1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: 🇮🇳 印度 | IND 3
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-in2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇮🇹 意大利 | ITA
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: 🇮🇹 意大利 | ITA 2
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-it2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇮🇹 意大利 | ITA 4
+  password: eBYW7IVJq8xjvu-e5uajfe3w
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: NJpH2C2BFTiRi56XH3yc-OMc
+  name: 🇯🇵 日本 | JPN
+  password: NJpH2C2BFTiRi56XH3yc-OMc
+  port: 443
+  server: starlink-jp3.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: y_iguPbmt1aEvbZFSjVbv17k
+  name: 🇯🇵 日本 | JPN 2
+  password: y_iguPbmt1aEvbZFSjVbv17k
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇯🇵 日本 | JPN 3
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-jp2.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 4
+  password: NJpH2C2BFTiRi56XH3yc-OMc
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 5
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 6
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 7
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇰🇷 韩国 | KOR
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇰🇷 韩国 | KOR 2
+  network: ws
+  port: 443
+  server: 131.186.16.166
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- name: 🇰🇷 韩国 | KOR 3
+  password: ya-5J_WiHKymL-bowVHNsEvs
+  port: 443
+  server: starlink-kr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: 🇲🇦 MA_517
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+  name: 🇲🇦 MA_519
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇲🇦 MA_521
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-ma.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
+  name: 🇳🇱 荷兰 | NLD
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-nl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: 🇸🇦 SA_569
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-sa.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP
+  network: ws
+  port: 443
+  server: 168.107.90.208
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP 2
+  network: ws
+  port: 443
+  server: 165.22.99.110
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: 🇸🇬 新加坡 | SGP 3
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: 🇸🇬 新加坡 | SGP 4
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-sg6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP 5
+  network: ws
+  port: 443
+  server: 165.22.102.89
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: 🇸🇬 新加坡 | SGP 6
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP 7
+  network: ws
+  port: 443
+  server: 146.190.97.53
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP 8
+  network: ws
+  port: 443
+  server: 157.230.44.151
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: 🇸🇬 新加坡 | SGP 9
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-sg2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇸🇬 新加坡 | SGP 10
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: eoVTZqnEizU6AT5poBZD2DHI
+  name: 🇸🇬 新加坡 | SGP 11
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+  name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 15710
+  server: starlink-tw4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: eBYW7IVJq8xjvu-e5uajfe3w
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  password: eBYW7IVJq8xjvu-e5uajfe3w
+  port: 15710
+  server: starlink-tw4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇺🇸 美国 | USA
+  network: ws
+  port: 8443
+  server: 64.225.121.21
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: 🇺🇸 美国 | USA 2
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us9.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: Mk6sj10DZqYyrZOLFJhXucSV
+  name: 🇺🇸 美国 | USA 3
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-us6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇺🇸 美国 | USA 4
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸 美国 | USA 5
+  network: ws
+  port: 443
+  server: 66.42.103.118
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+  name: 🇺🇸 美国 | USA 6
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: 🇺🇸 美国 | USA 7
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇺🇸 美国 | USA 8
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: 🇺🇸 美国 | USA 9
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇺🇸 美国 | USA 10
+  network: ws
+  port: 443
+  server: 203.88.123.113
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- name: 🇺🇸 美国 | USA 11
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  name: 🇺🇸 美国 | USA 12
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-us3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇺🇸 美国 | USA 13
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-us5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: 🇿🇦 南非 | ZAF
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-za.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: 🇧🇦 BA_88
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-de1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇧🇷 巴西 | BRA #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-br.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇨🇦 加拿大 | CAN #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-ca.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: 🇨🇭 瑞士 | CHE
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-ch.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇨🇱 智利 | CHL #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-cl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇫🇷 法国 | FRA #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-fr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #2'
+  network: ws
+  port: 443
+  server: proxy999.alwaysdata.net
+  servername: proxy999.alwaysdata.net
+  tls: true
+  type: vless
+  uuid: 5efabea4-f6d4-91fd-b8f0-17e004c89c60
+  ws-opts:
+    headers:
+      Host: proxy999.alwaysdata.net
+    path: /node/5efabea4
+- name: '🇬🇧 英国 | GBR #1'
+  password: GINMlzqF714JjlUQCjeh1i4i
+  port: 62315
+  server: 87.86.94.121
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '🇬🇧 英国 | GBR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-uk.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #3'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: 🇮🇩 印尼 | IDN
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-id.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: 🇮🇱 以色列 | ISR
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-il.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '🇮🇳 印度 | IND #1'
+  network: ws
+  port: 443
+  server: wallweb-f078.shipzo.tech
+  servername: wallweb-f078.shipzo.tech
+  tls: true
+  type: vless
+  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  ws-opts:
+    headers:
+      Host: wallweb-f078.shipzo.tech
+    path: /vless
+- name: '🇮🇹 意大利 | ITA #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-it2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇮🇹 意大利 | ITA #4'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇯🇵 日本 | JPN #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-jp5.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇯🇵 日本 | JPN #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇯🇵 日本 | JPN #3'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-jp4.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇰🇷 韩国 | KOR #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-kr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇰🇷 韩国 | KOR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇳🇱 荷兰 | NLD #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-nl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: 🇷🇺 俄罗斯 | RUS
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  tls: false
+  type: hysteria2
+- name: '🇸🇪 瑞典 | SWE #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-se.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #4'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #5'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇸🇬 新加坡 | SGP #6'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 15710
+  server: starlink-tw4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us10.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #3'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇺🇸 美国 | USA #4'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇺🇸 美国 | USA #7'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #8'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us6.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #9'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇺🇸 美国 | USA #10'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us9.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇺🇸 美国 | USA #12'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇺🇸 美国 | USA #13'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #14'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  tls: false
+  type: vmess
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
@@ -1311,13 +2800,6 @@ proxies:
   password: None
   port: 9002
   server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http

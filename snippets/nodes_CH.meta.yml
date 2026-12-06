@@ -17,3 +17,11 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- name: 🇨🇭 瑞士 | CHE
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-ch.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
