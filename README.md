@@ -1,6 +1,6 @@
 # NoMoreWalls
 
-[![Fetch Status](https://github.com/peasoft/NoMoreWalls/actions/workflows/fetch.yml/badge.svg)](https://github.com/peasoft/NoMoreWalls/actions/workflows/fetch.yml) [![Stars](https://img.shields.io/github/stars/peasoft/NoMoreWalls?style=flat)](https://www.star-history.com/?repos=peasoft%2FNoMoreWalls) [![Forks](https://img.shields.io/github/forks/peasoft/NoMoreWalls?style=flat)](https://github.com/peasoft/NoMoreWalls/forks) [![Repo size](https://img.shields.io/github/repo-size/peasoft/NoMoreWalls)](https://github.com/peasoft/NoMoreWalls/commits) [![jsDelivr stats](https://data.jsdelivr.com/v1/package/gh/peasoft/NoMoreWalls/badge?style=rounded)](https://www.jsdelivr.com/package/gh/peasoft/NoMoreWalls) ![Vistors](https://visitor-badge.laobi.icu/badge?page_id=peasoft.NoMoreWalls) [![996.icu](https://img.shields.io/badge/link-996.icu-red.svg)](https://996.icu) [![LICENSE](https://img.shields.io/badge/license-Anti%20996-blue.svg)](https://github.com/peasoft/NoMoreWalls/blob/master/LICENSE.md)
+[![Fetch Status](https://github.com/unclelu/nmw/actions/workflows/fetch.yml/badge.svg)](https://github.com/unclelu/nmw/actions/workflows/fetch.yml) [![Stars](https://img.shields.io/github/stars/unclelu/nmw?style=flat)](https://www.star-history.com/?repos=unclelu%2Fnmw) [![Forks](https://img.shields.io/github/forks/unclelu/nmw?style=flat)](https://github.com/unclelu/nmw/forks) [![Repo size](https://img.shields.io/github/repo-size/unclelu/nmw)](https://github.com/unclelu/nmw/commits) [![jsDelivr stats](https://data.jsdelivr.com/v1/package/gh/unclelu/nmw/badge?style=rounded)](https://www.jsdelivr.com/package/gh/unclelu/nmw) ![Vistors](https://visitor-badge.laobi.icu/badge?page_id=unclelu.nmw) [![996.icu](https://img.shields.io/badge/link-996.icu-red.svg)](https://996.icu) [![LICENSE](https://img.shields.io/badge/license-Anti%20996-blue.svg)](https://github.com/unclelu/nmw/blob/master/LICENSE.md)
 
 自动抓取合并互联网上的公开节点。
 
@@ -20,7 +20,7 @@
 
 为防止失联，我们建立了镜像：<https://peasoft.github.io/NWalls.html>
 
-另有**理论上永不被墙的** jsDelivr 镜像，**强烈建议**收藏：<https://www.jsdelivr.com/package/gh/peasoft/NoMoreWalls>
+另有**理论上永不被墙的** jsDelivr 镜像，**强烈建议**收藏：<https://www.jsdelivr.com/package/gh/unclelu/nmw>
 
 我们新增了 [`snippets` 目录](./snippets/) 来存放从 `list.meta.yml` 中拆分出的配置片段，用于将本项目提供的一些配置整合到你自己的配置中。此目录中还有本项目的独立规则集覆写文件。
 
@@ -38,35 +38,35 @@
 注意：下列 JsDelivr 链接有长时间缓存，得到的订阅可能存在 1 小时 ～ 7 天 不等的延迟。更新订阅时优先使用非 JsDelivr 订阅；如无法更新再使用 JsDelivr 订阅，然后在开启代理的情况下从“原始链接”更新。
 
 添加 Base64 订阅：
-- [原始链接](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt)
-- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt)
+- [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.txt)
+- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/unclelu/nmw/master/list.txt)
 - 此处不公开部分私有镜像站
-- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt)
-- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt)
-- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt)
-- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt)
+- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
+- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
+- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
+- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
 
 或添加 Clash Meta 订阅：（如果使用的是原版 Clash，请将链接最后的 `.meta.yml` 替换成 `.yml`。我们始终建议您使用 Clash Meta 而不是已被废弃的 Clash。**提醒：Clash Meta (mihomo) 是有手机版的！还在用 Clash For Android 的用户请尽快迁移至 [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid)！**）
-- [原始链接](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml)
-- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml)
+- [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.meta.yml)
+- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/unclelu/nmw/master/list.meta.yml)
 - 此处不公开部分私有镜像站
-- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.meta.yml)
-- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.meta.yml)
-- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.meta.yml)
-- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.meta.yml)
+- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
+- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
+- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
+- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
 
 或添加自更新的 Clash Meta 订阅：（适用于不支持自动更新订阅的客户端，或是直接使用内核。尽管该文件很少变更，我们仍然建议您定期手动更新本地配置。更多详情请见 [配置片段说明](./snippets/README.md)）
 
-- [原始链接](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/example.yml)
-- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/example.yml)
+- [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/snippets/example.yml)
+- [GhProxy.net](https://ghproxy.net/https://raw.githubusercontent.com/unclelu/nmw/master/snippets/example.yml)
 - 此处不公开部分私有镜像站
-- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/example.yml)
-- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/example.yml)
-- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/example.yml)
-- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/example.yml)
+- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/snippets/example.yml)
+- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/snippets/example.yml)
+- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/snippets/example.yml)
+- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/snippets/example.yml)
 
 或添加 Sing-Box 订阅：（第三方提供转换，不支持本项目的节点选择和分流规则。建议在本地搭建转换服务。）
-- [转换链接（第三方）](https://subwork.top/singbox?config=https%3A%2F%2Fraw.githubusercontent.com%2Fpeasoft%2FNoMoreWalls%2Fmaster%2Fsnippets%2Fnodes.meta.yml&ua=&selectedRules=%5B%22Location%3ACN%22%2C%22Private%22%2C%22Non-China%22%2C%22Github%22%2C%22Google%22%2C%22Youtube%22%2C%22AI+Services%22%2C%22Telegram%22%5D&customRules=%5B%5D&enable_clash_ui=true)
+- [转换链接（第三方）](https://subwork.top/singbox?config=https%3A%2F%2Fraw.githubusercontent.com%2Funclelu%2Fnmw%2Fmaster%2Fsnippets%2Fnodes.meta.yml&ua=&selectedRules=%5B%22Location%3ACN%22%2C%22Private%22%2C%22Non-China%22%2C%22Github%22%2C%22Google%22%2C%22Youtube%22%2C%22AI+Services%22%2C%22Telegram%22%5D&customRules=%5B%5D&enable_clash_ui=true)
 
 ## 免责声明
 
@@ -82,9 +82,9 @@
 
 1. 使用 Git 克隆本仓库，由于本仓库的完整 Commit 历史极大，请务必指定 `--depth=1`：
     ```bash
-    git clone https://github.com/peasoft/NoMoreWalls.git --depth=1
+    git clone https://github.com/unclelu/nmw.git --depth=1
     ```
-    或者 [下载项目文件](https://github.com/peasoft/NoMoreWalls/archive/refs/heads/master.zip) 并解压。
+    或者 [下载项目文件](https://github.com/unclelu/nmw/archive/refs/heads/master.zip) 并解压。
 2. 安装依赖库
     ```bash
     pip install -r requirements.txt
@@ -131,10 +131,10 @@ git reset --hard origin/master
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=peasoft%2FNoMoreWalls">
+<a href="https://www.star-history.com/?repos=unclelu%2Fnmw">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=peasoft/NoMoreWalls&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=peasoft/NoMoreWalls&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=peasoft/NoMoreWalls&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=unclelu/nmw&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=unclelu/nmw&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=unclelu/nmw&type=date&legend=top-left" />
  </picture>
 </a>
