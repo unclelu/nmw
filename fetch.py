@@ -27,6 +27,7 @@ import copy
 from types import FunctionType as function
 from typing import Set, List, Dict, Union, Callable, Any, Optional, Iterable, cast
 from typing_extensions import TypedDict, Self
+from classifier import classify
 
 class TYPE_FETCH_CONFIG(TypedDict):
     stop: bool
@@ -1378,14 +1379,7 @@ def main():
             ctg_nodes_meta[ctg] = []
         for node in merged.values():
             if node.supports_meta():
-                ctgs: List[str] = []
-                for ctg, keys in CATEGORIES.items():
-                    for key in keys:
-                        if key in node.name:
-                            ctgs.append(ctg)
-                            break
-                    if ctgs and keys[-1] == 'OVERALL':
-                        break
+                ctgs: List[str] = classify(node.name, CATEGORIES)
                 if len(ctgs) == 1:
                     try:
                         if node.supports_clash():
