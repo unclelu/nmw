@@ -29,6 +29,7 @@ from typing import Set, List, Dict, Union, Callable, Any, Optional, Iterable, ca
 from typing_extensions import TypedDict, Self
 from classifier import build_region_report, classify
 from grouping import build_category_groups
+from nodefilter import is_non_routable_server, is_placeholder_uuid
 
 class TYPE_FETCH_CONFIG(TypedDict):
     stop: bool
@@ -627,13 +628,13 @@ class Node:
             server = self.data['server']
             if not isValidHost(server): return True
             if server in FAKE_IPS: return True
+            if is_non_routable_server(server): return True
             for domain in FAKE_DOMAINS:
                 if server == domain.lstrip('.'): return True
                 if server.endswith(domain): return True
             if self.data['port'] < 20: return True
-            # TODO: Fake UUID
-            # if self.type == 'vmess' and len(self.data['uuid']) != len(DEFAULT_UUID):
-            #     return True
+            if self.type in ('vmess', 'vless') and is_placeholder_uuid(self.data.get('uuid', '')):
+                return True
             if 'sni' in self.data and 'google.com' in self.data['sni'].lower():
                 # That's not designed for China
                 self.data['sni'] = 'www.bing.com'
