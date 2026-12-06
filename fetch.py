@@ -37,7 +37,7 @@ class TYPE_FETCH_CONFIG(TypedDict):
     abfurls: List[str]
     abfwhite: List[str]
     name_map: Dict[str, str]
-    categories: Dict[str, List[str]]
+    categories: Dict[str, Union[List[str], Dict[str, List[str]]]]
     categories_disp: Dict[str, str]
 
 FETCH_CONFIG: TYPE_FETCH_CONFIG = {
