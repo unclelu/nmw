@@ -5,3 +5,11 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
+- name: 🇩🇪 德国 | DEU 2
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-de1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true

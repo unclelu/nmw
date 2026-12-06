@@ -60,6 +60,29 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇬🇧 英国 | GBR
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-uk.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: '🇬🇧 英国 | GBR #1'
+  password: GINMlzqF714JjlUQCjeh1i4i
+  port: 62315
+  server: 87.86.94.121
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '🇬🇧 英国 | GBR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-uk.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

@@ -41,3 +41,25 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- name: 🇸🇬 新加坡 | SGP 10
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #5'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇸🇬 新加坡 | SGP #6'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan

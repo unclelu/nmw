@@ -1,4 +1,14 @@
 proxies:
+- name: '@ConfigV2RayNG 🇭🇰'
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: 5010
+  server: 152.32.254.68
+  skip-cert-verify: false
+  sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
 - name: 🇭🇰[www.v2nodes.com] trojan-HK-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -20,3 +30,59 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
+- auth: H0HtGAr01NqMADjEdV3NZg0k
+  name: 🇭🇰 香港 | HKG
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: CG-LPMl3zidAEVb2mib0SPkW
+  name: 🇭🇰 香港 | HKG 2
+  password: CG-LPMl3zidAEVb2mib0SPkW
+  port: 443
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: eoVTZqnEizU6AT5poBZD2DHI
+  name: 🇭🇰 香港 | HKG 3
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- auth: fozIZtH5Plx3_baKO2REFvHq
+  name: 🇭🇰 香港 | HKG 4
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇭🇰 香港 | HKG #3'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
