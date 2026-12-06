@@ -29,15 +29,8 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: 🇨🇦 加拿大 | CAN 2
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-ca.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: '🇨🇦 加拿大 | CAN #1'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇨🇦 加拿大 | CAN #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-ca.251313.xyz
