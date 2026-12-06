@@ -1481,6 +1481,21 @@ def main():
                     disp['tolerance'] = 20
                 conf['proxy-groups'].append(disp)
                 ctg_selects.append(disp['name'])
+        # 海外分组:全部节点去掉 CN/HK (含未分类节点)
+        cn_names = set([_['name'] for _ in ctg_nodes.get('CN', [])])
+        hk_names = set([_['name'] for _ in ctg_nodes.get('HK', [])])
+        overseas = [n for n in names_clash if n not in cn_names and n not in hk_names]
+        disp = ctg_base.copy()
+        disp['name'] = '🌍 海外'
+        if not overseas: disp['proxies'] = ['REJECT']
+        else:
+            disp['proxies'] = overseas
+            disp['type'] = 'url-test'
+            disp['url'] = 'https://www.google.com/'
+            disp['interval'] = 300
+            disp['tolerance'] = 20
+        conf['proxy-groups'].append(disp)
+        ctg_selects.append(disp['name'])
     try:
         dns_mode: Optional[str] = conf['dns']['enhanced-mode']
     except:
@@ -1517,6 +1532,20 @@ def main():
                     disp['tolerance'] = 20
                 conf['proxy-groups'].append(disp)
                 ctg_selects.append(disp['name'])
+        cn_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('CN', [])])
+        hk_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('HK', [])])
+        overseas_meta = [n for n in names_clash_meta if n not in cn_names_meta and n not in hk_names_meta]
+        disp = ctg_base.copy()
+        disp['name'] = '🌍 海外'
+        if not overseas_meta: disp['proxies'] = ['REJECT']
+        else:
+            disp['proxies'] = overseas_meta
+            disp['type'] = 'url-test'
+            disp['url'] = 'https://www.google.com/'
+            disp['interval'] = 300
+            disp['tolerance'] = 20
+        conf['proxy-groups'].append(disp)
+        ctg_selects.append(disp['name'])
     if dns_mode:
         conf['dns']['enhanced-mode'] = dns_mode
     with open("list.meta.yml", 'w', encoding="utf-8") as f:
