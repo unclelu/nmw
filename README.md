@@ -2,7 +2,7 @@
 
 > ### 📌 自用版说明
 >
-> 本仓库是 [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) 的**个人自用版**，节点数据与上游同源，仅按个人使用习惯做了些小调整（如地区组改为 `url-test` 自动测速、新增 `🌍 海外` 分组等），方便自己开箱即用。
+> 本仓库是 [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) 的**个人自用版**，节点数据与上游同源，仅按个人使用习惯做了些小调整（如地区组改为 `url-test` 自动测速、新增 `🤖 AI` 分组等），方便自己开箱即用。
 >
 > 🙏 衷心感谢上游作者 **peasoft** 的无私付出与长期维护——正是这份坚持，才让大家每天都有新鲜可用的节点；也欢迎顺手去上游仓库点个 ⭐，支持原作者。
 >

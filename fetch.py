@@ -1481,15 +1481,16 @@ def main():
                     disp['tolerance'] = 20
                 conf['proxy-groups'].append(disp)
                 ctg_selects.append(disp['name'])
-        # 海外分组:全部节点去掉 CN/HK (含未分类节点)
-        cn_names = set([_['name'] for _ in ctg_nodes.get('CN', [])])
-        hk_names = set([_['name'] for _ in ctg_nodes.get('HK', [])])
-        overseas = [n for n in names_clash if n not in cn_names and n not in hk_names]
+        # AI 分组:全部节点去掉 CN/HK/RU (含未分类节点)
+        ai_exclude = (set([_['name'] for _ in ctg_nodes.get('CN', [])])
+                      | set([_['name'] for _ in ctg_nodes.get('HK', [])])
+                      | set([_['name'] for _ in ctg_nodes.get('RU', [])]))
+        ai_nodes = [n for n in names_clash if n not in ai_exclude]
         disp = ctg_base.copy()
-        disp['name'] = '🌍 海外'
-        if not overseas: disp['proxies'] = ['REJECT']
+        disp['name'] = '🤖 AI'
+        if not ai_nodes: disp['proxies'] = ['REJECT']
         else:
-            disp['proxies'] = overseas
+            disp['proxies'] = ai_nodes
             disp['type'] = 'url-test'
             disp['url'] = 'https://www.google.com/'
             disp['interval'] = 300
@@ -1534,12 +1535,14 @@ def main():
                 ctg_selects.append(disp['name'])
         cn_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('CN', [])])
         hk_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('HK', [])])
-        overseas_meta = [n for n in names_clash_meta if n not in cn_names_meta and n not in hk_names_meta]
+        ru_names_meta = set([_['name'] for _ in ctg_nodes_meta.get('RU', [])])
+        ai_exclude_meta = cn_names_meta | hk_names_meta | ru_names_meta
+        ai_nodes_meta = [n for n in names_clash_meta if n not in ai_exclude_meta]
         disp = ctg_base.copy()
-        disp['name'] = '🌍 海外'
-        if not overseas_meta: disp['proxies'] = ['REJECT']
+        disp['name'] = '🤖 AI'
+        if not ai_nodes_meta: disp['proxies'] = ['REJECT']
         else:
-            disp['proxies'] = overseas_meta
+            disp['proxies'] = ai_nodes_meta
             disp['type'] = 'url-test'
             disp['url'] = 'https://www.google.com/'
             disp['interval'] = 300
