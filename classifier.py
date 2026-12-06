@@ -117,3 +117,35 @@ def classify(name: str, categories: dict, explain: bool = False):
     if explain:
         return result, detail
     return result
+
+
+def build_region_report(names, categories):
+    """Build the classification report fetch.py writes to snippets/.
+
+    Returns a yaml-safe dict: summary counts, per-node status
+    (single/conflict/none), the conflict list with matched detail,
+    and the unclassified (tier-none) names.
+    """
+    nodes = []
+    conflicts = []
+    unclassified = []
+    for name in names:
+        chosen, detail = classify(name, categories, explain=True)
+        if chosen:
+            status = "single"
+        elif "conflict" in detail:
+            status = "conflict"
+        else:
+            status = "none"
+        nodes.append({"name": name, "chosen": chosen, "status": status})
+        if status == "conflict":
+            conflicts.append({"name": name, "matched": detail["conflict"], "detail": detail.get("detail", {})})
+        elif status == "none":
+            unclassified.append(name)
+    summary = {
+        "total": len(nodes),
+        "single": sum(1 for n in nodes if n["status"] == "single"),
+        "conflict": len(conflicts),
+        "none": len(unclassified),
+    }
+    return {"summary": summary, "conflicts": conflicts, "unclassified": unclassified, "nodes": nodes}

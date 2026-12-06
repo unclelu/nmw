@@ -27,7 +27,7 @@ import copy
 from types import FunctionType as function
 from typing import Set, List, Dict, Union, Callable, Any, Optional, Iterable, cast
 from typing_extensions import TypedDict, Self
-from classifier import classify
+from classifier import build_region_report, classify
 from grouping import build_category_groups
 
 class TYPE_FETCH_CONFIG(TypedDict):
@@ -1388,6 +1388,15 @@ def main():
                         ctg_nodes_meta[ctgs[0]].append(node.clash_data)
                     except Exception:
                         traceback.print_exc()
+        region_report = build_region_report(
+            [node.name for node in merged.values() if node.supports_meta()],
+            CATEGORIES,
+        )
+        with open("snippets/region_report.yml", 'w', encoding="utf-8") as f:
+            yaml.dump(region_report, f, allow_unicode=True)
+        print("地区分类: %(single)d 命中, %(conflict)d 冲突, %(none)d 未分类 (共 %(total)d)" % region_report["summary"])
+        for conflict in region_report["conflicts"]:
+            print("分类冲突: %s -> %s" % (conflict["name"], ",".join(conflict["matched"])))
         for ctg, proxies in ctg_nodes.items():
             with open("snippets/nodes_"+ctg+".yml", 'w', encoding="utf-8") as f:
                 yaml.dump({'proxies': proxies}, f, allow_unicode=True)
