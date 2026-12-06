@@ -1,0 +1,43 @@
+name: WatchUpstream
+
+on:
+  schedule:
+    - cron: '0 1 * * *' # 每天 09:00(北京时间)检查一次上游程序文件
+  workflow_dispatch: # 手动触发,方便测试
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: 检查上游程序文件
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/watch_upstream.py
+      - name: 提交监控基线
+        if: steps.check.outputs.state_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/upstream-state.json
+          git diff --cached --quiet || git commit -m "更新上游监控基线 [skip ci]"
+          git push
+      - name: 上游有更新时提 Issue 提醒
+        if: steps.check.outputs.changed != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          FILES="${{ steps.check.outputs.changed }}"
+          BODY="上游 [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) 的程序文件有更新,请及时查看是否需要同步到本仓:"
+          for f in $(echo "$FILES" | tr ',' ' '); do
+            BODY="$BODY
+          - \`$f\` ([看上游改了什么](https://github.com/peasoft/NoMoreWalls/commits/master/$f))"
+          done
+          BODY="$BODY
+
+          > ⚠️ 注意:本仓 \`fetch.py\` 有自用改动(地区组 url-test + 🌍 海外分组),不要直接覆盖,先 diff 再手动合。"
+          gh issue create --title "上游有程序更新:${FILES}" --body "$BODY"
