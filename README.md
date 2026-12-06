@@ -1,5 +1,13 @@
 # NoMoreWalls
 
+> ### 📌 自用版说明
+>
+> 本仓库是 [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls) 的**个人自用版**，节点数据与上游同源，仅按个人使用习惯做了些小调整（如地区组改为 `url-test` 自动测速、新增 `🌍 海外` 分组等），方便自己开箱即用。
+>
+> 🙏 衷心感谢上游作者 **peasoft** 的无私付出与长期维护——正是这份坚持，才让大家每天都有新鲜可用的节点；也欢迎顺手去上游仓库点个 ⭐，支持原作者。
+>
+> 如果你想要原汁原味的上游版本，请移步 👉 [peasoft/NoMoreWalls](https://github.com/peasoft/NoMoreWalls)。
+
 [![Fetch Status](https://github.com/unclelu/nmw/actions/workflows/fetch.yml/badge.svg)](https://github.com/unclelu/nmw/actions/workflows/fetch.yml) [![Stars](https://img.shields.io/github/stars/unclelu/nmw?style=flat)](https://www.star-history.com/?repos=unclelu%2Fnmw) [![Forks](https://img.shields.io/github/forks/unclelu/nmw?style=flat)](https://github.com/unclelu/nmw/forks) [![Repo size](https://img.shields.io/github/repo-size/unclelu/nmw)](https://github.com/unclelu/nmw/commits) [![jsDelivr stats](https://data.jsdelivr.com/v1/package/gh/unclelu/nmw/badge?style=rounded)](https://www.jsdelivr.com/package/gh/unclelu/nmw) ![Vistors](https://visitor-badge.laobi.icu/badge?page_id=unclelu.nmw) [![996.icu](https://img.shields.io/badge/link-996.icu-red.svg)](https://996.icu) [![LICENSE](https://img.shields.io/badge/license-Anti%20996-blue.svg)](https://github.com/unclelu/nmw/blob/master/LICENSE.md)
 
 自动抓取合并互联网上的公开节点。
