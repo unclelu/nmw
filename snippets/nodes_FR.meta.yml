@@ -68,32 +68,6 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- fingerprint: ''
-  name: 🇫🇷FR_1|1.0MB/s
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: false
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
-  username: dongtaiwang.com
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: 🇫🇷 法国 | FRA
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-fr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: 🇫🇷 法国 | FRA 2
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
 - name: '🇫🇷 法国 | FRA #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -101,6 +75,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - client-fingerprint: chrome
   name: '🇫🇷 法国 | FRA #2'
   network: ws
@@ -109,11 +84,20 @@ proxies:
   servername: proxy999.alwaysdata.net
   tls: true
   type: vless
+  udp: true
   uuid: 5efabea4-f6d4-91fd-b8f0-17e004c89c60
   ws-opts:
     headers:
       Host: proxy999.alwaysdata.net
     path: /node/5efabea4
+- name: 🇫🇷 法国 | FRA 6
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

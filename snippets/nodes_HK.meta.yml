@@ -22,7 +22,7 @@ proxies:
       Host: hkk-2-8hhh.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰 香港 | HKG
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -30,39 +30,27 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: 🇭🇰 香港 | HKG
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-hk2.251313.xyz
+- down: ''
+  fingerprint: ''
+  name: 🇭🇰HK_1|1.1MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 50099
+  server: 45.196.221.231
   skip-cert-verify: true
-  sni: www.cloudflare.com
+  sni: iosapps.itunes.apple.com
   type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
-  name: 🇭🇰 香港 | HKG 2
-  password: CG-LPMl3zidAEVb2mib0SPkW
-  port: 443
-  server: starlink-hk3.251313.xyz
+  up: ''
+- name: 🇭🇰HK_2|2.1MB/s
+  password: admin
+  port: 8899
+  server: 47.242.19.215
   skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: eoVTZqnEizU6AT5poBZD2DHI
-  name: 🇭🇰 香港 | HKG 3
-  password: eoVTZqnEizU6AT5poBZD2DHI
-  port: 443
-  server: starlink-hk4.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: fozIZtH5Plx3_baKO2REFvHq
-  name: 🇭🇰 香港 | HKG 4
-  password: fozIZtH5Plx3_baKO2REFvHq
-  port: 443
-  server: starlink-hk2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: '🇭🇰 香港 | HKG #1'
+  type: socks5
+  username: admin
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇭🇰 香港 | HKG #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-hk3.251313.xyz
@@ -70,7 +58,8 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: '🇭🇰 香港 | HKG #2'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇭🇰 香港 | HKG #2'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-hk2.251313.xyz
@@ -78,7 +67,8 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: '🇭🇰 香港 | HKG #3'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇭🇰 香港 | HKG #3'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-hk4.251313.xyz

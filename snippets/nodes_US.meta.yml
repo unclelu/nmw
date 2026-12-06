@@ -69,136 +69,15 @@ proxies:
   type: hysteria2
   udp: true
 - auth: Hy2@66.154.102.29#Secure
-  name: 🇨🇦 加拿大 | CAN
+  name: 🇺🇸US_1|1.7MB/s
   password: Hy2@66.154.102.29#Secure
   port: 8444
   server: 66.154.102.29
   skip-cert-verify: true
   sni: www.microsoft.com
   type: hysteria2
-- client-fingerprint: chrome
-  name: 🇺🇸 美国 | USA
-  network: ws
-  port: 8443
-  server: 64.225.121.21
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 🇺🇸 美国 | USA 2
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-us9.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: 🇺🇸 美国 | USA 3
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-us6.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: 🇺🇸 美国 | USA 4
-  password: eoVTZqnEizU6AT5poBZD2DHI
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸 美国 | USA 5
-  network: ws
-  port: 443
-  server: 66.42.103.118
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: 🇺🇸 美国 | USA 6
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 🇺🇸 美国 | USA 7
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: 🇺🇸 美国 | USA 8
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: 🇺🇸 美国 | USA 9
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-us7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- client-fingerprint: chrome
-  name: 🇺🇸 美国 | USA 10
-  network: ws
-  port: 443
-  server: 203.88.123.113
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- name: 🇺🇸 美国 | USA 11
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 🇺🇸 美国 | USA 12
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-us3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: 🇺🇸 美国 | USA 13
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us5.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇺🇸 美国 | USA #1'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us8.6send.com
@@ -206,7 +85,8 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: '🇺🇸 美国 | USA #2'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #2'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us10.6send.com
@@ -221,6 +101,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #4'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -228,7 +109,9 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-- name: '🇺🇸 美国 | USA #7'
+  udp: true
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #7'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us7.6send.com
@@ -236,7 +119,8 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: '🇺🇸 美国 | USA #8'
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #8'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us6.6send.com
@@ -251,7 +135,9 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-- name: '🇺🇸 美国 | USA #10'
+  udp: true
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #10'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us9.6send.com
@@ -266,7 +152,9 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-- name: '🇺🇸 美国 | USA #13'
+  udp: true
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇺🇸 美国 | USA #13'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-us5.6send.com
@@ -276,10 +164,19 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
   name: '🇺🇸 美国 | USA #14'
   network: http
   port: 23567
   server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
   type: vmess
+  udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee

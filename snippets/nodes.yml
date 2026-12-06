@@ -179,6 +179,7 @@ proxies:
   port: 19999
   server: 202.50.253.72
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹[www.v2nodes.com] ss-IT-1619...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -191,12 +192,14 @@ proxies:
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹 意大利 | ITA #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -210,12 +213,11 @@ proxies:
   server: 202.50.253.90
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹 意大利 | ITA 3
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -484,133 +486,14 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 🇩🇪 德国 | DEU 2
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-de1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇫🇷 法国 | FRA 2
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇮🇹 意大利 | ITA 4
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  port: 443
-  server: starlink-it1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本 | JPN 3
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-jp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本 | JPN 4
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  port: 443
-  server: starlink-jp6.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本 | JPN 5
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-jp7.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本 | JPN 6
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-jp6.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本 | JPN 7
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-jp7.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇰🇷 韩国 | KOR
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-kr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇰🇷 韩国 | KOR 3
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  port: 443
-  server: starlink-kr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 10
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 14443
-  server: starlink-sg1.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 4
-  password: eoVTZqnEizU6AT5poBZD2DHI
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 11
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 13
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us5.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇧🇦 BA_88
+- name: '🇧🇦 BA_88 #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-de1.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇫🇷 法国 | FRA #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -618,6 +501,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇮🇹 意大利 | ITA #4'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -625,6 +509,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇯🇵 日本 | JPN #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -632,6 +517,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇰🇷 韩国 | KOR #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -639,6 +525,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇰🇷 韩国 | KOR #2'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -646,6 +533,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇸🇬 新加坡 | SGP #5'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 14443
@@ -653,6 +541,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇸🇬 新加坡 | SGP #6'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -660,6 +549,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #3'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -667,6 +557,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #4'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -674,6 +565,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #9'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -681,6 +573,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #12'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -688,12 +581,22 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
   name: '🇺🇸 美国 | USA #14'
   network: http
   port: 23567
   server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
   type: vmess
+  udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee

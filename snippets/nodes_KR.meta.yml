@@ -24,36 +24,6 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- name: 🇰🇷 韩国 | KOR
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-kr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇰🇷 韩国 | KOR 2
-  network: ws
-  port: 443
-  server: 131.186.16.166
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- name: 🇰🇷 韩国 | KOR 3
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  port: 443
-  server: starlink-kr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
 - name: '🇰🇷 韩国 | KOR #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -61,6 +31,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇰🇷 韩国 | KOR #2'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -68,3 +39,4 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true

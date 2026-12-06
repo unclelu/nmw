@@ -11,38 +11,6 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 🇺🇸 美国 | USA 4
-  password: eoVTZqnEizU6AT5poBZD2DHI
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 8
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 11
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: 🇺🇸 美国 | USA 13
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-us5.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
 - name: '🇺🇸 美国 | USA #3'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -50,6 +18,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #4'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -57,6 +26,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #9'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -64,6 +34,7 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - name: '🇺🇸 美国 | USA #12'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
@@ -71,12 +42,22 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
   name: '🇺🇸 美国 | USA #14'
   network: http
   port: 23567
   server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
   type: vmess
+  udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee

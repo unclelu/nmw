@@ -109,48 +109,20 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|1.0MB/s
+- name: 🇩🇪DE_3|1.4MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- down: ''
-  fingerprint: ''
+- auth: 96c05d38-f509-4968-8970-4a11918983ec
   name: '🇩🇪 德国 | DEU #1'
-  obfs: ''
-  obfs-password: ''
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: 177.3.221.167
   skip-cert-verify: true
   sni: de-reserv.alderfield.apruxdomain.xyz
   tls: false
-  type: hysteria2
-  up: ''
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: 🇩🇪 德国 | DEU
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-de2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- name: 🇩🇪 德国 | DEU 2
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-de1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 🇩🇪 德国 | DEU 3
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-de2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
   type: hysteria2
 - name: DE_speednode_0003
   password: None
