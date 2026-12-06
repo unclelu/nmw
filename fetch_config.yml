@@ -28,22 +28,24 @@ name_map:
   🚨 病毒网站: malware
   DIRECT: direct
 categories:
-  redir: [Relay, 中转, OVERALL]
-  JP: [JP, Japan, 日, 东京, 🇯🇵]
-  US: [US, United States, 美, 🇺🇸]
-  TW: [TW, Taiwan, 台, 🇹🇼, OVERALL]
-  CN: [CN, China, 中国, 上海, 浙江, 广东, 深圳, 🇨🇳]
-  HK: [HK, Hong Kong, 港, 🇭🇰]
-  CA: [CA, Canada, 加拿大, 🇨🇦]
-  FR: [FR, French, France, Paris, 法, 🇫🇷]
-  SG: [SG, Singapore, 新加坡, 狮城, 🇸🇬]
-  GB: [GB, UK, United Kindom, Britain, 英, 🇬🇧]
-  KR: [KR, Korea, 韩, 🇰🇷]
-  RU: [RU, Russia, 俄, 🇷🇺]
-  DE: [DE, Germany, 德, 🇩🇪]
-  SE: [SE, Sweden, 瑞典, 🇸🇪]
-  CH: [CH, Switzerland, 瑞士, 🇨🇭]
-  EE: [EE, Estonia, 爱沙尼亚, 🇪🇪]
+  # 分层匹配: flags/iso/en/zh 为强信号, fuzzy_zh(单个汉字)仅在无强信号时兜底;
+  # 拉丁 key 按词边界匹配(US 不再命中 RUS), 不再使用 OVERALL 截断扫描。
+  redir: {en: [Relay], zh: [中转]}
+  JP: {flags: [🇯🇵], iso: [JP], en: [Japan], zh: [东京], fuzzy_zh: [日]}
+  US: {flags: [🇺🇸], iso: [US], en: [United States], fuzzy_zh: [美]}
+  TW: {flags: [🇹🇼], iso: [TW], en: [Taiwan], fuzzy_zh: [台]}
+  CN: {flags: [🇨🇳], iso: [CN], en: [China], zh: [中国, 上海, 浙江, 广东, 深圳]}
+  HK: {flags: [🇭🇰], iso: [HK], en: [Hong Kong], fuzzy_zh: [港]}
+  CA: {flags: [🇨🇦], iso: [CA], en: [Canada], zh: [加拿大]}
+  FR: {flags: [🇫🇷], iso: [FR], en: [French, France, Paris], fuzzy_zh: [法]}
+  SG: {flags: [🇸🇬], iso: [SG], en: [Singapore], zh: [新加坡, 狮城]}
+  GB: {flags: [🇬🇧], iso: [GB, UK], en: [United Kingdom, Britain], fuzzy_zh: [英]}
+  KR: {flags: [🇰🇷], iso: [KR], en: [Korea], fuzzy_zh: [韩]}
+  RU: {flags: [🇷🇺], iso: [RU], en: [Russia], fuzzy_zh: [俄]}
+  DE: {flags: [🇩🇪], iso: [DE], en: [Germany], fuzzy_zh: [德]}
+  SE: {flags: [🇸🇪], iso: [SE], en: [Sweden], zh: [瑞典]}
+  CH: {flags: [🇨🇭], iso: [CH], en: [Switzerland], zh: [瑞士]}
+  EE: {flags: [🇪🇪], iso: [EE], en: [Estonia], zh: [爱沙尼亚]}
 categories_disp:
   JP: 🇯🇵 日本
   US: 🇺🇸 美国
