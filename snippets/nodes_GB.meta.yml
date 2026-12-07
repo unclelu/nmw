@@ -61,7 +61,7 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- name: 🇬🇧 英国|@ripaojiedian
+- name: 🇬🇧 英国 | GBR 2
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -77,21 +77,7 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇬🇧 英国 | GBR #1'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.133.231.14
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇬🇧 英国 | GBR #2'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 13.40.132.34
-  type: ss
-  udp: true
-- name: '🇬🇧 英国 | GBR #3'
+- name: '🇬🇧 英国 | GBR #1'
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -101,13 +87,6 @@ proxies:
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #4'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
-  udp: true
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

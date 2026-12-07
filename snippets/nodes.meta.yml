@@ -1003,17 +1003,13 @@ proxies:
       Host: cdn.crackerbinam.org
     path: /connect-a7b2
 - client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #10'
-  network: tcp
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
-  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  ws-opts:
-    path: /
 - name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   port: 2086
   server: 150.95.109.109
@@ -1105,19 +1101,18 @@ proxies:
   server: 47.254.128.109
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #12'
+  name: '🇩🇪 德国 | DEU #1'
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
   server: 107.151.141.97
   type: ss
   udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #8'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.149.88
   type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
   password: NcAXc0UZI6yQJE1p8QmOv8
@@ -1227,67 +1222,66 @@ proxies:
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #8'
+  name: '🇮🇹 意大利 | ITA #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #6'
+  name: '🇮🇹 意大利 | ITA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #1'
+  name: '🇮🇹 意大利 | ITA #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #3'
+  name: '🇮🇹 意大利 | ITA #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #2'
+  name: '🇮🇹 意大利 | ITA #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #4'
+  name: '🇮🇹 意大利 | ITA #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #7'
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #4'
+  name: '🇮🇹 意大利 | ITA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #5'
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🏳[www.v2nodes.com] ss- #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1492,14 +1486,12 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🇩🇪 德国 | DEU #1'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: 5GLNLmNZFM
   port: 2083
@@ -1580,7 +1572,7 @@ proxies:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 🇭🇰 香港 | HKG 2
+  name: 🇭🇰 香港2|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -1589,7 +1581,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 台湾2|@ripaojiedian
+  name: 🇹🇼 🇨🇳 台湾 | TWN
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -1597,7 +1589,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
+- name: 🇹🇼 🇨🇳 台湾 | TWN 2
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1614,7 +1606,7 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇩🇪 德国|@ripaojiedian
+- name: 🇩🇪 德国 | DEU 10
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -1622,7 +1614,7 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇬🇧 英国|@ripaojiedian
+- name: 🇬🇧 英国 | GBR 2
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -1654,7 +1646,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇺🇸US_1|1.1MB/s
+- name: 🇺🇸 美国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -1670,36 +1662,6 @@ proxies:
   sni: hk002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
-  grpc-opts:
-    grpc-service-name: syncae60ad36af601694e92bafad
-  name: 🇫🇮FI_1|1.0MB/s
-  network: grpc
-  port: 443
-  server: 5.222.59.141
-  servername: forall.proasist.cl
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-  xudp: true
-- name: 🇹🇭TH_1|1.3MB/s
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.140
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
-- name: 🇹🇭TH_2|1.2MB/s
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.245
-  skip-cert-verify: true
-  type: socks5
-  username: ks878449260d
 - name: 🇦🇹 奥地利 | AUT
   password: 604e63be-a4bc-45da-a6c0-d7910f304f2f
   port: 5104
@@ -1708,67 +1670,86 @@ proxies:
   sni: at-ssl.552213.xyz
   type: anytls
   udp: true
+- auth: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  name: '🇳🇱 荷兰 | NLD #1'
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  skip-cert-verify: true
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: 🇩🇪DE_2|1.6MB/s
+  port: 443
+  server: 63.180.250.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: ws
+  port: 443
+  server: 172.93.167.175
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #2'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.134.245.13
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.148.169
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #5'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 13.39.112.201
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.194.236.210
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #7'
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
   server: 89.127.3.124
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #9'
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 52.208.127.116
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.KvDQvV77EvQhx1fn15OR7zIM7WC4npPojZJv4HRjJQo
-  name: '🇩🇪 德国 | DEU #11'
-  network: xhttp
-  port: 2083
-  server: doi.org
-  servername: fnxteam1.hafezsportclub.ir
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #3'
+  network: ws
+  port: 8443
+  server: 152.53.236.116
+  servername: proxytunnel-3uq.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
-  xhttp-opts:
-    host: xlssx.hafezsportclub.ir
-    mode: auto
-    path: /sslss
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #13'
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: 172.66.129.230
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: ws
+  port: 2053
+  server: 94.72.141.85
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #6'
   network: ws
   port: 443
   server: 99.86.109.20
@@ -1781,7 +1762,39 @@ proxies:
     headers:
       Host: d2z9bcyvvu13wk.cloudfront.net
     path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-- name: 🇫🇷 法国 | FRA 2
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: syncae60ad36af601694e92bafad
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
+  port: 443
+  server: 5.222.59.141
+  servername: forall.proasist.cl
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 443
+  server: api.ferrin.uk
+  servername: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  xhttp-opts:
+    host: api.ferrin.uk
+    mode: stream-one
+    path: /fr
+- name: 🇫🇷 法国 | FRA 3
   password: dongtaiwang.com
   port: 23550
   server: ip5.934618.xyz
@@ -1789,21 +1802,7 @@ proxies:
   sni: ip5.934618.xyz
   type: anytls
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇬🇧 英国 | GBR #1'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.133.231.14
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇬🇧 英国 | GBR #2'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 13.40.132.34
-  type: ss
-  udp: true
-- name: '🇬🇧 英国 | GBR #3'
+- name: '🇬🇧 英国 | GBR #1'
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -1813,35 +1812,27 @@ proxies:
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #4'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
+- name: 🇭🇰 香港 | HKG
+  password: 0324fbc29561
   port: 443
-  server: 89.125.151.127
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #1'
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #3'
+  name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.36.78.57
+  server: 3.35.133.118
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
@@ -1853,20 +1844,23 @@ proxies:
   server: 47.250.88.209
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #1'
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇳🇱 荷兰 | NLD #3'
   network: xhttp
   port: 443
-  server: 201.34.142.108
+  server: 196.240.4.22
+  servername: 4c922a45.ferrin.uk
   tls: true
   type: vless
   udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
   xhttp-opts:
     mode: auto
-    path: /assets/nlrelay01/
+    path: /
 - client-fingerprint: firefox
-  name: '🇳🇱 荷兰 | NLD #2'
+  name: '🇳🇱 荷兰 | NLD #4'
   network: xhttp
   port: 443
   server: ru-nltw1.wemakecode.ru
@@ -1880,19 +1874,47 @@ proxies:
     mode: auto
     path: /api/v2/nl-xhttp/
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #4'
-  network: xhttp
-  port: 443
-  server: superjinx-production-99da816b.up.railway.app
+  name: '🇳🇴 挪威 | NOR #1'
+  network: ws
+  port: 8443
+  server: 194.5.98.83
+  servername: proxytunnel-3uq.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: d45449a2-f35a-493d-a40f-ba8a934017d0
-  xhttp-opts:
-    host: superjinx-production-99da816b.up.railway.app
-    mode: auto
-    path: /jinx-x
-    x-padding-bytes: 100-1000
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇳🇿 新西兰 | NZL #1'
+  network: ws
+  port: 443
+  server: 185.71.230.237
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇷🇴 罗马尼亚 | ROU #1'
+  network: ws
+  port: 443
+  server: 5.181.156.158
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
 - auth: 41edb44c8e
   name: '🇷🇺 俄罗斯 | RUS #1'
   password: 41edb44c8e
@@ -1907,15 +1929,99 @@ proxies:
   name: '🇸🇬 新加坡 | SGP #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 54.255.156.251
+  server: 13.214.208.169
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 165.22.99.110
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  port: 443
+  server: 167.71.203.125
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  port: 443
+  server: 178.128.125.110
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #1'
+  network: ws
+  port: 443
+  server: 104.194.79.122
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: 117.55.231.208
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: 43.174.195.1
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #3'
+  name: '🇺🇸 美国 | USA #6'
   network: ws
   port: 443
   server: qqqqqqq.33-02.kdns.fr
@@ -1929,98 +2035,9 @@ proxies:
       Host: qqqqqqq.33-02.kdns.fr
     path: /WszDPCAg5aSGUcUART0iRzqa
 - alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
-  network: xhttp
-  port: 443
-  server: ee.oooo-2.ccwu.cc
-  servername: ee.oooo-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: ee.oooo-2.ccwu.cc
-    mode: auto
-    path: /puYU12DyuzVYKBoomq
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇺🇸 美国 | USA #5'
-  network: xhttp
-  port: 443
-  server: 196.240.4.22
-  servername: 4c922a45.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  xhttp-opts:
-    mode: auto
-    path: /
-- name: '🇺🇸 美国 | USA #6'
-  network: tcp
-  port: 58
-  server: xinxuanx.duckdns.org
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-  ws-opts:
-    headers:
-      Host: xinxuanx.duckdns.org
-    path: /
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #7'
-  network: http
-  port: 8080
-  server: 192.220.0.57
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: eeeeeeee.oooo-2.ccwu.cc
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: eeeeeeee.oooo-2.ccwu.cc
-    mode: auto
-    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
-- alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #11'
+  name: '🇺🇸 美国 | USA #7'
   network: ws
   port: 2083
   server: 3x.peanutblog.de5.net
@@ -2033,24 +2050,19 @@ proxies:
     headers:
       Host: 3x.peanutblog.de5.net
     path: /kjaiefjnamkc
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #13'
-  network: http
-  port: 52080
-  server: 172.245.106.236
+- name: 🇺🇸 美国 | USA 9
+  network: ws
+  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+  port: 443
+  server: 104.26.7.37
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: azadnet-4tt.pages.dev
+  type: trojan
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  ws-opts:
+    headers:
+      Host: azadnet-4tt.pages.dev
+    path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
 - alterId: 0
   cipher: auto
   http-opts:
@@ -2060,7 +2072,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #14'
+  name: '🇺🇸 美国 | USA #10'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -2069,6 +2081,44 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #11'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #9'
+  network: grpc
+  port: 443
+  server: 5.222.59.141
+  servername: forall.proasist.cl
+  tls: true
+  type: vless
+  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+- name: '🇺🇸 美国 | USA #9'
+  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+  port: 443
+  server: 104.26.7.37
+  skip-cert-verify: true
+  sni: azadnet-4tt.pages.dev
+  type: trojan
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98

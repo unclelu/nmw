@@ -23,17 +23,13 @@ proxies:
       Host: cdn.crackerbinam.org
     path: /connect-a7b2
 - client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #10'
-  network: tcp
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
-  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-  ws-opts:
-    path: /
 - name: 🇺🇸[www.v2nodes.com] trojan-US-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -54,7 +50,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇺🇸US_1|1.1MB/s
+- name: 🇺🇸 美国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -62,10 +58,52 @@ proxies:
   sni: us010.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #1'
+  network: ws
+  port: 443
+  server: 104.194.79.122
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: 117.55.231.208
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: 43.174.195.1
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #3'
+  name: '🇺🇸 美国 | USA #6'
   network: ws
   port: 443
   server: qqqqqqq.33-02.kdns.fr
@@ -79,98 +117,9 @@ proxies:
       Host: qqqqqqq.33-02.kdns.fr
     path: /WszDPCAg5aSGUcUART0iRzqa
 - alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
-  network: xhttp
-  port: 443
-  server: ee.oooo-2.ccwu.cc
-  servername: ee.oooo-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: ee.oooo-2.ccwu.cc
-    mode: auto
-    path: /puYU12DyuzVYKBoomq
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇺🇸 美国 | USA #5'
-  network: xhttp
-  port: 443
-  server: 196.240.4.22
-  servername: 4c922a45.ferrin.uk
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  xhttp-opts:
-    mode: auto
-    path: /
-- name: '🇺🇸 美国 | USA #6'
-  network: tcp
-  port: 58
-  server: xinxuanx.duckdns.org
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9045d71f-4157-4cbd-a129-f7992926f4b6
-  ws-opts:
-    headers:
-      Host: xinxuanx.duckdns.org
-    path: /
-- alterId: 0
-  cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #7'
-  network: http
-  port: 8080
-  server: 192.220.0.57
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: eeeeeeee.oooo-2.ccwu.cc
-  servername: eeeeeeee.oooo-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-  xhttp-opts:
-    host: eeeeeeee.oooo-2.ccwu.cc
-    mode: auto
-    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
-- alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #11'
+  name: '🇺🇸 美国 | USA #7'
   network: ws
   port: 2083
   server: 3x.peanutblog.de5.net
@@ -183,24 +132,19 @@ proxies:
     headers:
       Host: 3x.peanutblog.de5.net
     path: /kjaiefjnamkc
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #13'
-  network: http
-  port: 52080
-  server: 172.245.106.236
+- name: 🇺🇸 美国 | USA 9
+  network: ws
+  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+  port: 443
+  server: 104.26.7.37
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: azadnet-4tt.pages.dev
+  type: trojan
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  ws-opts:
+    headers:
+      Host: azadnet-4tt.pages.dev
+    path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
 - alterId: 0
   cipher: auto
   http-opts:
@@ -210,7 +154,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #14'
+  name: '🇺🇸 美国 | USA #10'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -219,6 +163,31 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #11'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: '🇺🇸 美国 | USA #9'
+  password: d0298536-d670-4045-bbb1-ddd5ea68683e
+  port: 443
+  server: 104.26.7.37
+  skip-cert-verify: true
+  sni: azadnet-4tt.pages.dev
+  type: trojan
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
