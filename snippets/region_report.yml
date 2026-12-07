@@ -683,45 +683,15 @@ nodes:
   name: 🇭🇰 香港|@ripaojiedian
   status: single
 - chosen:
-  - FR
-  name: 🇫🇷FR_1|1.1MB/s
-  status: single
-- chosen:
-  - RU
-  name: 🇷🇺RU_1|1.3MB/s
+  - DE
+  name: 🇩🇪DE_2|2.7MB/s
   status: single
 - chosen:
   - DE
-  name: 🇩🇪DE_1|1.2MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_2|1.1MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_1|1.3MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_2|2.3MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_3|3.4MB/s
+  name: 🇩🇪DE_3|2.2MB/s
   status: single
 - chosen: []
-  name: 🇳🇱NL_1|1.3MB/s
-  status: none
-- chosen: []
-  name: 🇫🇮FI_1|1.1MB/s
-  status: none
-- chosen:
-  - US
-  name: 🇺🇸US_4|1.5MB/s
-  status: single
-- chosen: []
-  name: 🇦🇱AL_1|1.1MB/s
+  name: 🇵🇱PL_1|1.2MB/s
   status: none
 - chosen:
   - CA
@@ -750,6 +720,10 @@ nodes:
 - chosen:
   - DE
   name: 🇩🇪 德国 | DEU 5
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA 2
   status: single
 - chosen:
   - GB
@@ -874,15 +848,11 @@ nodes:
 - chosen: []
   name: RO_speednode_0024
   status: none
-- chosen:
-  - US
-  name: US_speednode_0027
-  status: single
 summary:
   conflict: 0
-  none: 142
-  single: 113
-  total: 255
+  none: 140
+  single: 107
+  total: 247
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -998,9 +968,7 @@ unclassified:
 - 🇿🇦[www.v2nodes.com] ss-ZA-13333993
 - 🇲🇾[www.v2nodes.com] trojan-MY-16250406
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
-- 🇳🇱NL_1|1.3MB/s
-- 🇫🇮FI_1|1.1MB/s
-- 🇦🇱AL_1|1.1MB/s
+- 🇵🇱PL_1|1.2MB/s
 - 🇮🇹 意大利 | ITA
 - 🇳🇱 荷兰 | NLD 4
 - 🇳🇱 荷兰 | NLD 6

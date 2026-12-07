@@ -94,12 +94,15 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|1.1MB/s
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: 🇩🇪 德国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
@@ -108,44 +111,22 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.KvDQvV77EvQhx1fn15OR7zIM7WC4npPojZJv4HRjJQo
-  name: 🇩🇪DE_1|1.2MB/s
-  network: xhttp
-  port: 2083
-  server: doi.org
-  servername: fnxteam1.hafezsportclub.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
-  xhttp-opts:
-    host: xlssx.hafezsportclub.ir
-    mode: auto
-    path: /sslss
-  xudp: true
-- name: 🇩🇪DE_2|1.1MB/s
+- name: US_speednode_0027
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-- down: ''
-  fingerprint: ''
-  name: 🇩🇪DE_4|3.9MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 2.27.41.111
-  servername: de.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-  sni: de.alderfield.apruxdomain.xyz
-  type: hysteria2
   udp: true
-  up: ''
+- encryption: none
+  name: 🇩🇪DE_3|2.2MB/s
+  network: tcp
+  port: 2094
+  server: 91.107.134.211
+  type: vless
+  udp: true
+  uuid: 8da1175f-1e42-433d-9157-2daf1644635d
+  xudp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
