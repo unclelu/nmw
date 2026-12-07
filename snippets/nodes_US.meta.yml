@@ -1,12 +1,4 @@
 proxies:
-- name: 🇺🇸238789 | ⚡️Telegram = t.me/S...
-  password: aeMYG6D9j9a9WwKELztMbmoo
-  port: 443
-  server: 107.174.40.74
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -18,7 +10,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #2'
   network: ws
   port: 2083
   server: cdn.crackerbinam.org
@@ -42,12 +34,6 @@ proxies:
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸[www.v2nodes.com] ss-US-1620...
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  port: 42878
-  server: 23.230.52.119
-  type: ss
 - name: 🇺🇸[www.v2nodes.com] trojan-US-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -68,7 +54,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇺🇸 美国|@ripaojiedian
+- name: 🇺🇸US_1|1.1MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -233,3 +219,10 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
