@@ -158,14 +158,6 @@ proxies:
   sni: sg001.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇸🇬SG_1|2.8MB/s
-  password: 8ajed28p064z
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
   name: '🇸🇬 新加坡 | SGP #1'

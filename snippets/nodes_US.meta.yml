@@ -42,7 +42,7 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 🇺🇸US_5|1.8MB/s
+- name: 🇺🇸 美国2|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us014.fjolskylduoryggisverndar.com
@@ -50,7 +50,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇺🇸 美国|@ripaojiedian
+- name: 🇺🇸US_3|1.4MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -61,93 +61,81 @@ proxies:
 - alterId: 0
   cipher: auto
   http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
     method: GET
     path:
-    - /x
-  name: '🇺🇸 美国 | USA #10'
+    - /
+  name: 🇺🇸US_1|4.0MB/s
   network: http
-  port: 23567
-  server: 172.245.106.236
+  port: 8080
+  server: 192.220.0.57
   skip-cert-verify: true
   tls: false
   type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #11'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸US_4|1.2MB/s
+  name: 🇺🇸US_2|1.2MB/s
   password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.41
+  port: 11008
+  server: 38.6.222.132
   servername: bing.com
   skip-cert-verify: true
   sni: bing.com
   tls: true
   type: hysteria
   up: '11'
-- name: 🇺🇸US_6|2.0MB/s
-  port: 443
-  server: 68.235.56.51
+- name: 🇺🇸US_5|2.3MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸US_7|3.2MB/s
+  username: 'null'
+- name: 🇺🇸US_6|3.6MB/s
   port: 9002
-  server: 138.199.35.212
+  server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_8|2.8MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-- fingerprint: ''
-  name: 🇺🇸US_10|1.7MB/s
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-  username: 0324fbc29561
-- name: 🇺🇸US_11|2.1MB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
+- name: 🇺🇸US_7|1.6MB/s
+  port: 44499
+  server: 45.61.188.134
   type: socks5
-  username: JzufiJ62
+- name: 🇺🇸US_8|2.8MB/s
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  type: socks5
+  username: test123
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_9|1.3MB/s
+  network: xhttp
+  port: 443
+  server: rrr.260920-006.ccwu.cc
+  servername: rrr.260920-006.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: rrr.260920-006.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- name: 🇺🇸US_10|1.2MB/s
+  port: 1081
+  server: 111.63.44.38
+  skip-cert-verify: true
+  type: http
 - down: ''
   fingerprint: ''
-  name: 🇺🇸US_12|3.5MB/s
+  name: 🇺🇸US_11|4.7MB/s
   obfs: ''
   obfs-password: ''
   password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
@@ -157,21 +145,47 @@ proxies:
   sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
   up: ''
-- name: 🇺🇸US_13|4.0MB/s
-  network: ws
-  port: 2095
-  server: cloudflare-dns.com
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_12|2.0MB/s
+  network: xhttp
+  port: 443
+  server: ssss.22299999.xyz
+  servername: ssss.22299999.xyz
+  tls: true
   type: vless
   udp: true
-  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
-  ws-opts:
-    headers:
-      Host: openapi.letmeshow.dpdns.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.106 Safari/537.36
-    path: /
-  xudp: true
-- name: 🇺🇸US_15|1.5MB/s
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: ssss.22299999.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_14|1.9MB/s
+  network: xhttp
+  port: 443
+  server: ddddd.r0-6.cc.cd
+  servername: ddddd.r0-6.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: ddddd.r0-6.cc.cd
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- name: 🇺🇸US_15|1.9MB/s
+  password: bpgraj9z921o
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-178.171.0.8
+- name: 🇺🇸US_16|1.3MB/s
   password: vq3kipkntxv7
   port: 44445
   server: brd.superproxy.io
@@ -179,30 +193,6 @@ proxies:
   tls: true
   type: http
   username: brd-customer-hl_bd7430e5-zone-isp_proxy1-ip-158.46.212.215
-- name: 🇺🇸US_16|1.4MB/s
-  password: bpgraj9z921o
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.198.73
-- name: 🇺🇸US_17|1.1MB/s
-  password: 8ad5eunh3y35
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-64.49.174.162
-- name: 🇺🇸US_18|1.3MB/s
-  password: mrlo2mp61vrn
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
 - client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #1'
   network: ws
@@ -290,6 +280,42 @@ proxies:
     headers:
       Host: azadnet-4tt.pages.dev
     path: /azadnet-4tt.pages.dev/?ed=2560&PROT_TYPE=trojan
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #10'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #11'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - name: '🇺🇸 美国 | USA #9'
   password: d0298536-d670-4045-bbb1-ddd5ea68683e
   port: 443
@@ -297,3 +323,10 @@ proxies:
   skip-cert-verify: true
   sni: azadnet-4tt.pages.dev
   type: trojan
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

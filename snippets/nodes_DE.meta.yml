@@ -109,12 +109,45 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇩🇪DE_3|3.6MB/s
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|3.6MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.148.169
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_4|1.7MB/s
+  network: ws
+  port: 443
+  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  ws-opts:
+    headers:
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2272.104 Safari/537.36
+    path: /vless
+  xudp: true
+- name: 🇩🇪DE_6|2.6MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: DK_speednode_0006
   port: 9002
   server: 158.173.154.5
@@ -122,34 +155,57 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0027
+- client-fingerprint: chrome
+  name: 🇩🇪DE_9|1.3MB/s
+  network: ws
   port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
+  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  skip-cert-verify: false
+  sni: wallweb-dd2e-69e6-ilg7rc.cranl.net
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇩🇪DE_8|2.3MB/s
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  ws-opts:
+    path: /vless
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_12|1.6MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.209.110.244
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_13|2.9MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 35.180.210.22
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_14|2.8MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.182.42
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_15|4.3MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.95.232
+  type: ss
+  udp: true
+- name: 🇩🇪DE_17|2.6MB/s
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪DE_9|2.7MB/s
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_10|2.2MB/s
+- name: 🇩🇪DE_18|1.2MB/s
   port: 443
   server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_11|2.4MB/s
-  port: 443
-  server: 63.180.250.201
   skip-cert-verify: true
   tls: true
   type: http
@@ -219,6 +275,22 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: syncae60ad36af601694e92bafad
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
+  port: 443
+  server: 5.222.59.141
+  servername: forall.proasist.cl
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+- alpn:
+  - h2
+  client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
   name: '🇩🇪 德国 | DEU #9'
@@ -229,11 +301,3 @@ proxies:
   tls: true
   type: vless
   uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
