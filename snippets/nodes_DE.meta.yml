@@ -1,11 +1,4 @@
 proxies:
-- name: 🕹️7@oneclickvpnkeys
-  password: fdffdc6d-5e23-4e7f-9158-45f7a691a1ca
-  port: 443
-  server: 78.17.215.224
-  sni: ecg.medic-ml.ru
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: ws
@@ -116,7 +109,45 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇩🇪DE_2|1.6MB/s
+- name: 🇩🇪DE_3|3.6MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_8|2.3MB/s
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_9|2.7MB/s
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_10|2.2MB/s
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_11|2.4MB/s
   port: 443
   server: 63.180.250.201
   skip-cert-verify: true
@@ -185,22 +216,6 @@ proxies:
     headers:
       Host: d2z9bcyvvu13wk.cloudfront.net
     path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: syncae60ad36af601694e92bafad
-  name: 🇩🇪 德国 | DEU 9
-  network: grpc
-  port: 443
-  server: 5.222.59.141
-  servername: forall.proasist.cl
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
 - alpn:
   - h2
   client-fingerprint: chrome
