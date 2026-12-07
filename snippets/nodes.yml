@@ -440,12 +440,15 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- client-fingerprint: chrome
+  name: 🇩🇪DE_1|1.1MB/s
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: 🇬🇧[www.v2nodes.com] trojan-GB-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
