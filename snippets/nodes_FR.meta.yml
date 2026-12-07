@@ -91,7 +91,23 @@ proxies:
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
-- name: 🇫🇷 法国 | FRA 2
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 443
+  server: api.ferrin.uk
+  servername: 96c7d0b7.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  xhttp-opts:
+    host: api.ferrin.uk
+    mode: stream-one
+    path: /fr
+- name: 🇫🇷 法国 | FRA 3
   password: dongtaiwang.com
   port: 23550
   server: ip5.934618.xyz

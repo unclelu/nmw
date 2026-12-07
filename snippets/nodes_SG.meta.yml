@@ -150,8 +150,50 @@ proxies:
   name: '🇸🇬 新加坡 | SGP #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 54.255.156.251
+  server: 13.214.208.169
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 165.22.99.110
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  port: 443
+  server: 167.71.203.125
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  port: 443
+  server: 178.128.125.110
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  ws-opts:
+    headers:
+      Host: proxytunnel-3uq.pages.dev
+    path: /
