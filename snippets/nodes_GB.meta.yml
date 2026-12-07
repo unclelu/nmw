@@ -82,20 +82,37 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
+- cipher: 2022-blake3-chacha20-poly1305
   name: '🇬🇧 英国 | GBR #1'
-  network: ws
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   port: 443
-  server: 194.147.173.117
-  servername: uk1.connectsuite.org
-  tls: true
+  server: 18.133.231.14
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇬🇧 英国 | GBR #2'
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 13.40.132.34
+  type: ss
+  udp: true
+- name: '🇬🇧 英国 | GBR #3'
+  network: tcp
+  port: 4443
+  server: 57.129.131.200
+  tls: false
   type: vless
   udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
+    path: /
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧 英国 | GBR #4'
+  password: 2RXtncRmxOCPnNJvr9E2Ko
+  port: 443
+  server: 89.125.151.127
+  type: ss
+  udp: true
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31

@@ -20,13 +20,27 @@ proxies:
 - alterId: 0
   cipher: auto
   http-opts:
+    method: GET
+    path:
+    - /
+  name: '🇺🇸 美国 | USA #7'
+  network: http
+  port: 8080
+  server: 192.220.0.57
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
+- alterId: 0
+  cipher: auto
+  http-opts:
     headers:
       Host:
       - down-cdn.dingtalk.com
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #7'
+  name: '🇺🇸 美国 | USA #13'
   network: http
   port: 52080
   server: 172.245.106.236
@@ -44,7 +58,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #8'
+  name: '🇺🇸 美国 | USA #14'
   network: http
   port: 23567
   server: 172.245.106.236
