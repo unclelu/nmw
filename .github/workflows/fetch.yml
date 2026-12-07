@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
   schedule:
     # 表达式生成 https://crontab.guru/
-    - cron: '0 */3 * * *'
+    # 用 23 分避开整点拥堵(GitHub schedule 高负载时整点易延迟/跳过)
+    # UTC 00:23/03:23/06:23... 对应北京 08:23/11:23/14:23...，仍每3小时
+    - cron: '23 */3 * * *'
   push:
     paths:
       - 'sources.list'
@@ -16,6 +18,9 @@ on:
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
+
+permissions:
+  contents: write
 
 jobs:
   fetch:
@@ -41,13 +46,17 @@ jobs:
       run: python ./fetch.py
 
     - name: 提交更改
-      run: |                 
+      run: |
         git config --local user.email "actions@github.com"
         git config --local user.name "GitHub Actions"
-        git pull origin master
+        git pull --rebase origin master
         git add list*
         git add snippets/
-        git commit -m "$(date '+%Y-%m-%d %H:%M:%S') 抓取节点"
+        if git diff --cached --quiet; then
+          echo "no changes, skip commit"
+        else
+          git commit -m "$(date '+%Y-%m-%d %H:%M:%S') 抓取节点"
+        fi
     - name: 推送更改
       uses: ad-m/github-push-action@master
       with:
