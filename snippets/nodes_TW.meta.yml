@@ -7,7 +7,7 @@ proxies:
   sni: https%25253a%25252f%25252ft.me%25252foneclickvpnkeys
   tls: false
   type: hysteria2
-- name: hysteria2-1828371253
+- name: 🇹🇼 台湾 | hy2 | 01
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 103.115.109.49
@@ -47,7 +47,7 @@ proxies:
   sni: 160.187.100.109
   tls: false
   type: hysteria2
-- name: hysteria2-1827145501
+- name: '🇹🇼TW_1|310KB/s|A004-260618 [9f... #2'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 160.187.100.109
@@ -126,7 +126,7 @@ proxies:
   sni: https%3A%2F%2Ft.me%2Foneclickvpnkeys
   tls: false
   type: hysteria2
-- name: 🇹🇼 97
+- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #8'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -138,6 +138,15 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
+- name: '台湾1|@ripaojiedian #2'
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
 - name: 'TW TROJAN-29 | free-nodes #1'
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -147,7 +156,7 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fimages'
-- name: 🇹🇼 99
+- name: '🇹🇼[www.v2nodes.com] trojan-TW-... #1'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -184,13 +193,4 @@ proxies:
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
-  udp: true
-- name: 台湾1|@ripaojiedian
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
   udp: true

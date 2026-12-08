@@ -1,5 +1,5 @@
 proxies:
-- name: 'Channel : @Daily_Configs #12'
+- name: 'Channel : @Daily_Configs #119'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -9,7 +9,7 @@ proxies:
   sni: mahan.drag0n.ir
   tls: false
   type: hysteria2
-- name: 'Channel : @Daily_Configs #13'
+- name: 'Channel : @Daily_Configs #1 #2'
   obfs: salamander
   obfs-password: yrv38qwan34ik795
   password: mcfnc10qzs0jt5g5
@@ -46,7 +46,7 @@ proxies:
       Host: se3.mmgse.dynv6.net
     path: /ws-direct-se3
 - encryption: mlkem768x25519plus.native.0rtt.hQz2h5eNZ_8ZqKnlqVxyHNDnBNkoR2BUHHfxtoQDSFQ
-  name: filembad-228
+  name: 'бҙӣбҙҮКҹбҙҮЙўКҖбҙҖбҙҚ ЙӘбҙ… = ... #8'
   network: tcp
   port: 443
   server: 51.21.127.61
@@ -66,7 +66,7 @@ proxies:
   - http/1.1
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: vless-2092013899
+  name: 'SE 🇸🇪 | @Raydikalx | DF9ED2 #1'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -88,7 +88,7 @@ proxies:
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   ws-opts:
-    path: /
+    path: 138-124-86-230-sslip-io
 - alterId: 0
   cipher: auto
   name: '🇸🇪 Sweden - Stockholm | 138.19... #2'
@@ -101,14 +101,24 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: filembad-489
+  name: 'SE 🇸🇪 | @Raydikalx | 5C118B #1'
   network: tcp
   port: 1270
   server: 62.93.166.184
-  servername: xmfhlpy.com
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  - http/1.1
+  name: '🇫🇷 France - Lauterbourg | v.bi... #1'
+  network: tcp
+  password: 7b3109586b86483e3cfbe7acf298df37
+  port: 2083
+  server: v.bitfabric.cam
+  sni: v.bitfabric.cam
+  type: trojan
 - client-fingerprint: firefox
   encryption: none
   name: '🇸🇪 Sweden - Stockholm | 51.20.... #1'

@@ -7,7 +7,7 @@ proxies:
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
-- name: 🇩🇪 94
+- name: 🇸🇪 瑞典(mibei77.com 米贝节点分享)
   network: tcp
   password: 5GLNLmNZFM
   port: 2095
@@ -16,43 +16,43 @@ proxies:
   sni: 159.194.246.98
   type: trojan
 - cipher: aes-256-cfb
-  name: 🇷🇺_RU_俄罗斯
+  name: '🇷🇺_RU_俄罗斯 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 146.185.248.22
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #1'
+  name: '🇷🇺_RU_俄罗斯 #2'
   password: rpgbNnU9rDDU4aWZ
   port: 9094
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #3'
+  name: '🇷🇺_RU_俄罗斯 #4'
   password: TN2YqghxeFDKZfLU
   port: 9037
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #4'
+  name: '🇷🇺_RU_俄罗斯 #5'
   password: GA9KzeEgvfxNrgmM
   port: 9019
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #5'
+  name: '🇷🇺_RU_俄罗斯 #6'
   password: 4R3hUfZ2FHhDmNcP
   port: 9061
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #6'
+  name: '🇷🇺_RU_俄罗斯 #7'
   password: aLpQtfEZe445QyHk
   port: 9098
   server: 80.92.204.106
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 82
+  name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #3'
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62

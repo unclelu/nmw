@@ -7,7 +7,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: vmess-2085534634
+  name: 🇭🇰 130 - HK - VMess/WS - 666
   network: ws
   port: 666
   server: 0:0:0:0:0:ffff:8d0b:9561
@@ -19,7 +19,7 @@ proxies:
     path: /tg@rootface
 - alterId: 0
   cipher: auto
-  name: '🇭🇰HK-156.245.232.239-0256 #2'
+  name: 'hamedp71::🏴‍☠️ #44'
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -32,7 +32,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 'HK 🇭🇰 | @Raydikalx | BB18E3 #1'
+  name: 'HK 🇭🇰 | @Raydikalx | BB18E3 #3'
   network: ws
   port: 443
   server: 47.243.92.155
@@ -47,7 +47,7 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: '@fastkanfig | ط³ط±ظˆط± 8'
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #689'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -62,12 +62,12 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰HK-47.86.90.31-2914 #1'
+  name: 'HK 🇭🇰 | @Raydikalx | 174983 #1'
   network: ws
   port: 443
   server: 47.86.90.31
   servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4

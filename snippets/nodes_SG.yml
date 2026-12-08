@@ -11,10 +11,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'vmess-1832465402 #1'
+  name: 'hamedp71::🏴‍☠️ #38'
   network: tcp
   port: 18000
   server: 149.88.23.202
+  servername: 149.88.23.202
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 'SG 🇸🇬 | @Raydikalx | CE47F7 #1'
+  network: tcp
+  port: 18000
+  server: 149.88.23.207
   servername: ''
   skip-cert-verify: true
   tls: false
@@ -22,18 +33,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: 'vmess-1854337864 #1'
-  network: tcp
-  port: 18000
-  server: 149.88.23.207
-  servername: --v2raynplus--v2raynplus--v2raynplus--
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: 'By EbraSha 🎛️ #65'
+  name: 'SG 🇸🇬 | @Raydikalx | FF69D9 #2'
   network: raw
   port: 18000
   server: 149.88.23.207

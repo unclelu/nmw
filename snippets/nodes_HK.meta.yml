@@ -1,5 +1,5 @@
 proxies:
-- name: hysteria2-1853331617
+- name: 🇭🇰 香港 | hy2 | 05
   password: b0917015b656b3dd2286b5633af0c5c1
   port: 50160
   server: 31.57.248.176
@@ -30,7 +30,7 @@ proxies:
   sni: 202.146.222.174
   tls: false
   type: hysteria2
-- name: hysteria2-1832880264
+- name: '🇭🇰HK_1|276KB/s|A004-260618 [0b... #4'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.174
@@ -54,7 +54,7 @@ proxies:
   sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f
   tls: false
   type: hysteria2
-- name: '>>@oneclickvpnkeys::HK'
+- name: 🇭🇰 香港 | hy2 | 02
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
@@ -110,7 +110,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: hysteria2-2089595085
+- name: 🇭🇰 香港 | hy2 | 03
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.54
@@ -126,7 +126,7 @@ proxies:
   sni: https%253a%252f%252ft.me%252fclashv8%255cu0001f1e8%255cu0001f1f3
   tls: false
   type: hysteria2
-- name: hysteria2-1828371657
+- name: 🇭🇰 香港 | hy2 | 04
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.89
@@ -164,7 +164,7 @@ proxies:
   server: 20.187.85.198
   sni: hkt.iamnotagoodman.com
   type: trojan
-- name: 'vless-2116286927 #1'
+- name: 🇭🇰 香港 | vless | 15
   network: tcp
   port: 443
   server: 91.199.84.134
@@ -174,7 +174,7 @@ proxies:
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
 - alterId: 0
   cipher: auto
-  name: vmess-2085534634
+  name: 🇭🇰 130 - HK - VMess/WS - 666
   network: ws
   port: 666
   server: 0:0:0:0:0:ffff:8d0b:9561
@@ -186,7 +186,7 @@ proxies:
     path: /tg@rootface
 - alterId: 0
   cipher: auto
-  name: '🇭🇰HK-156.245.232.239-0256 #2'
+  name: 'hamedp71::🏴‍☠️ #44'
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -199,7 +199,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 'HK 🇭🇰 | @Raydikalx | BB18E3 #1'
+  name: 'HK 🇭🇰 | @Raydikalx | BB18E3 #3'
   network: ws
   port: 443
   server: 47.243.92.155
@@ -214,7 +214,7 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: '@fastkanfig | ط³ط±ظˆط± 8'
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #689'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -229,12 +229,12 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰HK-47.86.90.31-2914 #1'
+  name: 'HK 🇭🇰 | @Raydikalx | 174983 #1'
   network: ws
   port: 443
   server: 47.86.90.31
   servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
@@ -297,7 +297,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #4'
+  name: '🇭🇰 香港 | HKG #14'
   network: ws
   packet-encoding: xudp
   port: 443

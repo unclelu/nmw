@@ -7,7 +7,7 @@ proxies:
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
-- name: 🇩🇪 94
+- name: 🇸🇪 瑞典(mibei77.com 米贝节点分享)
   network: tcp
   password: 5GLNLmNZFM
   port: 2095
@@ -19,7 +19,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: filembad-117
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #207'
   network: xhttp
   port: 443
   server: 196.240.4.23
@@ -80,7 +80,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: 'RU VLESS-26 | free-nodes #1'
+  name: 🇺🇸 美国 | vless | 263
   network: xhttp
   port: 443
   server: 48.102.213.255
@@ -108,20 +108,8 @@ proxies:
     headers:
       Host: burstwe.net
     path: /api/v2/events
-- cipher: aes-256-cfb
-  name: 🇷🇺_RU_俄罗斯
-  password: f8f7aCzcPKbsF8p3
-  port: 989
-  server: 146.185.248.22
-  type: ss
-- cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #1'
-  password: rpgbNnU9rDDU4aWZ
-  port: 9094
-  server: 80.92.204.106
-  type: ss
 - encryption: none
-  name: '🇷🇺_RU_俄罗斯 #2'
+  name: '🇷🇺_RU_俄罗斯 #3'
   network: ws
   port: 80
   server: 95.85.95.85
@@ -129,31 +117,43 @@ proxies:
   type: vless
   uuid: bf743166-f4a3-48ea-8269-d88a4b79570a
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #3'
+  name: '🇷🇺_RU_俄罗斯 #1'
+  password: f8f7aCzcPKbsF8p3
+  port: 989
+  server: 146.185.248.22
+  type: ss
+- cipher: aes-256-cfb
+  name: '🇷🇺_RU_俄罗斯 #2'
+  password: rpgbNnU9rDDU4aWZ
+  port: 9094
+  server: 80.92.204.106
+  type: ss
+- cipher: aes-256-cfb
+  name: '🇷🇺_RU_俄罗斯 #4'
   password: TN2YqghxeFDKZfLU
   port: 9037
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #4'
+  name: '🇷🇺_RU_俄罗斯 #5'
   password: GA9KzeEgvfxNrgmM
   port: 9019
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #5'
+  name: '🇷🇺_RU_俄罗斯 #6'
   password: 4R3hUfZ2FHhDmNcP
   port: 9061
   server: 80.92.204.106
   type: ss
 - cipher: aes-256-cfb
-  name: '🇷🇺_RU_俄罗斯 #6'
+  name: '🇷🇺_RU_俄罗斯 #7'
   password: aLpQtfEZe445QyHk
   port: 9098
   server: 80.92.204.106
   type: ss
 - auth: 41edb44c8e
-  name: '🇷🇺 俄罗斯 | RUS #2'
+  name: '🇷🇺 俄罗斯 | RUS #3'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -162,7 +162,7 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: 🇺🇸 82
+  name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #3'
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62

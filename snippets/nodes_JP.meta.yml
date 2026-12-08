@@ -1,5 +1,5 @@
 proxies:
-- name: hysteria2-2128475985
+- name: 🇯🇵 日本 | hy2 | 03
   password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
   port: 443
   server: tk-006.xiaoxiaobujidao.xyz
@@ -65,21 +65,7 @@ proxies:
   uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - alterId: 0
   cipher: auto
-  name: vmess-2095953794
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: 'vmess-2075662569 #1'
+  name: 'hamedp71::🏴‍☠️ #11'
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -90,10 +76,24 @@ proxies:
   ws-opts:
     headers:
       Host: 161.33.20.255
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #141'
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  servername: null
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: vmess-2063565794
+  name: 'hamedp71::🏴‍☠️ #10'
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -117,7 +117,7 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: vmess-2119833345
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #656'
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -131,7 +131,7 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '🇯🇵JP-168.110.63.247-5789 #2'
+  name: 🇯🇵JP-168.110.63.247-5764
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -144,7 +144,7 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: vmess-1869810734
+  name: 'JP 🇯🇵 | @Raydikalx | 69CF0D #1'
   network: ws
   port: 80
   server: 168.138.43.75
@@ -168,7 +168,7 @@ proxies:
     headers:
       Host: jp01.a0a.xyz
     path: /cctv13.m3u8
-- name: '[ermaozi/get_subscribe]🇯🇵 日本 |...'
+- name: 🇯🇵 日本 | trojan | 116
   password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
   server: starlink-jp8.1card.cc
@@ -176,13 +176,13 @@ proxies:
   sni: www.cloudflare.com
   type: trojan
 - cipher: aes-256-gcm
-  name: '🇯🇵JP-84.247.155.196-0235 #1'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1544... #3'
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
   type: ss
 - cipher: aes-256-gcm
-  name: 🇯🇵 61
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #2'
   password: '!!str 123456'
   port: 5555
   server: 47.245.40.193
@@ -194,31 +194,18 @@ proxies:
   server: 8.211.130.59
   type: ss
 - cipher: aes-256-gcm
-  name: filembad-70
+  name: 'hamedp71::🇯🇵 #20'
   password: '!!str 123456'
   port: 5555
   server: 8.216.8.135
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵JP-84.247.155.196-0236 #2'
+  name: '🇯🇵JP-84.247.155.196-0236 #3'
   password: 3eOFeNssde7PYYMv
   port: 443
   server: 84.247.155.196
   type: ss
-- client-fingerprint: chrome
-  name: 'JP VLESS-27 | free-nodes #1'
-  network: ws
-  port: 443
-  server: 104.18.32.1
-  servername: vless.kingdudu.top
-  tls: true
-  type: vless
-  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
-  ws-opts:
-    headers:
-      Host: vless.kingdudu.top
-    path: /vless-cf-ws
-- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+- name: '🇯🇵[www.v2nodes.com] vless-JP-1... #4'
   network: ws
   port: 443
   server: 172.64.152.19
@@ -231,7 +218,21 @@ proxies:
       Host: jp3.yohototo.top
     path: /tyxywsfp=unsafe
 - client-fingerprint: chrome
-  name: 日本4|@ripaojiedian
+  name: '日本3|@ripaojiedian #2'
+  network: ws
+  port: 443
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本4|@ripaojiedian #2'
   network: ws
   port: 443
   server: 172.105.197.24
@@ -245,7 +246,7 @@ proxies:
       Host: itunes.apple.com
     path: /wsflow=
 - client-fingerprint: chrome
-  name: 日本2|@ripaojiedian
+  name: '日本2|@ripaojiedian #2'
   network: ws
   port: 443
   server: 139.162.91.247
@@ -259,20 +260,19 @@ proxies:
       Host: itunes.apple.com
     path: /wsflow=
 - client-fingerprint: chrome
-  name: 日本3|@ripaojiedian
+  name: 'JP VLESS-27 | free-nodes #1'
   network: ws
   port: 443
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  skip-cert-verify: true
+  server: 104.18.32.1
+  servername: vless.kingdudu.top
   tls: true
   type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
   ws-opts:
     headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+      Host: vless.kingdudu.top
+    path: /vless-cf-ws
+- name: '🇯🇵[www.v2nodes.com] vless-JP-1... #2'
   network: ws
   port: 443
   server: www.visa.com.hk
