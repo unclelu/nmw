@@ -23,6 +23,7 @@ import binascii
 import threading
 import sys
 import os
+import time
 import copy
 from types import FunctionType as function
 from typing import Set, List, Dict, Union, Callable, Any, Optional, Iterable, cast
@@ -905,6 +906,19 @@ class Source():
         self.sub: Union[List[str], List[Dict[str, str]]] = None
         self.cfg: Dict[str, Any] = {}
         self.exc_queue: List[str] = []
+        self.metrics: Dict[str, Any] = {
+            "fetch_ok": False,
+            "http_status": None,
+            "elapsed_ms": None,
+            "bytes": 0,
+            "raw_count": 0,
+            "parse_ok": False,
+            "parse_error": None,
+            "poison_count": 0,
+            "contributed_nodes": 0,
+            "new_unique_nodes": 0,
+            "duplicate_nodes": 0,
+        }
 
     def gen_url(self):
         assert isinstance(self.url_source, str)
@@ -920,6 +934,7 @@ class Source():
 
     def get(self, depth=2) -> None:
         if self.content: return
+        _started = time.time()
         try:
             if self.url.startswith("dynamic:"):
                 assert isinstance(self.url_source, function)
@@ -961,6 +976,18 @@ class Source():
             self.exc_queue.append(exc)
         else:
             self.parse()
+        finally:
+            self.metrics["elapsed_ms"] = int((time.time() - _started) * 1000)
+            if isinstance(self.content, int):
+                self.metrics["http_status"] = self.content if self.content and self.content > 0 else None
+                self.metrics["fetch_ok"] = False
+            elif isinstance(self.content, str):
+                self.metrics["http_status"] = 200
+                self.metrics["fetch_ok"] = bool(self.content.strip())
+                self.metrics["bytes"] = len(self.content.encode("utf-8", "ignore"))
+            else:
+                self.metrics["http_status"] = 200
+                self.metrics["fetch_ok"] = self.content is not None
 
     def _download(self, r: requests.Response) -> str:
         content = bytes()
@@ -1027,6 +1054,7 @@ class Source():
                 sub = list(text)
             else: sub = text # 动态节点抓取后直接传入列表
 
+            _raw_len = len(sub) if isinstance(sub, (list, tuple)) else 0
             if 'max' in self.cfg and len(sub) > self.cfg['max']:
                 self.exc_queue.append(f"此订阅有 {len(sub)} 个节点，最大限制为 {self.cfg['max']} 个，忽略此订阅。")
                 self.sub = []
@@ -1037,9 +1065,12 @@ class Source():
                     self.sub = [_ for _ in sub if _.get('type', '') not in self.cfg['ignore']] #type:ignore
                 else: self.sub = sub
             else: self.sub = sub
+            self.metrics["raw_count"] = _raw_len
+            self.metrics["parse_ok"] = True
         except KeyboardInterrupt: raise
         except: self.exc_queue.append(
                 "在解析 '"+self.url+"' 时发生错误：\n"+traceback.format_exc())
+        self.metrics["parse_error"] = None if self.metrics["parse_ok"] else "parse_failed"
 
 class DomainTree:
     def __init__(self) -> None:
@@ -1098,8 +1129,149 @@ def extract(url: str) -> Union[Set[str], int]:
 merged: Dict[int, Node] = {}
 unknown: Set[str] = set()
 used: Dict[int, Dict[int, str]] = {}
+source_metrics: Dict[int, Dict[str, Any]] = {}
+seen_hashes: Set[int] = set()
+
+SOURCE_STATE_PATH = "source_state.yml"
+
+def load_source_state() -> Dict[str, Any]:
+    try:
+        with open(SOURCE_STATE_PATH, encoding="utf-8") as f:
+            data = yaml.safe_load(f)
+    except OSError:
+        data = None
+    if not isinstance(data, dict):
+        data = {"version": 1, "sources": {}}
+    data.setdefault("version", 1)
+    data.setdefault("sources", {})
+    return data
+
+def save_source_state(state: Dict[str, Any]) -> None:
+    with open(SOURCE_STATE_PATH, "w", encoding="utf-8") as f:
+        yaml.dump(state, f, allow_unicode=True)
+
+def _score_source(m: Dict[str, Any], total_new: int) -> Dict[str, float]:
+    availability = 1.0 if m.get("fetch_ok") else 0.0
+    validity = 1.0 if m.get("parse_ok") and (m.get("raw_count") or 0) > 0 else 0.0
+    safety = 0.0 if (m.get("poison_count") or 0) > 0 else 1.0
+    freshness = 0.5
+    contribution = 0.0
+    if total_new and total_new > 0:
+        contribution = min((m.get("new_unique_nodes") or 0) / total_new, 1.0)
+    score = (0.35 * availability + 0.25 * validity + 0.25 * safety +
+             0.10 * freshness + 0.05 * contribution)
+    return {
+        "availability": round(availability, 4),
+        "validity": round(validity, 4),
+        "safety": round(safety, 4),
+        "freshness": round(freshness, 4),
+        "contribution": round(contribution, 4),
+        "score": round(score, 4),
+    }
+
+def _determine_source_status(m: Dict[str, Any], score: float,
+                            prev_status: str, history: List[Dict[str, Any]]) -> str:
+    if (m.get("poison_count") or 0) > 0:
+        return "quarantined"
+    if not m.get("fetch_ok", False):
+        if prev_status in ("active", "probation", "candidate_remove"):
+            return "probation"
+        return "disabled"
+    if score >= 0.75:
+        return "active"
+    if score >= 0.5:
+        return "probation"
+    recent = [h.get("new_unique_nodes", 0) for h in (history or [])[-5:]]
+    if len(recent) >= 5 and sum(recent) == 0:
+        return "candidate_remove"
+    return "disabled"
+
+def update_source_state(state: Dict[str, Any],
+                       source_metrics: Dict[int, Dict[str, Any]],
+                       total_new: int) -> Dict[str, Any]:
+    now = datetime.datetime.now().astimezone().isoformat()
+    for _sid, m in source_metrics.items():
+        url = m["url"]
+        prev = state["sources"].get(url, {})
+        prev_history = prev.get("history", []) or []
+        comp = _score_source(m, total_new)
+        status = _determine_source_status(m, comp["score"],
+                                         prev.get("status", "probation"),
+                                         prev_history)
+        record = {
+            "run_at": now,
+            "score": comp["score"],
+            "fetch_ok": bool(m.get("fetch_ok")),
+            "raw_count": m.get("raw_count", 0),
+            "contributed_nodes": m.get("contributed_nodes", 0),
+            "new_unique_nodes": m.get("new_unique_nodes", 0),
+            "poison_count": m.get("poison_count", 0),
+            "elapsed_ms": m.get("elapsed_ms"),
+        }
+        history = (prev_history + [record])[-10:]
+        state["sources"][url] = {
+            "enabled": status in ("active", "probation", "candidate_remove"),
+            "status": status,
+            "last_run": now,
+            "runs": prev.get("runs", 0) + 1,
+            "score": comp["score"],
+            "score_components": comp,
+            "history": history,
+            "metrics_last": {
+                "fetch_ok": bool(m.get("fetch_ok")),
+                "http_status": m.get("http_status"),
+                "elapsed_ms": m.get("elapsed_ms"),
+                "bytes": m.get("bytes", 0),
+                "raw_count": m.get("raw_count", 0),
+                "parse_ok": bool(m.get("parse_ok")),
+                "parse_error": m.get("parse_error"),
+                "poison_count": m.get("poison_count", 0),
+                "contributed_nodes": m.get("contributed_nodes", 0),
+                "new_unique_nodes": m.get("new_unique_nodes", 0),
+                "duplicate_nodes": m.get("duplicate_nodes", 0),
+            },
+        }
+    return state
+
+def write_source_report(source_metrics: Dict[int, Dict[str, Any]],
+                       state: Dict[str, Any]) -> None:
+    os.makedirs("snippets", exist_ok=True)
+    rows = []
+    for _sid, m in source_metrics.items():
+        url = m["url"]
+        st = state["sources"].get(url, {})
+        rows.append({
+            "url": url,
+            "status": st.get("status", "unknown"),
+            "score": st.get("score"),
+            "fetch_ok": bool(m.get("fetch_ok")),
+            "raw_count": m.get("raw_count", 0),
+            "contributed_nodes": m.get("contributed_nodes", 0),
+            "new_unique_nodes": m.get("new_unique_nodes", 0),
+            "poison_count": m.get("poison_count", 0),
+            "elapsed_ms": m.get("elapsed_ms"),
+        })
+    report = {
+        "summary": {
+            "total_sources": len(rows),
+            "active": sum(1 for r in rows if r["status"] == "active"),
+            "probation": sum(1 for r in rows if r["status"] == "probation"),
+            "disabled": sum(1 for r in rows if r["status"] == "disabled"),
+            "quarantined": sum(1 for r in rows if r["status"] == "quarantined"),
+            "candidate_remove": sum(1 for r in rows if r["status"] == "candidate_remove"),
+        },
+        "sources": rows,
+    }
+    with open("snippets/source_report.yml", "w", encoding="utf-8") as f:
+        yaml.dump(report, f, allow_unicode=True)
+    with open("snippets/source_metrics.csv", "w", encoding="utf-8") as f:
+        f.write("url,status,score,fetch_ok,raw_count,contributed_nodes,new_unique_nodes,poison_count,elapsed_ms\n")
+        for r in rows:
+            f.write(f"{r['url']},{r['status']},{r['score']},{r['fetch_ok']},"
+                    f"{r['raw_count']},{r['contributed_nodes']},{r['new_unique_nodes']},"
+                    f"{r['poison_count']},{r['elapsed_ms']}\n")
 def merge(source_obj: Source, sourceId=-1):
-    global merged, unknown
+    global merged, unknown, source_metrics, seen_hashes
     sub = source_obj.sub
     if not sub: print("空订阅，跳过！", end='', flush=True); return
     for p in sub:
@@ -1117,13 +1289,23 @@ def merge(source_obj: Source, sourceId=-1):
             n.format_name()
             Node.gNames.add(n.data['name'])
             hashn = hash(n)
-            if hashn not in merged:
+            is_new = hashn not in merged
+            if is_new:
                 merged[hashn] = n
             else:
                 merged[hashn].update(n)
             if hashn not in used:
                 used[hashn] = {}
             used[hashn][sourceId] = n.name
+            if sourceId in source_metrics:
+                m = source_metrics[sourceId]
+                m["contributed_nodes"] = m.get("contributed_nodes", 0) + 1
+                if is_new:
+                    m["new_unique_nodes"] = m.get("new_unique_nodes", 0) + 1
+                else:
+                    m["duplicate_nodes"] = m.get("duplicate_nodes", 0) + 1
+                if getattr(n, "isfake", False):
+                    m["poison_count"] = m.get("poison_count", 0) + 1
 
 def raw2fastly(url: str) -> str:
     if not LOCAL: return url
@@ -1217,7 +1399,17 @@ def merge_adblock(adblock_name: str, rules: Dict[str, str]):
     print(f"共有 {len(rules)} 条规则")
 
 def main():
-    global merged, FETCH_TIMEOUT, ABFURLS, AUTOURLS, AUTOFETCH
+    global merged, FETCH_TIMEOUT, ABFURLS, AUTOURLS, AUTOFETCH, source_metrics
+    include_disabled = "--include-disabled" in sys.argv
+    forced_sources = set()
+    _args = sys.argv[1:]
+    _i = 0
+    while _i < len(_args):
+        if _args[_i] == "--source" and _i + 1 < len(_args):
+            forced_sources.add(_args[_i + 1])
+            _i += 2
+            continue
+        _i += 1
     sources = open("sources.list", encoding="utf-8").read().strip().splitlines()
     if DEBUG_NO_NODES:
         # !!! JUST FOR DEBUGING !!!
@@ -1290,6 +1482,37 @@ def main():
     sources_final.sort()
     sources_obj = [Source(url) for url in (sources_final + AUTOFETCH)]
 
+    state = load_source_state()
+    filtered_sources = []
+    for src in sources_obj:
+        if src.url in forced_sources:
+            filtered_sources.append(src)
+            continue
+        st = state["sources"].get(src.url, {})
+        status = st.get("status", "probation")
+        if status in ("disabled", "quarantined") and not include_disabled:
+            print(f"跳过已{status}源：{src.url}")
+            continue
+        filtered_sources.append(src)
+    sources_obj = filtered_sources
+
+    source_metrics.clear()
+    for i, src in enumerate(sources_obj):
+        source_metrics[i] = {
+            "url": src.url,
+            "fetch_ok": False,
+            "http_status": None,
+            "elapsed_ms": None,
+            "bytes": 0,
+            "raw_count": 0,
+            "parse_ok": False,
+            "parse_error": None,
+            "poison_count": 0,
+            "contributed_nodes": 0,
+            "new_unique_nodes": 0,
+            "duplicate_nodes": 0,
+        }
+
     print("开始抓取！")
     threads = [threading.Thread(target=_.get, daemon=True) for _ in sources_obj]
     for thread in threads: thread.start()
@@ -1312,6 +1535,8 @@ def main():
                 if res < 0: print("抓取失败！")
                 else: print(res)
             else:
+                if i in source_metrics:
+                    source_metrics[i].update(sources_obj[i].metrics)
                 print("正在合并... ", end='', flush=True)
                 try:
                     merge(sources_obj[i], sourceId=i)
@@ -1328,6 +1553,20 @@ def main():
         except KeyboardInterrupt:
             print("正在退出...")
             break
+
+    total_new = sum(m.get("new_unique_nodes", 0) for m in source_metrics.values())
+    state = update_source_state(state, source_metrics, total_new)
+    # Remove nodes contributed solely by quarantined sources from this run.
+    quarantined_ids = {sid for sid, m in source_metrics.items()
+                       if m.get("poison_count", 0) > 0}
+    if quarantined_ids:
+        for hashp in list(merged.keys()):
+            srcs = set(used.get(hashp, {}).keys())
+            if srcs and srcs.issubset(quarantined_ids):
+                del merged[hashp]
+                used.pop(hashp, None)
+    save_source_state(state)
+    write_source_report(source_metrics, state)
 
     if FETCH_CONFIG['stop']:
         merged = {}

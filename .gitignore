@@ -6,3 +6,11 @@ _*
 *.tmp
 # 本地触发脚本，不入库，避免误推（token只放环境变量，不进代码）
 trigger_github_actions.py
+
+# 用户本地源列表，不入库
+订阅链接.txt
+
+# 源站量化筛选的运行时状态与报告，不入库
+source_state.yml
+snippets/source_report.yml
+snippets/source_metrics.csv
