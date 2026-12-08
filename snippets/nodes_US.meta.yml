@@ -48,29 +48,9 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_1|1.0MB/s
-  password: dongtaiwang.com
-  port: 11008
-  server: 38.6.222.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- name: 🇺🇸US_2|1.8MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
 - down: ''
   fingerprint: ''
-  name: 🇺🇸US_3|4.2MB/s
+  name: 🇺🇸US_1|4.0MB/s
   obfs: ''
   obfs-password: ''
   password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
@@ -80,30 +60,6 @@ proxies:
   sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
   up: ''
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: 🇺🇸US_4|1.2MB/s
-  network: xhttp
-  port: 443
-  server: rrr.260920-006.ccwu.cc
-  servername: rrr.260920-006.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: rrr.260920-006.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-- name: 🇺🇸US_6|1.1MB/s
-  password: None
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: '🇺🇸 美国 | USA #1'
   network: ws
   port: 80
