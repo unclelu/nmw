@@ -14,7 +14,7 @@ proxies:
     path: /adb4c2cc-9e77-d6fc-4dba-e06b15659469
 - alterId: 0
   cipher: auto
-  name: 'CN 🇨🇳 | @Raydikalx | 8665EC #1'
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #500'
   network: ws
   port: 10086
   server: 39.108.113.127
@@ -25,7 +25,20 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: 🇨🇳CN-113.31.124.147-0274
+  name: '🇨🇳CN-124.222.189.225-2803 #1'
+  network: ws
+  port: 80
+  server: 124.222.189.225
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: a8c9ad5b-1f58-4234-b5fe-a895bee9a047
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳CN-113.31.124.147-0264
   network: ws
   port: 443
   server: 113.31.124.147
@@ -37,17 +50,4 @@ proxies:
   ws-opts:
     headers:
       Host: lg30.cfcdn3.xyz
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇨🇳CN-124.222.189.225-2781
-  network: ws
-  port: 80
-  server: 124.222.189.225
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: a8c9ad5b-1f58-4234-b5fe-a895bee9a047
-  ws-opts:
     path: /

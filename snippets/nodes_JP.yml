@@ -11,21 +11,7 @@ proxies:
   uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - alterId: 0
   cipher: auto
-  name: vmess-2095953794
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: 'vmess-2075662569 #1'
+  name: 'hamedp71::🏴‍☠️ #11'
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -36,10 +22,24 @@ proxies:
   ws-opts:
     headers:
       Host: 161.33.20.255
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #141'
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  servername: null
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: vmess-2063565794
+  name: 'hamedp71::🏴‍☠️ #10'
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -63,7 +63,7 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: vmess-2119833345
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #656'
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -77,7 +77,7 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '🇯🇵JP-168.110.63.247-5789 #2'
+  name: 🇯🇵JP-168.110.63.247-5764
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -90,7 +90,7 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: vmess-1869810734
+  name: 'JP 🇯🇵 | @Raydikalx | 69CF0D #1'
   network: ws
   port: 80
   server: 168.138.43.75
@@ -114,7 +114,7 @@ proxies:
     headers:
       Host: jp01.a0a.xyz
     path: /cctv13.m3u8
-- name: '[ermaozi/get_subscribe]🇯🇵 日本 |...'
+- name: 🇯🇵 日本 | trojan | 116
   password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
   server: starlink-jp8.1card.cc
@@ -122,13 +122,13 @@ proxies:
   sni: www.cloudflare.com
   type: trojan
 - cipher: aes-256-gcm
-  name: '🇯🇵JP-84.247.155.196-0235 #1'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1544... #3'
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
   type: ss
 - cipher: aes-256-gcm
-  name: 🇯🇵 61
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #2'
   password: '!!str 123456'
   port: 5555
   server: 47.245.40.193
@@ -140,13 +140,13 @@ proxies:
   server: 8.211.130.59
   type: ss
 - cipher: aes-256-gcm
-  name: filembad-70
+  name: 'hamedp71::🇯🇵 #20'
   password: '!!str 123456'
   port: 5555
   server: 8.216.8.135
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵JP-84.247.155.196-0236 #2'
+  name: '🇯🇵JP-84.247.155.196-0236 #3'
   password: 3eOFeNssde7PYYMv
   port: 443
   server: 84.247.155.196

@@ -20,11 +20,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: filembad-489
+  name: 'SE 🇸🇪 | @Raydikalx | 5C118B #1'
   network: tcp
   port: 1270
   server: 62.93.166.184
-  servername: xmfhlpy.com
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  - http/1.1
+  name: '🇫🇷 France - Lauterbourg | v.bi... #1'
+  network: tcp
+  password: 7b3109586b86483e3cfbe7acf298df37
+  port: 2083
+  server: v.bitfabric.cam
+  sni: v.bitfabric.cam
+  type: trojan

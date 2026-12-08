@@ -42,7 +42,7 @@ proxies:
   - h2
   - http/1.1
   - h3
-  name: '@MigMigVPNSHOP #4'
+  name: '@MigMigVPNSHOP #84'
   obfs: salamander
   obfs-password: 3o2w8n0teyh0syjs
   password: ai8f50xzr51p6qwn
@@ -52,7 +52,7 @@ proxies:
   sni: itxa1poj.zibayeman.com
   tls: false
   type: hysteria2
-- name: 'AhmadV2ray 🇫🇷 #1'
+- name: 'AhmadV2ray 🇫🇷 #4'
   obfs: salamander
   obfs-password: dh3z8n838utg9hi7
   password: k2y7esks2d8om6bf
@@ -62,7 +62,7 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #11'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #21'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -85,7 +85,7 @@ proxies:
   ws-opts:
     path: /
 - client-fingerprint: unsafe
-  name: '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
+  name: '🇮🇳[www.v2nodes.com] vless-IN-1... #3'
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -97,7 +97,7 @@ proxies:
     headers:
       Host: 13.140.56.100
     path: /vless
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #9'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #19'
   network: ws
   port: 14430
   server: 138.124.70.41
@@ -246,6 +246,31 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #17'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #14'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
+  type: ss
+- client-fingerprint: chrome
+  name: '[376.0ms +/-2ms] 4Jadi-f9cd824...'
+  network: ws
+  port: 443
+  server: 172.67.128.201
+  servername: ld.235231.xyz
+  tls: true
+  type: vless
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  ws-opts:
+    headers:
+      Host: ld.235231.xyz
+    path: /
 - cipher: aes-256-cfb
   name: 🇫🇷_FR_法国->🇦🇹_AT_奥地利
   password: f8f7aCzcPKbsF8p3
@@ -253,28 +278,16 @@ proxies:
   server: 163.172.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷FR-23.162.152.22-0215 #1'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷FR-38.109.228.110-0191 #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷FR-167.17.64.27-0204 #1'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #15'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷FR-167.17.64.175-0207 #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: filembad-3
@@ -282,7 +295,7 @@ proxies:
   port: 443
   server: 15.188.78.80
   type: ss
-- name: 🚹15@oneclickvpnkeys
+- name: '🚹15@oneclickvpnkeys #2'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: vpn-fr-001.fastervpn.world
@@ -298,7 +311,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #18'
   network: ws
   port: 443
   server: 108.158.198.2
@@ -313,7 +326,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: filembad-279
+  name: 'рҹҮ«рҹҮ· Join+Telegram:@Farah_... #1'
   network: ws
   port: 443
   server: 108.158.198.2
@@ -325,16 +338,6 @@ proxies:
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
     path: /
-- alpn:
-  - h2
-  - http/1.1
-  name: '🇫🇷 France - Lauterbourg | v.bi... #1'
-  network: tcp
-  password: 7b3109586b86483e3cfbe7acf298df37
-  port: 2083
-  server: v.bitfabric.cam
-  sni: v.bitfabric.cam
-  type: trojan
 - alpn:
   - http/1.1
   client-fingerprint: chrome
