@@ -1,161 +1,10 @@
 proxies:
-- name: '@v2ray_phoenix #5'
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
-  password: 71rv8razg7dylovi
-  port: 30000
-  server: 128.140.7.223
-  skip-cert-verify: false
-  sni: dash.mahdighofran.xyz
-  tls: false
-  type: hysteria2
-- name: '@KAFING_2 #3'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 181.214.99.162
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '@KAFING_2 #5'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 5.175.249.174
-  skip-cert-verify: true
-  sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: '🩵+@Azarakhsh_Proxy+🩷 #1'
-  obfs: salamander
-  obfs-password: KevinZakarian
-  password: KevinZakarian
-  port: 8443
-  server: 179.61.132.96
-  skip-cert-verify: true
-  sni: 179.61.132.96
-  tls: false
-  type: hysteria2
-- name: DE HY2-16 | free-nodes
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  port: 443
-  server: 48.102.130.17
-  sni: de2.substituteme.space
-  tls: false
-  type: hysteria2
-- name: 'برای اتصال دائمی جوین شو🫟 Tele... #1'
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  port: 8443
-  server: 49.12.106.247
-  skip-cert-verify: false
-  sni: 49.12.106.247
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #23'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: Telegram-vpnjey
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #24'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: Telegram
-  port: 443
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #25'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VPNJEY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #27'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: VPNJEy
-  port: 5707
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  name: filembad-98
-  network: tcp
-  password: 2vj0bfdu0tiadmsk
-  port: 23372
-  server: germany.pingstar.shop
-  sni: germany.pingstar.shop
-  type: trojan
-- name: 🇬🇧 95
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 77.239.98.161
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: '🇸🇨 Seychelles - Unknown | 156.... #2'
-  network: tcp
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3232
-  server: 156.226.174.41
-  skip-cert-verify: true
-  sni: t29.emnode.top
-  type: trojan
-- name: '🇸🇨 Seychelles - Unknown | t29.... #1'
-  network: tcp
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3232
-  server: t29.emnode.top
-  skip-cert-verify: true
-  sni: t29.emnode.top
-  type: trojan
 - client-fingerprint: chrome
-  encryption: none
-  name: vless-2085937146
-  network: tcp
-  port: 443
-  server: 216.106.187.170
-  servername: kuruish.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   network: ws
   port: 443
   server: wallweb-c24d-3e0d-2uwfg2.cranl.net
   servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
-  skip-cert-verify: false
   tls: true
   type: vless
   uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
@@ -163,58 +12,46 @@ proxies:
     headers:
       Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
     path: /vless
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: filembad-208
-  network: xhttp
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  network: grpc
   port: 443
-  server: miva.netvia.ir
-  servername: nevra.netvia.ir
-  skip-cert-verify: false
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
   tls: true
   type: vless
-  uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
-  ws-opts:
-    headers:
-      Host: nevra.netvia.ir
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.wvhO900qC_kBhMc1k1L6kCQ_JBqW2JEhAE223BX6tTM
-  name: filembad-238
-  network: tcp
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: grpc
   port: 443
-  server: 2.28.104.54
-  tls: false
-  type: vless
-  uuid: 5edabe49-9eea-42b4-9c5e-c66c2a8aa5f6
-- encryption: mlkem768x25519plus.native.0rtt.cjNsKS-ph3cn4zvevL7UCxmBgPo0nLKCotefOecfwys
-  name: filembad-248
-  network: tcp
-  port: 8012
-  server: ff05a44a5f66bea1.5g6.ir
-  tls: false
-  type: vless
-  uuid: 64aad118-14c5-4491-a8c7-3e3a59e6df3b
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: canfingV2rayNG-275
-  network: ws
-  port: 993
-  server: hw7.jirjirakirani.com
-  servername: hw7.jirjirakirani.com.
-  skip-cert-verify: true
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
   tls: true
   type: vless
-  uuid: 76f48d1f-113a-4f4a-b67b-ecc8dc172218
-  ws-opts:
-    path: /
-- encryption: none
-  name: 🇩🇪[www.v2nodes.com] vless-DE-6...
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪[www.v2nodes.com] vless-DE-6...
   network: ws
   port: 80
   server: 57.129.41.216
@@ -225,426 +62,29 @@ proxies:
     headers:
       Host: ov-germany1.09vpn.com
     path: /vless/
-- encryption: none
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #15'
-  network: tcp
-  port: 49313
-  server: 159.195.207.238
-  servername: 159.195.207.238
-  tls: false
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: canfingV2rayNG-333
-  network: ws
-  port: 993
-  server: 91.107.182.189
-  servername: hw8.iranichergh.com.
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  encryption: none
-  name: filembad-363
-  network: tcp
-  port: 46517
-  server: free.alphasubnet.ir
-  servername: free.alphasubnet.ir
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: aa9b24e6-8506-4c45-ab12-cbea8df24186
-  ws-opts:
-    headers:
-      Host: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪 Germany - Frankfurt am Main... #53'
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- client-fingerprint: firefox
-  encryption: none
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #14'
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  servername: rankbackoff.cleanfoodshop.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- client-fingerprint: firefox
-  encryption: none
-  name: '🇩🇪 Germany - Frankfurt am Main... #45'
-  network: ws
-  port: 2096
-  server: 191.217.215.228
-  servername: st3b6e5.rumedia-cdn.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  ws-opts:
-    path: /cdn/v3/live
-- alterId: 0
-  cipher: auto
-  name: 'DE 🇩🇪 | @Raydikalx | 238226 #1'
-  network: ws
-  port: 16641
-  server: 162.19.192.89
-  tls: false
-  type: vmess
-  uuid: 9d5c15a3-166c-4d65-8a0b-d7a7a7c8863a
-  ws-opts:
-    headers:
-      Host: 7d56482dc5251e2efaca623dcbc64e3d.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 'DE 🇩🇪 | @Raydikalx | 3D47EC #1'
-  network: ws
-  port: 16618
-  server: 162.19.192.89
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 'filembad-486 #1'
-  network: ws
-  port: 8080
-  server: 172.104.240.130
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 Germany - Frankfurt am Main... #34'
-  network: tcp
-  port: 1270
-  server: 185.177.229.95
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 Germany - Frankfurt am Main... #35'
-  network: tcp
-  port: 1270
-  server: 193.108.117.61
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 Germany - Frankfurt am Main... #36'
-  network: tcp
-  port: 1270
-  server: 193.108.119.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: filembad-528
-  network: xhttp
-  port: 285
-  server: geforce-rtx.simproonline.biz.tr
-  servername: asus-rogstrix.simproonline.biz.tr
-  tls: true
-  type: vmess
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪DE-64.190.63.222-0108 #1'
-  network: ws
-  port: 80
-  server: gg1.tanglu.xyz
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
-  ws-opts:
-    headers:
-      Host: ssrsub.v01.asuka.buzz
-    path: /api/v3/download.getFile
-- alterId: 0
-  cipher: auto
-  name: filembad-488
-  network: ws
-  port: 16622
-  server: r5g9m.xiaoyan.io
-  tls: false
-  type: vmess
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 Germany - Frankfurt am Main... #52'
-  network: ws
-  port: 443
-  server: vlesse.fsonwon.tech
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: filembad-525
-  network: ws
-  port: 8080
-  server: vlesse.fsonwon.tech
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  ws-opts:
-    headers:
-      Host: vlesse.fsonwon.tech
-    path: /vmess
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪_DE_德国_IPV4 #1'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.143.169
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国_6FC522
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.183.65
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 德国_E11864
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.171.1
-  type: ss
-- encryption: none
-  name: 🇩🇪_DE_德国
-  network: ws
-  port: 80
-  server: ggr.tabzbooks.ir
-  tls: false
-  type: vless
-  uuid: 51c12714-7b1b-4fa8-b5b2-b884a2dc6e56
-- cipher: chacha20-ietf-poly1305
-  name: '🇩🇪DE-57.129.113.16-0473 #1'
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪DE-213.202.208.199-0474 #1'
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🏳[www.v2nodes.com] ss- #9'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.149.216
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2023176559
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.220.81.25
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 德国 | DEU
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.148.169
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1622... #1'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.149.88
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-4
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.224.208.106
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-19
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.56.98
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: filembad-50
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-15
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.14.247
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-26
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.91.75.127
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-13
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.110.244
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-24
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.167.157
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-25
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.91.73.73
-  type: ss
-- name: 'DE HY2-43 | free-nodes #1'
-  password: 26a4d668-904e-4fe9-874c-66860c593549
-  port: 443
-  server: 177.3.221.167
-  skip-cert-verify: true
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: filembad-31
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
   server: 107.151.141.97
   type: ss
-- name: '🇩🇪 德国 | DEU #4'
-  network: ws
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 172.66.129.230
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
-- name: '🇩🇪 德国 | DEU #5 #1'
-  network: ws
-  port: 2053
-  server: 94.72.141.85
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
-- name: '🇩🇪 德国 | DEU #3 #1'
-  network: ws
-  port: 8443
-  server: 152.53.236.116
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: syncae60ad36af601694e92bafad
-  name: 🇩🇪 德国 | DEU 9
-  network: grpc
-  port: 443
-  server: 5.222.59.141
-  servername: forall.proasist.cl
-  tls: true
-  type: vless
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  network: ws
-  port: 443
-  server: xray-bzvhnc.cranl.net
-  servername: xray-bzvhnc.cranl.net
-  tls: true
-  type: vless
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
-  ws-opts:
-    headers:
-      Host: xray-bzvhnc.cranl.net
-    path: /vlessfp=chrome
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
-  network: ws
-  port: 443
-  server: xray-c02-3pkt1e.cranl.net
-  servername: xray-c02-3pkt1e.cranl.net
-  tls: true
-  type: vless
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
-  ws-opts:
-    headers:
-      Host: xray-c02-3pkt1e.cranl.net
-    path: /vlessfp=chrome
-- name: 🇩🇪 211
-  password: 06cf12a7fab279375e55e2f0cfdef381
-  port: 59443
-  server: ja304.magiclampcloud.cn
-  skip-cert-verify: true
+  server: 47.254.149.88
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 213.202.208.199
+  type: ss
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
   type: trojan
 - name: 🇩🇪 德国 | DEU 7
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
@@ -655,16 +95,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '🇩🇪 Germany - Falkenstein | 91.... #3'
-  network: ws
-  port: 2083
-  server: 91.107.188.129
-  servername: site.check-looks.space
-  tls: true
-  type: vless
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #12'
+  name: '🇩🇪 德国 | DEU #1'
   network: ws
   port: 2053
   server: 172.66.129.144
@@ -678,7 +109,7 @@ proxies:
       Host: hhh-73a.pages.dev
     path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #13'
+  name: '🇩🇪 德国 | DEU #2'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -693,7 +124,7 @@ proxies:
       Host: senflarelink-node-pjmtc3.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #16'
+  name: '🇩🇪 德国 | DEU #5'
   network: ws
   port: 2087
   server: 162.159.138.122
@@ -707,7 +138,7 @@ proxies:
       Host: hhh-73a.pages.dev
     path: /img/payment/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #18'
+  name: '🇩🇪 德国 | DEU #7'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -721,10 +152,32 @@ proxies:
     headers:
       Host: senflarelink-node-71i.pages.dev
     path: /
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #8'
+  network: xhttp
+  port: 8010
+  server: 31.76.30.253
+  servername: fi2.detectivegame.world
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  xhttp-opts:
+    host: fi2.detectivegame.world
+    mode: auto
+    path: /xh
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #20'
+  name: '🇩🇪 德国 | DEU #9'
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   port: 443
   server: 15.236.39.0
   type: ss
+  udp: true
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
