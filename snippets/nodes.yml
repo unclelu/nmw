@@ -511,6 +511,16 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_2|3.7MB/s
+  network: tcp
+  password: 8d6e558e-1095-4286-90c9-954ca0d77e9b
+  port: 29375
+  server: daishu8.nanmei56654.com
+  skip-cert-verify: true
+  sni: www.itunes.com
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹 意大利 | ITA #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

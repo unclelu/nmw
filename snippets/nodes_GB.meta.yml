@@ -82,6 +82,21 @@ proxies:
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.LiAF7TBMB4ODfh3BchCzsFXcYv-Jb87Fshc5y_MnaTU
+  http-opts:
+    headers:
+      Host:
+      - render.com
+    path:
+    - /
+  name: 🇬🇧GB_1|1.4MB/s
+  network: http
+  port: 25565
+  server: bulgaria.cdnwizardxray.com
+  type: vless
+  udp: true
+  uuid: 12baad66-cc16-463b-9d0e-068b85b0591e
+  xudp: true
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
