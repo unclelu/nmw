@@ -72,7 +72,7 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- name: 🇬🇧 英国 | GBR 2
+- name: 🇬🇧 英国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb002.fjolskylduoryggisverndar.com
@@ -80,44 +80,13 @@ proxies:
   sni: gb002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇬🇧GB_2|1.8MB/s
+- name: 🇬🇧 英国2|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
   sni: gb011.fjolskylduoryggisverndar.com
   type: anytls
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.Qj4JW1rSiOMfJjdlSX5r3uzv4Axf2DsLt5wP1YmSYhI
-  flow: xtls-rprx-vision
-  name: 🇬🇧GB_1|1.8MB/s
-  network: xhttp
-  port: 443
-  server: holand.nexavps.ir
-  servername: holand.nexavps.ir.
-  tls: true
-  type: vless
-  udp: true
-  uuid: d4101f46-df60-4bcf-9e19-112639033fca
-  xhttp-opts:
-    host: holand.nexavps.ir.
-    mode: packet-up
-    path: /xh
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-max-request-times: 600-900
-      max-concurrency: 16-32
-      max-connections: '0'
-  xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #1'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
   udp: true
 - name: GB_speednode_0008
   port: 443

@@ -59,10 +59,3 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #1'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
-  udp: true

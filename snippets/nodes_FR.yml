@@ -35,11 +35,3 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- name: '🇫🇷 法国 | FRA #1'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true

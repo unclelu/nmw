@@ -65,12 +65,11 @@ proxies:
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|2.1MB/s
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
   server: 107.151.141.97
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -96,7 +95,7 @@ proxies:
   server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
   type: trojan
-- name: 🇩🇪 德国 | DEU 6
+- name: 🇩🇪DE_2|2.0MB/s
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: de004.fjolskylduoryggisverndar.com
@@ -105,34 +104,88 @@ proxies:
   type: anytls
   udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #7'
+  name: 🇩🇪DE_1|1.1MB/s
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.148.169
   type: ss
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇩🇪 德国 | DEU #5'
-  network: ws
-  port: 443
-  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
-  ws-opts:
-    headers:
-      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-    path: /vless
-  xudp: true
-- name: 🇩🇪DE_6|2.6MB/s
+- name: 🇩🇪DE_3|3.2MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_5|2.8MB/s
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_6|1.6MB/s
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 3.10.180.146
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_7|2.0MB/s
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.170.58.232
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_8|1.6MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.209.81.101
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_9|1.1MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.209.110.244
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_10|2.1MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 52.47.136.80
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_11|2.2MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.224.211.77
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_12|1.6MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.188.83.244
+  type: ss
+  udp: true
+- name: 🇩🇪DE_16|2.7MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -141,99 +194,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_9|1.3MB/s
-  network: ws
-  port: 443
-  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  skip-cert-verify: false
-  sni: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
-  ws-opts:
-    path: /vless
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_12|1.6MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.110.244
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_13|2.9MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 35.180.210.22
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_14|2.8MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.182.42
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_15|4.3MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.95.232
-  type: ss
-  udp: true
-- name: 🇩🇪DE_17|2.6MB/s
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_18|1.2MB/s
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.188.78.80
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  port: 443
-  server: wallweb-c24d-3e0d-2uwfg2.cranl.net
-  servername: wallweb-c24d-3e0d-2uwfg2.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
-  ws-opts:
-    headers:
-      Host: wallweb-c24d-3e0d-2uwfg2.cranl.net
-    path: /vless
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
-  network: ws
-  port: 443
-  server: 109.224.231.4
-  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
-  ws-opts:
-    headers:
-      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
-    path: /vless
