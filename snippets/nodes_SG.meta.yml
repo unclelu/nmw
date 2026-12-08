@@ -114,6 +114,13 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- name: 🇸🇬SG_2|1.5MB/s
+  password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  skip-cert-verify: true
+  type: socks5
+  username: usereb7d
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #1'
   network: ws

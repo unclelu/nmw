@@ -72,6 +72,13 @@ proxies:
   port: 19999
   server: 167.17.64.175
   type: ss
+- name: FR_speednode_0007
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -90,10 +97,3 @@ proxies:
     mode: auto
     path: /
     x-padding-bytes: 32-256
-- name: FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
