@@ -11,3 +11,27 @@ proxies:
   port: 10099
   server: 115.161.136.145
   type: ss
+- name: '🇰🇷 韩国 | KOR #1'
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-kr3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇰🇷 韩国 | KOR #2'
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-kr4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇰🇷 韩国 | KOR #3'
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true

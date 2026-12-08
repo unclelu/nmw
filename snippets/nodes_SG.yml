@@ -41,3 +41,11 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- name: '🇸🇬 新加坡 | SGP #5'
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true

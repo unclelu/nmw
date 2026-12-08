@@ -11,8 +11,21 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 41edb44c8e
+- client-fingerprint: chrome
   name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
+- auth: 41edb44c8e
+  name: '🇷🇺 俄罗斯 | RUS #2'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
