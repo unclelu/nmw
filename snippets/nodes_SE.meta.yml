@@ -16,6 +16,12 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- name: 🇸🇪SE_2|2.2MB/s
+  port: 443
+  server: 149.50.216.65
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alpn:
   - h2
   client-fingerprint: chrome

@@ -94,6 +94,38 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
+  name: 🇩🇪DE_2|2.6MB/s
+  network: tcp
+  port: 48544
+  server: 91.98.97.161
+  type: vless
+  udp: true
+  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
+  xudp: true
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0004
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #1'
   network: ws
@@ -172,12 +204,4 @@ proxies:
   port: 443
   server: 15.236.39.0
   type: ss
-  udp: true
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
   udp: true

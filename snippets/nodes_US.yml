@@ -35,16 +35,20 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- client-fingerprint: chrome
-  name: 🇺🇸US_2|3.7MB/s
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇺🇸US_3|3.1MB/s
   network: tcp
-  password: 8d6e558e-1095-4286-90c9-954ca0d77e9b
-  port: 29375
-  server: daishu8.nanmei56654.com
-  skip-cert-verify: true
-  sni: www.itunes.com
-  type: trojan
+  port: 443
+  server: 172.236.252.162
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  xudp: true
 - alterId: 0
   cipher: auto
   http-opts:
