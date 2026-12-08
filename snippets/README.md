@@ -20,7 +20,7 @@
 比如，你可以在 subs-check 配置中设置：
 
 ```yaml
-mihomo-overwrite-url: "https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/rules.yml"
+mihomo-overwrite-url: "https://gh-proxy.org/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/rules.yml"
 ```
 
 ## Proxy Providers 规则集
@@ -45,7 +45,7 @@ mihomo-overwrite-url: "https://ghproxy.net/https://raw.githubusercontent.com/pea
 注意：下列 JsDelivr 链接有长时间缓存，得到的订阅可能存在 1 小时 ～ 7 天 不等的延迟。更新订阅时优先使用非 JsDelivr 订阅；如无法更新再使用 JsDelivr 订阅，然后在开启代理的情况下从“原始链接”更新。
 
 - 原始链接: `https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes.meta.yml`
-- GhProxy.net: `https://ghproxy.net/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes.meta.yml`
+- GhProxy.org: `https://gh-proxy.org/https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes.meta.yml`
 - 此处不公开部分私有镜像站
 - JsDelivr 默认 (当前 Fastly)：`https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/nodes.meta.yml`
 - JsDelivr Fastly CDN: `https://fastly.jsdelivr.net/gh/peasoft/NoMoreWalls@master/snippets/nodes.meta.yml`
