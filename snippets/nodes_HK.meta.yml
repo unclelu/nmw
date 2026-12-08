@@ -20,115 +20,39 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
+- auth: G56238Q0EQESm3j5LFzql2DR
   name: '🇭🇰 香港 | HKG #1'
-  network: ws
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 185.155.235.58
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: G56238Q0EQESm3j5LFzql2DR
   name: '🇭🇰 香港 | HKG #2'
-  network: ws
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 38.207.177.113
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
+  server: starlink-hk1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: OcxQQbblgRmqwNzMVxFhGs7Q
   name: '🇭🇰 香港 | HKG #3'
-  network: ws
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
   port: 443
-  server: 151.242.125.102
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
+  server: starlink-hk3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: OcxQQbblgRmqwNzMVxFhGs7Q
   name: '🇭🇰 香港 | HKG #4'
-  network: ws
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
   port: 443
-  server: 185.132.125.163
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #5'
-  network: ws
-  port: 443
-  server: 45.149.186.133
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #6'
-  network: ws
-  port: 443
-  server: 68.64.182.205
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #7'
-  network: ws
-  port: 443
-  server: 103.219.194.151
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #8'
-  network: ws
-  port: 443
-  server: 45.221.112.39
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+  server: starlink-hk1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2

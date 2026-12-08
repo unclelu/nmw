@@ -84,6 +84,21 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇫🇷FR_1|1.3MB/s
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21655
+  server: credit.last-man-app.tokenized.name
+  type: ss
+  udp: true
+- name: '🇫🇷 法国 | FRA #1'
+  password: fozIZtH5Plx3_baKO2REFvHq
+  port: 443
+  server: starlink-fr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

@@ -25,87 +25,47 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- client-fingerprint: chrome
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
   name: '🇯🇵 日本 | JPN #1'
-  network: ws
+  password: 224KGDpajJ8B4SYqxtC-lfh2
   port: 443
-  server: 167.179.119.229
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: OcxQQbblgRmqwNzMVxFhGs7Q
+  name: '🇯🇵 日本 | JPN #2'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
   name: '🇯🇵 日本 | JPN #3'
-  network: ws
+  password: 224KGDpajJ8B4SYqxtC-lfh2
   port: 443
-  server: 43.170.8.95
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
+  server: starlink-jp8.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: G56238Q0EQESm3j5LFzql2DR
   name: '🇯🇵 日本 | JPN #4'
-  network: ws
-  port: 2083
-  server: 64.176.38.23
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #5'
-  network: ws
-  port: 8443
-  server: 156.231.115.17
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #6'
-  network: ws
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 103.201.130.31
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #7'
-  network: ws
+  server: starlink-jp8.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇯🇵 日本 | JPN #5'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 23.27.169.220
-  servername: 8t.de5.net
-  tls: true
-  type: vless
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
