@@ -1,88 +1,13 @@
 proxies:
-- name: '🇭🇰HK-20.187.85.198-5227 #2'
-  password: b26e31e5-eac1-45b0-9069-83830bd69521
+- name: 🇭🇰[www.v2nodes.com] trojan-HK-...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 20.187.85.198
-  sni: hkt.iamnotagoodman.com
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: vmess-2085534634
-  network: ws
-  port: 666
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    path: /tg@rootface
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰HK-156.245.232.239-0256 #2'
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 'HK 🇭🇰 | @Raydikalx | BB18E3 #1'
-  network: ws
-  port: 443
-  server: 47.243.92.155
-  servername: mTCKUNDiGePwU3uP.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     headers:
-      Host: mTCKUNDiGePwU3uP.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: '@fastkanfig | ط³ط±ظˆط± 8'
-  network: ws
-  port: 23026
-  server: 47.244.120.197
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰HK-47.86.90.31-2914 #1'
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- alterId: 1
-  cipher: auto
-  name: HK EC2 01
-  network: ws
-  port: 893
-  server: 18.167.94.113
-  tls: false
-  type: vmess
-  uuid: ca78405e-e554-3cd3-9b6d-2ec98e21c8f1
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
