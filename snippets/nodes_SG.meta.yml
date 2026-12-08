@@ -129,157 +129,84 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 8443
-  server: 161.118.198.6
-  servername: 8t.de5.net
-  tls: true
-  type: vless
+- name: '🇸🇬 新加坡 | SGP #1'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #2'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: 139.162.33.165
-  servername: 6t.us.ci
+  server: 47.84.59.83
+  servername: senflarelink-node-8f0f7s.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #3'
-  network: ws
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
-  server: 152.42.235.119
-  servername: 6t.us.ci
-  tls: true
-  type: vless
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- name: '🇸🇬 新加坡 | SGP #4'
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #5'
   network: ws
-  port: 443
-  server: 160.191.77.24
-  servername: 8t.de5.net
+  port: 8443
+  server: 104.18.33.58
+  servername: iok.yunn.me
   tls: true
   type: vless
   udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   ws-opts:
     headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+      Host: iok.yunn.me
+    path: /show/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #6'
   network: ws
-  port: 443
-  server: 104.248.152.221
-  servername: 6t.us.ci
+  port: 8443
+  server: 104.18.35.152
+  servername: iok.yunn.me
   tls: true
   type: vless
   udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   ws-opts:
     headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+      Host: iok.yunn.me
+    path: /site/archive/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #7'
   network: ws
-  port: 443
-  server: 207.148.73.18
-  servername: 8t.de5.net
+  port: 2087
+  server: 172.64.154.220
+  servername: iok.yunn.me
   tls: true
   type: vless
   udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   ws-opts:
     headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #8'
-  network: ws
-  port: 443
-  server: 141.11.43.55
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #9'
-  network: ws
-  port: 443
-  server: 167.71.217.55
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #10'
-  network: ws
-  port: 443
-  server: cdns.doon.eu.org
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #11'
-  network: ws
-  port: 443
-  server: 45.77.32.75
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #12'
-  network: ws
-  port: 8443
-  server: 43.160.246.223
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+      Host: iok.yunn.me
+    path: /doujin/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
