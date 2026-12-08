@@ -180,20 +180,21 @@ proxies:
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_3|1.5MB/s
+  name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1602...
+  name: 🇮🇹IT_3|1.0MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #2'
+  name: 🇮🇹IT_1|1.0MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
@@ -206,11 +207,12 @@ proxies:
   server: 202.50.253.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
+  name: 🇮🇹IT_5|1.7MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -218,21 +220,20 @@ proxies:
   server: 202.50.253.90
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #1'
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_2|3.2MB/s
+  name: 🇮🇹IT_2|1.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_5|3.8MB/s
+  name: 🇮🇹IT_4|1.9MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
@@ -511,20 +512,38 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹IT_1|3.7MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
+- cipher: aes-256-cfb
+  name: 🇲🇾MY_1|1.5MB/s
+  password: amazonskr05
+  port: 443
+  server: 47.250.37.244
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #6'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
 - alterId: 0
   cipher: auto
   http-opts:
     method: GET
     path:
     - /
-  name: '🇺🇸 美国 | USA #6'
+  name: '🇺🇸 美国 | USA #22'
   network: http
   port: 8080
   server: 192.220.0.57
@@ -533,155 +552,3 @@ proxies:
   type: vmess
   udp: true
   uuid: 9f48d436-3c48-4553-d1d9-d87623948e23
-- cipher: aes-256-cfb
-  name: 🇲🇾MY_1|1.8MB/s
-  password: amazonskr05
-  port: 443
-  server: 47.250.37.244
-  type: ss
-  udp: true
-- name: '🇫🇷 法国 | FRA #1'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #1'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #3'
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- name: '🇮🇳 印度 | IND #1'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 9009
-  server: starlink-in2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇮🇳 印度 | IND #2'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-in1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #4'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-jp8.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇰🇷 韩国 | KOR #1'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-kr3.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇰🇷 韩国 | KOR #2'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-kr4.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇰🇷 韩国 | KOR #3'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-kr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇸🇬 新加坡 | SGP #5'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-sg8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇺🇸 美国 | USA #2'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-us7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇺🇸 美国 | USA #3'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-us5.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇺🇸 美国 | USA #4'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-us9.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇺🇸 美国 | USA #7'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-us8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #9'
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- name: '🇺🇸 美国 | USA #11'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-us6.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
