@@ -1,22 +1,204 @@
 proxies:
+- alpn:
+  - h2
+  - http/1.1
+  name: filembad-98
+  network: tcp
+  password: 2vj0bfdu0tiadmsk
+  port: 23372
+  server: germany.pingstar.shop
+  sni: germany.pingstar.shop
+  type: trojan
+- name: 🇬🇧 95
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 77.239.98.161
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: '🇸🇨 Seychelles - Unknown | 156.... #2'
+  network: tcp
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  port: 3232
+  server: 156.226.174.41
+  skip-cert-verify: true
+  sni: t29.emnode.top
+  type: trojan
+- name: '🇸🇨 Seychelles - Unknown | t29.... #1'
+  network: tcp
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  port: 3232
+  server: t29.emnode.top
+  skip-cert-verify: true
+  sni: t29.emnode.top
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 'DE 🇩🇪 | @Raydikalx | 238226 #1'
+  network: ws
+  port: 16641
+  server: 162.19.192.89
+  tls: false
+  type: vmess
+  uuid: 9d5c15a3-166c-4d65-8a0b-d7a7a7c8863a
+  ws-opts:
+    headers:
+      Host: 7d56482dc5251e2efaca623dcbc64e3d.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 'DE 🇩🇪 | @Raydikalx | 3D47EC #1'
+  network: ws
+  port: 16618
+  server: 162.19.192.89
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 'filembad-486 #1'
+  network: ws
+  port: 8080
+  server: 172.104.240.130
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 Germany - Frankfurt am Main... #34'
+  network: tcp
+  port: 1270
+  server: 185.177.229.95
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 Germany - Frankfurt am Main... #35'
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 Germany - Frankfurt am Main... #36'
+  network: tcp
+  port: 1270
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: filembad-528
+  network: xhttp
+  port: 285
+  server: geforce-rtx.simproonline.biz.tr
+  servername: asus-rogstrix.simproonline.biz.tr
+  tls: true
+  type: vmess
+  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪DE-64.190.63.222-0108 #1'
+  network: ws
+  port: 80
+  server: gg1.tanglu.xyz
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: a4d1d3dd-5097-4dd5-93fa-9b412233174f
+  ws-opts:
+    headers:
+      Host: ssrsub.v01.asuka.buzz
+    path: /api/v3/download.getFile
+- alterId: 0
+  cipher: auto
+  name: filembad-488
+  network: ws
+  port: 16622
+  server: r5g9m.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 Germany - Frankfurt am Main... #52'
+  network: ws
+  port: 443
+  server: vlesse.fsonwon.tech
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: filembad-525
+  network: ws
+  port: 8080
+  server: vlesse.fsonwon.tech
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  ws-opts:
+    headers:
+      Host: vlesse.fsonwon.tech
+    path: /vmess
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  name: '🇩🇪DE-57.129.113.16-0473 #1'
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
+  name: '🇩🇪DE-213.202.208.199-0474 #1'
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 213.202.208.199
   type: ss
-- client-fingerprint: chrome
-  name: 🇩🇪DE_1|1.1MB/s
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
+- cipher: chacha20-ietf-poly1305
+  name: filembad-50
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: 136.176.66.193
+  type: ss
+- name: 🇩🇪 211
+  password: 06cf12a7fab279375e55e2f0cfdef381
+  port: 59443
+  server: ja304.magiclampcloud.cn
   skip-cert-verify: true
-  sni: hk.catxstar.com
   type: trojan
-  udp: true

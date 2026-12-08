@@ -1,8 +1,72 @@
 proxies:
-- client-fingerprint: firefox
+- name: 'Channel : @Daily_Configs #12'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 29571
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: 'Channel : @Daily_Configs #13'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 52819
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  name: '🇫🇷 France - Lauterbourg | 77.2... #1'
+  password: 7b3109586b86483e3cfbe7acf298df37
+  port: 2083
+  server: 77.216.138.73
+  sni: v.bitfabric.cam
+  type: trojan
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇸🇪 Sweden - Stockholm | 177.3.... #1'
+  network: ws
+  port: 443
+  server: 177.3.209.36
+  servername: se3.mmgse.dynv6.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  ws-opts:
+    headers:
+      Host: se3.mmgse.dynv6.net
+    path: /ws-direct-se3
+- encryption: mlkem768x25519plus.native.0rtt.hQz2h5eNZ_8ZqKnlqVxyHNDnBNkoR2BUHHfxtoQDSFQ
+  name: filembad-228
+  network: tcp
+  port: 443
+  server: 51.21.127.61
+  tls: false
+  type: vless
+  uuid: 59dcf86b-3174-4ea4-83a3-307b618554d2
+- encryption: none
+  name: canfingV2rayNG-237
+  network: tcp
+  port: 20873
+  server: angel.wowwow851.ir
+  tls: false
+  type: vless
+  uuid: 5e09cbb4-6bdf-417f-837e-1c3359d20a37
+- alpn:
+  - h2
+  - http/1.1
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: vless-2092013899
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -10,20 +74,52 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  network: ws
-  port: 14430
-  server: 5.178.109.174
-  tls: false
+- client-fingerprint: firefox
+  encryption: none
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇨🇭 Switzerland - Unknown | 138... #1'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  tls: true
   type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 Sweden - Stockholm | 138.19... #2'
+  network: tcp
+  port: 1270
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: filembad-489
+  network: tcp
+  port: 1270
+  server: 62.93.166.184
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  encryption: none
+  name: '🇸🇪 Sweden - Stockholm | 51.20.... #1'
+  network: ws
+  port: 443
+  server: 51.20.160.11
+  servername: uk1.connectsuite.org
+  tls: true
+  type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   ws-opts:
     headers:
-      Host: 5.178.109.174
-    path: /vless
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
