@@ -589,7 +589,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸 美国-005·未测
+  name: 🇺🇸 美国-005
   network: http
   port: 23567
   server: 172.245.106.236
@@ -607,7 +607,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸 美国-006·未测
+  name: 🇺🇸 美国-006
   network: http
   port: 52080
   server: 172.245.106.236
@@ -744,8 +744,8 @@ proxy-groups:
   - 🇯🇵 日本-009·未测
   - 🇯🇵 日本-006·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-006
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
   - 🇯🇵 日本-010·未测
@@ -836,8 +836,8 @@ proxy-groups:
   - 🇯🇵 日本-009·未测
   - 🇯🇵 日本-006·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-006
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
   - 🇯🇵 日本-010·未测
@@ -928,8 +928,8 @@ proxy-groups:
   - 🇯🇵 日本-009·未测
   - 🇯🇵 日本-006·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-006
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
   - 🇯🇵 日本-010·未测
@@ -966,26 +966,14 @@ proxy-groups:
   proxies:
   - 🇯🇵 日本
   - 🇺🇸 美国
-  - 🇭🇰 香港
-  - 🇹🇼 台湾
   - 🇸🇬 新加坡
   - 🇨🇦 加拿大
   - 🇫🇷 法国
   - 🇬🇧 英国
-  - 🇰🇷 韩国
   - 🇩🇪 德国
-  - 🇨🇳 中国
-  - 🇷🇺 俄罗斯
-  - 🇦🇪 AE
-  - 🇦🇹 AT
   - 🇨🇭 CH
-  - 🇪🇸 ES
   - 🇮🇹 IT
-  - 🇲🇾 MY
-  - 🇳🇱 NL
-  - 🇸🇪 SE
-  - 🇺🇦 UA
-  - 🇿🇦 ZA
+  - 🌐 其他地区
   - 🌐 未知归属
   - 🤖 AI
   type: select
@@ -1012,23 +1000,8 @@ proxy-groups:
   - 🇺🇸 美国-003·未测
   - 🇺🇸 美国-009·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-006·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇭🇰 香港
-  proxies:
-  - 🇭🇰 香港-002·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇹🇼 台湾
-  proxies:
-  - 🇹🇼 台湾-001·未测
-  - 🇹🇼 台湾-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-006
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -1089,14 +1062,6 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇰🇷 韩国
-  proxies:
-  - 🇰🇷 韩国-003·未测
-  - 🇰🇷 韩国-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇩🇪 德国
   proxies:
   - 🇩🇪 德国-043·未测
@@ -1108,48 +1073,11 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇨🇳 中国
-  proxies:
-  - 🇨🇳 中国-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇷🇺 俄罗斯
-  proxies:
-  - 🇷🇺 俄罗斯-001·未测
-  - 🇷🇺 俄罗斯-005·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇦🇪 AE
-  proxies:
-  - 🇦🇪 AE-005·未测
-  - 🇦🇪 AE-004·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇦🇹 AT
-  proxies:
-  - 🇦🇹 AT-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇨🇭 CH
   proxies:
   - 🇨🇭 CH-004·未测
   - 🇨🇭 CH-003·未测
   - 🇨🇭 CH-005·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇪🇸 ES
-  proxies:
-  - 🇪🇸 ES-001·未测
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -1169,37 +1097,25 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇲🇾 MY
+  name: 🌐 其他地区
   proxies:
+  - 🇭🇰 香港-002·未测
+  - 🇹🇼 台湾-001·未测
+  - 🇹🇼 台湾-006·未测
+  - 🇰🇷 韩国-003·未测
+  - 🇰🇷 韩国-001·未测
+  - 🇨🇳 中国-001·未测
+  - 🇷🇺 俄罗斯-001·未测
+  - 🇷🇺 俄罗斯-005·未测
+  - 🇦🇪 AE-005·未测
+  - 🇦🇪 AE-004·未测
+  - 🇦🇹 AT-001·未测
+  - 🇪🇸 ES-001·未测
   - 🇲🇾 MY-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇳🇱 NL
-  proxies:
   - 🇳🇱 NL-006·未测
   - 🇳🇱 NL-004·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇸🇪 SE
-  proxies:
   - 🇸🇪 SE-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇺🇦 UA
-  proxies:
   - 🇺🇦 UA-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇿🇦 ZA
-  proxies:
   - 🇿🇦 ZA-002·未测
   - 🇿🇦 ZA-001·未测
   tolerance: 20
@@ -1291,8 +1207,8 @@ proxy-groups:
   - 🇯🇵 日本-009·未测
   - 🇯🇵 日本-006·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-006
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
   - 🇯🇵 日本-010·未测

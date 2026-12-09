@@ -337,6 +337,7 @@ def test_apply_names_deep_copy_and_length_mismatch():
 # 未测（server 源）节点、未知节点、表外码 NL 节点、uuid==DEFAULT_UUID 的完整 vmess 节点。
 _REGION = "\U0001F5FA\uFE0F 选择地区"  # 🗺️ 选择地区（含变体选择符 U+FE0F，逐码点确切）
 _OLD_TW = "\U0001F1E8\U0001F1F3 台湾"  # 🇨🇳 台湾（轨道 A 笔误旧名，fetch_config.yml:53）
+_OTHER = "🌐 其他地区"  # 冷门国家合并组（节点数 < MIN_COUNTRY_GROUP_SIZE）
 
 
 def _t7_fixture():
@@ -428,7 +429,7 @@ def test_53_six_invariants_pass_on_fixture():
     assert_invariants(meta_cfg, clash_cfg, entries, names, clash_idx)  # 六条全过，不抛
     # Meta 全集证据：uuid==DEFAULT_UUID 的完整节点新名在 Meta 版 proxies 且在归属组（不得被过滤丢弃）
     assert names[3] in [p["name"] for p in meta_cfg["proxies"]]
-    assert names[3] in _group(meta_cfg, "🇹🇼 台湾")["proxies"]
+    assert names[3] in _group(meta_cfg, _OTHER)["proxies"]  # TW 仅 1 节点，合并入其他地区组
     assert len(meta_cfg["proxies"]) == len(nodes) == 6
     assert len(clash_cfg["proxies"]) == len(clash_idx) == 5
     # 深拷贝：rebuild_groups 不得改动传入骨架
@@ -443,8 +444,8 @@ def test_53_wrong_group_caught_by_invariant6():
     from probe_exits import assert_invariants
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
     bad = copy.deepcopy(meta_cfg)
-    _group(bad, "🇩🇪 德国")["proxies"].remove(names[0])  # DE 节点新名移出 DE 组
-    _group(bad, "🇺🇸 美国")["proxies"].append(names[0])  # 注入错组（US 组）→ 第 6 条须检出
+    _group(bad, _OTHER)["proxies"].remove(names[0])  # DE 节点新名移出合并组
+    _group(bad, "🌐 未知归属")["proxies"].append(names[0])  # 注入未知组（错组）→ 第 6 条须检出
     with pytest.raises(AssertionError) as ei:
         assert_invariants(bad, clash_cfg, entries, names, clash_idx)
     assert "第6条" in str(ei.value)
@@ -457,21 +458,24 @@ def test_tw_old_name_maps_via_code_not_flag():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
     for cfg in (meta_cfg, clash_cfg):
         rocket = _group(cfg, "🚀 选择代理")["proxies"]
-        assert "🇹🇼 台湾" in rocket and _OLD_TW not in rocket  # 经旧 disp→code→新 disp，不被删项
-        assert "🇯🇵 日本" not in rocket  # 本版无 JP 组 → 删项
+        # TW 仅 1 节点未达建组阈值：旧名经 disp→code 落到合并组（不按旗帜误配 CN），不被删项
+        assert _OTHER in rocket and "🇹🇼 台湾" not in rocket and _OLD_TW not in rocket
+        assert "🇯🇵 日本" not in rocket  # 本版无 JP 节点 → 删项
         assert _OLD_TW not in _group(cfg, _REGION)["proxies"]
-        assert "🇹🇼 台湾" in _group(cfg, _REGION)["proxies"]
+        assert _OTHER in _group(cfg, _REGION)["proxies"]
         assert _OLD_TW not in [g["name"] for g in cfg["proxy-groups"]]
-        assert _group(cfg, "🇹🇼 台湾")["proxies"] == [names[3]]
+        assert names[3] in _group(cfg, _OTHER)["proxies"]  # TW 节点在合并组
 
 
 def test_clash_single_country_all_meta_only():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
-    assert _group(meta_cfg, "🇳🇱 NL")["proxies"] == [names[4]]  # Meta 版有 NL 组
+    # NL 仅 1 节点未达阈值：Meta 版进合并组（无独立 NL 组）
+    assert names[4] in _group(meta_cfg, _OTHER)["proxies"]
+    assert "🇳🇱 NL" not in [g["name"] for g in meta_cfg["proxy-groups"]]
     assert "🇳🇱 NL" not in [g["name"] for g in clash_cfg["proxy-groups"]]  # Clash 版无组
     assert all(names[4] not in (g.get("proxies") or []) for g in clash_cfg["proxy-groups"])
-    assert "🇳🇱 NL" not in _group(clash_cfg, _REGION)["proxies"]  # 🗺️ 重算不含该组
-    assert "🇳🇱 NL" in _group(meta_cfg, _REGION)["proxies"]
+    assert _OTHER in _group(meta_cfg, _REGION)["proxies"]
+    assert _OTHER in _group(clash_cfg, _REGION)["proxies"]
 
 
 def test_selector_direct_reject_passthrough():
@@ -506,24 +510,49 @@ def test_rule_target_parsing():
 
 def test_region_selector_recomputed_with_new_country():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
-    # NL 新组与未知组随重算入列：国家组（既有顺序→表外升序）→ 🌐 未知归属 → 🤖 AI
-    assert _group(meta_cfg, _REGION)["proxies"] == [
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
-    assert _group(clash_cfg, _REGION)["proxies"] == [
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI"]
+    # fixture 各国均仅 1 节点全部合并：🌐 其他地区 → 🌐 未知归属 → 🤖 AI（两版同）
+    assert _group(meta_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI"]
+    assert _group(clash_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI"]
 
 
 def test_build_country_groups_order_params_and_membership():
     from probe_exits import build_country_groups
     nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
     groups = build_country_groups(entries)
-    assert [g["name"] for g in groups] == [
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
+    # fixture 各国均仅 1 节点（< 阈值 3）→ 全部合并为 🌐 其他地区，无独立国家组
+    assert [g["name"] for g in groups] == [_OTHER, "🌐 未知归属", "🤖 AI"]
+    # 合并组按码序（COUNTRY_NAMES 顺序→表外升序）拼接成员：US,TW,DE,CN,NL
+    assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == [
+        names[1], names[3], names[0], names[2], names[4]]
     for g in groups[:-1]:  # 国家组（含未知组）参数逐字
         assert {k: g[k] for k in ("type", "url", "interval", "tolerance")} == {
             "type": "url-test", "url": "https://www.google.com/", "interval": 300, "tolerance": 20}
-    assert _group({"proxy-groups": groups}, "🇨🇳 中国")["proxies"] == [names[2]]  # 未测同组
+    assert names[2] in _group({"proxy-groups": groups}, _OTHER)["proxies"]  # 未测 CN 节点在合并组
     assert "🇯🇵 日本" not in [g["name"] for g in groups]  # 仅有节点的国家建组
+
+
+def test_small_countries_merged_into_other_group():
+    from probe_exits import Attribution, build_country_groups
+
+    def ent(code, name):
+        return ({}, Attribution(code, "exit" if code else "unknown"), name)
+
+    entries = (
+        [ent("US", f"us{i}") for i in range(3)]      # 达阈值单独建组
+        + [ent("DE", f"de{i}") for i in range(2)]    # 冷门合并
+        + [ent("NL", "nl0")]                         # 冷门合并（表外）
+        + [ent("FR", f"fr{i}") for i in range(3)]    # 达阈值单独建组
+        + [ent(None, "unk0")]
+    )
+    groups = build_country_groups(entries)
+    assert [g["name"] for g in groups] == [
+        "🇺🇸 美国", "🇫🇷 法国", _OTHER, "🌐 未知归属", "🤖 AI"]
+    assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == ["de0", "de1", "nl0"]
+    # 子集版仅剩 2 个 US 节点 → 跌破阈值落入合并组（按版分别判定）
+    subset = [e for e in entries if e[2] in ("us0", "us1")]
+    sgroups = build_country_groups(subset)
+    assert [g["name"] for g in sgroups] == [_OTHER, "🤖 AI"]
+    assert _group({"proxy-groups": sgroups}, _OTHER)["proxies"] == ["us0", "us1"]
 
 
 def test_rebuild_groups_final_order_and_full_groups():
@@ -531,11 +560,11 @@ def test_rebuild_groups_final_order_and_full_groups():
     assert [g["name"] for g in meta_cfg["proxy-groups"]] == [
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
         "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
+        _OTHER, "🌐 未知归属", "🤖 AI"]
     assert [g["name"] for g in clash_cfg["proxy-groups"]] == [
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
         "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI"]
+        _OTHER, "🌐 未知归属", "🤖 AI"]
     for full in ("♻ 自动选择", "🔰 延迟最低", "✅ 手动选择"):
         assert _group(meta_cfg, full)["proxies"] == names
         assert _group(clash_cfg, full)["proxies"] == [names[i] for i in clash_idx]
@@ -781,7 +810,8 @@ def test_main_end_to_end_with_fakes(tmp_path, capsys):
     new_names = [p["name"] for p in meta_out["proxies"]]
     assert new_names == ["🇩🇪 德国-001", "🇺🇸 美国-001·未测", "🌐 未知-001·未测"]
     assert all("旧名" not in n for n in new_names)
-    assert _group(meta_out, "🇩🇪 德国")["proxies"] == ["🇩🇪 德国-001"]
+    # DE/US 各仅 1 节点均进合并组（按码序 US 在前、DE 在后），未知节点不进
+    assert _group(meta_out, _OTHER)["proxies"] == ["🇺🇸 美国-001·未测", "🇩🇪 德国-001"]
     # AI 只收非 CN/HK/RU 且非未知的 DE(exit)/US(server) 两节点，骨架旧名单不随名映射
     assert _group(meta_out, "🤖 AI")["proxies"] == ["🇩🇪 德国-001", "🇺🇸 美国-001·未测"]
     # 🚀 选择器：节点旧名映射新名、🇯🇵 日本本版无 JP 组删项、♻/DIRECT 原样
