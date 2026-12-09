@@ -6,14 +6,30 @@
 input 计数；后续任务逐层补全。
 """
 
+# Task 5 毒化样本验证结论（2026-12-09，mihomo v1.19.34，本机实测）：
+# 样本：list.meta.yml 各 type 首样本 ss/vmess/vless/trojan/hysteria2/http/anytls/hysteria
+#   + 本地构造 ssr 样本 1 个（现行产物无 ssr，字段经 mihomo -t 预检）；逐样本与整组同跑
+#   ProbeEngine.probe_all，并以 mihomo -t -f 对每份配置做加载自检。
+# 逐样本结果：hysteria2 ok→FR、anytls ok→HK；ss/vmess/vless/trojan/http/hysteria/ssr
+#   均 ok=False reason=connect（节点已死/伪造样本无真实服务端，属预期内单节点失败）；
+#   -t 逐样本 rc=0、整组（9 节点）rc=0。
+# 整组结果：9 节点同配一次跑完，逐位结果与逐样本单独跑完全一致（FR/HK 两例仍 ok，其余
+#   connect），无整配置拒绝、无邻位污染。
+# 判定：单节点失败兜底成立——坏节点仅拖垮自身一条 listener，不拒整配置（设计 §6.1 假设成立）。
+
 import argparse
+import copy
 import hashlib
 import ipaddress
 import socket
+import subprocess
+import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from typing import Literal
 
+import requests
 import yaml
 
 # ── ① 配置层 CONFIG（设计 §10，键与默认值逐字对应设计表）──
@@ -132,6 +148,177 @@ class ServerGeoResolver:
             return []
         with ThreadPoolExecutor(max_workers=CONFIG["CONCURRENCY"]) as executor:
             return list(executor.map(self.resolve, servers))
+
+
+# ── ③ 探测引擎层 ProbeEngine（设计 §6.1/§6.3）：单实例 mihomo 多 listener + trace 解析 ──
+# Task 5 毒化样本验证结论见文件头登记（模块 docstring 之下）。
+
+# 就绪轮询总时限（秒）：mihomo 加载数千节点也应在数秒内监听；超时抛 RuntimeError 指明阶段。
+_MIHOMO_READY_TIMEOUT_SEC = 30
+
+
+def build_mihomo_config(nodes: list[dict], base_port: int) -> dict:
+    """构造单实例多 listener 拨测配置（设计 §6.1）。
+
+    proxies 为输入节点深拷贝并改名为内部别名 probe-{i:04d}（调用方原 dict 不得被改）；
+    listeners 每条 {name: 别名, type: socks, port: base_port+i, listen: 127.0.0.1,
+    proxy: 别名}。实测（mihomo v1.19.34）：缺 listen 时运行时绑 0.0.0.0，故 listen
+    为回环硬约束的实测必需键；顶层 allow-lan: false 一并置入作纵深防御。
+    不含 TUN、不配控制端口、不开 LAN。
+    """
+    proxies = []
+    listeners = []
+    for i, node in enumerate(nodes):
+        alias = f"probe-{i:04d}"
+        copied = copy.deepcopy(node)
+        copied["name"] = alias
+        proxies.append(copied)
+        listeners.append({
+            "name": alias,
+            "type": "socks",
+            "port": base_port + i,
+            "listen": "127.0.0.1",
+            "proxy": alias,
+        })
+    return {"allow-lan": False, "proxies": proxies, "listeners": listeners}
+
+
+def parse_trace(text: str) -> "ProbeResult":
+    """解析 cloudflare trace 文本（ip=/loc= 两行）→ ProbeResult（设计 §6.3）。
+
+    loc 缺失、或过 normalize_country 后为 None（非二字码/别名外非法码）→ 整体
+    parse 失败；ip 缺失/为空同样 parse 失败。失败时 exit_ip/exit_country 均置
+    None、reason="parse"（§5.1「仅 ok 时有值」，不半成功）。成功时 exit_country
+    已规范化为二字码，exit_ip 为 ip 行原文（strip）。
+    """
+    fields = {}
+    for line in (text or "").splitlines():
+        key, sep, value = line.partition("=")
+        if sep:
+            fields[key.strip()] = value.strip()
+    exit_ip = fields.get("ip") or None
+    country = normalize_country(fields.get("loc"))
+    if exit_ip is None or country is None:
+        return ProbeResult(False, None, None, "parse")
+    return ProbeResult(True, exit_ip, country, "")
+
+
+def _default_requester(url: str, port: int, timeout: float) -> str:
+    """默认拨测请求：经本机 socks5h listener 走代理取 trace 文本；HTTP 错误状态抛 HTTPError 供归类。"""
+    proxy = f"socks5h://127.0.0.1:{port}"
+    resp = requests.get(url, proxies={"http": proxy, "https": proxy}, timeout=timeout)
+    resp.raise_for_status()
+    return resp.text
+
+
+def _classify_reason(exc: BaseException) -> str:
+    """单节点异常 → reason（只允许 timeout/connect/http/protocol/parse 五值）。
+
+    顺序要紧：requests.Timeout 先于 ConnectionError 判定——ConnectTimeout 同时是
+    两者子类，须归 timeout。未归类的请求异常归 protocol。
+    """
+    if isinstance(exc, requests.Timeout):
+        return "timeout"
+    if isinstance(exc, requests.HTTPError):
+        return "http"
+    if isinstance(exc, requests.ConnectionError):
+        return "connect"
+    if isinstance(exc, TimeoutError):
+        return "timeout"
+    if isinstance(exc, ConnectionError):
+        return "connect"
+    if isinstance(exc, ValueError):
+        return "parse"
+    return "protocol"
+
+
+class ProbeEngine:
+    """单实例 mihomo 多 listener 并发拨测（设计 §6.1）。
+
+    requester(url, port, timeout) -> str 可注入（单测/验证可用假请求器，默认 _default_requester）。
+    """
+
+    def __init__(self, requester=None):
+        self._requester = requester if requester is not None else _default_requester
+
+    def probe_all(self, nodes: list[dict]) -> list["ProbeResult"]:
+        """对 nodes 逐个拨测并保序返回 ProbeResult 列表（与输入同序）。
+
+        空节点直接返回 [] 不启子进程；临时目录写配置 → 子进程启 mihomo →
+        轮询回环 listener 就绪（超时/子进程早退整轮抛 RuntimeError 并指明阶段）→
+        线程池并发逐 listener 请求；finally 终止子进程并删临时目录。
+        """
+        if not nodes:
+            return []
+        base_port = CONFIG["BASE_PORT"]
+        cfg = build_mihomo_config(nodes, base_port)
+        with tempfile.TemporaryDirectory() as td:
+            cfg_path = f"{td}/config.yml"
+            with open(cfg_path, "w", encoding="utf-8") as f:
+                yaml.safe_dump(cfg, f, allow_unicode=True)
+            proc = subprocess.Popen(
+                [CONFIG["MIHOMO_BIN"], "-f", cfg_path],
+                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+            )
+            try:
+                self._wait_ready(proc, base_port)
+                with ThreadPoolExecutor(max_workers=CONFIG["CONCURRENCY"]) as executor:
+                    return list(executor.map(
+                        lambda i: self._probe_port(base_port + i), range(len(nodes))
+                    ))
+            finally:
+                self._stop(proc)
+
+    @staticmethod
+    def _wait_ready(proc: subprocess.Popen, port: int) -> None:
+        """轮询连接回环 listener 端口直至可接受连接；子进程早退或超时抛 RuntimeError 指明阶段。"""
+        deadline = time.monotonic() + _MIHOMO_READY_TIMEOUT_SEC
+        while True:
+            rc = proc.poll()
+            if rc is not None:
+                raise RuntimeError(
+                    f"mihomo startup failed: process exited rc={rc} before listener ready"
+                )
+            try:
+                with socket.create_connection(("127.0.0.1", port), timeout=0.5):
+                    return
+            except OSError:
+                if time.monotonic() >= deadline:
+                    raise RuntimeError(
+                        f"mihomo not ready: listener port {port} not accepting "
+                        f"within {_MIHOMO_READY_TIMEOUT_SEC}s"
+                    )
+                time.sleep(0.1)
+
+    @staticmethod
+    def _stop(proc: subprocess.Popen) -> None:
+        """终止子进程：terminate→wait，超时 kill→wait；已退出则直接收尸。"""
+        if proc.poll() is not None:
+            return
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+            try:
+                proc.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                pass
+
+    def _probe_port(self, port: int) -> "ProbeResult":
+        """单 listener 按 PROBE_ATTEMPTS 次尝试拨测：首次 ok 即停；用尽时 reason 取最后一次归类。"""
+        attempts = CONFIG["PROBE_ATTEMPTS"] or 1
+        last = ProbeResult(False, None, None, "protocol")
+        for _ in range(attempts):
+            try:
+                text = self._requester(CONFIG["TRACE_URL"], port, CONFIG["TIMEOUT_SEC"])
+            except Exception as exc:  # 单节点失败不中断整轮，按类型归类（见 _classify_reason）
+                last = ProbeResult(False, None, None, _classify_reason(exc))
+                continue
+            last = parse_trace(text)
+            if last.ok:
+                return last
+        return last
 
 
 # ── ④ 归属决策层（设计 §5）：纯函数，无 I/O、无时间依赖 ──

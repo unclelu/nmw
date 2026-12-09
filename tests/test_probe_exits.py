@@ -228,3 +228,51 @@ def test_naming_length_mismatch_raises():
         build_names([_node()], [])
     with pytest.raises(ValueError):
         build_names([], [Attribution("DE", "exit")])
+
+
+# ── Task 5: ProbeEngine 配置结构与 trace 解析（简报 Step 1 原样 + 控制器裁决补充）──
+
+def test_mihomo_config_aliases_and_listeners():
+    from probe_exits import build_mihomo_config
+    cfg = build_mihomo_config([_node(name="orig"), _node(name="orig2", password="q")], 18000)
+    assert [p["name"] for p in cfg["proxies"]] == ["probe-0000", "probe-0001"]
+    assert [l["port"] for l in cfg["listeners"]] == [18000, 18001]
+    assert all(l["proxy"] == l["name"] for l in cfg["listeners"])
+
+def test_parse_trace_table():
+    from probe_exits import parse_trace
+    ok = parse_trace("fl=1\nip=203.0.113.7\nloc=DE\n")
+    assert ok.ok and ok.exit_ip == "203.0.113.7" and ok.exit_country == "DE"
+    assert parse_trace("ip=203.0.113.7\nloc=UK\n").exit_country == "GB"
+    assert parse_trace("ip=203.0.113.7\n").reason == "parse"
+    assert parse_trace("ip=203.0.113.7\nloc=USA\n").reason == "parse"
+    assert parse_trace("loc=DE\n").reason == "parse"
+
+def test_mihomo_config_deep_copy_and_loopback():
+    import copy
+    from probe_exits import build_mihomo_config
+    orig = _node(name="orig", **{"plugin-opts": {"path": "/a"}})
+    snapshot = copy.deepcopy(orig)
+    cfg = build_mihomo_config([orig], 18000)
+    assert orig == snapshot  # 调用方原 dict 的 name（及嵌套）不得被改
+    cfg["proxies"][0]["plugin-opts"]["path"] = "/mutated"
+    assert orig["plugin-opts"]["path"] == "/a"  # 嵌套亦深拷贝
+    assert cfg.get("allow-lan") is False
+    assert cfg["listeners"][0].get("listen") == "127.0.0.1"
+    assert "tun" not in cfg  # 不含 TUN
+    assert "external-controller" not in cfg  # 不配控制端口
+
+def test_parse_trace_failure_fields_are_none():
+    from probe_exits import parse_trace
+    # §5.1「仅 ok 时有值」：parse 失败整体置 None，不半成功（ip 行在、loc 缺失亦然）
+    for bad in ["ip=203.0.113.7\n", "ip=203.0.113.7\nloc=USA\n", "loc=DE\n", ""]:
+        r = parse_trace(bad)
+        assert r.ok is False and r.reason == "parse"
+        assert r.exit_ip is None and r.exit_country is None
+
+def test_probe_engine_empty_nodes_no_subprocess():
+    from probe_exits import ProbeEngine
+    # 空节点直接返回 []，不得启动子进程（注入 requester 亦不得被调用）
+    def boom(url, port, timeout):
+        raise AssertionError("requester 不应被调用")
+    assert ProbeEngine(requester=boom).probe_all([]) == []
