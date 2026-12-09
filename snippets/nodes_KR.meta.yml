@@ -1,12 +1,4 @@
 proxies:
-- name: 🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 3.36.109.24
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   network: ws
   port: 25555
@@ -28,25 +20,3 @@ proxies:
   port: 10099
   server: 115.161.136.145
   type: ss
-- client-fingerprint: chrome
-  name: 🇰🇷KR_1|1.7MB/s
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
-- name: 🇰🇷KR_2|1.5MB/s
-  password: x
-  port: 7167
-  server: by-us-fmt-5-edge-1.bringyour.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO

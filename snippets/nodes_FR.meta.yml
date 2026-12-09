@@ -84,6 +84,29 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: '🇫🇷 法国 | FRA #3'
+  network: xhttp
+  port: 443
+  server: 78.17.109.174
+  servername: newmama.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+  xhttp-opts:
+    host: newmama.baklajann.ru
+    path: /
+  xudp: true
+- name: '🇫🇷 法国 | FRA #1'
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 443
+  server: starlink-fr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

@@ -11,10 +11,11 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- name: 🇯🇵JP_1|1009KB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
+- name: '🇯🇵 日本 | JPN #1'
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  port: 443
+  server: starlink-jp1.1card.cc
   skip-cert-verify: true
-  type: socks5
-  username: paZFN3JA
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
