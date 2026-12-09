@@ -127,57 +127,12 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.18.41.157
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #4'
-  network: ws
-  packet-encoding: xudp
-  port: 2096
-  server: 172.64.146.100
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /res/downloads/image/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #5'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 172.64.155.42
-  servername: senflarelink-node-l0zzug.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-l0zzug.pages.dev
-    path: /
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #6'
+  name: '🇸🇬 新加坡 | SGP #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 175.41.153.236
+  server: 13.212.6.157
   skip-cert-verify: true
   sni: www.bing.com
   tls: false

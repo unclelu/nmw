@@ -7,17 +7,29 @@ proxies:
   type: ss
 - alpn:
   - h2
+  - http/1.1
   client-fingerprint: chrome
   name: '🇷🇺 俄罗斯 | RUS #1'
-  network: xhttp
+  network: tcp
   port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
+  server: 81.177.219.9
+  servername: qospnctxoflmacqsro.fcloudservices.site
   tls: true
   type: vless
   udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  ws-opts:
+    path: /
+- client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #2'
+  network: ws
+  port: 443
+  server: 178.170.197.156
+  servername: spetsmashlo.online
+  tls: true
+  type: vless
+  uuid: 286f916f-684b-4308-8550-7f53634b6e53
+  ws-opts:
+    headers:
+      Host: spetsmashlo.online
+    path: /media/stream/App9iDhytmdg
