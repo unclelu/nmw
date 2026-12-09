@@ -32,6 +32,16 @@ from classifier import build_region_report, classify
 from grouping import build_category_groups
 from nodefilter import is_non_routable_server, is_placeholder_uuid
 
+# 特殊功能组名以码点书写（🗺️ 含变体选择符 U+FE0F）：按名定位，禁止按位置索引
+# （选择地区已不在 proxy-groups 末位，[-1]/[-2] 取组名会错位）。
+REGION_GROUP_NAME = "\U0001F5FA\uFE0F 选择地区"  # 🗺️ 选择地区
+ADBLOCK_GROUP_NAME = "⛔ 广告拦截"
+
+
+def _group_by_name(groups, name):
+    return next(g for g in groups if g.get('name') == name)
+
+
 class TYPE_FETCH_CONFIG(TypedDict):
     stop: bool
     name_show_type: bool
@@ -1608,7 +1618,7 @@ def main():
         # !!! JUST FOR DEBUGING !!!
         print("!!! 警告：您已关闭对 Adblock 规则的抓取 !!!")
     else:
-        merge_adblock(conf['proxy-groups'][-2]['name'], rules)
+        merge_adblock(_group_by_name(conf['proxy-groups'], ADBLOCK_GROUP_NAME)['name'], rules)
 
     ctg_nodes: Dict[str, List[Node.DATA_TYPE]] = {}
     ctg_nodes_meta: Dict[str, List[Node.DATA_TYPE]] = {}
@@ -1682,7 +1692,7 @@ def main():
     # Clash & Meta
     proxies: List[Node.DATA_TYPE] = []
     proxies_meta: List[Node.DATA_TYPE] = []
-    ctg_base: Dict[str, Any] = conf['proxy-groups'][-1].copy()
+    ctg_base: Dict[str, Any] = _group_by_name(conf['proxy-groups'], REGION_GROUP_NAME).copy()
     names_clash: Union[Set[str], List[str]] = set()
     names_clash_meta: Union[Set[str], List[str]] = set()
     for p in merged.values():
@@ -1711,7 +1721,7 @@ def main():
     if CATEGORIES:
         ctg_disp: Dict[str, str] = FETCH_CONFIG['categories_disp']
         ctg_groups, ctg_selects = build_category_groups(ctg_nodes, names_clash, ctg_base, ctg_disp)
-        conf['proxy-groups'][-1]['proxies'] = ctg_selects
+        _group_by_name(conf['proxy-groups'], REGION_GROUP_NAME)['proxies'] = ctg_selects
         conf['proxy-groups'].extend(ctg_groups)
     try:
         dns_mode: Optional[str] = conf['dns']['enhanced-mode']
@@ -1735,7 +1745,7 @@ def main():
     if CATEGORIES:
         conf_meta_disp: Dict[str, str] = FETCH_CONFIG['categories_disp']
         meta_groups, meta_selects = build_category_groups(ctg_nodes_meta, names_clash_meta, ctg_base, conf_meta_disp)
-        conf['proxy-groups'][-1]['proxies'] = meta_selects
+        _group_by_name(conf['proxy-groups'], REGION_GROUP_NAME)['proxies'] = meta_selects
         conf['proxy-groups'].extend(meta_groups)
     if dns_mode:
         conf['dns']['enhanced-mode'] = dns_mode
