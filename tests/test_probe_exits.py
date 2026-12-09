@@ -498,6 +498,11 @@ def test_ai_group_recomputed_by_attribution():
     # 骨架 AI 定义保留（含定型外字段深拷贝保留）
     assert _group(meta_cfg, "🤖 AI")["custom-marker"] == "keep-me"
     assert _group(meta_cfg, "🤖 AI")["type"] == "url-test"
+    # 🤖 AI稳定：同成员 fallback 组（无 tolerance），成员顺位即优先级、出口粘性优先
+    _stable = _group(meta_cfg, "🤖 AI稳定")
+    assert _stable["proxies"] == [names[0], names[1], names[3], names[4]]
+    assert _stable["type"] == "fallback" and "tolerance" not in _stable
+    assert _group(clash_cfg, "🤖 AI稳定")["proxies"] == [names[0], names[1], names[3]]
 
 
 def test_ai_excludes_restricted_countries():
@@ -525,8 +530,8 @@ def test_rule_target_parsing():
 def test_region_selector_recomputed_with_new_country():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
     # fixture 各国均仅 1 节点全部合并：🌐 其他地区 → 🌐 未知归属 → 🤖 AI（两版同）
-    assert _group(meta_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI"]
-    assert _group(clash_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI"]
+    assert _group(meta_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
+    assert _group(clash_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
 
 
 def test_build_country_groups_order_params_and_membership():
@@ -534,7 +539,7 @@ def test_build_country_groups_order_params_and_membership():
     nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
     groups = build_country_groups(entries)
     # fixture 各国均仅 1 节点（< 阈值 3）→ 全部合并为 🌐 其他地区，无独立国家组
-    assert [g["name"] for g in groups] == [_OTHER, "🌐 未知归属", "🤖 AI"]
+    assert [g["name"] for g in groups] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
     # 合并组按码序（COUNTRY_NAMES 顺序→表外升序）拼接成员：US,TW,DE,CN,NL
     assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == [
         names[1], names[3], names[0], names[2], names[4]]
@@ -560,12 +565,12 @@ def test_small_countries_merged_into_other_group():
     )
     groups = build_country_groups(entries)
     assert [g["name"] for g in groups] == [
-        "🇺🇸 美国", "🇫🇷 法国", _OTHER, "🌐 未知归属", "🤖 AI"]
+        "🇺🇸 美国", "🇫🇷 法国", _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
     assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == ["de0", "de1", "nl0"]
     # 子集版仅剩 2 个 US 节点 → 跌破阈值落入合并组（按版分别判定）
     subset = [e for e in entries if e[2] in ("us0", "us1")]
     sgroups = build_country_groups(subset)
-    assert [g["name"] for g in sgroups] == [_OTHER, "🤖 AI"]
+    assert [g["name"] for g in sgroups] == [_OTHER, "🤖 AI", "🤖 AI稳定"]
     assert _group({"proxy-groups": sgroups}, _OTHER)["proxies"] == ["us0", "us1"]
 
 
@@ -574,11 +579,11 @@ def test_rebuild_groups_final_order_and_full_groups():
     assert [g["name"] for g in meta_cfg["proxy-groups"]] == [
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
         "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        _OTHER, "🌐 未知归属", "🤖 AI"]
+        _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
     assert [g["name"] for g in clash_cfg["proxy-groups"]] == [
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
         "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        _OTHER, "🌐 未知归属", "🤖 AI"]
+        _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
     for full in ("♻ 自动选择", "🔰 延迟最低", "✅ 手动选择"):
         assert _group(meta_cfg, full)["proxies"] == names
         assert _group(clash_cfg, full)["proxies"] == [names[i] for i in clash_idx]
@@ -593,6 +598,8 @@ def test_ai_empty_keeps_skeleton_with_reject():
     ai = next(g for g in groups if g["name"] == "🤖 AI")
     assert ai["proxies"] == ["REJECT"]
     assert ai["type"] == "url-test" and ai["custom-marker"] == "keep-me"  # 骨架定义保留
+    _stable = next(g for g in groups if g["name"] == "🤖 AI稳定")
+    assert _stable["proxies"] == ["REJECT"] and _stable["type"] == "fallback"
     assert build_country_groups(only_cn_unknown)[-1]["proxies"] == ["REJECT"]
 
 
