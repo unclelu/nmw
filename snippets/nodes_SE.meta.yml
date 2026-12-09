@@ -16,23 +16,6 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- client-fingerprint: chrome
-  name: 🇸🇪SE_3|1.1MB/s
-  network: ws
-  port: 2087
-  server: cdn2.misagh.my.id
-  servername: cdn2.misagh.my.id
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0da4d54c-89b4-4566-b564-dcf5e5d60777
-  ws-opts:
-    headers:
-      Host: cdn2.misagh.my.id
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/46.0.2490.80 Safari/537.36
-    path: /ws
-  xudp: true
 - alpn:
   - h2
   client-fingerprint: chrome
