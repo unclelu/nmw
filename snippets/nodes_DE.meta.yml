@@ -103,12 +103,6 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇩🇪DE_1|1.1MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
 - client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #3'
   network: ws

@@ -6,7 +6,7 @@ proxies:
   name: https://alvin9999.com
   port: 24667
   protocol: udp
-  server: 62.210.124.132
+  server: 62.210.70.191
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
@@ -1551,68 +1551,6 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: BR_speednode_0002
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: 🇳🇱NL_2|1.4MB/s
-  network: xhttp
-  port: 443
-  server: speedtest.velaroorts.ir
-  servername: speedtest.velaroorts.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
-  xhttp-opts:
-    host: speedtest.velaroorts.ir
-    mode: stream-one
-    no-grpc-header: true
-    path: /tulip
-    reuse-settings:
-      h-keep-alive-period: 19
-      max-connections: '6'
-    x-padding-bytes: 100-1000
-  xudp: true
-- name: 🇩🇪DE_1|1.1MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇨🇭CH_1|1.1MB/s|K001-260618
-  port: 9443
-  server: 149.88.27.33
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇮🇪IE_1|1.5MB/s|R002-260618
-  port: 443
-  server: 149.88.96.12
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_1|2.8MB/s
-  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
-  port: 443
-  server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  sni: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
-  tls: true
-  type: http
-  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
 - client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #3'
   network: ws
@@ -2048,6 +1986,14 @@ proxies:
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: BR_speednode_0002
+  password: None
+  port: 9443
+  server: 152.233.16.174
   skip-cert-verify: true
   tls: true
   type: http
