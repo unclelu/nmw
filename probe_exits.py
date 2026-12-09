@@ -32,6 +32,8 @@ from typing import Literal
 import requests
 import yaml
 
+from fetch import DEFAULT_UUID, Node
+
 # ── ① 配置层 CONFIG（设计 §10，键与默认值逐字对应设计表）──
 CONFIG = {
     "INPUT_META": "list.meta.yml",
@@ -478,6 +480,48 @@ def build_names(nodes: list[dict], attributions: list[Attribution]) -> list[str]
             else:  # source == "server"：服务器兜底，加 ·未测 后缀
                 names[idx] = f"{flag_for(code)} {display_name(code)}-{n:03d}·未测"
     return names
+
+
+# ── ⑥ 输出构建层 OutputBuilder A（设计 §9.2 第 1 项）：节点集与 Clash 过滤 ──
+# Meta 路径不提供任何过滤函数：全集直通由 Task 7 组装时保证。
+
+# 合成合法 uuid：仅供 clash_eligible 在副本上替换 placeholder uuid 后判定轨道 A 口径，不落盘。
+SYNTHETIC_UUID = "11111111-2222-3333-4444-555555555555"
+
+
+def clash_eligible(node: dict) -> bool:
+    """轨道 A（Clash 版）节点是否可用（设计 §9.2 第 1 项，C2 回归基准）。
+
+    实现钉死：先 deepcopy，在副本上把 uuid==DEFAULT_UUID 替换为 SYNTHETIC_UUID，
+    再以 Node(副本).supports_clash(meta=False) 判定——即只豁免 placeholder-uuid
+    一项，其余 isfake 条件（回环/私有/不可路由、假 IP/假域名、port<20 等）与
+    supports_clash 的 type/cipher 口径均保持轨道 A 原样。Node 构造会别名并改动
+    传入 dict（fix/supports_clash 就地写 port/tls 等），故深拷贝在先、绝不改原对象。
+    """
+    d = copy.deepcopy(node)
+    if d.get("uuid") == DEFAULT_UUID:
+        d["uuid"] = SYNTHETIC_UUID
+    return Node(d).supports_clash(meta=False)
+
+
+def filter_clash_indices(nodes: list[dict]) -> list[int]:
+    """返回 nodes 中 clash_eligible 为真者的原下标子集（保序）。Meta 路径无对应过滤。"""
+    return [i for i, node in enumerate(nodes) if clash_eligible(node)]
+
+
+def apply_names(nodes: list[dict], names: list[str]) -> list[dict]:
+    """深拷贝 nodes 后逐个替换 name 为 names 同序元素，不改原对象。
+
+    长度不一致立即抛 ValueError（与 build_names 的快速失败口径一致）。
+    """
+    if len(nodes) != len(names):
+        raise ValueError(
+            f"nodes 与 names 长度不一致: {len(nodes)} != {len(names)}"
+        )
+    copied = copy.deepcopy(nodes)
+    for node_copy, name in zip(copied, names):
+        node_copy["name"] = name
+    return copied
 
 
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
