@@ -110,6 +110,8 @@
 10. 运行 `fetch.py`
 11. 你已获得完整订阅
 
+> **本地实测版（已实现）**：按真实出口归属（拨测实测 > 服务器归属兜底）重命名节点的派生订阅，设计见 [docs/local-verified-exit-design.md](docs/local-verified-exit-design.md)，实现为本地脚本 `probe_exits.py`。实测版文件为 `list.verified.txt` / `list.verified.yml` / `list.verified.meta.yml`，由该脚本探测后生成并推送，与上方按节点名标注分组的原始版并存、互不覆盖。
+
 如果本地仓库长期未更新，也请使用 `--depth=1` 更新仓库：
 
 ```bash
