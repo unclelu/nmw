@@ -7,6 +7,7 @@ input 计数；后续任务逐层补全。
 """
 
 import argparse
+import hashlib
 import ipaddress
 import socket
 from concurrent.futures import ThreadPoolExecutor
@@ -31,21 +32,22 @@ CONFIG = {
     "PROBE_ATTEMPTS": 1,
     "TRACE_URL": "https://www.cloudflare.com/cdn-cgi/trace",
     "BASE_PORT": 18000,
-    # 12 国占位（源：fetch_config.yml categories_disp，TW 旗帜已按 §8.2
-    # 校对为 🇹🇼，不沿用轨道 A 的 🇨🇳 台湾笔误）；Task 4 补全并校对。
+    # 12 国中文名（源：fetch_config.yml categories_disp 第 49–61 行，顺序一致；
+    # 值只存中文名、不含旗帜，旗帜由 flag_for 算；TW 只存「台湾」→ 组装名
+    # 🇹🇼 台湾，不沿用轨道 A 配置中 🇨🇳 台湾的笔误，见设计 §8.2）。
     "COUNTRY_NAMES": {
-        "JP": "🇯🇵 日本",
-        "US": "🇺🇸 美国",
-        "HK": "🇭🇰 香港",
-        "TW": "🇹🇼 台湾",
-        "SG": "🇸🇬 新加坡",
-        "CA": "🇨🇦 加拿大",
-        "FR": "🇫🇷 法国",
-        "GB": "🇬🇧 英国",
-        "KR": "🇰🇷 韩国",
-        "DE": "🇩🇪 德国",
-        "CN": "🇨🇳 中国",
-        "RU": "🇷🇺 俄罗斯",
+        "JP": "日本",
+        "US": "美国",
+        "HK": "香港",
+        "TW": "台湾",
+        "SG": "新加坡",
+        "CA": "加拿大",
+        "FR": "法国",
+        "GB": "英国",
+        "KR": "韩国",
+        "DE": "德国",
+        "CN": "中国",
+        "RU": "俄罗斯",
     },
 }
 
@@ -176,6 +178,119 @@ class AttributionResolver:
         if server_country is not None:
             return Attribution(server_country, "server")
         return Attribution(None, "unknown")
+
+
+# ── ⑤ 命名层（设计 §8）：模板、旗帜算法、显示名表、运行内规范键 node_key ──
+# 国家码规范化在归属产生时已完成（设计 §8.2），本层不再修正大小写等。
+def flag_for(code: str | None) -> str:
+    """ISO 二字码 → 区域指示符旗帜（U+1F1E6 起偏移，不维护手工旗帜表）；None→🌐。"""
+    if code is None:
+        return "🌐"
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in code)
+
+
+def display_name(code: str | None) -> str:
+    """显示名：表内取中文名、表外取 ISO 码文本、None→未知。"""
+    if code is None:
+        return "未知"
+    return CONFIG["COUNTRY_NAMES"].get(code, code)
+
+
+def node_key(node: dict) -> str:
+    """运行内规范键（设计 §8.3）：逐类型按 fetch.py Node.__hash__ 的 path/hashstr
+    构造拼规范字符串，取 sha256 十六进制（唯一差别：不用内置 hash()）。
+
+    缺失字段按 fetch 的 .get 默认值跳过（opts 类为 {}、字符串类为 ""、alpn 为 []）；
+    server/port 缺失时以空串参与，保证键恒可计算，不学 fetch 异常回退到 url 哈希。
+    """
+    data = node
+    ntype = data.get("type", "")
+    path = ""
+    if ntype == "vmess":
+        net: str = data.get("network", "") or ""
+        path = net + ":"
+        if not net: pass
+        elif net == "ws":
+            opts = data.get("ws-opts", {}) or {}
+            path += (opts.get("headers", {}) or {}).get("Host", "") or ""
+            path += "/" + (opts.get("path", "") or "")
+        elif net == "h2":
+            opts = data.get("h2-opts", {}) or {}
+            path += ",".join(opts.get("host", []) or [])
+            path += "/" + (opts.get("path", "") or "")
+        elif net == "grpc":
+            path += (data.get("grpc-opts", {}) or {}).get("grpc-service-name", "") or ""
+    elif ntype == "ss":
+        opts = data.get("plugin-opts", {}) or {}
+        path = opts.get("host", "") or ""
+        path += "/" + (opts.get("path", "") or "")
+    elif ntype == "ssr":
+        path = data.get("obfs-param", "") or ""
+    elif ntype == "trojan":
+        path = (data.get("sni", "") or "") + ":"
+        net = data.get("network", "") or ""
+        if not net: pass
+        elif net == "ws":
+            opts = data.get("ws-opts", {}) or {}
+            path += (opts.get("headers", {}) or {}).get("Host", "") or ""
+            path += "/" + (opts.get("path", "") or "")
+        elif net == "grpc":
+            path += (data.get("grpc-opts", {}) or {}).get("grpc-service-name", "") or ""
+    elif ntype == "vless":
+        path = (data.get("sni", "") or "") + ":"
+        net = data.get("network", "") or ""
+        if not net: pass
+        elif net == "ws":
+            opts = data.get("ws-opts", {}) or {}
+            path += (opts.get("headers", {}) or {}).get("Host", "") or ""
+            path += "/" + (opts.get("path", "") or "")
+        elif net == "grpc":
+            path += (data.get("grpc-opts", {}) or {}).get("grpc-service-name", "") or ""
+    elif ntype == "hysteria2":
+        path = (data.get("sni", "") or "") + ":"
+        path += (data.get("obfs-password", "") or "") + ":"
+    path += "@" + ",".join(data.get("alpn", []) or []) + "@" \
+        + str(data.get("password", "") or "") + str(data.get("uuid", "") or "")
+    server = data.get("server", "") or ""
+    port = data.get("port", "")
+    if port is None:
+        port = ""
+    hashstr = f"{ntype}:{server}:{port}:{path}"
+    return hashlib.sha256(hashstr.encode("utf-8")).hexdigest()
+
+
+def build_names(nodes: list[dict], attributions: list[Attribution]) -> list[str]:
+    """在 Meta 全集上生成一次显示名表（设计 §8.1）：按 country_code 分组、组内排序键
+    (server.lower(), port, type, node_key)，序号 f"{n:03d}" 从 1 起、同一国家组
+    实测/未测共用一套；输出与输入节点同序。长度不一致立即抛错，禁止静默截断。
+    """
+    if len(nodes) != len(attributions):
+        raise ValueError(
+            f"nodes 与 attributions 长度不一致: {len(nodes)} != {len(attributions)}"
+        )
+    groups: dict[str | None, list[int]] = {}
+    for idx, attr in enumerate(attributions):
+        groups.setdefault(attr.country_code, []).append(idx)
+    names: list[str] = [""] * len(nodes)
+    for code, idxs in groups.items():
+        ordered = sorted(
+            idxs,
+            key=lambda i: (
+                str(nodes[i].get("server") or "").lower(),
+                nodes[i].get("port") or 0,
+                nodes[i].get("type") or "",
+                node_key(nodes[i]),
+            ),
+        )
+        for n, idx in enumerate(ordered, start=1):
+            attr = attributions[idx]
+            if attr.source == "unknown" or code is None:
+                names[idx] = f"🌐 未知-{n:03d}·未测"
+            elif attr.source == "exit":
+                names[idx] = f"{flag_for(code)} {display_name(code)}-{n:03d}"
+            else:  # source == "server"：服务器兜底，加 ·未测 后缀
+                names[idx] = f"{flag_for(code)} {display_name(code)}-{n:03d}·未测"
+    return names
 
 
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
