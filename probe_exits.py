@@ -7,6 +7,9 @@ input 计数；后续任务逐层补全。
 """
 
 import argparse
+import ipaddress
+import socket
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from typing import Literal
 
@@ -45,6 +48,89 @@ CONFIG = {
         "RU": "🇷🇺 俄罗斯",
     },
 }
+
+# ── ② 服务器解析层 ServerGeoResolver（设计 §7）：server → 服务器国家码 ──
+
+
+class ServerGeoResolver:
+    """由 `server` 字段得到服务器国家码：IP 字面量直查，域名解析全部 A/AAAA 后查库。
+
+    库缺失/损坏/geoip2 缺包时 `available=False`，`resolve` 恒返回 None（不中断整轮）。
+    单 IP 查库失败（真实 `AddressNotFoundError`、假 reader 的 `KeyError`）只跳过该 IP；
+    域名解析失败返回 None；结果码一律过 `normalize_country`。
+    """
+
+    def __init__(self, db_path: str, getaddrinfo=socket.getaddrinfo, reader_factory=None):
+        self._getaddrinfo = getaddrinfo
+        self._reader = None
+        self.available = False
+        try:
+            if reader_factory is not None:
+                self._reader = reader_factory(db_path)
+            else:
+                # geoip2 延迟导入：缺包时仅令 available=False，import 本模块不得崩溃。
+                from geoip2.database import Reader
+
+                self._reader = Reader(db_path)
+        except Exception:
+            self._reader = None
+            self.available = False
+            return
+        self.available = self._reader is not None
+
+    def _lookup_country(self, ip: str) -> str | None:
+        """查单个 IP 的国家码；查库抛错 / iso_code 为空或非法均计无结果（None）。"""
+        try:
+            iso_code = self._reader.country(ip).country.iso_code
+        except Exception:
+            return None
+        return normalize_country(iso_code)
+
+    def resolve(self, server: str) -> str | None:
+        """解析单个 server：国家集合大小为 1 返回该国，0 或多国冲突返回 None。"""
+        if not self.available:
+            return None
+        host = server.strip()
+        if host.startswith("[") and host.endswith("]"):
+            host = host[1:-1]
+        try:
+            ipaddress.ip_address(host)
+        except ValueError:
+            ips = self._resolve_domain(host)
+        else:
+            ips = [host]
+        countries = set()
+        for ip in ips:
+            code = self._lookup_country(ip)
+            if code is not None:
+                countries.add(code)
+        if len(countries) == 1:
+            return next(iter(countries))
+        return None
+
+    def _resolve_domain(self, host: str) -> list[str]:
+        """域名 → 全部 A/AAAA 的 IP 列表（保序去重）；解析本身失败返回空列表。"""
+        try:
+            infos = self._getaddrinfo(host, None)
+        except Exception:
+            return []
+        ips: list[str] = []
+        for info in infos or []:
+            try:
+                ip = info[4][0]
+            except Exception:
+                continue
+            if ip not in ips:
+                ips.append(ip)
+        return ips
+
+    def resolve_many(self, servers: list[str]) -> list[str | None]:
+        """并发解析多 server，保序返回，线程数上限为 CONFIG["CONCURRENCY"]。"""
+        if not servers:
+            return []
+        with ThreadPoolExecutor(max_workers=CONFIG["CONCURRENCY"]) as executor:
+            return list(executor.map(self.resolve, servers))
+
 
 # ── ④ 归属决策层（设计 §5）：纯函数，无 I/O、无时间依赖 ──
 
