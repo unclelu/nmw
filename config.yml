@@ -95,6 +95,11 @@ proxy-groups:
     type: select
     include-all: true
 
+  - name: 🗺️ 选择地区
+    type: select
+    proxies:
+      - REJECT
+
   - name: 🌐 突破锁区
     type: select
     proxies:
@@ -126,11 +131,6 @@ proxy-groups:
       - REJECT
       - DIRECT
       - 🚀 选择代理
-
-  - name: 🗺️ 选择地区
-    type: select
-    proxies:
-      - REJECT
 
 rules:
   # 应急响应：BootCDN/Staticfile 被投毒！

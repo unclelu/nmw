@@ -892,13 +892,14 @@ def _disp_for_code(code, code_counts) -> str:
 
 
 def build_country_groups(entries) -> list[dict]:
-    """按归属新建国家组 + 其他地区组 + 未知组 + AI 组（设计 §9.2 第 3 项国家组/AI 口径）。
+    """按归属新建 AI 组 + 国家组 + 其他地区组 + 未知组（设计 §9.2 第 3 项国家组/AI 口径）。
 
     entries 为 (node, Attribution, new_name) 元组序列（调用方已按版本子集过滤）。
     节点数达阈值的国家单独建组（实测/未测同组），不足阈值的冷门国家合并为
-    🌐 其他地区组（仅有此类节点时建，成员按码序拼接）；组顺序 = COUNTRY_NAMES
-    既有 disp 顺序的达标国家在先 → 表外 ISO 达标码升序 → 🌐 其他地区 →
-    🌐 未知归属（存在才建）→ 🤖 AI（url-test）→ 🤖 AI稳定（fallback，同成员）；
+    🌐 其他地区组（仅有此类节点时建，成员按码序拼接）；组顺序 = 🤖 AI（url-test）→
+    🤖 AI稳定（fallback，同成员）→ COUNTRY_NAMES 既有 disp 顺序的达标国家 →
+    表外 ISO 达标码升序 → 🌐 其他地区 → 🌐 未知归属（存在才建），
+    与轨道 A（grouping.py）统一后的布局一致（AI 两组前置于所有国家组之前）；
     AI 为空时两组员置 ["REJECT"]。
     """
     members: dict[str | None, list[str]] = {}
@@ -911,7 +912,7 @@ def build_country_groups(entries) -> list[dict]:
         code for code in members
         if code is not None and code not in CONFIG["COUNTRY_NAMES"]
     )
-    groups = [
+    country_groups = [
         _url_test_group(_country_group_name(code), members[code])
         for code in ordered_codes
         if len(members[code]) >= threshold
@@ -923,13 +924,15 @@ def build_country_groups(entries) -> list[dict]:
         for name in members[code]
     ]
     if small_members:
-        groups.append(_url_test_group(_OTHER_GROUP_NAME, small_members))
+        country_groups.append(_url_test_group(_OTHER_GROUP_NAME, small_members))
     if None in members:
-        groups.append(_url_test_group(_UNKNOWN_GROUP_NAME, members[None]))
+        country_groups.append(_url_test_group(_UNKNOWN_GROUP_NAME, members[None]))
     ai_members = _ai_members(entries) or ["REJECT"]
-    groups.append(_url_test_group(_AI_GROUP_NAME, ai_members))
-    groups.append(_fallback_group(_AI_STABLE_GROUP_NAME, ai_members))
-    return groups
+    ai_groups = [
+        _url_test_group(_AI_GROUP_NAME, ai_members),
+        _fallback_group(_AI_STABLE_GROUP_NAME, ai_members),
+    ]
+    return ai_groups + country_groups
 
 
 def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[int]) -> list[dict]:
@@ -937,23 +940,29 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
 
     分类一律按名定位、禁止位置索引：
     ① 旧国家组名（OLD_DISP_TO_CODE 键集，新名国家组与 🌐 未知归属同理）→ 丢弃定义、按归属新建；
-    ② 🗺️ 选择地区 → 成员直接重算（本版国家组名（含 🌐 其他地区）+ 未知组（存在时）+ 🤖 AI + 🤖 AI稳定）；
+    ② 🗺️ 选择地区 → 成员直接重算（🤖 AI + 🤖 AI稳定 + 本版国家组名（含 🌐 其他地区）
+       + 未知组（存在时）），且组位置强制落在 ✅ 手动选择之后（不依赖骨架旧位置，
+       与轨道 A 模板统一后布局一致）；
     ③ 🤖 AI → 按归属重算成员，保留骨架定义（类型等），为空时成员 ["REJECT"]；
        🤖 AI稳定骨架无此组 → 按生成定义（fallback）置位，成员同 AI；
     ④ ♻/🔰/✅ 起头组 → 定义保留、成员 = 本版全部节点新名（Meta 全集 / Clash 子集）；
     ⑤ 其余功能组 → 定义保留、成员逐项映射：节点名→新名（Clash 只留子集），旧国家组名按
        旧 disp→code→新 disp 替换（经 flag_for/display_name 组装，本版无该组则删项），
        组名与 DIRECT/REJECT 原样。
-    输出顺序：功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）→ 国家组（含其他地区/未知组）→ 🤖 AI → 🤖 AI稳定，
-    与轨道 A 骨架布局一致（🚀 选择代理居首、AI 两组殿后）。
+    输出顺序：功能组（保留骨架相对顺序，但 🗺️ 选择地区强制移至 ✅ 手动选择之后）→
+    🤖 AI → 🤖 AI稳定 → 国家组（含其他地区/未知组），
+    与轨道 A 统一后布局一致（🚀 选择代理居首、AI 两组前置于所有国家组之前）。
     """
     copied = copy.deepcopy(skeleton_groups or [])
     version_entries = [entries[i] for i in version_indices]
     version_index_set = set(version_indices)
     generated = build_country_groups(version_entries)
-    country_generated, ai_generated, ai_stable_generated = (
-        generated[:-2], generated[-2], generated[-1]
-    )
+    ai_generated = next(g for g in generated if g["name"] == _AI_GROUP_NAME)
+    ai_stable_generated = next(g for g in generated if g["name"] == _AI_STABLE_GROUP_NAME)
+    country_generated = [
+        g for g in generated
+        if g["name"] not in (_AI_GROUP_NAME, _AI_STABLE_GROUP_NAME)
+    ]
     country_names = [g["name"] for g in country_generated]
     country_name_set = set(country_names)
     _code_counts: dict[str | None, int] = {}
@@ -963,7 +972,7 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
         c for c, n in _code_counts.items()
         if c is not None and n < CONFIG["MIN_COUNTRY_GROUP_SIZE"]
     }
-    region_members = country_names + [_AI_GROUP_NAME, _AI_STABLE_GROUP_NAME]
+    region_members = [_AI_GROUP_NAME, _AI_STABLE_GROUP_NAME] + country_names
     version_new_names = [entry[2] for entry in version_entries]
     old_name_index: dict[str, int] = {}
     for idx, entry in enumerate(entries):
@@ -1005,12 +1014,29 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
                     mapped.append(member)  # 组名 / DIRECT / REJECT 原样
             group["proxies"] = mapped
         functional_groups.append(group)
+    # 🗺️ 选择地区强制落在 ✅ 手动选择之后：旧骨架（轨道 A 改版前生成的
+    # list.*.yml）里它在功能组末位，不强制移位则验证板会残留旧布局。
+    region_idx = next(
+        (i for i, g in enumerate(functional_groups) if g.get("name") == _REGION_GROUP_NAME),
+        None,
+    )
+    if region_idx is not None:
+        region_group = functional_groups.pop(region_idx)
+        manual_idx = next(
+            (i for i, g in enumerate(functional_groups)
+             if (g.get("name") or "").startswith(_FULL_GROUP_PREFIXES[2])),
+            None,
+        )
+        if manual_idx is None:
+            functional_groups.insert(region_idx, region_group)  # 无手动选择组则原位放回
+        else:
+            functional_groups.insert(manual_idx + 1, region_group)
     ai_group = by_name.get(_AI_GROUP_NAME)
     if ai_group is not None:
         ai_group["proxies"] = list(ai_generated["proxies"])  # ③ 定义保留、只换成员
     else:
         ai_group = ai_generated
-    return functional_groups + country_generated + [ai_group, ai_stable_generated]
+    return functional_groups + [ai_group, ai_stable_generated] + country_generated
 
 
 def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> None:

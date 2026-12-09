@@ -529,9 +529,9 @@ def test_rule_target_parsing():
 
 def test_region_selector_recomputed_with_new_country():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
-    # fixture 各国均仅 1 节点全部合并：🌐 其他地区 → 🌐 未知归属 → 🤖 AI（两版同）
-    assert _group(meta_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
-    assert _group(clash_cfg, _REGION)["proxies"] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
+    # fixture 各国均仅 1 节点全部合并：下拉镜像列表顺序 🤖 AI → 🤖 AI稳定 → 🌐 其他地区 → 🌐 未知归属（两版同）
+    assert _group(meta_cfg, _REGION)["proxies"] == ["🤖 AI", "🤖 AI稳定", _OTHER, "🌐 未知归属"]
+    assert _group(clash_cfg, _REGION)["proxies"] == ["🤖 AI", "🤖 AI稳定", _OTHER, "🌐 未知归属"]
 
 
 def test_build_country_groups_order_params_and_membership():
@@ -539,11 +539,11 @@ def test_build_country_groups_order_params_and_membership():
     nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
     groups = build_country_groups(entries)
     # fixture 各国均仅 1 节点（< 阈值 3）→ 全部合并为 🌐 其他地区，无独立国家组
-    assert [g["name"] for g in groups] == [_OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
+    assert [g["name"] for g in groups] == ["🤖 AI", "🤖 AI稳定", _OTHER, "🌐 未知归属"]
     # 合并组按码序（COUNTRY_NAMES 顺序→表外升序）拼接成员：US,TW,DE,CN,NL
     assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == [
         names[1], names[3], names[0], names[2], names[4]]
-    for g in groups[:-1]:  # 国家组（含未知组）参数逐字
+    for g in groups[2:]:  # 国家组（含其他/未知组）参数逐字；AI稳定为 fallback 不在此列
         assert {k: g[k] for k in ("type", "url", "interval", "tolerance")} == {
             "type": "url-test", "url": "https://www.google.com/", "interval": 300, "tolerance": 20}
     assert names[2] in _group({"proxy-groups": groups}, _OTHER)["proxies"]  # 未测 CN 节点在合并组
@@ -565,25 +565,25 @@ def test_small_countries_merged_into_other_group():
     )
     groups = build_country_groups(entries)
     assert [g["name"] for g in groups] == [
-        "🇺🇸 美国", "🇫🇷 法国", _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
+        "🤖 AI", "🤖 AI稳定", "🇺🇸 美国", "🇫🇷 法国", _OTHER, "🌐 未知归属"]
     assert _group({"proxy-groups": groups}, _OTHER)["proxies"] == ["de0", "de1", "nl0"]
     # 子集版仅剩 2 个 US 节点 → 跌破阈值落入合并组（按版分别判定）
     subset = [e for e in entries if e[2] in ("us0", "us1")]
     sgroups = build_country_groups(subset)
-    assert [g["name"] for g in sgroups] == [_OTHER, "🤖 AI", "🤖 AI稳定"]
+    assert [g["name"] for g in sgroups] == ["🤖 AI", "🤖 AI稳定", _OTHER]
     assert _group({"proxy-groups": sgroups}, _OTHER)["proxies"] == ["us0", "us1"]
 
 
 def test_rebuild_groups_final_order_and_full_groups():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
-    assert [g["name"] for g in meta_cfg["proxy-groups"]] == [
-        "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
-        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
-    assert [g["name"] for g in clash_cfg["proxy-groups"]] == [
-        "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
-        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
-        _OTHER, "🌐 未知归属", "🤖 AI", "🤖 AI稳定"]
+    # 骨架里 _REGION 原在功能组末位：重建后强制移至 ✅ 手动选择之后；
+    # 🤖 AI/🤖 AI稳定 前置于所有国家组（含其他/未知）之前（两版同）
+    expected_order = [
+        "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择", _REGION,
+        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截",
+        "🤖 AI", "🤖 AI稳定", _OTHER, "🌐 未知归属"]
+    assert [g["name"] for g in meta_cfg["proxy-groups"]] == expected_order
+    assert [g["name"] for g in clash_cfg["proxy-groups"]] == expected_order
     for full in ("♻ 自动选择", "🔰 延迟最低", "✅ 手动选择"):
         assert _group(meta_cfg, full)["proxies"] == names
         assert _group(clash_cfg, full)["proxies"] == [names[i] for i in clash_idx]
@@ -600,7 +600,9 @@ def test_ai_empty_keeps_skeleton_with_reject():
     assert ai["type"] == "url-test" and ai["custom-marker"] == "keep-me"  # 骨架定义保留
     _stable = next(g for g in groups if g["name"] == "🤖 AI稳定")
     assert _stable["proxies"] == ["REJECT"] and _stable["type"] == "fallback"
-    assert build_country_groups(only_cn_unknown)[-1]["proxies"] == ["REJECT"]
+    _gen = build_country_groups(only_cn_unknown)
+    assert _gen[0]["name"] == "🤖 AI" and _gen[0]["proxies"] == ["REJECT"]
+    assert _gen[1]["name"] == "🤖 AI稳定" and _gen[1]["proxies"] == ["REJECT"]
 
 
 def test_53_other_invariants_carry_numbers():
