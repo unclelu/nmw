@@ -500,6 +500,19 @@ def test_ai_group_recomputed_by_attribution():
     assert _group(meta_cfg, "🤖 AI")["type"] == "url-test"
 
 
+def test_ai_excludes_restricted_countries():
+    from probe_exits import Attribution, build_country_groups
+
+    def ent(code, name):
+        return ({}, Attribution(code, "exit" if code else "unknown"), name)
+
+    # Beam 不可用清单 ∪ Meta Restricted Territories 并集中的样本（含既有 CN）全排除
+    entries = [ent("BY", "by0"), ent("PK", "pk0"), ent("KH", "kh0"),
+               ent("AO", "ao0"), ent("CN", "cn0"), ent("DE", "de0")]
+    groups = build_country_groups(entries)
+    assert _group({"proxy-groups": groups}, "🤖 AI")["proxies"] == ["de0"]
+
+
 def test_rule_target_parsing():
     from probe_exits import rule_target
     assert rule_target("IP-CIDR,1.2.3.0/24,DIRECT,no-resolve") == "DIRECT"

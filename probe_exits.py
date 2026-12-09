@@ -59,6 +59,14 @@ CONFIG = {
     # 冷门国家合并阈值：某版内节点数不足此值的国家不单独建组，合并为 🌐 其他地区组
     # （按 Meta/Clash 各版节点集分别判定；未知归属仍独立成组）。
     "MIN_COUNTRY_GROUP_SIZE": 3,
+    # 🤖 AI 组排除国家（ISO 码）：OpenCode Go 页 Beam Contributor 明文不可用清单 ∪
+    # Meta 地理使用政策 Restricted Territories（Muse Spark/Ember 同政策，2026-12-09 查，
+    # 见 docs 设计 §9.2）；乌克兰仅 Crimea/Donetsk/Luhansk 地区受限、无从按国家码区分，不整国排除。
+    "AI_EXCLUDED_COUNTRIES": [
+        "AF", "AO", "BY", "CD", "CN", "CU", "EH", "ER", "ET", "GQ",
+        "HK", "HT", "IQ", "IR", "KH", "KP", "LA", "LY", "MM", "MO",
+        "NG", "NI", "PK", "RU", "SO", "SY", "TM", "UZ", "VE",
+    ],
     # 12 国中文名（源：fetch_config.yml categories_disp 第 49–61 行，顺序一致；
     # 值只存中文名、不含旗帜，旗帜由 flag_for 算；TW 只存「台湾」→ 组装名
     # 🇹🇼 台湾，不沿用轨道 A 配置中 🇨🇳 台湾的笔误，见设计 §8.2）。
@@ -846,11 +854,15 @@ def _url_test_group(name: str, proxies: list[str]) -> dict:
 
 
 def _ai_members(entries) -> list[str]:
-    """AI 组成员：本版 entries 中归属不在 CN/HK/RU 且非未知者之新名（保序）。"""
+    """AI 组成员：本版 entries 中归属不在 AI 排除集且非未知者之新名（保序）。
+
+    排除集见 CONFIG["AI_EXCLUDED_COUNTRIES"]（Beam 不可用清单 ∪ Meta Restricted Territories）。
+    """
+    excluded = set(CONFIG["AI_EXCLUDED_COUNTRIES"])
     return [
         new_name
         for _node, attr, new_name in entries
-        if attr.country_code is not None and attr.country_code not in ("CN", "HK", "RU")
+        if attr.country_code is not None and attr.country_code not in excluded
     ]
 
 
