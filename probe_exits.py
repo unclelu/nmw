@@ -524,6 +524,262 @@ def apply_names(nodes: list[dict], names: list[str]) -> list[dict]:
     return copied
 
 
+# ── ⑥ 输出构建层 OutputBuilder B（设计 §9.2 第 2–3 项、§5.3）：分组三类重建与六条断言 ──
+# 组名常量一律以 Unicode 码点书写确切值（🗺️ 含变体选择符 U+FE0F），禁止凭字形重打漂移；
+# 与现行 list.meta.yml 的 23 组逐名核对一致（见 task-7-report.md 分类表）。
+
+_AI_GROUP_NAME = "\U0001F916 AI"                    # 🤖 AI
+_REGION_GROUP_NAME = "\U0001F5FA\uFE0F 选择地区"     # 🗺️ 选择地区
+_UNKNOWN_GROUP_NAME = "\U0001F310 未知归属"          # 🌐 未知归属
+# ♻ 自动选择 / 🔰 延迟最低 / ✅ 手动选择 三个全量组名前缀（现行文件原样码点，无变体选择符）。
+_FULL_GROUP_PREFIXES = ("\u267B", "\U0001F530", "\u2705")
+
+# 旧 disp 全名 → country_code：抄自 fetch_config.yml:49-61 categories_disp（含
+# 🇨🇳 台湾→TW 的轨道 A 笔误；旗帜逐字用 \U 转义，台湾项为 CN 旗 U+1F1E8 U+1F1F3）。
+OLD_DISP_TO_CODE = {
+    "\U0001F1EF\U0001F1F5 日本": "JP",  # 🇯🇵 日本
+    "\U0001F1FA\U0001F1F8 美国": "US",  # 🇺🇸 美国
+    "\U0001F1ED\U0001F1F0 香港": "HK",  # 🇭🇰 香港
+    "\U0001F1E8\U0001F1F3 台湾": "TW",  # 🇨🇳 台湾（旧名笔误，码点同 🇨🇳 中国）
+    "\U0001F1F8\U0001F1EC 新加坡": "SG",  # 🇸🇬 新加坡
+    "\U0001F1E8\U0001F1E6 加拿大": "CA",  # 🇨🇦 加拿大
+    "\U0001F1EB\U0001F1F7 法国": "FR",  # 🇫🇷 法国
+    "\U0001F1EC\U0001F1E7 英国": "GB",  # 🇬🇧 英国
+    "\U0001F1F0\U0001F1F7 韩国": "KR",  # 🇰🇷 韩国
+    "\U0001F1E9\U0001F1EA 德国": "DE",  # 🇩🇪 德国
+    "\U0001F1E8\U0001F1F3 中国": "CN",  # 🇨🇳 中国
+    "\U0001F1F7\U0001F1FA 俄罗斯": "RU",  # 🇷🇺 俄罗斯
+}
+# 新 disp 全名 → country_code（由 flag_for/display_name 组装；与旧名仅 TW 不同），
+# 供识别「已是新名」的国家组骨架并同样按归属丢弃重建。
+_NEW_DISP_TO_CODE = {
+    f"{flag_for(code)} {display_name(code)}": code for code in CONFIG["COUNTRY_NAMES"]
+}
+
+_COUNTRY_GROUP_URL = "https://www.google.com/"
+
+
+def rule_target(rule: str) -> str:
+    """Clash 规则 → 目标组名/内置目标（设计 §5.3 第 5 条口径）。
+
+    MATCH 取第 2 字段、其余规则取第 3 字段，忽略第 4 字段（如 no-resolve 后缀）；
+    字段两侧空白剥除；字段不足时返回空串（由调用方断言判为悬空目标）。
+    """
+    fields = [f.strip() for f in str(rule).split(",")]
+    if fields and fields[0] == "MATCH":
+        return fields[1] if len(fields) > 1 else ""
+    return fields[2] if len(fields) > 2 else ""
+
+
+def _country_group_name(code: str | None) -> str:
+    """国家组名：{旗帜} {显示名}；未知归属定名为 🌐 未知归属（非「🌐 未知」简称）。"""
+    if code is None:
+        return _UNKNOWN_GROUP_NAME
+    return f"{flag_for(code)} {display_name(code)}"
+
+
+def _url_test_group(name: str, proxies: list[str]) -> dict:
+    """国家组/AI 组定义（参数与 grouping.py 口径逐字一致）。"""
+    return {
+        "name": name,
+        "type": "url-test",
+        "url": _COUNTRY_GROUP_URL,
+        "interval": 300,
+        "tolerance": 20,
+        "proxies": list(proxies),
+    }
+
+
+def _ai_members(entries) -> list[str]:
+    """AI 组成员：本版 entries 中归属不在 CN/HK/RU 且非未知者之新名（保序）。"""
+    return [
+        new_name
+        for _node, attr, new_name in entries
+        if attr.country_code is not None and attr.country_code not in ("CN", "HK", "RU")
+    ]
+
+
+def build_country_groups(entries) -> list[dict]:
+    """按归属新建国家组 + 未知组 + AI 组（设计 §9.2 第 3 项国家组/AI 口径）。
+
+    entries 为 (node, Attribution, new_name) 元组序列（调用方已按版本子集过滤）。
+    仅有节点的国家建组（实测/未测同组）；组顺序 = COUNTRY_NAMES 既有 disp 顺序在先 →
+    表外 ISO 码升序 → 🌐 未知归属（存在才建）→ 🤖 AI；AI 为空时成员置 ["REJECT"]。
+    """
+    members: dict[str | None, list[str]] = {}
+    for _node, attr, new_name in entries:
+        members.setdefault(attr.country_code, []).append(new_name)
+    ordered_codes = [
+        code for code in CONFIG["COUNTRY_NAMES"] if code in members
+    ] + sorted(
+        code for code in members
+        if code is not None and code not in CONFIG["COUNTRY_NAMES"]
+    )
+    if None in members:
+        ordered_codes.append(None)
+    groups = [
+        _url_test_group(_country_group_name(code), members[code])
+        for code in ordered_codes
+    ]
+    groups.append(_url_test_group(_AI_GROUP_NAME, _ai_members(entries) or ["REJECT"]))
+    return groups
+
+
+def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[int]) -> list[dict]:
+    """三类重建骨架 proxy-groups（设计 §9.2 第 2–3 项），不改动传入骨架（深拷贝后改成员）。
+
+    分类一律按名定位、禁止位置索引：
+    ① 旧国家组名（OLD_DISP_TO_CODE 键集，新名国家组与 🌐 未知归属同理）→ 丢弃定义、按归属新建；
+    ② 🗺️ 选择地区 → 成员直接重算（本版国家组名 + 未知组（存在时）+ 🤖 AI）；
+    ③ 🤖 AI → 按归属重算成员，保留骨架定义（类型等），为空时成员 ["REJECT"]；
+    ④ ♻/🔰/✅ 起头组 → 定义保留、成员 = 本版全部节点新名（Meta 全集 / Clash 子集）；
+    ⑤ 其余功能组 → 定义保留、成员逐项映射：节点名→新名（Clash 只留子集），旧国家组名按
+       旧 disp→code→新 disp 替换（经 flag_for/display_name 组装，本版无该组则删项），
+       组名与 DIRECT/REJECT 原样。
+    输出顺序：国家组（含未知组）+ 🤖 AI + 功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）。
+    """
+    copied = copy.deepcopy(skeleton_groups or [])
+    version_entries = [entries[i] for i in version_indices]
+    version_index_set = set(version_indices)
+    generated = build_country_groups(version_entries)
+    country_generated, ai_generated = generated[:-1], generated[-1]
+    country_names = [g["name"] for g in country_generated]
+    country_name_set = set(country_names)
+    region_members = country_names + [_AI_GROUP_NAME]
+    version_new_names = [entry[2] for entry in version_entries]
+    old_name_index: dict[str, int] = {}
+    for idx, entry in enumerate(entries):
+        old_name = entry[0].get("name") if isinstance(entry[0], dict) else None
+        if old_name is not None and old_name not in old_name_index:
+            old_name_index[old_name] = idx
+    by_name = {g.get("name"): g for g in copied}
+    functional_groups: list[dict] = []
+    for group in copied:
+        name = group.get("name")
+        if (
+            name in OLD_DISP_TO_CODE
+            or name in _NEW_DISP_TO_CODE
+            or name in (_UNKNOWN_GROUP_NAME, _AI_GROUP_NAME)
+        ):
+            continue  # ① 国家/未知组丢弃重建；③ AI 单独置位（见下）
+        if name == _REGION_GROUP_NAME:
+            group["proxies"] = list(region_members)  # ② 直接重算，不映射旧成员
+        elif isinstance(name, str) and name.startswith(_FULL_GROUP_PREFIXES):
+            group["proxies"] = list(version_new_names)  # ④ 全量组取本版节点集
+        else:  # ⑤ 逐项映射
+            mapped: list[str] = []
+            for member in group.get("proxies") or []:
+                if member in old_name_index:
+                    idx = old_name_index[member]
+                    if idx in version_index_set:
+                        mapped.append(entries[idx][2])
+                elif member in OLD_DISP_TO_CODE:
+                    new_disp = _country_group_name(OLD_DISP_TO_CODE[member])
+                    if new_disp in country_name_set:
+                        mapped.append(new_disp)
+                elif member == _UNKNOWN_GROUP_NAME or member in _NEW_DISP_TO_CODE:
+                    if member in country_name_set:
+                        mapped.append(member)
+                else:
+                    mapped.append(member)  # 组名 / DIRECT / REJECT 原样
+            group["proxies"] = mapped
+        functional_groups.append(group)
+    ai_group = by_name.get(_AI_GROUP_NAME)
+    if ai_group is not None:
+        ai_group["proxies"] = list(ai_generated["proxies"])  # ③ 定义保留、只换成员
+    else:
+        ai_group = ai_generated
+    return country_generated + [ai_group] + functional_groups
+
+
+def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> None:
+    """§5.3 六条不变量按编号顺序断言（只读不改），失败抛 AssertionError 且消息含条号。"""
+    # 第 1 条：输入节点数 = exit + server + unknown 之和，且与 names 列表同长。
+    counts = {"exit": 0, "server": 0, "unknown": 0}
+    for _node, attr, _new in entries:
+        if attr.source not in counts:
+            raise AssertionError(f"§5.3 第1条违背: 归属来源非法 source={attr.source!r}")
+        counts[attr.source] += 1
+    counted = counts["exit"] + counts["server"] + counts["unknown"]
+    if counted != len(entries) or len(names) != len(entries):
+        raise AssertionError(
+            f"§5.3 第1条违背: exit+server+unknown={counted} entries={len(entries)} names={len(names)}"
+        )
+    # 第 2 条：生成的显示名全部唯一（对 names 列表判）。
+    if len(set(names)) != len(names):
+        raise AssertionError("§5.3 第2条违背: 显示名存在重名")
+    versions = [
+        ("Meta", meta_cfg, list(range(len(entries)))),
+        ("Clash", clash_cfg, list(clash_indices)),
+    ]
+    # 第 3 条：每版成员合法集 = 本版节点名 ∪ 本版组名 ∪ {DIRECT, REJECT}，无悬空引用。
+    for label, cfg, _idxs in versions:
+        legal = (
+            {p.get("name") for p in cfg.get("proxies") or []}
+            | {g.get("name") for g in cfg.get("proxy-groups") or []}
+            | {"DIRECT", "REJECT"}
+        )
+        for group in cfg.get("proxy-groups") or []:
+            for member in group.get("proxies") or []:
+                if member not in legal:
+                    raise AssertionError(
+                        f"§5.3 第3条违背: {label}版组 {group.get('name')!r} 成员 {member!r} 不在合法集"
+                    )
+    # 第 4 条：Clash 版节点集 ⊆ Meta 版节点集，按 node_key 身份（不按显示名）。
+    meta_keys = {node_key(p) for p in meta_cfg.get("proxies") or []}
+    clash_keys = {node_key(p) for p in clash_cfg.get("proxies") or []}
+    if not clash_keys <= meta_keys:
+        raise AssertionError("§5.3 第4条违背: Clash版节点键集不是 Meta版子集")
+    # 第 5 条：rules 每条目标都存在于重建后组名集合或 {DIRECT, REJECT}。
+    for label, cfg, _idxs in versions:
+        targets = {g.get("name") for g in cfg.get("proxy-groups") or []} | {"DIRECT", "REJECT"}
+        for rule in cfg.get("rules") or []:
+            if rule_target(rule) not in targets:
+                raise AssertionError(
+                    f"§5.3 第5条违背: {label}版规则 {rule!r} 目标 {rule_target(rule)!r} 无组承接"
+                )
+    # 第 6 条：两版产物完整性与分组分区——节点数恰为本版期望数、每 entry 新名恰在归属组
+    # 出现一次、各国家组互斥、并集为半版节点集、组内成员集与归属期望集逐组相等。
+    possible_country_names = (
+        {_country_group_name(attr.country_code) for _n, attr, _new in entries}
+        | set(OLD_DISP_TO_CODE)
+        | set(_NEW_DISP_TO_CODE)
+        | {_UNKNOWN_GROUP_NAME}
+    )
+    for label, cfg, idxs in versions:
+        proxies = cfg.get("proxies") or []
+        if len(proxies) != len(idxs):
+            raise AssertionError(
+                f"§5.3 第6条违背: {label}版节点数 {len(proxies)} != 期望 {len(idxs)}"
+            )
+        expected_names = [entries[i][2] for i in idxs]
+        if {p.get("name") for p in proxies} != set(expected_names):
+            raise AssertionError(f"§5.3 第6条违背: {label}版 proxies 新名集与期望不一致")
+        expected_by_group: dict[str, list[str]] = {}
+        for i in idxs:
+            disp = _country_group_name(entries[i][1].country_code)
+            expected_by_group.setdefault(disp, []).append(entries[i][2])
+        groups_by_name = {g.get("name"): g for g in cfg.get("proxy-groups") or []}
+        cfg_country_names = {n for n in groups_by_name if n in possible_country_names}
+        if cfg_country_names != set(expected_by_group):
+            raise AssertionError(
+                f"§5.3 第6条违背: {label}版国家组集合 {sorted(cfg_country_names)} != 期望 {sorted(expected_by_group)}"
+            )
+        seen: list[str] = []
+        for disp, exp_members in expected_by_group.items():
+            actual = list(groups_by_name[disp].get("proxies") or [])
+            if len(actual) != len(exp_members) or set(actual) != set(exp_members):
+                raise AssertionError(
+                    f"§5.3 第6条违背: {label}版国家组 {disp!r} 成员与归属期望集不一致 "
+                    f"actual={actual!r} expected={exp_members!r}"
+                )
+            seen.extend(actual)
+        if len(seen) != len(set(seen)):
+            raise AssertionError(f"§5.3 第6条违背: {label}版国家组互斥被破坏（同一新名跨组重复）")
+        if set(seen) != set(expected_names):
+            raise AssertionError(f"§5.3 第6条违背: {label}版国家组并集 != 本版节点集")
+
+
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
     """读取轨道 A 产出的 list.meta.yml 与 list.yml，返回 (meta, clash)。"""
     with open(meta_path, encoding="utf-8") as f:
