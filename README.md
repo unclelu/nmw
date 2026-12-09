@@ -54,6 +54,14 @@
 - [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
 - [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.txt)
 
+或添加**本地实测版** Base64 订阅：
+- [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.txt)
+- [GhProxy.org](https://gh-proxy.org/https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.txt)
+- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/list.verified.txt)
+- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/list.verified.txt)
+- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.verified.txt)
+- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.verified.txt)
+
 或添加 Clash Meta 订阅：（如果使用的是原版 Clash，请将链接最后的 `.meta.yml` 替换成 `.yml`。我们始终建议您使用 Clash Meta 而不是已被废弃的 Clash。**提醒：Clash Meta (mihomo) 是有手机版的！还在用 Clash For Android 的用户请尽快迁移至 [Clash Meta For Android](https://github.com/MetaCubeX/ClashMetaForAndroid)！**）
 - [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.meta.yml)
 - [GhProxy.org](https://gh-proxy.org/https://raw.githubusercontent.com/unclelu/nmw/master/list.meta.yml)
@@ -62,6 +70,14 @@
 - [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
 - [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
 - [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
+
+或添加**本地实测版** Clash Meta 订阅（按真实出口归属重命名与分组，节点数不足 3 的冷门国家合并为 🌐 其他地区组；文件由本地脚本 `probe_exits.py` 探测生成并推送，归属与存活为探测时刻快照；原版 Clash 请将 `.meta.yml` 替换为 `.yml`）：
+- [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.meta.yml)
+- [GhProxy.org](https://gh-proxy.org/https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.meta.yml)
+- [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/list.verified.meta.yml)
+- [JsDelivr Fastly CDN](https://fastly.jsdelivr.net/gh/unclelu/nmw@master/list.verified.meta.yml)
+- [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.verified.meta.yml)
+- [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.verified.meta.yml)
 
 或添加自更新的 Clash Meta 订阅：（适用于不支持自动更新订阅的客户端，或是直接使用内核。尽管该文件很少变更，我们仍然建议您定期手动更新本地配置。更多详情请见 [配置片段说明](./snippets/README.md)）
 
