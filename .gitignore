@@ -1,5 +1,7 @@
 __pycache__/
 local*
+# docs/ 整体忽略（含设计文档），暂不入库、不追踪
+docs/
 _*
 !_config*
 .vscode/
@@ -14,3 +16,7 @@ trigger_github_actions.py
 source_state.yml
 snippets/source_report.yml
 snippets/source_metrics.csv
+
+# probe_exits 本地运行时资产（mihomo 二进制与 GeoIP 库），不入库
+tools/bin/
+*.mmdb
