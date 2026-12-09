@@ -1,14 +1,207 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  password: VVlAff77CnAU43Aoc5j15Y
-  port: 5112
-  server: 90.156.203.62
-  type: ss
+- name: '🪔74@oneclickvpnkeys #3'
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  port: 25443
+  server: hy2.u-xo.ru
+  sni: hy2.u-xo.ru
+  tls: false
+  type: hysteria2
+- name: '🇷🇺RU-159.194.246.98-0202 #1'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
+- name: FR TROJAN-24 | free-nodes
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2083
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- name: GB TROJAN-08 | free-nodes
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- client-fingerprint: chrome
+  encryption: none
+  name: 'Channel:@v2rayng3 #14'
+  network: tcp
+  port: 443
+  server: 136.148.83.70
+  servername: aszbk-ru-78dc.my-fade.cloud
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: chrome
+  encryption: none
+  name: '@VPsave #196'
+  network: tcp
+  port: 443
+  server: 136.148.83.71
+  servername: wccfu-ru-79dc.my-fade.cloud
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: wccfu-ru-79dc.my-fade.cloud
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇷🇺 俄罗斯 | RUS #1'
+  encryption: none
+  name: filembad-131
+  network: xhttp
+  port: 443
+  server: 196.240.4.23
+  servername: 0a6d793d.ferrin.uk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+  ws-opts:
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '@V2ray_Alpha🐔 8 #3'
+  network: ws
+  port: 443
+  server: 5.23.53.44
+  servername: baza221.wba-pn.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: /
+- client-fingerprint: chrome
+  encryption: none
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #592'
+  network: ws
+  port: 443
+  server: 5.23.53.44
+  servername: baza221.wba-pn.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  ws-opts:
+    path: /
+- client-fingerprint: chrome
+  encryption: none
+  name: '@ICV2RAY #70'
+  network: tcp
+  port: 443
+  server: 136.148.83.69
+  servername: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '📍🇪🇺 @MDvpnSEC #16'
+  network: ws
+  port: 443
+  server: 91.215.43.114
+  servername: session.stream-stars.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #233'
+  network: ws
+  port: 443
+  server: 95.129.236.117
+  servername: cdn.dash.gearmonster.org
+  tls: true
+  type: vless
+  uuid: 77998cc6-8a4d-4251-b974-ebff48a84c4d
+  ws-opts:
+    headers:
+      Host: cdn.dash.gearmonster.org
+    path: /edge/node8/push
+- client-fingerprint: chrome
+  encryption: none
+  name: '4 #2'
+  network: tcp
+  port: 443
+  server: 136.148.83.69
+  servername: szqbx-ru-77dc.my-fade.cloud
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+- client-fingerprint: chrome
+  encryption: none
+  name: filembad-308
+  network: xhttp
+  port: 443
+  server: ru-nltw1.wemakecode.ru
+  servername: ru-nltw1.wemakecode.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  ws-opts:
+    path: /api/v2/nl-xhttp/
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇳🇱 荷兰 | NLD #12'
+  network: xhttp
+  port: 443
+  server: 196.240.4.23
+  servername: 96c7d0b7.ferrin.uk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  ws-opts:
+    path: /
+  xhttp-opts:
+    mode: auto
+    path: /
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: filembad-338
+  network: xhttp
+  port: 443
+  server: 196.240.5.25
+  servername: 96c7d0b7.ferrin.uk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  ws-opts:
+    path: /lv
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇷🇺 俄罗斯 | RUS #2'
   network: xhttp
   port: 443
   server: 48.102.213.255
@@ -17,7 +210,260 @@ proxies:
   type: vless
   udp: true
   uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  ws-opts:
+    headers:
+      Host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
   xhttp-opts:
     host: ru1.meowcat.me
     mode: auto
     path: /3d1dff6cb6b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: '🇷🇺 Russia - Unknown | 81.177.2... #1'
+  network: tcp
+  port: 443
+  server: 81.177.219.9
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+- encryption: none
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: filembad-407
+  network: grpc
+  port: 8443
+  server: 212.115.55.88
+  servername: lesnoy-cherdak.duckdns.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
+- client-fingerprint: chrome
+  encryption: none
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #471'
+  network: xhttp
+  port: 443
+  server: 45.88.176.223
+  servername: m.yourvibe.my
+  tls: true
+  type: vless
+  uuid: d73e3cdc-a80b-4e73-a11b-cc467d7a84f8
+  ws-opts:
+    path: /media/e1c76c
+- alterId: 0
+  cipher: auto
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #598'
+  network: ws
+  port: 443
+  server: 194.226.142.120
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #659'
+  network: ws
+  port: 443
+  server: 2.27.54.132
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #611'
+  network: ws
+  port: 443
+  server: 37.220.161.249
+  servername: renderer-stream-2-129.mirra.now
+  tls: true
+  type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 'RU 🇷🇺 | @Raydikalx | 30981F #1'
+  network: ws
+  port: 443
+  server: renderer-stream-2-114.mirra.now
+  servername: renderer-stream-2-114.mirra.now
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 8ffa41d4-e6b5-4af5-a8a9-69e26bec75f5
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-114.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺_RU_俄罗斯联邦
+  network: ws
+  port: 54321
+  server: eedp257bubu2wefy.lovebaipiao.net
+  tls: false
+  type: vmess
+  uuid: 38a7f467-f1c8-4392-a6e9-0ed23e93775c
+  ws-opts: {}
+- alterId: 0
+  cipher: auto
+  name: '🇷🇺_RU_俄罗斯联邦 #1'
+  network: ws
+  port: 54321
+  server: eedp257bubu2wefy1.lovebaipiao.net
+  tls: false
+  type: vmess
+  uuid: 38a7f467-f1c8-4392-a6e9-0ed23e93775c
+  ws-opts: {}
+- alterId: 0
+  cipher: auto
+  name: '🇷🇺_RU_俄罗斯联邦 #2'
+  network: ws
+  port: 54321
+  server: eedp257bubu2wefy2.lovebaipiao.net
+  tls: false
+  type: vmess
+  uuid: 38a7f467-f1c8-4392-a6e9-0ed23e93775c
+  ws-opts: {}
+- encryption: none
+  name: 'Tel@MARAMBASHI 🇷🇺 #10'
+  network: ws
+  port: 443
+  server: data.plumstatic.com
+  servername: data.plumstatic.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  ws-opts:
+    headers:
+      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    path: /ws
+- cipher: chacha20-ietf-poly1305
+  name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #3'
+  password: VVlAff77CnAU43Aoc5j15Y
+  port: 5112
+  server: 90.156.203.62
+  type: ss
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 'RU VLESS-45 | free-nodes #1'
+  network: xhttp
+  port: 443
+  server: 5k7bjl.edge-assets.ru
+  servername: 5k7bjl.edge-assets.ru
+  tls: true
+  type: vless
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  ws-opts:
+    headers:
+      Host: 5k7bjl.edge-assets.ru
+    path: /api/v1/4x3hls9l/sync/
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇷🇺 355 - RU - VLESS/WS/TLS/UTL...
+  network: ws
+  port: 443
+  server: 95.129.236.28
+  servername: game.pc-club.app
+  tls: true
+  type: vless
+  uuid: ae3d695f-1d92-42f1-a03b-405057076953
+  ws-opts:
+    headers:
+      Host: game.pc-club.app
+    path: /gateway/v1/ws/74c4d5e82a8e50ccf09fc628c17dc9be
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇷🇺 340 - RU - VLESS/WS/TLS/UTL...
+  network: ws
+  port: 443
+  server: 78.159.245.208
+  servername: msk-nl.avara.fit
+  tls: true
+  type: vless
+  uuid: a4da7352-eaa1-4500-b8a5-17f2a5a27e79
+  ws-opts:
+    path: /api/v1/stream/telemetry
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇷🇺 236 - RU - VLESS/WS/TLS/UTL...
+  network: ws
+  port: 443
+  server: 194.55.239.73
+  servername: node72.overcdn.ru
+  tls: true
+  type: vless
+  uuid: 75db95b7-dd27-4360-891c-1c091671e0dc
+  ws-opts:
+    headers:
+      Host: node72.overcdn.ru
+    path: /Jdo34RLds
+- alpn:
+  - http/1.1
+  encryption: none
+  name: 🇷🇺239767 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 2053
+  server: 46.243.234.230
+  servername: burstwe.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  ws-opts:
+    headers:
+      Host: burstwe.net
+    path: /api/v2/events
+- alpn:
+  - http/1.1
+  client-fingerprint: edge
+  name: '🇷🇺 Russia - Unknown | 37.139.4... #1'
+  network: ws
+  port: 443
+  server: 37.139.42.179
+  servername: vivozim.vyvoz-musora.cc
+  tls: true
+  type: vless
+  uuid: 14185c26-c66d-450b-ac76-8718af263464
+  ws-opts:
+    path: /e8ws
+- client-fingerprint: firefox
+  encryption: none
+  name: '🇷🇺 Russia - Unknown | 185.178.... #1'
+  network: ws
+  port: 443
+  server: 185.178.208.167
+  servername: edge-ingest.cyou
+  tls: true
+  type: vless
+  uuid: c8ded83e-29e9-49fd-87b4-b3d701bad5d7
+  ws-opts:
+    path: /live/profile/watch

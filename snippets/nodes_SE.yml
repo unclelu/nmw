@@ -1,7 +1,77 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
+- alpn:
+  - h2
+  - http/1.1
+  name: '🚹96@v2ray_configs_pools #1'
+  password: 7b3109586b86483e3cfbe7acf298df37
+  port: 2083
+  server: 77.216.138.73
+  sni: v.bitfabric.cam
+  type: trojan
+- grpc-opts:
+    grpc-service-name: grpc-health-check
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #470'
+  network: grpc
+  password: 9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy
+  port: 2084
+  server: 153.52.153.2
+  sni: login.vk.com
+  type: trojan
+- name: '✅ t.me/bigAVPN ایران آزاد 👑 #16'
+  network: tcp
+  password: bkod2kzcke1rgm5u
+  port: 8054
+  server: 56.228.1.76
+  sni: buckeye-retail-website.amazon.com
+  type: trojan
+- name: '@V2ray_confiig #132'
+  network: tcp
+  password: bkod2kzcke1rgm5u
+  port: 8054
+  server: 56.228.1.76
+  sni: us.amazon.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 Sweden - Stockholm | 138.19... #2'
+  network: tcp
+  port: 1270
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 Sweden - Stockholm | 62.93.... #5'
+  network: tcp
+  port: 1270
+  server: 62.93.166.184
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: none
+  name: '🇸🇪_SE_瑞典 #1'
+  network: ws
+  port: 80
+  server: 185.146.173.92
+  tls: false
+  type: vmess
+  uuid: 3a71b42c-66d2-44ad-8a80-668d4f4339ea
+  ws-opts:
+    headers:
+      Host: Nl2.vmess.site.
+    path: /vmess#DONT-FORGET-TO-SUPPORT-SSHMAX.NET-TO-KEEP-THIS-SERVER-ALIVE
+- name: 🇸🇪SE-95.143.196.32-5701
+  password: FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF
+  port: 443
+  server: 95.143.196.32
+  type: trojan
+- cipher: aes-256-cfb
+  name: 🇸🇪SE-37.19.222.213-7929
+  password: asdKkaskJKfnsa
+  port: 443
+  server: 37.19.222.213
   type: ss
