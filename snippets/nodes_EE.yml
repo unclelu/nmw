@@ -1,12 +1,1 @@
-proxies:
-- name: 🇪🇪EE-138.124.183.222-3072
-  password: xxoo
-  port: 443
-  server: 138.124.183.222
-  sni: 138.124.183.222
-  type: trojan
-- name: 🇪🇪EE-138.124.183.216-3469
-  password: xxoo
-  port: 443
-  server: 138.124.183.216
-  type: trojan
+proxies: []

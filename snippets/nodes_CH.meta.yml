@@ -1,117 +1,19 @@
 proxies:
-- name: hysteria2-1853331477
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- name: 🇨🇭 瑞士 | hy2 | 01
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: 140.238.213.114
-  tls: false
-  type: hysteria2
-- name: 📍77@oneclickvpnkeys
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: '🕹️62@oneclickvpnkeys #1'
-  network: xhttp
-  port: 8010
-  server: 143.246.202.102
-  servername: ch2.skskks.top
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  ws-opts:
-    headers:
-      Host: ch2.skskks.top
-    path: /xh
-- client-fingerprint: firefox
-  encryption: none
-  name: filembad-349
-  network: xhttp
-  port: 29004
-  server: ch4.timingsupport.ir
-  servername: chtls.timingsupport.ir
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
-  ws-opts:
-    headers:
-      Host: chtls.timingsupport.ir
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇨🇭 Switzerland - Unknown | 194... #1'
-  network: ws
-  port: 443
-  server: 194.147.173.117
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 Switzerland - Zurich | 186.... #4'
-  network: tcp
-  port: 1270
-  server: 186.190.215.4
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🏳️ ShatakVPN 871305
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.75
+  server: 23.166.88.127
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #7'
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.251
   type: ss
-- name: '🇨🇭 瑞士 | CHE #3'
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-ch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇨🇭 瑞士 | CHE #4'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-ch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- client-fingerprint: firefox
-  name: CH 🇨🇭 | @Raydikalx | DD0099
-  network: xhttp
-  port: 29004
-  server: 37.156.46.245
-  servername: chtls.timingsupport.ir
-  tls: true
-  type: vless
-  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
-  ws-opts:
-    headers:
-      Host: chtls.timingsupport.ir
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
+  type: ss
