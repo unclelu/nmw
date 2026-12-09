@@ -289,7 +289,9 @@ def test_placeholder_uuid_nodes_survive_meta_and_regress_clash():
     # Meta 零过滤：本任务不提供任何 meta 过滤路径；Clash 过滤须与现行 list.yml 名称集逐一一致
     kept = filter_clash_indices(nodes)
     assert [nodes[i]["name"] for i in kept] == [p["name"] for p in clash["proxies"]]
-    assert len(kept) == 1285
+    # 基线刷新 2026-12-09: 上游关停订阅源后规模由 2296/1285 收缩为 244/87 (基线 fe55ab5, list.yml blob 380d25f)
+    # 名称序相等断言(上行)为真正的回归锁; 此计数仅为规模 tripwire
+    assert len(kept) == 87
 
 def test_default_uuid_node_eligible_by_type_only():
     from fetch import DEFAULT_UUID
