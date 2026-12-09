@@ -651,3 +651,312 @@ def test_atomic_write_success_replaces_all_no_tmp_no_cr(tmp_path):
     # newline="" 硬要求：写后字节不得出现 \r（Windows 文本模式翻译污染防线）
     assert b"\r" not in p1.read_bytes() and b"\r" not in p2.read_bytes()
     assert not list(tmp_path.glob("*.tmp"))
+
+
+# ── Task 9: 主流程编排（六层串联 + 附录 C 对账 + dry-run，设计 §11）──
+# 全程假对象：FakeEngine/FakeResolver 注入，禁止真拨测/真启 mihomo。
+# 3 节点 fixture 落盘为 tmp_path 下 meta/clash 两份最小骨架（节点含 type/server/port/
+# password/cipher 真实字段、旧式旗帜旧名；骨架含旧国家组 + 🗺️ + 🤖 + 含节点成员与
+# DIRECT 的选择器 + rules，须能真正过 rebuild 六条；rules 取一条带 no-resolve 与
+# 一条 MATCH，目标均为恒存在的 🚀/🐟 组，顺带锁 rule_target 编排面）。
+
+class FakeEngine:
+    """以预置 ProbeResult 列表实现 probe_all；长度须与入参节点一致，不一致在 fake 内抛错暴露编排错位。"""
+
+    def __init__(self, results):
+        self._results = list(results)
+
+    def probe_all(self, nodes):
+        if len(nodes) != len(self._results):
+            raise AssertionError(
+                f"FakeEngine 预置结果 {len(self._results)} 条 != 入参节点 {len(nodes)} 条"
+            )
+        return list(self._results)
+
+
+class FakeResolver:
+    """以预置国家码列表实现 resolve_many，并带 available 属性（对账 geoip= 行取此值）。"""
+
+    def __init__(self, countries, available=True):
+        self._countries = list(countries)
+        self.available = available
+
+    def resolve_many(self, servers):
+        if len(servers) != len(self._countries):
+            raise AssertionError(
+                f"FakeResolver 预置国家码 {len(self._countries)} 条 != 入参 servers {len(servers)} 条"
+            )
+        if not self.available:
+            return [None] * len(servers)
+        return list(self._countries)
+
+
+def _t9_nodes():
+    return [
+        {"name": "🇯🇵 日本-旧名001", "type": "ss", "server": "jp1.example.com",
+         "port": 8388, "password": "pw-jp-old-secret", "cipher": "aes-128-gcm"},
+        {"name": "🇺🇸 美国-旧名002", "type": "ss", "server": "us1.example.com",
+         "port": 8389, "password": "pw-us-old-secret", "cipher": "aes-128-gcm"},
+        {"name": "🇭🇰 香港-旧名003", "type": "ss", "server": "hk1.example.com",
+         "port": 8390, "password": "pw-hk-old-secret", "cipher": "aes-128-gcm"},
+    ]
+
+
+def _t9_rules():
+    return [
+        "IP-CIDR,10.0.0.0/8,🚀 选择代理,no-resolve",
+        "MATCH,🐟 漏网之鱼",
+    ]
+
+
+def _t9_write_inputs(tmp_path, nodes=None):
+    import copy
+    import yaml
+    nodes = copy.deepcopy(nodes) if nodes is not None else _t9_nodes()
+    old_names = [n["name"] for n in nodes]
+    skeleton = [
+        {"name": "🚀 选择代理", "type": "select",
+         "proxies": [*old_names, "🇯🇵 日本", "♻ 自动选择", "DIRECT"]},
+        {"name": "♻ 自动选择", "type": "fallback", "url": "https://www.google.com/",
+         "interval": 300, "proxies": list(old_names)},
+        {"name": "🐟 漏网之鱼", "type": "select", "proxies": ["DIRECT", "🚀 选择代理"]},
+        {"name": _REGION, "type": "select", "proxies": ["🇯🇵 日本", "🤖 AI"]},
+        {"name": "🇯🇵 日本", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": ["dummy-jp"]},
+        {"name": "🤖 AI", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": list(old_names)},
+    ]
+
+    def _cfg():
+        return {
+            "mixed-port": 7890,
+            "allow-lan": False,
+            "proxies": copy.deepcopy(nodes),
+            "proxy-groups": copy.deepcopy(skeleton),
+            "rules": _t9_rules(),
+        }
+
+    meta_path = tmp_path / "list.meta.yml"
+    clash_path = tmp_path / "list.yml"
+    meta_path.write_text(yaml.safe_dump(_cfg(), allow_unicode=True), encoding="utf-8")
+    clash_path.write_text(yaml.safe_dump(_cfg(), allow_unicode=True), encoding="utf-8")
+    return meta_path, clash_path
+
+
+def _t9_outputs(tmp_path):
+    from probe_exits import CONFIG
+    return [tmp_path / CONFIG[k] for k in ("OUTPUT_META", "OUTPUT_CLASH", "OUTPUT_TXT")]
+
+
+def test_main_end_to_end_with_fakes(tmp_path, capsys):
+    # 3 节点 fixture：1 exit成功(中转，与server国不一致→mismatch+1)、1 失败走server、1 全失败走unknown
+    import yaml
+    from probe_exits import CONFIG, ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    engine = FakeEngine([
+        ProbeResult(True, "203.0.113.7", "DE", ""),   # 出口 DE ≠ 服务器 JP → mismatch+1、归属 exit
+        ProbeResult(False, None, None, "timeout"),     # 失败走服务器 US
+        ProbeResult(False, None, None, "connect"),     # 服务器无国 → unknown
+    ])
+    resolver = FakeResolver(["JP", "US", None])
+    rc = run_probe(str(meta_path), str(clash_path),
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 0
+    out = capsys.readouterr().out
+    assert "input=3 exit=1 server=1 unknown=1" in out and "mismatch=1" in out
+    assert "txt_dropped=0" in out  # 3 个 ss 节点分享链接全成（含改名后锚名）
+    assert "geoip=ok" in out
+    assert "reason: timeout=1 connect=1 protocol=0 http=0 parse=0" in out
+    assert "->" not in out  # 非 dry-run 不打逐节点映射摘要行
+    assert "pw-jp-old-secret" not in out  # 禁打印任何凭据字段值
+    for p in _t9_outputs(tmp_path):
+        assert p.exists()
+    assert not list(tmp_path.glob("*.tmp"))  # 原子写无临时文件残留
+    # 写出内容：新名（旧名零残留）、骨架其余键与 rules 原样、🗺️/🤖 按归属重建
+    meta_out = yaml.safe_load((tmp_path / CONFIG["OUTPUT_META"]).read_text(encoding="utf-8"))
+    assert meta_out["mixed-port"] == 7890
+    assert meta_out["rules"] == _t9_rules()
+    new_names = [p["name"] for p in meta_out["proxies"]]
+    assert new_names == ["🇩🇪 德国-001", "🇺🇸 美国-001·未测", "🌐 未知-001·未测"]
+    assert all("旧名" not in n for n in new_names)
+    assert _group(meta_out, "🇩🇪 德国")["proxies"] == ["🇩🇪 德国-001"]
+    # AI 只收非 CN/HK/RU 且非未知的 DE(exit)/US(server) 两节点，骨架旧名单不随名映射
+    assert _group(meta_out, "🤖 AI")["proxies"] == ["🇩🇪 德国-001", "🇺🇸 美国-001·未测"]
+    # 🚀 选择器：节点旧名映射新名、🇯🇵 日本本版无 JP 组删项、♻/DIRECT 原样
+    assert _group(meta_out, "🚀 选择代理")["proxies"] == [*new_names, "♻ 自动选择", "DIRECT"]
+    # clash 版：3 个 ss 均 clash_eligible，子集=全集；两版骨架其余键一致保留
+    clash_out = yaml.safe_load((tmp_path / CONFIG["OUTPUT_CLASH"]).read_text(encoding="utf-8"))
+    assert [p["name"] for p in clash_out["proxies"]] == new_names
+    assert clash_out["mixed-port"] == 7890 and clash_out["rules"] == _t9_rules()
+
+
+def test_main_all_fail_still_generates(tmp_path, capsys):
+    # Review Focus：exit=0 轮正常写出——全失败走 server/unknown 仍 rc=0、三件套齐全
+    import yaml
+    from probe_exits import CONFIG, ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    engine = FakeEngine([
+        ProbeResult(False, None, None, "timeout"),
+        ProbeResult(False, None, None, "connect"),
+        ProbeResult(False, None, None, "parse"),
+    ])
+    resolver = FakeResolver(["JP", "US", None])
+    rc = run_probe(str(meta_path), str(clash_path),
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 0
+    out = capsys.readouterr().out
+    assert "input=3 exit=0 server=2 unknown=1" in out
+    assert "mismatch=0" in out
+    assert "reason: timeout=1 connect=1 protocol=0 http=0 parse=1" in out
+    for p in _t9_outputs(tmp_path):
+        assert p.exists()
+    meta_out = yaml.safe_load((tmp_path / CONFIG["OUTPUT_META"]).read_text(encoding="utf-8"))
+    assert [p["name"] for p in meta_out["proxies"]] == [
+        "🇯🇵 日本-001·未测", "🇺🇸 美国-001·未测", "🌐 未知-001·未测"]
+
+
+def test_main_empty_input_refuses(tmp_path, capsys):
+    # rc!=0 且三文件均不存在；对账行 input=0 全零、geoip 按 resolver.available
+    from probe_exits import run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path, nodes=[])
+    rc = run_probe(str(meta_path), str(clash_path),
+                   probe_engine=FakeEngine([]), server_resolver=FakeResolver([]),
+                   out_dir=tmp_path)
+    assert rc == 1
+    out = capsys.readouterr().out
+    assert "input=0 exit=0 server=0 unknown=0" in out
+    assert "txt_dropped=0" in out and "mismatch=0" in out and "geoip=ok" in out
+    assert "reason: timeout=0 connect=0 protocol=0 http=0 parse=0" in out
+    for p in _t9_outputs(tmp_path):
+        assert not p.exists()
+
+
+def test_main_dry_run_writes_nothing(tmp_path, capsys):
+    # --dry-run：断言与对账照跑、目录无新文件；另逐节点打印 <旧名> -> <新名> [<source>] 且无凭据
+    from probe_exits import ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    before = {p.name for p in tmp_path.iterdir()}
+    engine = FakeEngine([
+        ProbeResult(True, "203.0.113.7", "DE", ""),
+        ProbeResult(False, None, None, "timeout"),
+        ProbeResult(False, None, None, "connect"),
+    ])
+    resolver = FakeResolver(["JP", "US", None])
+    rc = run_probe(str(meta_path), str(clash_path), dry_run=True,
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 0
+    out = capsys.readouterr().out
+    assert "input=3 exit=1 server=1 unknown=1" in out and "mismatch=1" in out
+    assert "🇯🇵 日本-旧名001 -> 🇩🇪 德国-001 [exit]" in out
+    assert "🇺🇸 美国-旧名002 -> 🇺🇸 美国-001·未测 [server]" in out
+    assert "🇭🇰 香港-旧名003 -> 🌐 未知-001·未测 [unknown]" in out
+    for secret in ("pw-jp-old-secret", "pw-us-old-secret", "pw-hk-old-secret"):
+        assert secret not in out
+    assert {p.name for p in tmp_path.iterdir()} == before  # 目录无新文件（含无 .tmp）
+    for p in _t9_outputs(tmp_path):
+        assert not p.exists()
+
+
+def test_main_geoip_missing_falls_to_unknown(tmp_path, capsys):
+    # geoip=missing 且 server 计数为 0、全落 unknown（exit 成功者仍走 exit、mismatch 无从计起为 0）
+    import yaml
+    from probe_exits import CONFIG, ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    engine = FakeEngine([
+        ProbeResult(True, "203.0.113.7", "DE", ""),
+        ProbeResult(False, None, None, "timeout"),
+        ProbeResult(False, None, None, "connect"),
+    ])
+    resolver = FakeResolver([None, None, None], available=False)
+    rc = run_probe(str(meta_path), str(clash_path),
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 0
+    out = capsys.readouterr().out
+    assert "input=3 exit=1 server=0 unknown=2" in out
+    assert "geoip=missing" in out and "mismatch=0" in out
+    meta_out = yaml.safe_load((tmp_path / CONFIG["OUTPUT_META"]).read_text(encoding="utf-8"))
+    # 未知组内按 server 排序：hk1 < us1，故香港节点得 001、美国节点得 002（下标贯穿不靠旧名）
+    assert [p["name"] for p in meta_out["proxies"]] == [
+        "🇩🇪 德国-001", "🌐 未知-002·未测", "🌐 未知-001·未测"]
+
+
+def test_main_limit_slices_first_n(tmp_path, capsys):
+    # limit 只截取输入前 N 节点：3 节点输入 + limit=2 → input=2，Fake 长度错位即在 fake 内抛错
+    # 本例另把 🚀 选择器成员收窄到切片内两节点旧名：⑤映射只认 entries（切片集）内旧名，
+    # 切片外旧名会透传成悬空成员触第3条（真实文件 🚀 只含组名，故 --limit 冒烟不受影响）
+    import yaml
+    from probe_exits import ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    sliced_old = [n["name"] for n in _t9_nodes()[:2]]
+    for path in (meta_path, clash_path):
+        cfg = yaml.safe_load(path.read_text(encoding="utf-8"))
+        _group(cfg, "🚀 选择代理")["proxies"] = [*sliced_old, "🇯🇵 日本", "♻ 自动选择", "DIRECT"]
+        path.write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
+    engine = FakeEngine([
+        ProbeResult(True, "203.0.113.7", "DE", ""),
+        ProbeResult(False, None, None, "timeout"),
+    ])
+    resolver = FakeResolver(["JP", "US"])
+    rc = run_probe(str(meta_path), str(clash_path), limit=2,
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 0
+    out = capsys.readouterr().out
+    assert "input=2 exit=1 server=1 unknown=0" in out
+    for p in _t9_outputs(tmp_path):
+        assert p.exists()
+
+
+def test_main_invariant_failure_refuses_write(tmp_path, capsys):
+    # 断言失败（§5.3 第5条悬空规则目标）：stderr 含条号完整消息、仍打对账行、rc=1、不写文件
+    import yaml
+    from probe_exits import ProbeResult, run_probe
+    meta_path, clash_path = _t9_write_inputs(tmp_path)
+    cfg = yaml.safe_load(meta_path.read_text(encoding="utf-8"))
+    cfg["rules"] = [*cfg["rules"], "MATCH,不存在的组"]
+    meta_path.write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
+    engine = FakeEngine([
+        ProbeResult(True, "203.0.113.7", "DE", ""),
+        ProbeResult(False, None, None, "timeout"),
+        ProbeResult(False, None, None, "connect"),
+    ])
+    resolver = FakeResolver(["JP", "US", None])
+    rc = run_probe(str(meta_path), str(clash_path),
+                   probe_engine=engine, server_resolver=resolver, out_dir=tmp_path)
+    assert rc == 1
+    captured = capsys.readouterr()
+    assert "第5条" in captured.err and "不存在的组" in captured.err
+    assert "input=3 exit=1 server=1 unknown=1" in captured.out  # 断言失败仍打印对账行
+    for p in _t9_outputs(tmp_path):
+        assert not p.exists()
+
+
+def test_load_inputs_empty_document_raises_with_path(tmp_path):
+    # load_inputs 空文档防御（Task 1 遗留收口）：safe_load 为 None（空文件/纯空 YAML）抛 ValueError 指明路径
+    import pytest
+    from probe_exits import load_inputs
+    ok = tmp_path / "list.yml"
+    ok.write_text("proxies: []\n", encoding="utf-8")
+    for body in ("", "  \n# 仅注释\n"):
+        empty = tmp_path / "empty.meta.yml"
+        empty.write_text(body, encoding="utf-8")
+        with pytest.raises(ValueError) as ei:
+            load_inputs(str(empty), str(ok))
+        assert str(empty) in str(ei.value)
+    # clash 侧空文档同样抛错且指明 clash 路径
+    empty_clash = tmp_path / "empty.yml"
+    empty_clash.write_text("", encoding="utf-8")
+    with pytest.raises(ValueError) as ei:
+        load_inputs(str(ok), str(empty_clash))
+    assert str(empty_clash) in str(ei.value)
+
+
+def test_main_empty_yaml_file_returns_1(tmp_path, capsys):
+    # main 捕获 load_inputs 的 ValueError：stderr 打印消息、返回 1（其余异常不扩捕获面）
+    from probe_exits import main
+    empty = tmp_path / "empty.meta.yml"
+    empty.write_text("", encoding="utf-8")
+    ok = tmp_path / "list.yml"
+    ok.write_text("proxies: []\n", encoding="utf-8")
+    rc = main(["--meta", str(empty), "--clash", str(ok)])
+    assert rc == 1
+    assert str(empty) in capsys.readouterr().err
