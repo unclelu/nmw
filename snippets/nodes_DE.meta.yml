@@ -1,4 +1,13 @@
 proxies:
+- name: 'Channel : @Daily_Configs'
+  obfs: salamander
+  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+  port: 8444
+  server: 82.27.2.201
+  sni: n-eu-oidh.amberfieldtech.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: ws
@@ -127,8 +136,22 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #3'
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  servername: v1n6.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n6.11676767.xyz
+    path: /documents/document/ad
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #5'
   network: xhttp
   port: 8010
   server: 31.76.30.253
@@ -142,50 +165,30 @@ proxies:
     mode: auto
     path: /xh
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 172.67.76.35
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /redirect.html/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 172.66.129.65
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
-- client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #6'
-  network: ws
-  packet-encoding: xudp
-  port: 2083
-  server: 162.159.158.225
-  servername: jghj-4yv.pages.dev
+  network: tcp
+  port: 443
+  server: static.9.212.245.188.clients.your-server.de
+  servername: static.9.212.245.188.clients.your-server.de
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 02232470-5937-4c7c-afc9-b028fd4f5f2d
   ws-opts:
     headers:
-      Host: jghj-4yv.pages.dev
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.net
+      Host: static.9.212.245.188.clients.your-server.de
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.xjO5lir0vybEg8T7UJ5rwJJygMeRcfDAqC9Pp3C0WCg
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
+  port: 48544
+  server: 91.98.97.161
+  tls: false
+  type: vless
+  udp: true
+  uuid: edc2eab1-0fd6-4d8c-948e-37a4348ee2e4
+  ws-opts:
+    path: /
 - name: DE_speednode_0003
   password: None
   port: 443
