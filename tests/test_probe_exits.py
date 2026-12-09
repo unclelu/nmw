@@ -130,3 +130,101 @@ class TestServerGeoResolver:
         # 域名走假解析器拿到 DE+FR 两 IP → 冲突 None；列表顺序须与输入一致
         assert r.resolve_many(["203.0.113.1", "198.51.100.1", "example.com"]) == ["DE", "FR", None]
         assert r.resolve_many([]) == []
+
+
+# ── Task 4: Naming 与 node_key（设计 §8）──
+
+def _node(**kw):
+    base = {"type": "ss", "server": "a.example.com", "port": 8388, "password": "p", "name": "x"}
+    return {**base, **kw}
+
+def test_templates():
+    from probe_exits import Attribution, build_names
+    nodes = [_node(server="b.example.com"), _node(server="a.example.com", password="q")]
+    attrs = [Attribution("DE", "exit"), Attribution("DE", "server")]
+    assert build_names(nodes, attrs) == ["🇩🇪 德国-002", "🇩🇪 德国-001·未测"]  # server 排序：a 在前得 001
+
+def test_unknown_template_and_iso_fallback():
+    from probe_exits import Attribution, build_names, display_name, flag_for
+    # 未知归属：🌐 未知模板且带 ·未测；表外国家（NL）回退 ISO 码文本、exit 无后缀
+    nodes = [_node(server="x.example.com"), _node(server="y.example.com")]
+    attrs = [Attribution(None, "unknown"), Attribution("NL", "exit")]
+    assert build_names(nodes, attrs) == ["🌐 未知-001·未测", "🇳🇱 NL-001"]
+    # 同组共用一套序号：未知组第二个仍递增，编号与输入顺序无关验证在 test_order_independence
+    nodes2 = [_node(server="x.example.com"), _node(server="w.example.com"), _node(server="y.example.com")]
+    attrs2 = [Attribution(None, "unknown"), Attribution(None, "unknown"), Attribution("NL", "exit")]
+    assert build_names(nodes2, attrs2) == ["🌐 未知-002·未测", "🌐 未知-001·未测", "🇳🇱 NL-001"]
+    # 单元契约：None 的旗帜/显示名，表外码回退原文
+    assert flag_for(None) == "🌐"
+    assert display_name(None) == "未知"
+    assert display_name("NL") == "NL"
+    assert flag_for("NL") == "🇳🇱"
+
+def test_order_independence():
+    from probe_exits import Attribution, build_names, node_key
+    nodes = [
+        _node(server="b.example.com"),                              # DE exit
+        _node(server="a.example.com", password="q"),                # DE server
+        _node(server="c.example.com", port=9999),                   # DE exit（端口序在 server 序之后）
+        _node(server="a.example.com", password="z", port=1234),     # US exit（独立国家组）
+        _node(server="d.example.com"),                              # unknown
+    ]
+    attrs = [
+        Attribution("DE", "exit"),
+        Attribution("DE", "server"),
+        Attribution("DE", "exit"),
+        Attribution("US", "exit"),
+        Attribution(None, "unknown"),
+    ]
+    names1 = build_names(nodes, attrs)
+    by_key1 = {node_key(n): name for n, name in zip(nodes, names1)}
+    # 乱序输入：节点与归属同序翻转，逐节点（以 node_key 对齐身份）输出名必须不变
+    order = [4, 2, 0, 3, 1]
+    nodes2 = [nodes[i] for i in order]
+    attrs2 = [attrs[i] for i in order]
+    names2 = build_names(nodes2, attrs2)
+    assert names2 == [by_key1[node_key(n)] for n in nodes2]
+    assert {node_key(n): name for n, name in zip(nodes2, names2)} == by_key1
+
+def test_node_key_field_sensitivity():
+    from probe_exits import node_key
+    def vmess(**kw):
+        base = {"type": "vmess", "server": "s.example.com", "port": 443, "uuid": "u1",
+                "network": "ws", "ws-opts": {"path": "/a", "headers": {"Host": "h.example.com"}}}
+        return {**base, **kw}
+    # ws path 不同 → key 不同（同 Host、同 uuid）
+    assert node_key(vmess()) != node_key(vmess(**{"ws-opts": {"path": "/b", "headers": {"Host": "h.example.com"}}}))
+    # ws Host 不同 → key 不同
+    assert node_key(vmess()) != node_key(vmess(**{"ws-opts": {"path": "/a", "headers": {"Host": "other.example.com"}}}))
+    # grpc service-name 不同 → key 不同
+    g1 = {"type": "vmess", "server": "s.example.com", "port": 443, "uuid": "u1",
+          "network": "grpc", "grpc-opts": {"grpc-service-name": "svc-a"}}
+    g2 = {**g1, "grpc-opts": {"grpc-service-name": "svc-b"}}
+    assert node_key(g1) != node_key(g2)
+    # ss plugin-opts path 不同 → key 不同
+    s1 = _node(**{"plugin-opts": {"host": "h", "path": "/a"}})
+    s2 = _node(**{"plugin-opts": {"host": "h", "path": "/b"}})
+    assert node_key(s1) != node_key(s2)
+    # 无关字段（如 name）不同 → key 相同；输出恒为 64 位 sha256 十六进制
+    assert node_key(_node(name="x")) == node_key(_node(name="y"))
+    k = node_key(_node())
+    assert len(k) == 64 and all(c in "0123456789abcdef" for c in k)
+    # 缺失 server/port 时仍可计算（不抛错、不用 url 兜底）
+    assert node_key({"type": "ss", "password": "p"})
+    assert node_key({"type": "ss", "password": "p"}) != node_key({"type": "ss", "password": "q"})
+
+def test_tw_display_name():
+    from probe_exits import CONFIG, display_name, flag_for
+    assert display_name("TW") == "台湾"
+    assert flag_for("TW") == "🇹🇼"
+    # COUNTRY_NAMES 值只存中文名、不含旗帜；组装名必须为 🇹🇼 台湾，禁止 🇨🇳 台湾笔误
+    assert CONFIG["COUNTRY_NAMES"]["TW"] == "台湾"
+    assert f'{flag_for("TW")} {display_name("TW")}' == "🇹🇼 台湾"
+
+def test_naming_length_mismatch_raises():
+    import pytest
+    from probe_exits import Attribution, build_names
+    with pytest.raises(ValueError):
+        build_names([_node()], [])
+    with pytest.raises(ValueError):
+        build_names([], [Attribution("DE", "exit")])
