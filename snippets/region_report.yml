@@ -648,82 +648,29 @@ nodes:
   - HK
   name: 🇭🇰 香港3|@ripaojiedian
   status: single
-- chosen: []
-  name: 🇪🇸ES_1|1.0MB/s
-  status: none
 - chosen:
-  - RU
-  name: 🇷🇺RU_1|1.4MB/s
-  status: single
-- chosen: []
-  name: 🇨🇿CZ_1|3.2MB/s
-  status: none
-- chosen:
-  - GB
-  name: 🇬🇧GB_1|1.5MB/s
-  status: single
-- chosen: []
-  name: 🇳🇱NL_3|1.2MB/s
-  status: none
-- chosen:
-  - US
-  name: 🇺🇸US_1|1.5MB/s
-  status: single
-- chosen: []
-  name: 🇳🇱NL_4|1.0MB/s
-  status: none
-- chosen: []
-  name: 🇷🇸RS_1|2.4MB/s
-  status: none
-- chosen: []
-  name: 🇷🇸RS_2|1.4MB/s
-  status: none
-- chosen: []
-  name: 🇭🇷HR_1|1.6MB/s
-  status: none
-- chosen: []
-  name: 🇳🇱NL_5|1.9MB/s
-  status: none
-- chosen: []
-  name: 🇳🇱NL_6|1.9MB/s
-  status: none
-- chosen: []
-  name: 🇪🇸ES_2|1.2MB/s
-  status: none
-- chosen: []
-  name: 🇹🇭TH_1|1.3MB/s
-  status: none
-- chosen:
-  - FR
-  name: 🇫🇷FR_1|1.5MB/s
-  status: single
-- chosen: []
-  name: 🇵🇱PL_1|1.4MB/s
-  status: none
-- chosen:
-  - SE
-  name: 🇸🇪SE_3|1.1MB/s
+  - JP
+  name: 🇯🇵JP_1|4.3MB/s
   status: single
 - chosen:
-  - RU
-  name: 🇷🇺RU_2|1.5MB/s
+  - DE
+  name: 🇩🇪DE_1|1.1MB/s
   status: single
 - chosen: []
-  name: 🇳🇱NL_7|1.9MB/s
+  name: 🇫🇮FI_1|1.1MB/s
   status: none
 - chosen: []
-  name: 🇵🇱PL_2|3.8MB/s
+  name: 🇪🇨EC_1|1.2MB/s
   status: none
-- chosen:
-  - US
-  name: 🇺🇸US_2|2.4MB/s
-  status: single
 - chosen: []
-  name: 🇳🇱NL_8|1.5MB/s
+  name: 🇳🇴NO_1|1.1MB/s
+  status: none
+- chosen: []
+  name: 🇫🇮FI_2|1.2MB/s
   status: none
 - chosen:
-  - US
-  name: 🇺🇸US_3|2.2MB/s
+  - TW
+  name: 🇹🇼TW_1|1.2MB/s
   status: single
 - chosen:
   - DE
@@ -742,11 +689,18 @@ nodes:
   name: 🇩🇪 德国 | DEU 6
   status: single
 - chosen: []
+  name: 🇪🇸 西班牙 | ESP
+  status: none
+- chosen: []
   name: 🇪🇸 西班牙 | ESP 2
   status: none
 - chosen:
   - FR
   name: 🇫🇷 法国 | FRA
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA 3
   status: single
 - chosen:
   - JP
@@ -767,6 +721,13 @@ nodes:
 - chosen: []
   name: 🇳🇱 荷兰 | NLD 6
   status: none
+- chosen: []
+  name: 🇵🇱 波兰 | POL
+  status: none
+- chosen:
+  - RU
+  name: 🇷🇺 俄罗斯 | RUS
+  status: single
 - chosen:
   - SE
   name: 🇸🇪 瑞典 | SWE 2
@@ -887,6 +848,9 @@ nodes:
 - chosen: []
   name: BE_speednode_0001
   status: none
+- chosen: []
+  name: BR_speednode_0002
+  status: none
 - chosen:
   - DE
   name: DE_speednode_0003
@@ -904,11 +868,18 @@ nodes:
   - FR
   name: FR_speednode_0007
   status: single
+- chosen:
+  - GB
+  name: GB_speednode_0008
+  status: single
 - chosen: []
   name: IE_speednode_0009
   status: none
 - chosen: []
   name: IE_speednode_0010
+  status: none
+- chosen: []
+  name: NL_speednode_0014
   status: none
 - chosen: []
   name: NL_speednode_0015
@@ -940,15 +911,11 @@ nodes:
 - chosen: []
   name: RO_speednode_0024
   status: none
-- chosen:
-  - US
-  name: US_speednode_0027
-  status: single
 summary:
   conflict: 1
-  none: 152
-  single: 119
-  total: 272
+  none: 145
+  single: 116
+  total: 262
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -1063,35 +1030,28 @@ unclassified:
 - 🇿🇦[www.v2nodes.com] ss-ZA-13333993
 - 🇲🇾[www.v2nodes.com] trojan-MY-16250406
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
-- 🇪🇸ES_1|1.0MB/s
-- 🇨🇿CZ_1|3.2MB/s
-- 🇳🇱NL_3|1.2MB/s
-- 🇳🇱NL_4|1.0MB/s
-- 🇷🇸RS_1|2.4MB/s
-- 🇷🇸RS_2|1.4MB/s
-- 🇭🇷HR_1|1.6MB/s
-- 🇳🇱NL_5|1.9MB/s
-- 🇳🇱NL_6|1.9MB/s
-- 🇪🇸ES_2|1.2MB/s
-- 🇹🇭TH_1|1.3MB/s
-- 🇵🇱PL_1|1.4MB/s
-- 🇳🇱NL_7|1.9MB/s
-- 🇵🇱PL_2|3.8MB/s
-- 🇳🇱NL_8|1.5MB/s
+- 🇫🇮FI_1|1.1MB/s
+- 🇪🇨EC_1|1.2MB/s
+- 🇳🇴NO_1|1.1MB/s
+- 🇫🇮FI_2|1.2MB/s
+- 🇪🇸 西班牙 | ESP
 - 🇪🇸 西班牙 | ESP 2
 - 🇳🇱 荷兰 | NLD
 - 🇳🇱 荷兰 | NLD 2
 - 🇳🇱 荷兰 | NLD 4
 - 🇳🇱 荷兰 | NLD 5
 - 🇳🇱 荷兰 | NLD 6
+- 🇵🇱 波兰 | POL
 - 🇹🇷 土耳其 | TUR
 - 🇭🇷 HR_54
 - BE_speednode_0001
+- BR_speednode_0002
 - DK_speednode_0004
 - DK_speednode_0005
 - DK_speednode_0006
 - IE_speednode_0009
 - IE_speednode_0010
+- NL_speednode_0014
 - NL_speednode_0015
 - NL_speednode_0016
 - NL_speednode_0017
