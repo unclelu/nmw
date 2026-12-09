@@ -64,7 +64,7 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 🇺🇸US_1|1.3MB/s
+- name: 🇺🇸US_1|2.8MB/s
   password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
   port: 443
   server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
@@ -212,3 +212,10 @@ proxies:
     headers:
       Host: senflarelink-node-zp5xc3.pages.dev
     path: /
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

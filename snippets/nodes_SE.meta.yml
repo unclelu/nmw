@@ -16,10 +16,3 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- name: 🇸🇪SE_1|1.9MB/s
-  port: 443
-  server: 146.70.242.130
-  skip-cert-verify: true
-  sni: 146.70.242.130
-  tls: true
-  type: http
