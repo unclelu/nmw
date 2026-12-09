@@ -328,3 +328,260 @@ def test_apply_names_deep_copy_and_length_mismatch():
         apply_names(nodes, ["only-one"])
     with pytest.raises(ValueError):
         apply_names([], ["x"])
+
+
+# ── Task 7: OutputBuilder B 分组三类重建与 §5.3 六条断言（设计 §9.2 第 2–3 项、§5.3、§15）──
+# 合成小骨架（不读现行 list 文件）：含旧名 🇨🇳 台湾（功能组 + 🗺️ 成员）、
+# 未测（server 源）节点、未知节点、表外码 NL 节点、uuid==DEFAULT_UUID 的完整 vmess 节点。
+_REGION = "\U0001F5FA\uFE0F 选择地区"  # 🗺️ 选择地区（含变体选择符 U+FE0F，逐码点确切）
+_OLD_TW = "\U0001F1E8\U0001F1F3 台湾"  # 🇨🇳 台湾（轨道 A 笔误旧名，fetch_config.yml:53）
+
+
+def _t7_fixture():
+    from fetch import DEFAULT_UUID
+    from probe_exits import Attribution, build_names
+    nodes = [
+        {"name": "old-de-node", "type": "ss", "server": "de1.example.com",
+         "port": 8388, "password": "pw-de", "cipher": "aes-128-gcm"},          # 0 DE exit
+        {"name": "🇨🇳CN标注旧名", "type": "ss", "server": "us1.example.com",
+         "port": 8389, "password": "pw-us", "cipher": "aes-128-gcm"},          # 1 US exit（旧标注 CN、实测 US）
+        {"name": "old-cn-node", "type": "ss", "server": "cn1.example.com",
+         "port": 8390, "password": "pw-cn", "cipher": "aes-128-gcm"},          # 2 CN server（未测）
+        {"name": "old-tw-node", "type": "vmess", "server": "tw1.example.com",  # 3 TW exit，placeholder uuid 完整节点
+         "port": 666, "uuid": DEFAULT_UUID, "alterId": 0, "cipher": "auto",
+         "network": "ws", "tls": False, "skip-cert-verify": False,
+         "servername": "", "ws-opts": {"path": "/tg@rootface"}},
+        {"name": "old-nl-node", "type": "ss", "server": "nl1.example.com",
+         "port": 8391, "password": "pw-nl", "cipher": "aes-128-gcm"},          # 4 NL exit（表外码，Clash 子集外）
+        {"name": "old-unknown-node", "type": "ss", "server": "unknown1.example.com",
+         "port": 8392, "password": "pw-unk", "cipher": "aes-128-gcm"},         # 5 unknown
+    ]
+    attrs = [
+        Attribution("DE", "exit"), Attribution("US", "exit"), Attribution("CN", "server"),
+        Attribution("TW", "exit"), Attribution("NL", "exit"), Attribution(None, "unknown"),
+    ]
+    names = build_names(nodes, attrs)
+    entries = list(zip(nodes, attrs, names))
+    old_names = [n["name"] for n in nodes]
+    skeleton = [
+        {"name": "🚀 选择代理", "type": "select",
+         "proxies": ["♻ 自动选择", "🔰 延迟最低", "✅ 手动选择", _REGION, _OLD_TW, "🇯🇵 日本"]},
+        {"name": "♻ 自动选择", "type": "fallback", "url": "https://www.google.com/",
+         "interval": 300, "proxies": list(old_names)},
+        {"name": "🔰 延迟最低", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": list(old_names)},
+        {"name": "✅ 手动选择", "type": "select", "proxies": list(old_names)},
+        {"name": "🌐 突破锁区", "type": "select", "proxies": ["DIRECT", "🚀 选择代理"]},
+        {"name": "🐟 漏网之鱼", "type": "select", "proxies": ["DIRECT", "🚀 选择代理"]},
+        {"name": "⛔ 广告拦截", "type": "select", "proxies": ["REJECT", "DIRECT", "🚀 选择代理"]},
+        {"name": _REGION, "type": "select", "proxies": ["🇯🇵 日本", _OLD_TW, "🇨🇳 中国", "🤖 AI"]},
+        {"name": "🇯🇵 日本", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": ["dummy-jp"]},
+        {"name": _OLD_TW, "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": ["old-tw-node"]},
+        {"name": "🇨🇳 中国", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "proxies": ["old-cn-node"]},
+        # 旧 AI 名单故意错误：含 CN/未知节点旧名、不含 US 节点旧名——按归属重算须纠正，不得名称映射
+        {"name": "🤖 AI", "type": "url-test", "url": "https://www.google.com/",
+         "interval": 300, "tolerance": 20, "custom-marker": "keep-me",
+         "proxies": ["old-cn-node", "old-unknown-node"]},
+    ]
+    clash_idx = [0, 1, 2, 3, 5]  # NL 节点（4）仅 Meta：Clash 版无 NL 组
+    return nodes, attrs, names, entries, skeleton, clash_idx
+
+
+def _t7_rules():
+    return [
+        "IP-CIDR,1.2.3.0/24,🚀 选择代理,no-resolve",
+        "GEOSITE,category-ads-all,⛔ 广告拦截",
+        "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+        "MATCH,🐟 漏网之鱼",
+    ]
+
+
+def _t7_cfgs():
+    from probe_exits import apply_names, rebuild_groups
+    nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
+    meta_cfg = {
+        "proxies": apply_names(nodes, names),
+        "proxy-groups": rebuild_groups(skeleton, entries, list(range(len(nodes)))),
+        "rules": _t7_rules(),
+    }
+    clash_cfg = {
+        "proxies": apply_names([nodes[i] for i in clash_idx], [names[i] for i in clash_idx]),
+        "proxy-groups": rebuild_groups(skeleton, entries, clash_idx),
+        "rules": _t7_rules(),
+    }
+    return nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg
+
+
+def _group(cfg, name):
+    return next(g for g in cfg["proxy-groups"] if g["name"] == name)
+
+
+def test_53_six_invariants_pass_on_fixture():
+    import copy
+    from probe_exits import assert_invariants, rebuild_groups
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    assert_invariants(meta_cfg, clash_cfg, entries, names, clash_idx)  # 六条全过，不抛
+    # Meta 全集证据：uuid==DEFAULT_UUID 的完整节点新名在 Meta 版 proxies 且在归属组（不得被过滤丢弃）
+    assert names[3] in [p["name"] for p in meta_cfg["proxies"]]
+    assert names[3] in _group(meta_cfg, "🇹🇼 台湾")["proxies"]
+    assert len(meta_cfg["proxies"]) == len(nodes) == 6
+    assert len(clash_cfg["proxies"]) == len(clash_idx) == 5
+    # 深拷贝：rebuild_groups 不得改动传入骨架
+    snapshot = copy.deepcopy(skeleton)
+    rebuild_groups(skeleton, entries, list(range(len(nodes))))
+    assert skeleton == snapshot
+
+
+def test_53_wrong_group_caught_by_invariant6():
+    import copy
+    import pytest
+    from probe_exits import assert_invariants
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    bad = copy.deepcopy(meta_cfg)
+    _group(bad, "🇩🇪 德国")["proxies"].remove(names[0])  # DE 节点新名移出 DE 组
+    _group(bad, "🇺🇸 美国")["proxies"].append(names[0])  # 注入错组（US 组）→ 第 6 条须检出
+    with pytest.raises(AssertionError) as ei:
+        assert_invariants(bad, clash_cfg, entries, names, clash_idx)
+    assert "第6条" in str(ei.value)
+
+
+def test_tw_old_name_maps_via_code_not_flag():
+    from probe_exits import OLD_DISP_TO_CODE
+    assert OLD_DISP_TO_CODE[_OLD_TW] == "TW"
+    assert len(OLD_DISP_TO_CODE) == 12
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    for cfg in (meta_cfg, clash_cfg):
+        rocket = _group(cfg, "🚀 选择代理")["proxies"]
+        assert "🇹🇼 台湾" in rocket and _OLD_TW not in rocket  # 经旧 disp→code→新 disp，不被删项
+        assert "🇯🇵 日本" not in rocket  # 本版无 JP 组 → 删项
+        assert _OLD_TW not in _group(cfg, _REGION)["proxies"]
+        assert "🇹🇼 台湾" in _group(cfg, _REGION)["proxies"]
+        assert _OLD_TW not in [g["name"] for g in cfg["proxy-groups"]]
+        assert _group(cfg, "🇹🇼 台湾")["proxies"] == [names[3]]
+
+
+def test_clash_single_country_all_meta_only():
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    assert _group(meta_cfg, "🇳🇱 NL")["proxies"] == [names[4]]  # Meta 版有 NL 组
+    assert "🇳🇱 NL" not in [g["name"] for g in clash_cfg["proxy-groups"]]  # Clash 版无组
+    assert all(names[4] not in (g.get("proxies") or []) for g in clash_cfg["proxy-groups"])
+    assert "🇳🇱 NL" not in _group(clash_cfg, _REGION)["proxies"]  # 🗺️ 重算不含该组
+    assert "🇳🇱 NL" in _group(meta_cfg, _REGION)["proxies"]
+
+
+def test_selector_direct_reject_passthrough():
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    for cfg in (meta_cfg, clash_cfg):
+        assert _group(cfg, "⛔ 广告拦截")["proxies"] == ["REJECT", "DIRECT", "🚀 选择代理"]
+        assert _group(cfg, "🌐 突破锁区")["proxies"] == ["DIRECT", "🚀 选择代理"]
+        assert _group(cfg, "🐟 漏网之鱼")["proxies"] == ["DIRECT", "🚀 选择代理"]
+
+
+def test_ai_group_recomputed_by_attribution():
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    # 实测 US（旧标注 CN）节点进 AI 组；CN（server）与未知不进；旧名单错误不随名称映射带入
+    assert _group(meta_cfg, "🤖 AI")["proxies"] == [names[0], names[1], names[3], names[4]]
+    assert names[2] not in _group(meta_cfg, "🤖 AI")["proxies"]
+    assert names[5] not in _group(meta_cfg, "🤖 AI")["proxies"]
+    # Clash 版与子集取交：meta-only 的 NL 节点剔除
+    assert _group(clash_cfg, "🤖 AI")["proxies"] == [names[0], names[1], names[3]]
+    # 骨架 AI 定义保留（含定型外字段深拷贝保留）
+    assert _group(meta_cfg, "🤖 AI")["custom-marker"] == "keep-me"
+    assert _group(meta_cfg, "🤖 AI")["type"] == "url-test"
+
+
+def test_rule_target_parsing():
+    from probe_exits import rule_target
+    assert rule_target("IP-CIDR,1.2.3.0/24,DIRECT,no-resolve") == "DIRECT"
+    assert rule_target("MATCH,🐟 漏网之鱼") == "🐟 漏网之鱼"
+    assert rule_target("GEOSITE,category-ads-all,🚀 选择代理") == "🚀 选择代理"
+    assert rule_target("IP-CIDR,10.0.0.0/8,⛔ 广告拦截,no-resolve") == "⛔ 广告拦截"
+    assert rule_target("MATCH, 🚀 选择代理") == "🚀 选择代理"
+
+
+def test_region_selector_recomputed_with_new_country():
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    # NL 新组与未知组随重算入列：国家组（既有顺序→表外升序）→ 🌐 未知归属 → 🤖 AI
+    assert _group(meta_cfg, _REGION)["proxies"] == [
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
+    assert _group(clash_cfg, _REGION)["proxies"] == [
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI"]
+
+
+def test_build_country_groups_order_params_and_membership():
+    from probe_exits import build_country_groups
+    nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
+    groups = build_country_groups(entries)
+    assert [g["name"] for g in groups] == [
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
+    for g in groups[:-1]:  # 国家组（含未知组）参数逐字
+        assert {k: g[k] for k in ("type", "url", "interval", "tolerance")} == {
+            "type": "url-test", "url": "https://www.google.com/", "interval": 300, "tolerance": 20}
+    assert _group({"proxy-groups": groups}, "🇨🇳 中国")["proxies"] == [names[2]]  # 未测同组
+    assert "🇯🇵 日本" not in [g["name"] for g in groups]  # 仅有节点的国家建组
+
+
+def test_rebuild_groups_final_order_and_full_groups():
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    assert [g["name"] for g in meta_cfg["proxy-groups"]] == [
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI",
+        "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
+        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION]
+    assert [g["name"] for g in clash_cfg["proxy-groups"]] == [
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI",
+        "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
+        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION]
+    for full in ("♻ 自动选择", "🔰 延迟最低", "✅ 手动选择"):
+        assert _group(meta_cfg, full)["proxies"] == names
+        assert _group(clash_cfg, full)["proxies"] == [names[i] for i in clash_idx]
+    assert _group(meta_cfg, "♻ 自动选择")["type"] == "fallback"  # 定义保留
+
+
+def test_ai_empty_keeps_skeleton_with_reject():
+    from probe_exits import build_country_groups, rebuild_groups
+    nodes, attrs, names, entries, skeleton, clash_idx = _t7_fixture()
+    only_cn_unknown = [entries[2], entries[5]]  # CN + 未知：AI 资格为空
+    groups = rebuild_groups(skeleton, only_cn_unknown, [0, 1])
+    ai = next(g for g in groups if g["name"] == "🤖 AI")
+    assert ai["proxies"] == ["REJECT"]
+    assert ai["type"] == "url-test" and ai["custom-marker"] == "keep-me"  # 骨架定义保留
+    assert build_country_groups(only_cn_unknown)[-1]["proxies"] == ["REJECT"]
+
+
+def test_53_other_invariants_carry_numbers():
+    import copy
+    import pytest
+    from probe_exits import assert_invariants
+    # 第 2 条：显示名重名
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    with pytest.raises(AssertionError) as ei:
+        assert_invariants(meta_cfg, clash_cfg, entries, names[:-1] + [names[0]], clash_idx)
+    assert "第2条" in str(ei.value)
+    # 第 3 条：组内悬空成员
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    bad = copy.deepcopy(meta_cfg)
+    _group(bad, "🚀 选择代理")["proxies"].append("不存在的组")
+    with pytest.raises(AssertionError) as ei:
+        assert_invariants(bad, clash_cfg, entries, names, clash_idx)
+    assert "第3条" in str(ei.value)
+    # 第 4 条：Clash 版含 Meta 版没有的节点身份（node_key）
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    bad_clash = copy.deepcopy(clash_cfg)
+    alien = copy.deepcopy(meta_cfg["proxies"][4])
+    alien["name"] = "fake-clash-only"
+    alien["server"] = "zzz.example.com"
+    alien["password"] = "different"
+    bad_clash["proxies"].append(alien)
+    with pytest.raises(AssertionError) as ei:
+        assert_invariants(meta_cfg, bad_clash, entries, names, clash_idx)
+    assert "第4条" in str(ei.value)
+    # 第 5 条：rules 目标悬空
+    nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
+    bad = copy.deepcopy(meta_cfg)
+    bad["rules"] = bad["rules"] + ["MATCH,不存在的组"]
+    with pytest.raises(AssertionError) as ei:
+        assert_invariants(bad, clash_cfg, entries, names, clash_idx)
+    assert "第5条" in str(ei.value)
