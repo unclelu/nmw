@@ -16,7 +16,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: 🇷🇺RU_1|1.9MB/s
+  name: 🇷🇺RU_1|3.0MB/s
   network: xhttp
   port: 443
   server: 48.102.213.255
@@ -30,12 +30,18 @@ proxies:
     mode: auto
     path: /3d1dff6cb6b2
   xudp: true
-- auth: 41edb44c8e
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
   name: '🇷🇺 俄罗斯 | RUS #1'
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  tls: false
-  type: hysteria2
+  network: tcp
+  port: 443
+  server: 81.177.219.9
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  ws-opts:
+    path: /

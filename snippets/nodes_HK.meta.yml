@@ -12,12 +12,32 @@ proxies:
       Host: hkk-2-8hhh.ccc3cosmo.top
     path: /images
 - client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰HK_2|1.6MB/s
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
   skip-cert-verify: true
   sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- name: 香港|@ripaojiedian
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰 香港 | HKG
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  tls: true
   type: anytls
   udp: true
 - alterId: 0
@@ -36,35 +56,33 @@ proxies:
     path: /tg@rootface
   xudp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_3|2.8MB/s
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
-- name: 🇭🇰HK_4|1.3MB/s
-  password: x
-  port: 7143
-  server: by-us-fmt-5-edge-1.bringyour.com
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #2'
+  name: 🇭🇰HK_3|1.7MB/s
   network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 149.104.31.208
-  servername: senflarelink-node-6b9.pages.dev
+  port: 1891
+  server: 216.236.51.62
+  servername: senflarelink-node-ze0qm5.pages.dev
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-6b9.pages.dev
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 2083
+  server: 172.64.229.177
+  servername: 1-5l3.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  ws-opts:
+    headers:
+      Host: 1-5l3.pages.dev
     path: /
