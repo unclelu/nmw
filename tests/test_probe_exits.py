@@ -276,3 +276,55 @@ def test_probe_engine_empty_nodes_no_subprocess():
     def boom(url, port, timeout):
         raise AssertionError("requester 不应被调用")
     assert ProbeEngine(requester=boom).probe_all([]) == []
+
+
+# ── Task 6: OutputBuilder A 节点集与 Clash 过滤（设计 §9.2 第 1 项，C2 回归基准）──
+
+def test_placeholder_uuid_nodes_survive_meta_and_regress_clash():
+    import yaml
+    from probe_exits import filter_clash_indices
+    meta = yaml.safe_load(open("list.meta.yml", encoding="utf-8"))
+    clash = yaml.safe_load(open("list.yml", encoding="utf-8"))
+    nodes = meta["proxies"]
+    # Meta 零过滤：本任务不提供任何 meta 过滤路径；Clash 过滤须与现行 list.yml 名称集逐一一致
+    kept = filter_clash_indices(nodes)
+    assert [nodes[i]["name"] for i in kept] == [p["name"] for p in clash["proxies"]]
+    assert len(kept) == 1285
+
+def test_default_uuid_node_eligible_by_type_only():
+    from fetch import DEFAULT_UUID
+    from probe_exits import clash_eligible
+    # fixture 取自现行 list.meta.yml 首个 uuid==DEFAULT_UUID 的 vmess 节点（整 dict 固化）
+    vmess_placeholder = {
+        "alterId": 0,
+        "cipher": "auto",
+        "name": "🇭🇰HK_1|3.4MB/s",
+        "network": "ws",
+        "port": 666,
+        "server": "0:0:0:0:0:ffff:8d0b:9561",
+        "servername": "",
+        "skip-cert-verify": False,
+        "tls": False,
+        "type": "vmess",
+        "uuid": "88888888-8888-8888-8888-888888888888",
+        "ws-opts": {"path": "/tg@rootface"},
+    }
+    assert clash_eligible(vmess_placeholder) is True
+    # 变异隔离：深拷贝后替换 uuid，不得改动原 fixture 对象
+    assert vmess_placeholder["uuid"] == DEFAULT_UUID
+
+def test_apply_names_deep_copy_and_length_mismatch():
+    import pytest
+    from probe_exits import apply_names
+    nodes = [_node(name="orig", **{"plugin-opts": {"path": "/a"}}),
+             _node(name="orig2", password="q")]
+    out = apply_names(nodes, ["新名A", "新名B"])
+    assert [n["name"] for n in out] == ["新名A", "新名B"]
+    # 变异隔离：原节点 name（及嵌套结构）不变
+    assert [n["name"] for n in nodes] == ["orig", "orig2"]
+    out[0]["plugin-opts"]["path"] = "/mutated"
+    assert nodes[0]["plugin-opts"]["path"] == "/a"
+    with pytest.raises(ValueError):
+        apply_names(nodes, ["only-one"])
+    with pytest.raises(ValueError):
+        apply_names([], ["x"])
