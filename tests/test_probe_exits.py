@@ -146,18 +146,19 @@ def test_templates():
 
 def test_unknown_template_and_iso_fallback():
     from probe_exits import Attribution, build_names, display_name, flag_for
-    # 未知归属：🌐 未知模板且带 ·未测；表外国家（NL）回退 ISO 码文本、exit 无后缀
+    # 未知归属：🌐 未知模板且带 ·未测；表外国家（NL）显示名取全量中文名表、exit 无后缀
     nodes = [_node(server="x.example.com"), _node(server="y.example.com")]
     attrs = [Attribution(None, "unknown"), Attribution("NL", "exit")]
-    assert build_names(nodes, attrs) == ["🌐 未知-001·未测", "🇳🇱 NL-001"]
+    assert build_names(nodes, attrs) == ["🌐 未知-001·未测", "🇳🇱 荷兰-001"]
     # 同组共用一套序号：未知组第二个仍递增，编号与输入顺序无关验证在 test_order_independence
     nodes2 = [_node(server="x.example.com"), _node(server="w.example.com"), _node(server="y.example.com")]
     attrs2 = [Attribution(None, "unknown"), Attribution(None, "unknown"), Attribution("NL", "exit")]
-    assert build_names(nodes2, attrs2) == ["🌐 未知-002·未测", "🌐 未知-001·未测", "🇳🇱 NL-001"]
-    # 单元契约：None 的旗帜/显示名，表外码回退原文
+    assert build_names(nodes2, attrs2) == ["🌐 未知-002·未测", "🌐 未知-001·未测", "🇳🇱 荷兰-001"]
+    # 单元契约：None 的旗帜/显示名；表外码走中文名表，无译名码（XX）回退码原文
     assert flag_for(None) == "🌐"
     assert display_name(None) == "未知"
-    assert display_name("NL") == "NL"
+    assert display_name("NL") == "荷兰"
+    assert display_name("XX") == "XX"
     assert flag_for("NL") == "🇳🇱"
 
 def test_order_independence():
