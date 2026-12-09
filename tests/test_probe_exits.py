@@ -585,3 +585,69 @@ def test_53_other_invariants_carry_numbers():
     with pytest.raises(AssertionError) as ei:
         assert_invariants(bad, clash_cfg, entries, names, clash_idx)
     assert "第5条" in str(ei.value)
+
+
+# ── Task 8: OutputBuilder C 文本版分享链接与原子写出（设计 §9.2 第 4–5 项）──
+# 三 fixture 取自现行 list.meta.yml proxies 中各 type 的首个节点（0 基下标见 task-8-report.md），
+# 整 dict 字面量固化，避免依赖上游文件漂移。
+ANYTLS_NODE = {'client-fingerprint': 'chrome', 'name': '🇭🇰 香港2|@ripaojiedian', 'password': '2902c46c8493', 'port': 443, 'server': 'ibsdsf.df6h451rh.xin', 'skip-cert-verify': True, 'sni': 'docs.microsoft.com', 'type': 'anytls', 'udp': True}
+HTTP_NODE = {'name': '未命名 #471', 'password': 'None', 'port': 443, 'server': '172.64.69.89', 'tls': True, 'type': 'http'}
+SS_NODE = {'cipher': 'aes-128-gcm', 'name': '🏳️ ShatakVPN 581802', 'password': 'Bwlqh7GcFB', 'port': 53758, 'server': '168.138.205.100', 'type': 'ss'}
+
+
+def test_txt_drops_anytls_keeps_anonymous_http(tmp_path):
+    import copy
+    from probe_exits import to_share_links
+    fixtures_before = copy.deepcopy([ANYTLS_NODE, HTTP_NODE, SS_NODE])
+    links, dropped = to_share_links([ANYTLS_NODE, HTTP_NODE, SS_NODE])
+    assert dropped == 1 and len(links) == 2  # anytls 必剔除；http 匿名链接保留
+    # 匿名性锁定（设计 §6.3）：恰一条 http 匿名链接（无 # 锚名），另一条 ss:// 开头
+    http_links = [link for link in links if link.startswith("http")]
+    ss_links = [link for link in links if link.startswith("ss://")]
+    assert len(http_links) == 1 and "#" not in http_links[0]
+    assert len(ss_links) == 1
+    # 深拷贝纪律：Node 构造就地改 dict，调用方 fixture 不得被改
+    assert [ANYTLS_NODE, HTTP_NODE, SS_NODE] == fixtures_before
+
+
+def test_build_txt_base64_roundtrip_and_empty():
+    import base64
+    from probe_exits import build_txt, to_share_links
+    links, dropped = to_share_links([ANYTLS_NODE, HTTP_NODE, SS_NODE])
+    text, dropped2 = build_txt([ANYTLS_NODE, HTTP_NODE, SS_NODE])
+    assert dropped2 == dropped == 1
+    assert not text.endswith("\n")  # 标准 base64 str，不加换行尾巴
+    assert base64.b64decode(text).decode("utf-8") == "\n".join(links)
+    # 空 links 得空串由本函数直接给出，不抛
+    assert build_txt([ANYTLS_NODE]) == ("", 1)
+    assert build_txt([]) == ("", 0)
+
+
+def test_atomic_write_failure_leaves_originals(tmp_path, monkeypatch):
+    from pathlib import Path
+    from probe_exits import write_outputs_atomically
+    p1, p2 = tmp_path/"a.yml", tmp_path/"b.txt"
+    p1.write_text("old-a"); p2.write_text("old-b")
+    # 令第二个临时文件写出抛错：实现用 Path.write_text，故 patch 该面、只对 b.txt.tmp 选择性失败
+    orig_write_text = Path.write_text
+    def flaky_write_text(self, data, *args, **kwargs):
+        if str(self) == str(p2) + ".tmp":
+            raise OSError("injected tmp write failure")
+        return orig_write_text(self, data, *args, **kwargs)
+    monkeypatch.setattr(Path, "write_text", flaky_write_text)
+    with pytest.raises(OSError):
+        write_outputs_atomically({str(p1): "new-a", str(p2): "new-b"})
+    assert p1.read_text() == "old-a" and p2.read_text() == "old-b"
+    assert not list(tmp_path.glob("*.tmp"))
+
+
+def test_atomic_write_success_replaces_all_no_tmp_no_cr(tmp_path):
+    from probe_exits import write_outputs_atomically
+    p1, p2 = tmp_path/"a.yml", tmp_path/"b.txt"
+    p1.write_text("old-a"); p2.write_text("old-b")
+    write_outputs_atomically({str(p1): "new-a\nline2\n", str(p2): "new-b\n第二行\n"})
+    assert p1.read_bytes().decode("utf-8") == "new-a\nline2\n"
+    assert p2.read_bytes().decode("utf-8") == "new-b\n第二行\n"
+    # newline="" 硬要求：写后字节不得出现 \r（Windows 文本模式翻译污染防线）
+    assert b"\r" not in p1.read_bytes() and b"\r" not in p2.read_bytes()
+    assert not list(tmp_path.glob("*.tmp"))

@@ -18,15 +18,18 @@ input 计数；后续任务逐层补全。
 # 判定：单节点失败兜底成立——坏节点仅拖垮自身一条 listener，不拒整配置（设计 §6.1 假设成立）。
 
 import argparse
+import base64
 import copy
 import hashlib
 import ipaddress
+import os
 import socket
 import subprocess
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Literal
 
 import requests
@@ -778,6 +781,62 @@ def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> Non
             raise AssertionError(f"§5.3 第6条违背: {label}版国家组互斥被破坏（同一新名跨组重复）")
         if set(seen) != set(expected_names):
             raise AssertionError(f"§5.3 第6条违背: {label}版国家组并集 != 本版节点集")
+
+
+# ── ⑥ 输出构建层 OutputBuilder C（设计 §9.2 第 4–5 项）：文本版分享链接与原子写出 ──
+
+
+def to_share_links(nodes: list[dict]) -> tuple[list[str], int]:
+    """逐节点 Node(copy.deepcopy(node)).url 生成分享链接（设计 §9.2 第 4 项）。
+
+    Node 构造会就地改 dict，故必须深拷贝（Task 6 同一纪律）。任何异常
+    （UnsupportedType 或其它）一律宽捕获计 dropped 并跳过该节点——anytls/
+    hysteria 必被剔除、http 得匿名链接均为预期行为（设计 §6.3）。
+    """
+    links: list[str] = []
+    dropped = 0
+    for node in nodes:
+        try:
+            links.append(Node(copy.deepcopy(node)).url)
+        except Exception:
+            dropped += 1
+    return links, dropped
+
+
+def build_txt(nodes: list[dict]) -> tuple[str, int]:
+    """文本版正文（设计 §9.2 第 4 项）：links 以 "\\n" 连接、utf-8 后标准 base64 回 str。
+
+    不加换行尾巴；空 links 得空串（由上层处置，本函数不抛）。
+    """
+    links, dropped = to_share_links(nodes)
+    if not links:
+        return "", dropped
+    joined = "\n".join(links)
+    return base64.b64encode(joined.encode("utf-8")).decode("ascii"), dropped
+
+
+def write_outputs_atomically(outputs: dict[str, str]) -> None:
+    """全部正式文件同目录写临时名后逐个 os.replace（设计 §9.2 第 5 项）。
+
+    两阶段语义：先把全部 outputs 写同目录临时文件 ``{正式路径}.tmp``
+    （保证 os.replace 同卷原子），全部写成功后才逐个替换。任一临时写失败：
+    清理已写临时文件（missing_ok 容忍）、正式文件不触碰、原样抛错。
+    replace 阶段失败直接向上抛错，不回滚已替换文件（跨文件不一致由
+    Task 10 发布前 blob 核对兜底）。写出编码一律 utf-8，且 newline=""
+    禁止换行翻译（Windows 文本模式会把 \\n 转 \\r\\n 污染产物字节）。
+    """
+    tmp_paths = {path: f"{path}.tmp" for path in outputs}
+    try:
+        for path, content in outputs.items():
+            Path(tmp_paths[path]).write_text(
+                content, encoding="utf-8", newline=""
+            )
+    except Exception:
+        for tmp in tmp_paths.values():
+            Path(tmp).unlink(missing_ok=True)
+        raise
+    for path, tmp in tmp_paths.items():
+        os.replace(tmp, path)
 
 
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
