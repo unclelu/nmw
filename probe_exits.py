@@ -56,6 +56,9 @@ CONFIG = {
     "PROBE_ATTEMPTS": 1,
     "TRACE_URL": "https://www.cloudflare.com/cdn-cgi/trace",
     "BASE_PORT": 18000,
+    # 冷门国家合并阈值：某版内节点数不足此值的国家不单独建组，合并为 🌐 其他地区组
+    # （按 Meta/Clash 各版节点集分别判定；未知归属仍独立成组）。
+    "MIN_COUNTRY_GROUP_SIZE": 3,
     # 12 国中文名（源：fetch_config.yml categories_disp 第 49–61 行，顺序一致；
     # 值只存中文名、不含旗帜，旗帜由 flag_for 算；TW 只存「台湾」→ 组装名
     # 🇹🇼 台湾，不沿用轨道 A 配置中 🇨🇳 台湾的笔误，见设计 §8.2）。
@@ -537,6 +540,7 @@ def apply_names(nodes: list[dict], names: list[str]) -> list[dict]:
 _AI_GROUP_NAME = "\U0001F916 AI"                    # 🤖 AI
 _REGION_GROUP_NAME = "\U0001F5FA\uFE0F 选择地区"     # 🗺️ 选择地区
 _UNKNOWN_GROUP_NAME = "\U0001F310 未知归属"          # 🌐 未知归属
+_OTHER_GROUP_NAME = "\U0001F310 其他地区"            # 🌐 其他地区（冷门国家合并组）
 # ♻ 自动选择 / 🔰 延迟最低 / ✅ 手动选择 三个全量组名前缀（现行文件原样码点，无变体选择符）。
 _FULL_GROUP_PREFIXES = ("\u267B", "\U0001F530", "\u2705")
 
@@ -605,28 +609,53 @@ def _ai_members(entries) -> list[str]:
     ]
 
 
+def _disp_for_code(code, code_counts) -> str:
+    """节点归属码 → 期望国家组名（§5.3 第 6 条口径与建组共用）。
+
+    达标（本版节点数 ≥ MIN_COUNTRY_GROUP_SIZE）用本国组名；未达标的冷门国家
+    进 🌐 其他地区合并组；未知（None）进 🌐 未知归属组。
+    """
+    if code is None:
+        return _UNKNOWN_GROUP_NAME
+    if code_counts.get(code, 0) >= CONFIG["MIN_COUNTRY_GROUP_SIZE"]:
+        return _country_group_name(code)
+    return _OTHER_GROUP_NAME
+
+
 def build_country_groups(entries) -> list[dict]:
-    """按归属新建国家组 + 未知组 + AI 组（设计 §9.2 第 3 项国家组/AI 口径）。
+    """按归属新建国家组 + 其他地区组 + 未知组 + AI 组（设计 §9.2 第 3 项国家组/AI 口径）。
 
     entries 为 (node, Attribution, new_name) 元组序列（调用方已按版本子集过滤）。
-    仅有节点的国家建组（实测/未测同组）；组顺序 = COUNTRY_NAMES 既有 disp 顺序在先 →
-    表外 ISO 码升序 → 🌐 未知归属（存在才建）→ 🤖 AI；AI 为空时成员置 ["REJECT"]。
+    节点数达阈值的国家单独建组（实测/未测同组），不足阈值的冷门国家合并为
+    🌐 其他地区组（仅有此类节点时建，成员按码序拼接）；组顺序 = COUNTRY_NAMES
+    既有 disp 顺序的达标国家在先 → 表外 ISO 达标码升序 → 🌐 其他地区 →
+    🌐 未知归属（存在才建）→ 🤖 AI；AI 为空时成员置 ["REJECT"]。
     """
     members: dict[str | None, list[str]] = {}
     for _node, attr, new_name in entries:
         members.setdefault(attr.country_code, []).append(new_name)
+    threshold = CONFIG["MIN_COUNTRY_GROUP_SIZE"]
     ordered_codes = [
         code for code in CONFIG["COUNTRY_NAMES"] if code in members
     ] + sorted(
         code for code in members
         if code is not None and code not in CONFIG["COUNTRY_NAMES"]
     )
-    if None in members:
-        ordered_codes.append(None)
     groups = [
         _url_test_group(_country_group_name(code), members[code])
         for code in ordered_codes
+        if len(members[code]) >= threshold
     ]
+    small_members = [
+        name
+        for code in ordered_codes
+        if len(members[code]) < threshold
+        for name in members[code]
+    ]
+    if small_members:
+        groups.append(_url_test_group(_OTHER_GROUP_NAME, small_members))
+    if None in members:
+        groups.append(_url_test_group(_UNKNOWN_GROUP_NAME, members[None]))
     groups.append(_url_test_group(_AI_GROUP_NAME, _ai_members(entries) or ["REJECT"]))
     return groups
 
@@ -636,13 +665,13 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
 
     分类一律按名定位、禁止位置索引：
     ① 旧国家组名（OLD_DISP_TO_CODE 键集，新名国家组与 🌐 未知归属同理）→ 丢弃定义、按归属新建；
-    ② 🗺️ 选择地区 → 成员直接重算（本版国家组名 + 未知组（存在时）+ 🤖 AI）；
+    ② 🗺️ 选择地区 → 成员直接重算（本版国家组名（含 🌐 其他地区）+ 未知组（存在时）+ 🤖 AI）；
     ③ 🤖 AI → 按归属重算成员，保留骨架定义（类型等），为空时成员 ["REJECT"]；
     ④ ♻/🔰/✅ 起头组 → 定义保留、成员 = 本版全部节点新名（Meta 全集 / Clash 子集）；
     ⑤ 其余功能组 → 定义保留、成员逐项映射：节点名→新名（Clash 只留子集），旧国家组名按
        旧 disp→code→新 disp 替换（经 flag_for/display_name 组装，本版无该组则删项），
        组名与 DIRECT/REJECT 原样。
-    输出顺序：功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）→ 国家组（含未知组）→ 🤖 AI，
+    输出顺序：功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）→ 国家组（含其他地区/未知组）→ 🤖 AI，
     与轨道 A 骨架布局一致（🚀 选择代理居首、AI 殿后）。
     """
     copied = copy.deepcopy(skeleton_groups or [])
@@ -652,6 +681,13 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
     country_generated, ai_generated = generated[:-1], generated[-1]
     country_names = [g["name"] for g in country_generated]
     country_name_set = set(country_names)
+    _code_counts: dict[str | None, int] = {}
+    for _n, _a, _new in version_entries:
+        _code_counts[_a.country_code] = _code_counts.get(_a.country_code, 0) + 1
+    small_codes = {
+        c for c, n in _code_counts.items()
+        if c is not None and n < CONFIG["MIN_COUNTRY_GROUP_SIZE"]
+    }
     region_members = country_names + [_AI_GROUP_NAME]
     version_new_names = [entry[2] for entry in version_entries]
     old_name_index: dict[str, int] = {}
@@ -666,7 +702,7 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
         if (
             name in OLD_DISP_TO_CODE
             or name in _NEW_DISP_TO_CODE
-            or name in (_UNKNOWN_GROUP_NAME, _AI_GROUP_NAME)
+            or name in (_UNKNOWN_GROUP_NAME, _OTHER_GROUP_NAME, _AI_GROUP_NAME)
         ):
             continue  # ① 国家/未知组丢弃重建；③ AI 单独置位（见下）
         if name == _REGION_GROUP_NAME:
@@ -681,9 +717,12 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
                     if idx in version_index_set:
                         mapped.append(entries[idx][2])
                 elif member in OLD_DISP_TO_CODE:
-                    new_disp = _country_group_name(OLD_DISP_TO_CODE[member])
+                    code = OLD_DISP_TO_CODE[member]
+                    new_disp = _country_group_name(code)
                     if new_disp in country_name_set:
                         mapped.append(new_disp)
+                    elif code in small_codes and _OTHER_GROUP_NAME in country_name_set:
+                        mapped.append(_OTHER_GROUP_NAME)  # 冷门国家已合并，引用落到合并组
                 elif member == _UNKNOWN_GROUP_NAME or member in _NEW_DISP_TO_CODE:
                     if member in country_name_set:
                         mapped.append(member)
@@ -751,7 +790,7 @@ def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> Non
         {_country_group_name(attr.country_code) for _n, attr, _new in entries}
         | set(OLD_DISP_TO_CODE)
         | set(_NEW_DISP_TO_CODE)
-        | {_UNKNOWN_GROUP_NAME}
+        | {_UNKNOWN_GROUP_NAME, _OTHER_GROUP_NAME}
     )
     for label, cfg, idxs in versions:
         proxies = cfg.get("proxies") or []
@@ -762,9 +801,13 @@ def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> Non
         expected_names = [entries[i][2] for i in idxs]
         if {p.get("name") for p in proxies} != set(expected_names):
             raise AssertionError(f"§5.3 第6条违背: {label}版 proxies 新名集与期望不一致")
+        version_counts: dict[str | None, int] = {}
+        for i in idxs:
+            c = entries[i][1].country_code
+            version_counts[c] = version_counts.get(c, 0) + 1
         expected_by_group: dict[str, list[str]] = {}
         for i in idxs:
-            disp = _country_group_name(entries[i][1].country_code)
+            disp = _disp_for_code(entries[i][1].country_code, version_counts)
             expected_by_group.setdefault(disp, []).append(entries[i][2])
         groups_by_name = {g.get("name"): g for g in cfg.get("proxy-groups") or []}
         cfg_country_names = {n for n in groups_by_name if n in possible_country_names}

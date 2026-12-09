@@ -61,7 +61,7 @@ proxies:
   sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
-- name: 🇺🇸 美国-020·未测
+- name: 🇺🇸 美国-019·未测
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -369,7 +369,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 🇫🇮 FI-004·未测
+- name: 🇫🇮 FI-005·未测
   obfs: salamander
   obfs-password: RdUhzis2KPCYxV3y
   password: capadm258b1ab7
@@ -602,7 +602,7 @@ proxies:
     headers:
       Host: 95.128.71.79
     path: /vless
-- name: 🇺🇸 美国-024·未测
+- name: 🇺🇸 美国-023·未测
   network: ws
   port: 8080
   server: www.gov.se
@@ -910,7 +910,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: edge
-  name: 🇷🇺 俄罗斯-003·未测
+  name: 🇷🇺 俄罗斯-004·未测
   network: ws
   port: 443
   server: 5.23.53.44
@@ -980,7 +980,7 @@ proxies:
   tls: true
   type: vless
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
-- name: 🇺🇸 美国-023·未测
+- name: 🇺🇸 美国-022·未测
   network: ws
   port: 30016
   server: uspanel.unixzone.us
@@ -1563,7 +1563,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港-004
+  name: 🇭🇰 香港-004·未测
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -1831,7 +1831,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 🇷🇺 俄罗斯-004·未测
+  name: 🇫🇮 FI-004
   network: tcp
   port: 443
   server: 81.177.219.9
@@ -1942,7 +1942,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: 🇺🇸 美国-019·未测
+  name: 🇷🇺 俄罗斯-003
   network: xhttp
   port: 443
   server: 48.102.213.255
@@ -1964,7 +1964,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸 美国-005·未测
+  name: 🇺🇸 美国-005
   network: http
   port: 23567
   server: 172.245.106.236
@@ -1976,7 +1976,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: 🇺🇸 美国-025
+  name: 🇺🇸 美国-024
   network: xhttp
   port: 443
   server: y1.xxd-6.ccwu.cc
@@ -1989,7 +1989,7 @@ proxies:
     host: y1.xxd-6.ccwu.cc
     mode: auto
     path: /n62obVJjMAsZQoBeO7w
-- name: 🇺🇸 美国-021
+- name: 🇺🇸 美国-020
   password: afacef5b14b6e315f63a996d
   port: 8443
   server: 72.249.200.68
@@ -2005,7 +2005,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸 美国-006·未测
+  name: 🇺🇸 美国-006
   network: http
   port: 52080
   server: 172.245.106.236
@@ -2202,7 +2202,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸 美国-022·未测
+- name: 🇺🇸 美国-021·未测
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: usgp1-cdn-route.couldflare-cdn.com
@@ -2240,7 +2240,7 @@ proxy-groups:
   - 🇫🇷 法国-007
   - 🇫🇷 法国-009·未测
   - 🇺🇸 美国-011·未测
-  - 🇺🇸 美国-020·未测
+  - 🇺🇸 美国-019·未测
   - 🇵🇱 PL-001·未测
   - 🇵🇱 PL-002·未测
   - 🇺🇸 美国-002·未测
@@ -2275,7 +2275,7 @@ proxy-groups:
   - 🇫🇷 法国-014·未测
   - 🇩🇪 德国-025·未测
   - 🇩🇪 德国-042·未测
-  - 🇫🇮 FI-004·未测
+  - 🇫🇮 FI-005·未测
   - 🇩🇪 德国-048·未测
   - 🇸🇪 SE-002·未测
   - 🇫🇷 法国-006·未测
@@ -2299,7 +2299,7 @@ proxy-groups:
   - 🇧🇾 BY-002·未测
   - 🇧🇾 BY-001·未测
   - 🇧🇾 BY-003·未测
-  - 🇺🇸 美国-024·未测
+  - 🇺🇸 美国-023·未测
   - 🌐 未知-009·未测
   - 🌐 未知-001·未测
   - 🌐 未知-004·未测
@@ -2326,13 +2326,13 @@ proxy-groups:
   - 🇰🇷 韩国-002·未测
   - 🌐 未知-011·未测
   - 🌐 未知-008·未测
-  - 🇷🇺 俄罗斯-003·未测
+  - 🇷🇺 俄罗斯-004·未测
   - 🇨🇭 CH-001·未测
   - 🌐 未知-013·未测
   - 🇺🇸 美国-004·未测
   - 🌐 未知-012·未测
   - 🇺🇸 美国-013·未测
-  - 🇺🇸 美国-023·未测
+  - 🇺🇸 美国-022·未测
   - 🇻🇳 VN-001·未测
   - 🇷🇺 俄罗斯-001·未测
   - 🇦🇹 AT-001·未测
@@ -2418,7 +2418,7 @@ proxy-groups:
   - 🇩🇪 德国-049·未测
   - 🇹🇼 台湾-006·未测
   - 🇨🇳 中国-001·未测
-  - 🇭🇰 香港-004
+  - 🇭🇰 香港-004·未测
   - 🇨🇿 CZ-001·未测
   - 🇳🇱 NL-015·未测
   - 🇺🇸 美国-007
@@ -2440,7 +2440,7 @@ proxy-groups:
   - 🌐 未知-003·未测
   - 🌐 未知-002·未测
   - 🇺🇸 美国-012·未测
-  - 🇷🇺 俄罗斯-004·未测
+  - 🇫🇮 FI-004
   - 🇷🇺 俄罗斯-002·未测
   - 🇸🇬 新加坡-001
   - 🇹🇷 TR-001
@@ -2448,11 +2448,11 @@ proxy-groups:
   - 🇺🇸 美国-014·未测
   - 🌐 未知-018·未测
   - 🌐 未知-016·未测
-  - 🇺🇸 美国-019·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-025
-  - 🇺🇸 美国-021
-  - 🇺🇸 美国-006·未测
+  - 🇷🇺 俄罗斯-003
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-024
+  - 🇺🇸 美国-020
+  - 🇺🇸 美国-006
   - 🌐 未知-005·未测
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
@@ -2476,7 +2476,7 @@ proxy-groups:
   - 🇳🇱 NL-007
   - 🇳🇱 NL-012
   - 🇳🇱 NL-008
-  - 🇺🇸 美国-022·未测
+  - 🇺🇸 美国-021·未测
   - 🇷🇴 RO-001
   - 🇺🇸 美国-008
   type: fallback
@@ -2488,7 +2488,7 @@ proxy-groups:
   - 🇫🇷 法国-007
   - 🇫🇷 法国-009·未测
   - 🇺🇸 美国-011·未测
-  - 🇺🇸 美国-020·未测
+  - 🇺🇸 美国-019·未测
   - 🇵🇱 PL-001·未测
   - 🇵🇱 PL-002·未测
   - 🇺🇸 美国-002·未测
@@ -2523,7 +2523,7 @@ proxy-groups:
   - 🇫🇷 法国-014·未测
   - 🇩🇪 德国-025·未测
   - 🇩🇪 德国-042·未测
-  - 🇫🇮 FI-004·未测
+  - 🇫🇮 FI-005·未测
   - 🇩🇪 德国-048·未测
   - 🇸🇪 SE-002·未测
   - 🇫🇷 法国-006·未测
@@ -2547,7 +2547,7 @@ proxy-groups:
   - 🇧🇾 BY-002·未测
   - 🇧🇾 BY-001·未测
   - 🇧🇾 BY-003·未测
-  - 🇺🇸 美国-024·未测
+  - 🇺🇸 美国-023·未测
   - 🌐 未知-009·未测
   - 🌐 未知-001·未测
   - 🌐 未知-004·未测
@@ -2574,13 +2574,13 @@ proxy-groups:
   - 🇰🇷 韩国-002·未测
   - 🌐 未知-011·未测
   - 🌐 未知-008·未测
-  - 🇷🇺 俄罗斯-003·未测
+  - 🇷🇺 俄罗斯-004·未测
   - 🇨🇭 CH-001·未测
   - 🌐 未知-013·未测
   - 🇺🇸 美国-004·未测
   - 🌐 未知-012·未测
   - 🇺🇸 美国-013·未测
-  - 🇺🇸 美国-023·未测
+  - 🇺🇸 美国-022·未测
   - 🇻🇳 VN-001·未测
   - 🇷🇺 俄罗斯-001·未测
   - 🇦🇹 AT-001·未测
@@ -2666,7 +2666,7 @@ proxy-groups:
   - 🇩🇪 德国-049·未测
   - 🇹🇼 台湾-006·未测
   - 🇨🇳 中国-001·未测
-  - 🇭🇰 香港-004
+  - 🇭🇰 香港-004·未测
   - 🇨🇿 CZ-001·未测
   - 🇳🇱 NL-015·未测
   - 🇺🇸 美国-007
@@ -2688,7 +2688,7 @@ proxy-groups:
   - 🌐 未知-003·未测
   - 🌐 未知-002·未测
   - 🇺🇸 美国-012·未测
-  - 🇷🇺 俄罗斯-004·未测
+  - 🇫🇮 FI-004
   - 🇷🇺 俄罗斯-002·未测
   - 🇸🇬 新加坡-001
   - 🇹🇷 TR-001
@@ -2696,11 +2696,11 @@ proxy-groups:
   - 🇺🇸 美国-014·未测
   - 🌐 未知-018·未测
   - 🌐 未知-016·未测
-  - 🇺🇸 美国-019·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-025
-  - 🇺🇸 美国-021
-  - 🇺🇸 美国-006·未测
+  - 🇷🇺 俄罗斯-003
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-024
+  - 🇺🇸 美国-020
+  - 🇺🇸 美国-006
   - 🌐 未知-005·未测
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
@@ -2724,7 +2724,7 @@ proxy-groups:
   - 🇳🇱 NL-007
   - 🇳🇱 NL-012
   - 🇳🇱 NL-008
-  - 🇺🇸 美国-022·未测
+  - 🇺🇸 美国-021·未测
   - 🇷🇴 RO-001
   - 🇺🇸 美国-008
   tolerance: 20
@@ -2736,7 +2736,7 @@ proxy-groups:
   - 🇫🇷 法国-007
   - 🇫🇷 法国-009·未测
   - 🇺🇸 美国-011·未测
-  - 🇺🇸 美国-020·未测
+  - 🇺🇸 美国-019·未测
   - 🇵🇱 PL-001·未测
   - 🇵🇱 PL-002·未测
   - 🇺🇸 美国-002·未测
@@ -2771,7 +2771,7 @@ proxy-groups:
   - 🇫🇷 法国-014·未测
   - 🇩🇪 德国-025·未测
   - 🇩🇪 德国-042·未测
-  - 🇫🇮 FI-004·未测
+  - 🇫🇮 FI-005·未测
   - 🇩🇪 德国-048·未测
   - 🇸🇪 SE-002·未测
   - 🇫🇷 法国-006·未测
@@ -2795,7 +2795,7 @@ proxy-groups:
   - 🇧🇾 BY-002·未测
   - 🇧🇾 BY-001·未测
   - 🇧🇾 BY-003·未测
-  - 🇺🇸 美国-024·未测
+  - 🇺🇸 美国-023·未测
   - 🌐 未知-009·未测
   - 🌐 未知-001·未测
   - 🌐 未知-004·未测
@@ -2822,13 +2822,13 @@ proxy-groups:
   - 🇰🇷 韩国-002·未测
   - 🌐 未知-011·未测
   - 🌐 未知-008·未测
-  - 🇷🇺 俄罗斯-003·未测
+  - 🇷🇺 俄罗斯-004·未测
   - 🇨🇭 CH-001·未测
   - 🌐 未知-013·未测
   - 🇺🇸 美国-004·未测
   - 🌐 未知-012·未测
   - 🇺🇸 美国-013·未测
-  - 🇺🇸 美国-023·未测
+  - 🇺🇸 美国-022·未测
   - 🇻🇳 VN-001·未测
   - 🇷🇺 俄罗斯-001·未测
   - 🇦🇹 AT-001·未测
@@ -2914,7 +2914,7 @@ proxy-groups:
   - 🇩🇪 德国-049·未测
   - 🇹🇼 台湾-006·未测
   - 🇨🇳 中国-001·未测
-  - 🇭🇰 香港-004
+  - 🇭🇰 香港-004·未测
   - 🇨🇿 CZ-001·未测
   - 🇳🇱 NL-015·未测
   - 🇺🇸 美国-007
@@ -2936,7 +2936,7 @@ proxy-groups:
   - 🌐 未知-003·未测
   - 🌐 未知-002·未测
   - 🇺🇸 美国-012·未测
-  - 🇷🇺 俄罗斯-004·未测
+  - 🇫🇮 FI-004
   - 🇷🇺 俄罗斯-002·未测
   - 🇸🇬 新加坡-001
   - 🇹🇷 TR-001
@@ -2944,11 +2944,11 @@ proxy-groups:
   - 🇺🇸 美国-014·未测
   - 🌐 未知-018·未测
   - 🌐 未知-016·未测
-  - 🇺🇸 美国-019·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-025
-  - 🇺🇸 美国-021
-  - 🇺🇸 美国-006·未测
+  - 🇷🇺 俄罗斯-003
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-024
+  - 🇺🇸 美国-020
+  - 🇺🇸 美国-006
   - 🌐 未知-005·未测
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
@@ -2972,7 +2972,7 @@ proxy-groups:
   - 🇳🇱 NL-007
   - 🇳🇱 NL-012
   - 🇳🇱 NL-008
-  - 🇺🇸 美国-022·未测
+  - 🇺🇸 美国-021·未测
   - 🇷🇴 RO-001
   - 🇺🇸 美国-008
   type: select
@@ -3015,30 +3015,18 @@ proxy-groups:
   - 🇬🇧 英国
   - 🇰🇷 韩国
   - 🇩🇪 德国
-  - 🇨🇳 中国
   - 🇷🇺 俄罗斯
   - 🇦🇪 AE
-  - 🇦🇹 AT
-  - 🇧🇪 BE
   - 🇧🇾 BY
   - 🇨🇭 CH
-  - 🇨🇿 CZ
-  - 🇪🇸 ES
   - 🇫🇮 FI
   - 🇭🇷 HR
   - 🇮🇪 IE
-  - 🇮🇳 IN
   - 🇮🇹 IT
-  - 🇱🇻 LV
-  - 🇲🇾 MY
   - 🇳🇱 NL
   - 🇵🇱 PL
-  - 🇷🇴 RO
   - 🇸🇪 SE
-  - 🇹🇷 TR
-  - 🇺🇦 UA
-  - 🇻🇳 VN
-  - 🇿🇦 ZA
+  - 🌐 其他地区
   - 🌐 未知归属
   - 🤖 AI
   type: select
@@ -3062,16 +3050,16 @@ proxy-groups:
   name: 🇺🇸 美国
   proxies:
   - 🇺🇸 美国-011·未测
-  - 🇺🇸 美国-020·未测
+  - 🇺🇸 美国-019·未测
   - 🇺🇸 美国-002·未测
   - 🇺🇸 美国-015·未测
   - 🇺🇸 美国-010·未测
   - 🇺🇸 美国-018·未测
-  - 🇺🇸 美国-024·未测
+  - 🇺🇸 美国-023·未测
   - 🇺🇸 美国-001·未测
   - 🇺🇸 美国-004·未测
   - 🇺🇸 美国-013·未测
-  - 🇺🇸 美国-023·未测
+  - 🇺🇸 美国-022·未测
   - 🇺🇸 美国-016·未测
   - 🇺🇸 美国-003·未测
   - 🇺🇸 美国-009·未测
@@ -3079,12 +3067,11 @@ proxy-groups:
   - 🇺🇸 美国-017
   - 🇺🇸 美国-012·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-019·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-025
-  - 🇺🇸 美国-021
-  - 🇺🇸 美国-006·未测
-  - 🇺🇸 美国-022·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-024
+  - 🇺🇸 美国-020
+  - 🇺🇸 美国-006
+  - 🇺🇸 美国-021·未测
   - 🇺🇸 美国-008
   tolerance: 20
   type: url-test
@@ -3094,7 +3081,7 @@ proxy-groups:
   proxies:
   - 🇭🇰 香港-002·未测
   - 🇭🇰 香港-005
-  - 🇭🇰 香港-004
+  - 🇭🇰 香港-004·未测
   - 🇭🇰 香港-003·未测
   - 🇭🇰 香港-001·未测
   tolerance: 20
@@ -3248,21 +3235,14 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇨🇳 中国
-  proxies:
-  - 🇨🇳 中国-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇷🇺 俄罗斯
   proxies:
   - 🇷🇺 俄罗斯-006·未测
-  - 🇷🇺 俄罗斯-003·未测
+  - 🇷🇺 俄罗斯-004·未测
   - 🇷🇺 俄罗斯-001·未测
   - 🇷🇺 俄罗斯-005·未测
-  - 🇷🇺 俄罗斯-004·未测
   - 🇷🇺 俄罗斯-002·未测
+  - 🇷🇺 俄罗斯-003
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -3276,20 +3256,6 @@ proxy-groups:
   - 🇦🇪 AE-006·未测
   - 🇦🇪 AE-005·未测
   - 🇦🇪 AE-004·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇦🇹 AT
-  proxies:
-  - 🇦🇹 AT-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇧🇪 BE
-  proxies:
-  - 🇧🇪 BE-001·未测
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -3314,26 +3280,13 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇨🇿 CZ
-  proxies:
-  - 🇨🇿 CZ-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇪🇸 ES
-  proxies:
-  - 🇪🇸 ES-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇫🇮 FI
   proxies:
   - 🇫🇮 FI-002·未测
-  - 🇫🇮 FI-004·未测
+  - 🇫🇮 FI-005·未测
   - 🇫🇮 FI-003·未测
   - 🇫🇮 FI-001
+  - 🇫🇮 FI-004
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -3356,14 +3309,6 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇮🇳 IN
-  proxies:
-  - 🇮🇳 IN-002·未测
-  - 🇮🇳 IN-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇮🇹 IT
   proxies:
   - 🇮🇹 IT-006
@@ -3375,20 +3320,6 @@ proxy-groups:
   - 🇮🇹 IT-003
   - 🇮🇹 IT-001
   - 🇮🇹 IT-004
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇱🇻 LV
-  proxies:
-  - 🇱🇻 LV-001
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇲🇾 MY
-  proxies:
-  - 🇲🇾 MY-001·未测
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -3423,14 +3354,6 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇷🇴 RO
-  proxies:
-  - 🇷🇴 RO-002·未测
-  - 🇷🇴 RO-001
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
   name: 🇸🇪 SE
   proxies:
   - 🇸🇪 SE-005·未测
@@ -3442,29 +3365,22 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/
 - interval: 300
-  name: 🇹🇷 TR
+  name: 🌐 其他地区
   proxies:
+  - 🇨🇳 中国-001·未测
+  - 🇦🇹 AT-001·未测
+  - 🇧🇪 BE-001·未测
+  - 🇨🇿 CZ-001·未测
+  - 🇪🇸 ES-001·未测
+  - 🇮🇳 IN-002·未测
+  - 🇮🇳 IN-001·未测
+  - 🇱🇻 LV-001
+  - 🇲🇾 MY-001·未测
+  - 🇷🇴 RO-002·未测
+  - 🇷🇴 RO-001
   - 🇹🇷 TR-001
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇺🇦 UA
-  proxies:
   - 🇺🇦 UA-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇻🇳 VN
-  proxies:
   - 🇻🇳 VN-001·未测
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇿🇦 ZA
-  proxies:
   - 🇿🇦 ZA-002·未测
   - 🇿🇦 ZA-001·未测
   tolerance: 20
@@ -3502,7 +3418,7 @@ proxy-groups:
   - 🇫🇷 法国-007
   - 🇫🇷 法国-009·未测
   - 🇺🇸 美国-011·未测
-  - 🇺🇸 美国-020·未测
+  - 🇺🇸 美国-019·未测
   - 🇵🇱 PL-001·未测
   - 🇵🇱 PL-002·未测
   - 🇺🇸 美国-002·未测
@@ -3536,7 +3452,7 @@ proxy-groups:
   - 🇫🇷 法国-014·未测
   - 🇩🇪 德国-025·未测
   - 🇩🇪 德国-042·未测
-  - 🇫🇮 FI-004·未测
+  - 🇫🇮 FI-005·未测
   - 🇩🇪 德国-048·未测
   - 🇸🇪 SE-002·未测
   - 🇫🇷 法国-006·未测
@@ -3560,7 +3476,7 @@ proxy-groups:
   - 🇧🇾 BY-002·未测
   - 🇧🇾 BY-001·未测
   - 🇧🇾 BY-003·未测
-  - 🇺🇸 美国-024·未测
+  - 🇺🇸 美国-023·未测
   - 🇩🇪 德国-008·未测
   - 🇩🇪 德国-010·未测
   - 🇩🇪 德国-009·未测
@@ -3582,7 +3498,7 @@ proxy-groups:
   - 🇨🇭 CH-001·未测
   - 🇺🇸 美国-004·未测
   - 🇺🇸 美国-013·未测
-  - 🇺🇸 美国-023·未测
+  - 🇺🇸 美国-022·未测
   - 🇻🇳 VN-001·未测
   - 🇦🇹 AT-001·未测
   - 🇬🇧 英国-010·未测
@@ -3676,15 +3592,15 @@ proxy-groups:
   - 🇱🇻 LV-001
   - 🇳🇱 NL-005
   - 🇺🇸 美国-012·未测
+  - 🇫🇮 FI-004
   - 🇸🇬 新加坡-001
   - 🇹🇷 TR-001
   - 🇹🇼 台湾-005·未测
   - 🇺🇸 美国-014·未测
-  - 🇺🇸 美国-019·未测
-  - 🇺🇸 美国-005·未测
-  - 🇺🇸 美国-025
-  - 🇺🇸 美国-021
-  - 🇺🇸 美国-006·未测
+  - 🇺🇸 美国-005
+  - 🇺🇸 美国-024
+  - 🇺🇸 美国-020
+  - 🇺🇸 美国-006
   - 🇯🇵 日本-003·未测
   - 🇯🇵 日本-008·未测
   - 🇯🇵 日本-010·未测
@@ -3707,7 +3623,7 @@ proxy-groups:
   - 🇳🇱 NL-007
   - 🇳🇱 NL-012
   - 🇳🇱 NL-008
-  - 🇺🇸 美国-022·未测
+  - 🇺🇸 美国-021·未测
   - 🇷🇴 RO-001
   - 🇺🇸 美国-008
   tolerance: 20
