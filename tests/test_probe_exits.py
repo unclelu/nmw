@@ -529,13 +529,13 @@ def test_build_country_groups_order_params_and_membership():
 def test_rebuild_groups_final_order_and_full_groups():
     nodes, attrs, names, entries, skeleton, clash_idx, meta_cfg, clash_cfg = _t7_cfgs()
     assert [g["name"] for g in meta_cfg["proxy-groups"]] == [
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI",
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
-        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION]
+        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🇳🇱 NL", "🌐 未知归属", "🤖 AI"]
     assert [g["name"] for g in clash_cfg["proxy-groups"]] == [
-        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI",
         "🚀 选择代理", "♻ 自动选择", "🔰 延迟最低", "✅ 手动选择",
-        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION]
+        "🌐 突破锁区", "🐟 漏网之鱼", "⛔ 广告拦截", _REGION,
+        "🇺🇸 美国", "🇹🇼 台湾", "🇩🇪 德国", "🇨🇳 中国", "🌐 未知归属", "🤖 AI"]
     for full in ("♻ 自动选择", "🔰 延迟最低", "✅ 手动选择"):
         assert _group(meta_cfg, full)["proxies"] == names
         assert _group(clash_cfg, full)["proxies"] == [names[i] for i in clash_idx]

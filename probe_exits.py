@@ -642,7 +642,8 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
     ⑤ 其余功能组 → 定义保留、成员逐项映射：节点名→新名（Clash 只留子集），旧国家组名按
        旧 disp→code→新 disp 替换（经 flag_for/display_name 组装，本版无该组则删项），
        组名与 DIRECT/REJECT 原样。
-    输出顺序：国家组（含未知组）+ 🤖 AI + 功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）。
+    输出顺序：功能组（保留骨架相对顺序，🗺️ 按骨架位置在内）→ 国家组（含未知组）→ 🤖 AI，
+    与轨道 A 骨架布局一致（🚀 选择代理居首、AI 殿后）。
     """
     copied = copy.deepcopy(skeleton_groups or [])
     version_entries = [entries[i] for i in version_indices]
@@ -695,7 +696,7 @@ def rebuild_groups(skeleton_groups: list[dict], entries, version_indices: list[i
         ai_group["proxies"] = list(ai_generated["proxies"])  # ③ 定义保留、只换成员
     else:
         ai_group = ai_generated
-    return country_generated + [ai_group] + functional_groups
+    return functional_groups + country_generated + [ai_group]
 
 
 def assert_invariants(meta_cfg, clash_cfg, entries, names, clash_indices) -> None:
