@@ -633,41 +633,26 @@ nodes:
   - HK
   name: 🇭🇰 香港3|@ripaojiedian
   status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_1|2.2MB/s
-  status: single
 - chosen: []
-  name: 🇳🇴NO_1|2.8MB/s
+  name: 🇨🇿CZ_1|1.2MB/s
   status: none
 - chosen: []
-  name: 🇫🇮FI_1|1.1MB/s
-  status: none
-- chosen:
-  - GB
-  name: 🇬🇧GB_1|1.2MB/s
-  status: single
-- chosen: []
-  name: 🇳🇱NL_1|2.4MB/s
+  name: 🇳🇱NL_2|1.4MB/s
   status: none
 - chosen:
   - DE
-  name: 🇩🇪DE_2|1000KB/s
+  name: 🇩🇪DE_1|1.1MB/s
   status: single
 - chosen:
-  - DE
-  name: 🇩🇪DE_3|1.4MB/s
+  - CH
+  name: 🇨🇭CH_1|1.1MB/s|K001-260618
   status: single
 - chosen: []
-  name: 🇬🇷GR_1|1.4MB/s
+  name: 🇮🇪IE_1|1.5MB/s|R002-260618
   status: none
-- chosen:
-  - SE
-  name: 🇸🇪SE_1|1.9MB/s
-  status: single
 - chosen:
   - US
-  name: 🇺🇸US_1|1.3MB/s
+  name: 🇺🇸US_1|2.8MB/s
   status: single
 - chosen:
   - DE
@@ -720,6 +705,9 @@ nodes:
   status: none
 - chosen: []
   name: 🇳🇱 荷兰 | NLD 5
+  status: none
+- chosen: []
+  name: 🇳🇴 挪威 | NOR
   status: none
 - chosen:
   - RU
@@ -794,9 +782,6 @@ nodes:
 - chosen: []
   name: BE_speednode_0001
   status: none
-- chosen: []
-  name: BR_speednode_0002
-  status: none
 - chosen:
   - DE
   name: DE_speednode_0003
@@ -814,11 +799,18 @@ nodes:
   - FR
   name: FR_speednode_0007
   status: single
+- chosen:
+  - GB
+  name: GB_speednode_0008
+  status: single
 - chosen: []
   name: IE_speednode_0009
   status: none
 - chosen: []
   name: IE_speednode_0010
+  status: none
+- chosen: []
+  name: NL_speednode_0014
   status: none
 - chosen: []
   name: NL_speednode_0015
@@ -850,11 +842,15 @@ nodes:
 - chosen: []
   name: RO_speednode_0024
   status: none
+- chosen:
+  - US
+  name: US_speednode_0027
+  status: single
 summary:
   conflict: 1
   none: 134
-  single: 109
-  total: 244
+  single: 108
+  total: 243
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -964,22 +960,22 @@ unclassified:
 - 🇿🇦[www.v2nodes.com] ss-ZA-13333993
 - 🇲🇾[www.v2nodes.com] trojan-MY-16250406
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
-- 🇳🇴NO_1|2.8MB/s
-- 🇫🇮FI_1|1.1MB/s
-- 🇳🇱NL_1|2.4MB/s
-- 🇬🇷GR_1|1.4MB/s
+- 🇨🇿CZ_1|1.2MB/s
+- 🇳🇱NL_2|1.4MB/s
+- 🇮🇪IE_1|1.5MB/s|R002-260618
 - 🇱🇻 拉脱维亚 | LVA
 - 🇳🇱 荷兰 | NLD
 - 🇳🇱 荷兰 | NLD 2
 - 🇳🇱 荷兰 | NLD 5
+- 🇳🇴 挪威 | NOR
 - 🇹🇷 土耳其 | TUR
 - BE_speednode_0001
-- BR_speednode_0002
 - DK_speednode_0004
 - DK_speednode_0005
 - DK_speednode_0006
 - IE_speednode_0009
 - IE_speednode_0010
+- NL_speednode_0014
 - NL_speednode_0015
 - NL_speednode_0016
 - NL_speednode_0017

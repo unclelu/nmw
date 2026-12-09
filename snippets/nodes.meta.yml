@@ -1204,12 +1204,11 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1.5MB/s
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1552,107 +1551,61 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_1|2.2MB/s
-  network: ws
-  port: 443
-  server: 18.173.205.64
-  servername: d2xs59pu74epaq.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2xs59pu74epaq.cloudfront.net
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J500M Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: '🇳🇴 挪威 | NOR #1'
-  network: ws
-  port: 443
-  server: 18.245.62.76
-  servername: d2a1gr4sy2alwn.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2a1gr4sy2alwn.cloudfront.net
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇫🇮FI_1|1.1MB/s
-  network: ws
-  port: 443
-  server: 18.64.46.166
-  servername: d2gxbug39qnklw.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2gxbug39qnklw.cloudfront.net
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-  xudp: true
-- name: GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
+- name: BR_speednode_0002
+  password: None
+  port: 9443
+  server: 152.233.16.174
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0014
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: 🇳🇱NL_2|1.4MB/s
+  network: xhttp
   port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
+  server: speedtest.velaroorts.ir
+  servername: speedtest.velaroorts.ir
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_3|1.4MB/s
+  uuid: 9d8bab78-bd7d-44e9-a5c4-75a71a6d5826
+  xhttp-opts:
+    host: speedtest.velaroorts.ir
+    mode: stream-one
+    no-grpc-header: true
+    path: /tulip
+    reuse-settings:
+      h-keep-alive-period: 19
+      max-connections: '6'
+    x-padding-bytes: 100-1000
+  xudp: true
+- name: 🇩🇪DE_1|1.1MB/s
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇬🇷GR_1|1.4MB/s
-  port: 443
-  server: 149.22.85.65
+- name: 🇨🇭CH_1|1.1MB/s|K001-260618
+  port: 9443
+  server: 149.88.27.33
   skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇸🇪SE_1|1.9MB/s
+- name: 🇮🇪IE_1|1.5MB/s|R002-260618
   port: 443
-  server: 146.70.242.130
+  server: 149.88.96.12
   skip-cert-verify: true
-  sni: 146.70.242.130
+  sub_tag: R002-260618
   tls: true
   type: http
-- name: 🇺🇸US_1|1.3MB/s
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_1|2.8MB/s
   password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
   port: 443
   server: 2bf1e5af-tdsv40-tf8z9r-1pr35.se.oshuawei.com
@@ -1838,6 +1791,22 @@ proxies:
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
     path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇳🇴 挪威 | NOR #1'
+  network: ws
+  port: 443
+  server: 18.245.62.76
+  servername: d2a1gr4sy2alwn.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  ws-opts:
+    headers:
+      Host: d2a1gr4sy2alwn.cloudfront.net
+    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
 - alpn:
   - h2
   - http/1.1
@@ -2083,14 +2052,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: BR_speednode_0002
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
@@ -2128,6 +2089,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: GB_speednode_0008
+  port: 443
+  server: 212.102.63.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: IE_speednode_0009
   port: 443
   server: 34.249.214.108
@@ -2138,6 +2106,13 @@ proxies:
 - name: IE_speednode_0010
   port: 443
   server: 18.200.158.139
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0014
+  port: 443
+  server: 149.36.51.129
   skip-cert-verify: true
   tls: true
   type: http
@@ -2219,6 +2194,13 @@ proxies:
   password: None
   port: 9002
   server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
