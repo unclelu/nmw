@@ -26,33 +26,10 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- alpn:
-  - h3
-  congestion-controller: bbr
-  disable-sni: false
-  name: 🇭🇰 香港 | HKG 2
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  port: 443
-  reduce-rtt: false
-  request-timeout: 0
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  type: tuic
-  udp-relay-mode: native
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #2'
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 103.252.119.122
-  servername: senflarelink-node-nwz76h.pages.dev
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇭🇰 香港 | HKG #1'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
   udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-nwz76h.pages.dev
-    path: /
