@@ -1,9 +1,11 @@
 """本地实测版节点列表（probe_exits）：按真实出口归属重命名节点。
 
 设计见 docs/local-verified-exit-design.md。本文件按六层单文件组织：
-① CONFIG ② 服务器解析 ③ 探测引擎 ④ 归属决策 ⑤ 命名 ⑥ 输出构建。
-本任务仅落地 ① 的 CONFIG 区、CLI 解析与输入加载骨架，main 仅打印
-input 计数；后续任务逐层补全。
+① CONFIG ② 服务器解析 ③ 探测引擎 ④ 归属决策 ⑤ 命名 ⑥ 输出构建
+⑥ 输出构建含 OutputBuilder A/B/C 三段。六层已全部落地，run_probe 串联
+加载→服务器解析→拨测→归属决策→命名→分组重建与六条断言→原子写出→
+附录 C 对账打印（--dry-run 跳过写出、只打印对账与逐节点映射摘要）；
+main 为 CLI 入口，退出码即 run_probe 返回值。
 """
 
 # Task 5 毒化样本验证结论（2026-12-09，mihomo v1.19.34，本机实测）：
@@ -25,6 +27,7 @@ import ipaddress
 import os
 import socket
 import subprocess
+import sys
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -840,17 +843,25 @@ def write_outputs_atomically(outputs: dict[str, str]) -> None:
 
 
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
-    """读取轨道 A 产出的 list.meta.yml 与 list.yml，返回 (meta, clash)。"""
+    """读取轨道 A 产出的 list.meta.yml 与 list.yml，返回 (meta, clash)。
+
+    safe_load 结果为 None（空文件/纯空 YAML）抛 ValueError 并在消息中指明
+    路径，防止上层对 None 调 .get 时以难定位的 AttributeError 崩溃。
+    """
     with open(meta_path, encoding="utf-8") as f:
         meta = yaml.safe_load(f)
+    if meta is None:
+        raise ValueError(f"输入文件为空（空文件或纯空 YAML），无法加载: {meta_path}")
     with open(clash_path, encoding="utf-8") as f:
         clash = yaml.safe_load(f)
+    if clash is None:
+        raise ValueError(f"输入文件为空（空文件或纯空 YAML），无法加载: {clash_path}")
     return meta, clash
 
 
 def parse_args(argv) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="本地实测版节点列表：按真实出口归属重命名节点（骨架阶段仅打印 input 计数）"
+        description="本地实测版节点列表：按真实出口归属重命名节点"
     )
     parser.add_argument(
         "--limit", type=int, default=None,
@@ -871,11 +882,127 @@ def parse_args(argv) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
+# ── 主流程编排层（设计 §11 脚本边界与附录 C）：六层串联 + 对账输出 + dry-run ──
+
+# 附录 C reason 行五键恒显顺序（零填充），与设计逐字一致。
+_REASON_KEYS = ("timeout", "connect", "protocol", "http", "parse")
+
+
+def format_reconciliation(probes, attributions, server_countries, txt_dropped, geoip_available) -> str:
+    """附录 C 五线对账串（逐字形状，reason 五键恒显、零填充）。
+
+    exit/server/unknown 按 attributions.source 计数；mismatch 只计 ok 且
+    server 非 None 且 exit_country != server_country 者；reason 只计失败
+    探测（ok=False）的五键归类；geoip 取 resolver.available 的 ok/missing。
+    """
+    counts = {"exit": 0, "server": 0, "unknown": 0}
+    for attr in attributions:
+        if attr.source in counts:
+            counts[attr.source] += 1
+    mismatch = 0
+    for probe, server_country in zip(probes, server_countries):
+        if probe.ok and server_country is not None and probe.exit_country != server_country:
+            mismatch += 1
+    reasons = {key: 0 for key in _REASON_KEYS}
+    for probe in probes:
+        if not probe.ok and probe.reason in reasons:
+            reasons[probe.reason] += 1
+    return "\n".join([
+        f"input={len(attributions)} exit={counts['exit']} "
+        f"server={counts['server']} unknown={counts['unknown']}",
+        f"txt_dropped={txt_dropped}",
+        f"mismatch={mismatch}",
+        f"geoip={'ok' if geoip_available else 'missing'}",
+        "reason: " + " ".join(f"{key}={reasons[key]}" for key in _REASON_KEYS),
+    ])
+
+
+def _yaml_text(cfg) -> str:
+    """yaml 写出文本形状与轨道 A 一致以利对照（fetch.py:1724 现行形状，sort_keys 不另加参数）。"""
+    return yaml.dump(cfg, allow_unicode=True).replace("!!str ", "")
+
+
+def run_probe(meta_path, clash_path, *, limit=None, dry_run=False, probe_engine=None,
+              server_resolver=None, out_dir=".") -> int:
+    """六层串联主流程并返回进程退出码（设计 §11/附录 C）。
+
+    编排顺序钉死：取 resolver/engine（注入或默认）→ load_inputs → meta
+    nodes 按 limit 截取前 N → 输入为 0 时打印全零对账行返回 1 不写文件 →
+    resolve_many → probe_all → 逐节点 decide → build_names →
+    entries=[(node, attr, new_name)]（下标贯穿，禁以显示名作键）→
+    filter_clash_indices → 两版 cfg 构建（meta 全集/clash 子集，各自骨架
+    其余键与 rules 原样保留）→ assert_invariants → 非 dry_run 时原子写出
+    三件套 → 打印对账行（dry_run 在对账行之外另逐节点打印映射摘要行）。
+
+    错误分层：AssertionError（六条断言）在本函数内捕获，向 stderr 打印含
+    条号的完整消息、仍打印对账行、返回 1、不写文件；ProbeEngine 的
+    RuntimeError（启子进程/就绪失败）不捕获、整轮冒泡（此时必然未写文件，
+    符合设计 §12 整轮快速失败）。
+    """
+    resolver = server_resolver if server_resolver is not None else ServerGeoResolver(CONFIG["GEOIP_DB"])
+    engine = probe_engine if probe_engine is not None else ProbeEngine()
+    meta, clash = load_inputs(meta_path, clash_path)
+    nodes = list(meta.get("proxies") or [])
+    sliced = nodes[:limit] if limit is not None else nodes
+    if not sliced:
+        print(format_reconciliation([], [], [], 0, resolver.available))
+        return 1
+    server_countries = resolver.resolve_many(
+        [str(node.get("server") or "") for node in sliced]
+    )
+    probes = engine.probe_all(sliced)
+    attributions = [
+        AttributionResolver.decide(probe, server_country)
+        for probe, server_country in zip(probes, server_countries)
+    ]
+    names = build_names(sliced, attributions)
+    entries = list(zip(sliced, attributions, names))
+    clash_indices = filter_clash_indices(sliced)
+    meta_out = copy.deepcopy(meta)
+    meta_out["proxies"] = apply_names(sliced, names)
+    meta_out["proxy-groups"] = rebuild_groups(
+        meta.get("proxy-groups") or [], entries, list(range(len(sliced)))
+    )
+    clash_out = copy.deepcopy(clash)
+    clash_out["proxies"] = apply_names(
+        [sliced[i] for i in clash_indices], [names[i] for i in clash_indices]
+    )
+    clash_out["proxy-groups"] = rebuild_groups(
+        clash.get("proxy-groups") or [], entries, clash_indices
+    )
+    txt_text, txt_dropped = build_txt(meta_out["proxies"])
+    reconciliation = format_reconciliation(
+        probes, attributions, server_countries, txt_dropped, resolver.available
+    )
+    try:
+        assert_invariants(meta_out, clash_out, entries, names, clash_indices)
+    except AssertionError as exc:
+        print(str(exc), file=sys.stderr)
+        print(reconciliation)
+        return 1
+    if not dry_run:
+        out = Path(out_dir)
+        write_outputs_atomically({
+            str(out / CONFIG["OUTPUT_META"]): _yaml_text(meta_out),
+            str(out / CONFIG["OUTPUT_CLASH"]): _yaml_text(clash_out),
+            str(out / CONFIG["OUTPUT_TXT"]): txt_text,
+        })
+    print(reconciliation)
+    if dry_run:
+        for node, attr, new_name in entries:
+            # 旧名指输入节点原 name；禁打印任何凭据字段值（password/uuid 等）
+            print(f"{node.get('name') or ''} -> {new_name} [{attr.source}]")
+    return 0
+
+
 def main(argv=None) -> int:
     args = parse_args(argv)
-    meta, _clash = load_inputs(args.meta, args.clash)
-    print(f"input={len(meta.get('proxies') or [])}")
-    return 0
+    try:
+        return run_probe(args.meta, args.clash, limit=args.limit, dry_run=args.dry_run)
+    except ValueError as exc:
+        # 仅收口 load_inputs 空文档等 ValueError 面：stderr 打印消息、返回 1（其余异常不扩捕获面）
+        print(str(exc), file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":
