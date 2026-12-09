@@ -13,3 +13,21 @@ def test_parse_args_limit_and_dry_run():
     from probe_exits import parse_args
     a = parse_args(["--limit", "20", "--dry-run"])
     assert a.limit == 20 and a.dry_run is True
+
+import pytest
+from probe_exits import AttributionResolver, ProbeResult, normalize_country
+
+@pytest.mark.parametrize("probe,server,exp_code,exp_src", [
+    (ProbeResult(True, "1.2.3.4", "DE", ""), "US", "DE", "exit"),     # 中转：出口优先于服务器
+    (ProbeResult(True, "1.2.3.4", "DE", ""), None, "DE", "exit"),
+    (ProbeResult(False, None, None, "timeout"), "US", "US", "server"),
+    (ProbeResult(False, None, None, "connect"), None, None, "unknown"),
+])
+def test_decide_full_table(probe, server, exp_code, exp_src):
+    a = AttributionResolver.decide(probe, server)
+    assert (a.country_code, a.source) == (exp_code, exp_src)
+
+@pytest.mark.parametrize("raw,exp", [("UK", "GB"), (" uk ", "GB"), ("de", "DE"),
+                                      ("USA", None), ("", None), (None, None), ("D1", None)])
+def test_normalize_country(raw, exp):
+    assert normalize_country(raw) == exp
