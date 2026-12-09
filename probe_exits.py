@@ -7,6 +7,8 @@ input 计数；后续任务逐层补全。
 """
 
 import argparse
+from dataclasses import dataclass
+from typing import Literal
 
 import yaml
 
@@ -43,6 +45,51 @@ CONFIG = {
         "RU": "🇷🇺 俄罗斯",
     },
 }
+
+# ── ④ 归属决策层（设计 §5）：纯函数，无 I/O、无时间依赖 ──
+
+
+@dataclass
+class ProbeResult:
+    ok: bool
+    exit_ip: str | None
+    exit_country: str | None
+    reason: str
+
+
+@dataclass
+class Attribution:
+    country_code: str | None
+    source: Literal["exit", "server", "unknown"]
+
+
+# 附录 A 别名表：trace 与 GeoIP 两路共用此一规范化函数，禁止两处各写别名。
+_COUNTRY_ALIASES = {"UK": "GB"}
+
+
+def normalize_country(code: str | None) -> str | None:
+    """规范化国家码：None→None；strip+upper；别名映射；非二字 A-Z→None。"""
+    if code is None:
+        return None
+    normalized = code.strip().upper()
+    if normalized in _COUNTRY_ALIASES:
+        return _COUNTRY_ALIASES[normalized]
+    if len(normalized) != 2 or not all("A" <= ch <= "Z" for ch in normalized):
+        return None
+    return normalized
+
+
+class AttributionResolver:
+    """按设计 §5.2 全表决策归属：exit 优先，其次 server，最后 unknown。"""
+
+    @staticmethod
+    def decide(probe: ProbeResult, server_country: str | None) -> Attribution:
+        # §5.1 约定 exit_country 已由生产者规范化，此处原样取值、不回退。
+        if probe.ok:
+            return Attribution(probe.exit_country, "exit")
+        if server_country is not None:
+            return Attribution(server_country, "server")
+        return Attribution(None, "unknown")
 
 
 def load_inputs(meta_path: str, clash_path: str) -> tuple[dict, dict]:
