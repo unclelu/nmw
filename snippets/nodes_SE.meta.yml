@@ -1,36 +1,384 @@
 proxies:
+- auth: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  name: '🇳🇱 荷兰 | NLD #13'
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  skip-cert-verify: true
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: 'Channel : @Daily_Configs #118'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 29571
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: 'Channel : @Daily_Configs #1 #2'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 52819
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- alpn:
+  - h2
+  - http/1.1
+  name: '🚹96@v2ray_configs_pools #1'
+  password: 7b3109586b86483e3cfbe7acf298df37
+  port: 2083
+  server: 77.216.138.73
+  sni: v.bitfabric.cam
+  type: trojan
+- grpc-opts:
+    grpc-service-name: grpc-health-check
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #470'
+  network: grpc
+  password: 9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy
+  port: 2084
+  server: 153.52.153.2
+  sni: login.vk.com
+  type: trojan
+- name: '✅ t.me/bigAVPN ایران آزاد 👑 #16'
+  network: tcp
+  password: bkod2kzcke1rgm5u
+  port: 8054
+  server: 56.228.1.76
+  sni: buckeye-retail-website.amazon.com
+  type: trojan
+- name: '@V2ray_confiig #132'
+  network: tcp
+  password: bkod2kzcke1rgm5u
+  port: 8054
+  server: 56.228.1.76
+  sni: us.amazon.com
+  type: trojan
+- encryption: none
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #47'
+  network: ws
+  port: 80
+  server: 185.146.173.59
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: digi--v2raycncfs.RadioTeHran.oRG.
+    path: /Digiv2ray-
+- encryption: none
+  name: 'MTN #3'
+  network: ws
+  port: 80
+  server: 185.146.173.59
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: digi--v2raycncfs.RadioTeHran.oRG.
+    path: /Digiv2ray-
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 'Channel : @Daily_Configs #113'
+  network: tcp
+  port: 2080
+  server: 56.228.1.76
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 4bf21c3c-b27c-457c-8dd3-41b32b13b011
+- name: '🔥Join+Telegram:@Farah_VPN🟣 #103'
+  network: ws
+  port: 8080
+  server: 185.146.173.37
+  tls: false
+  type: vless
+  uuid: 4cac189c-5611-4cfa-9946-bf1b2b3d152c
+  ws-opts:
+    headers:
+      Host: xn--047h.iman-v2ray.sbs.
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.hQz2h5eNZ_8ZqKnlqVxyHNDnBNkoR2BUHHfxtoQDSFQ
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #435'
+  network: tcp
+  port: 443
+  server: 51.21.127.61
+  tls: false
+  type: vless
+  uuid: 59dcf86b-3174-4ea4-83a3-307b618554d2
+- encryption: none
+  name: canfingV2rayNG-253
+  network: tcp
+  port: 20873
+  server: angel.wowwow851.ir
+  tls: false
+  type: vless
+  uuid: 5e09cbb4-6bdf-417f-837e-1c3359d20a37
+- encryption: mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk
+  name: filembad-313
+  network: tcp
+  port: 7104
+  server: credit.last-man-app.tokenized.name
+  tls: false
+  type: vless
+  uuid: 8fb02214-05dc-447a-8fa2-5d8285d09024
+  ws-opts:
+    headers:
+      Host: amp-api-edge.apps.apple.com
 - client-fingerprint: firefox
+  encryption: none
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  name: '🇨🇭 Switzerland - Unknown | 138... #1'
   network: grpc
   port: 48115
   server: 138.124.86.230
   servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
+  ws-opts:
+    path: 138-124-86-230-sslip-io
+- encryption: none
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #27'
+  network: ws
+  port: 80
+  server: 185.146.173.59
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: digi--v2raycncfs.RadioTeHran.oRG.
+    path: /Digiv2ray-
+- encryption: mlkem768x25519plus.native.0rtt.OoKTGnQ1ml0_msLXeuPK72_W2FqDaEZmMtS-bwqI8gg
+  name: 'Cephalon_ala-[11] #1'
+  network: httpupgrade
+  port: 2095
+  server: 185.146.173.206
+  tls: false
+  type: vless
+  uuid: fa2406f0-e820-4954-b24e-df52012ef4a6
+  ws-opts:
+    headers:
+      Host: war.does.not.determine.who.is.right_only.who.is.left.2.0.2.6.cEphAlon.BeauTy
+    path: /@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala-@cephalon_ala?ed=1024
+- name: 'WS1-Config #2'
+  network: ws
+  port: 80
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: 15.ftp.debian.org.www.speedtest.net.免费上网69.Site.
+    path: /Telegram-ipV2Ray?ed=2048
+- name: '🔥Join+Telegram:@Farah_VPN🟣 #66'
+  network: ws
+  port: 80
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: 16.ftp.debian.org.www.speedtest.net.免费上网68.Site.
+    path: /Telegram-ipV2Ray?ed=2048
+- encryption: none
+  name: 'WS-Config #1'
+  network: ws
+  port: 80
+  server: 185.146.173.59
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: www.cafebazaar.ir.www.myket.ir.免费上网69.site.
+    path: /Telegram-ipV2Ray?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 Sweden - Stockholm | 138.19... #2'
+  network: tcp
+  port: 1270
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 Sweden - Stockholm | 62.93.... #5'
+  network: tcp
+  port: 1270
+  server: 62.93.166.184
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: none
+  name: '🇸🇪_SE_瑞典 #1'
+  network: ws
+  port: 80
+  server: 185.146.173.92
+  tls: false
+  type: vmess
+  uuid: 3a71b42c-66d2-44ad-8a80-668d4f4339ea
+  ws-opts:
+    headers:
+      Host: Nl2.vmess.site.
+    path: /vmess#DONT-FORGET-TO-SUPPORT-SSHMAX.NET-TO-KEEP-THIS-SERVER-ALIVE
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇸🇪 瑞典 | ss | 21
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21655
+  server: credit.last-man-app.tokenized.name
   type: ss
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: '🇸🇪 瑞典 | SWE #2'
-  network: xhttp
+- cipher: 2022-blake3-aes-256-gcm
+  name: filembad-22
+  password: 2J1VsfKbO9YmQm+SsP7e3kaz40BkfYPa9RDbvaMM8Tw=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21654
+  server: credit.last-man-app.tokenized.name
+  type: ss
+- cipher: 2022-blake3-aes-256-gcm
+  name: filembad-23
+  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  port: 21652
+  server: credit.last-man-app.tokenized.name
+  type: ss
+- name: '🇸🇪 SE | VLESS | @free_vip3 #5 ...'
+  network: ws
+  port: 8080
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: 13fdda6f-f5c9-499a-826c-d99bfacdcc23
+  ws-opts:
+    headers:
+      Host: Kanal-polproxy.Vipnufilter.Online.
+    path: /telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048
+- name: '🇸🇪 SE | VLESS | @free_vip3 #6 ...'
+  network: ws
+  port: 8080
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: 726c7800-a083-4b83-b9cf-9a9872ea1fcb
+  ws-opts:
+    headers:
+      Host: Kanal-polproxy.Vipnufilter.Online.
+    path: /telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048
+- encryption: none
+  name: 🇸🇪 SE | VLESS | @serverv2ray00...
+  network: ws
+  port: 80
+  server: 185.146.173.59
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: SvnTeamV2rayGm7.7.7.7.ir.Com.Site.xn--fhq0laa256bac7403eea044azr5g.CoM.
+    path: /SvnTeam-TeleGram-ChaNnel-VIP?ed=2048
+- encryption: none
+  name: 🇸🇪 SE | VLESS | @realvpnmaster...
+  network: ws
+  port: 2095
+  server: 185.146.173.185
+  tls: false
+  type: vless
+  uuid: db5a8d71-b3f3-4e5c-a2a9-e7f78c9d141c
+  ws-opts:
+    headers:
+      Host: V2ray-_-_-_-_-_-ShhProxy.TelegramChannelJoinBede.com.
+    path: /
+- name: '🇸🇪 SE | VLESS | @free_vip3 #4 ...'
+  network: ws
+  port: 8080
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: fbc325f6-1d61-4c1e-8752-9e12b5463f82
+  ws-opts:
+    headers:
+      Host: Kanal-polproxy.Vipnufilter.Online.
+    path: /telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048
+- encryption: none
+  name: '🇸🇪 SE | VLESS | @realvpnmaster... #1'
+  network: ws
+  port: 80
+  server: 185.146.173.237
+  tls: false
+  type: vless
+  uuid: 8044d53d-2efb-4cc7-9587-4c95caa5ab56
+  ws-opts:
+    headers:
+      Host: www.iran.ir.科斯涅過濾器.website.
+    path: /rxv2ray-rxv2ray-rxv2ray-rxv2ray?ed=2048
+- name: '🇸🇪 SE | VLESS | @kurd_v2ray #1...'
+  network: ws
+  port: 2095
+  server: 185.146.173.68
+  tls: false
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: QUENTIN--_--DiG.radiotehran.org.
+    path: /DigiconnecT?ed=1024
+- name: '🇸🇪 SE | VLESS | @free_vip3 #2 ...'
+  network: ws
+  port: 8080
+  server: 185.146.173.58
+  tls: false
+  type: vless
+  uuid: 89f86124-a711-4751-9363-4083834dabf5
+  ws-opts:
+    headers:
+      Host: 15.v2ray.mihanyas.ir.mbj.farsroid.com.xn--fhq0la447aac5504dea701axr1g.online.
+    path: /telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn,telegram-@Sobi_Vpn?ed=2048
+- name: 🇸🇪SE-95.143.196.32-5701
+  password: FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF
   port: 443
-  server: url.valuenethealth.ir
-  servername: sni.valuenethealth.ir
+  server: 95.143.196.32
+  type: trojan
+- cipher: aes-256-cfb
+  name: 🇸🇪SE-37.19.222.213-7929
+  password: asdKkaskJKfnsa
+  port: 443
+  server: 37.19.222.213
+  type: ss
+- client-fingerprint: firefox
+  encryption: none
+  name: '🇸🇪 Sweden - Stockholm | 51.20.... #1'
+  network: ws
+  port: 443
+  server: 51.20.160.11
+  servername: uk1.connectsuite.org
   tls: true
   type: vless
-  udp: true
-  uuid: e1d26d48-1485-f0af-3289-c4b4eeead539
-  xhttp-opts:
-    host: zormqavel.global.ssl.fastly.net
-    mode: auto
-    path: /
-    x-padding-bytes: 32-256
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
+- name: 🇸🇪SE_1|1.9MB/s
+  port: 443
+  server: 146.70.242.130
+  skip-cert-verify: true
+  sni: 146.70.242.130
+  tls: true
+  type: http

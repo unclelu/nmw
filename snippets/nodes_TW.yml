@@ -1,5 +1,19 @@
 proxies:
-- name: 台湾1|@ripaojiedian
+- alterId: 0
+  cipher: auto
+  name: 'TW 🇹🇼 | @Raydikalx | C3EB50 #1'
+  network: ws
+  port: 443
+  server: 9641684.sdf65h4.top
+  servername: 9641684.sdf65h4.top
+  tls: true
+  type: vmess
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
+  ws-opts:
+    headers:
+      Host: 9641684.sdf65h4.top
+    path: /
+- name: '台湾1|@ripaojiedian #3'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -8,3 +22,65 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: 'TW TROJAN-29 | free-nodes #1'
+  network: ws
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
+  ws-opts:
+    path: '%2Fimages'
+- name: 🇹🇼TW-60.250.80.31-3853
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.cn.ua
+  type: trojan
+- name: 🇹🇼TW-122.118.140.2-0532
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  ws-opts:
+    path: /images
+- name: 🇹🇼TW-1.165.16.6-0557
+  network: ws
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
+  ws-opts:
+    path: /images
+- name: 🇹🇼TW-60.250.80.31-3578
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.if.ua
+  type: trojan
+- name: 🇹🇼TW-60.250.80.130-3600
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.org.ua
+  type: trojan
+- name: 🇹🇼TW-220.128.128.151-3921
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.com.ua
+  type: trojan
+- name: 🇹🇼TW-220.128.128.151-3464
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.co.ua
+  type: trojan
+- name: 🇹🇼TW-60.250.80.31-3702
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.ivano-frankivsk.ua
+  type: trojan
+- name: 🇹🇼TW-60.250.80.130-3658
+  password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
+  port: 8443
+  server: official.taipeicitygovernment.dp.ua
+  type: trojan
