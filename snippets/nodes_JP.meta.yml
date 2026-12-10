@@ -18,74 +18,74 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- auth: y_iguPbmt1aEvbZFSjVbv17k
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
   name: '🇯🇵 日本 | JPN #1'
-  password: y_iguPbmt1aEvbZFSjVbv17k
+  password: a2iewLmdr9DyvEkdvTFpPNBP
   port: 443
-  server: starlink-fjp7.1card.cc
+  server: starlink-fjp6.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
   name: '🇯🇵 日本 | JPN #2'
-  password: CG-LPMl3zidAEVb2mib0SPkW
+  password: 224KGDpajJ8B4SYqxtC-lfh2
   port: 443
-  server: starlink-fjp8.1card.cc
+  server: starlink-fjp2.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+- auth: a2iewLmdr9DyvEkdvTFpPNBP
   name: '🇯🇵 日本 | JPN #3'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  password: a2iewLmdr9DyvEkdvTFpPNBP
   port: 443
-  server: starlink-fjp3.1card.cc
+  server: starlink-fjp2.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+- auth: fozIZtH5Plx3_baKO2REFvHq
   name: '🇯🇵 日本 | JPN #4'
-  password: jdKAsg6qEbypIQ7JZv6QAGXZ
-  port: 443
-  server: starlink-fjp3.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: eoVTZqnEizU6AT5poBZD2DHI
-  name: '🇯🇵 日本 | JPN #5'
-  password: eoVTZqnEizU6AT5poBZD2DHI
+  password: fozIZtH5Plx3_baKO2REFvHq
   port: 443
   server: starlink-fjp4.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: '🇯🇵 日本 | JPN #6'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: '🇯🇵 日本 | JPN #5'
+  password: xtEhO9PxYujukjjVhHgsPhc7
   port: 443
   server: starlink-fjp8.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: '🇯🇵 日本 | JPN #7'
-  password: H0HtGAr01NqMADjEdV3NZg0k
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇯🇵 日本 | JPN #6'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
   port: 443
-  server: starlink-fjp3.1card.cc
+  server: starlink-fjp5.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: '🇯🇵 日本 | JPN #8'
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: '🇯🇵 日本 | JPN #7'
+  password: MxVP5vREzh_ugO-cdR8F7udW
   port: 443
-  server: starlink-fjp4.1card.cc
+  server: starlink-fjp5.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: '🇯🇵 日本 | JPN #8'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fjp1.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false

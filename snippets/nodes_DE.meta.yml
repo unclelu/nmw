@@ -79,13 +79,14 @@ proxies:
       Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+  name: '🇩🇪 德国 | DEU #5'
   network: tcp
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
   tls: true
   type: vless
+  udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     path: /
@@ -161,56 +162,54 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 2tGvJsF7BayQpvr071fYtIYo
-  name: '🇩🇪 德国 | DEU #1'
-  password: 2tGvJsF7BayQpvr071fYtIYo
-  port: 443
-  server: starlink-fde3.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇩🇪 德国 | DEU #2'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-fde1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: '🇩🇪 德国 | DEU #3'
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-fde3.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇩🇪 德国 | DEU #4'
+  name: '🇩🇪 德国 | DEU #1'
   password: n1COk2K1Imo1pf3rIGqxPl7R
   port: 443
-  server: starlink-fde1.251313.xyz
+  server: starlink-fde2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: '🇩🇪 德国 | DEU #5'
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: '🇩🇪 德国 | DEU #4'
+  password: xtEhO9PxYujukjjVhHgsPhc7
   port: 443
-  server: starlink-fde3.251313.xyz
+  server: starlink-fde2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: y_iguPbmt1aEvbZFSjVbv17k
+- auth: fozIZtH5Plx3_baKO2REFvHq
   name: '🇩🇪 德国 | DEU #6'
-  password: y_iguPbmt1aEvbZFSjVbv17k
+  password: fozIZtH5Plx3_baKO2REFvHq
   port: 443
   server: starlink-fde3.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #7'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.64.168
+  type: ss
+  udp: true
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇩🇪 德国 | DEU #8'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-fde2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: '🇩🇪 德国 | DEU #9'
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-fde2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false

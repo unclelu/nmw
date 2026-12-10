@@ -41,42 +41,6 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '🇫🇷 法国 | FRA #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: '🇫🇷 法国 | FRA #2'
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇫🇷 法国 | FRA #3'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-ffr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇫🇷 法国 | FRA #4'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-ffr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

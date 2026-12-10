@@ -70,43 +70,27 @@ proxies:
   port: 19999
   server: 38.128.66.32
   type: ss
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
+- auth: fozIZtH5Plx3_baKO2REFvHq
   name: '🇺🇸 美国 | USA #1'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  password: fozIZtH5Plx3_baKO2REFvHq
   port: 443
-  server: starlink-fus10.6send.com
+  server: starlink-fus5.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
   name: '🇺🇸 美国 | USA #2'
-  network: xhttp
+  password: n1COk2K1Imo1pf3rIGqxPl7R
   port: 443
-  server: d3.fu-2.ccwu.cc
-  servername: d3.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
-  xhttp-opts:
-    host: d3.fu-2.ccwu.cc
-    mode: auto
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: '🇺🇸 美国 | USA #3'
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-fus6.6send.com
+  server: starlink-fus5.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: '🇺🇸 美国 | USA #4'
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+- auth: G56238Q0EQESm3j5LFzql2DR
+  name: '🇺🇸 美国 | USA #3'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
   server: starlink-fus9.6send.com
   skip-cert-verify: true
@@ -114,181 +98,223 @@ proxies:
   tls: false
   type: hysteria2
 - auth: MxVP5vREzh_ugO-cdR8F7udW
-  name: '🇺🇸 美国 | USA #5'
+  name: '🇺🇸 美国 | USA #4'
   password: MxVP5vREzh_ugO-cdR8F7udW
   port: 443
-  server: starlink-fus3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: '🇺🇸 美国 | USA #6'
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fus8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: ya-5J_WiHKymL-bowVHNsEvs
-  name: '🇺🇸 美国 | USA #7'
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  port: 443
   server: starlink-fus2.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: 🇺🇸 美国 | USA 8
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
-  network: ws
-  port: 443
-  server: t2.w-8.de5.net
-  servername: t2.w-8.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
-  ws-opts:
-    headers:
-      Host: t2.w-8.de5.net
-    path: /cAZEFdwMKxCQ5Ururch94
-- auth: NJpH2C2BFTiRi56XH3yc-OMc
-  name: '🇺🇸 美国 | USA #9'
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  port: 443
-  server: starlink-fus2.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #10'
-  network: xhttp
-  port: 443
-  server: g1.c0-8.ccwu.cc
-  servername: g1.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  xhttp-opts:
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- auth: eBYW7IVJq8xjvu-e5uajfe3w
-  name: '🇺🇸 美国 | USA #12'
-  password: eBYW7IVJq8xjvu-e5uajfe3w
-  port: 443
-  server: starlink-fus4.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: '🇺🇸 美国 | USA #13'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fus7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #14'
-  network: xhttp
-  port: 443
-  server: g1.c0-8.ccwu.cc
-  servername: g1.c0-8.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  xhttp-opts:
-    host: g1.c0-8.ccwu.cc
-    mode: auto
-    path: /YeG2uPgJMiscgv4o
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: '🇺🇸 美国 | USA #15'
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fus3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #16'
-  network: xhttp
-  port: 443
-  server: r5.w-5.de5.net
-  servername: r5.w-5.de5.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
-  xhttp-opts:
-    host: r5.w-5.de5.net
-    mode: auto
-    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
-- auth: eBYW7IVJq8xjvu-e5uajfe3w
-  name: '🇺🇸 美国 | USA #17'
-  password: eBYW7IVJq8xjvu-e5uajfe3w
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: '🇺🇸 美国 | USA #5'
+  password: xtEhO9PxYujukjjVhHgsPhc7
   port: 443
   server: starlink-fus9.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: 2tGvJsF7BayQpvr071fYtIYo
-  name: '🇺🇸 美国 | USA #18'
-  password: 2tGvJsF7BayQpvr071fYtIYo
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: '🇺🇸 美国 | USA #6'
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-fus5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: '🇺🇸 美国 | USA #7'
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-fus4.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #8'
+  network: ws
+  port: 443
+  server: rab.bsbb.cc
+  servername: rab.bsbb.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: afa0b6da-c2a7-4938-8de4-671f16fed06e
+  ws-opts:
+    headers:
+      Host: rab.bsbb.cc
+    path: /vless
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #9'
+  network: xhttp
+  port: 443
+  server: s1.fu-2.ccwu.cc
+  servername: s1.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6822f33c-55b0-41b1-8f96-644869942882
+  xhttp-opts:
+    host: s1.fu-2.ccwu.cc
+    mode: auto
+    path: /ipoAYNPrIqf132Dj6oj9Ti
+- auth: G56238Q0EQESm3j5LFzql2DR
+  name: '🇺🇸 美国 | USA #10'
+  password: G56238Q0EQESm3j5LFzql2DR
   port: 443
   server: starlink-fus1.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: '🇺🇸 美国 | USA #19'
-  password: H0HtGAr01NqMADjEdV3NZg0k
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 11
+  port: 11008
+  protocol: udp
+  server: 38.6.222.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- auth: fozIZtH5Plx3_baKO2REFvHq
+  name: '🇺🇸 美国 | USA #11'
+  password: fozIZtH5Plx3_baKO2REFvHq
   port: 443
-  server: starlink-fus3.6send.com
+  server: starlink-fus10.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇺🇸 美国 | USA #12'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-fus4.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇺🇸 美国 | USA #13'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-fus8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: '🇺🇸 美国 | USA #14'
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-fus2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: MxVP5vREzh_ugO-cdR8F7udW
+  name: '🇺🇸 美国 | USA #15'
+  password: MxVP5vREzh_ugO-cdR8F7udW
+  port: 443
+  server: starlink-fus10.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: '🇺🇸 美国 | USA #16'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fus1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: '🇺🇸 美国 | USA #17'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fus10.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: '🇺🇸 美国 | USA #18'
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-fus5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: V_PzBLuAVI339iLj3pn7Opbd
   name: '🇺🇸 美国 | USA #20'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-fus6.6send.com
+  server: starlink-fus2.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: NJpH2C2BFTiRi56XH3yc-OMc
+- auth: fozIZtH5Plx3_baKO2REFvHq
   name: '🇺🇸 美国 | USA #21'
-  password: NJpH2C2BFTiRi56XH3yc-OMc
+  password: fozIZtH5Plx3_baKO2REFvHq
   port: 443
-  server: starlink-fus7.6send.com
+  server: starlink-fus1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: '🇺🇸 美国 | USA #22'
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-fus4.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #25'
+  network: xhttp
+  port: 443
+  server: r9.w-8.de5.net
+  servername: r9.w-8.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 978a52ab-646a-4460-a5a4-8a57e0c2085b
+  xhttp-opts:
+    host: r9.w-8.de5.net
+    mode: auto
+    path: /gAyglBvCxiaT3A1higrY1D
+- auth: xtEhO9PxYujukjjVhHgsPhc7
+  name: '🇺🇸 美国 | USA #26'
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-fus1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: n1COk2K1Imo1pf3rIGqxPl7R
+  name: '🇺🇸 美国 | USA #28'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
+  port: 443
+  server: starlink-fus8.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
