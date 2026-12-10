@@ -14,6 +14,8 @@ on:
       - 'abpwhite.txt'
       - '.github/workflows/fetch.yml'
       - '**.py'
+      - 'tests/**'
+      - 'pytest.ini'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -39,11 +41,38 @@ jobs:
     - name: 安装依赖
       run: pip install -r requirements.txt
     - name: 运行测试
+      # 门禁只跑确定性测试（合成 fixture）：不得读已提交产物，
+      # 否则产物过期/过滤变更会让流水线在生成前死锁（历史 84 计数事故）。
       run: |
         pip install pytest
-        pytest tests/
+        pytest tests/ -m "not artifacts"
     - name: 执行任务
       run: python ./fetch.py
+    - name: 验证生成产物
+      # 对本次刚生成的一对文件做自洽检查；失败则在提交前停下，保留上一版已发布产物
+      run: pytest tests/test_probe_exits.py -m artifacts
+    - name: 规模变化告警
+      # 与 HEAD 已提交版对比规模（基线随每次成功生成自动刷新，不再硬编码期望值）；
+      # 下降逾 50% 只告警不阻断，避免打地鼠式刷新计数
+      run: |
+        python3 - <<'PY'
+        import os, subprocess, yaml
+        def count(text):
+            return len(yaml.safe_load(text)["proxies"])
+        lines = []
+        for path in ("list.meta.yml", "list.yml"):
+            new = count(open(path, encoding="utf-8").read())
+            try:
+                old = count(subprocess.check_output(["git", "show", f"HEAD:{path}"], text=True))
+            except Exception as e:
+                print(f"::warning::{path} 无上一版可比（{e}），跳过")
+                continue
+            lines.append(f"{path}: {old} -> {new}")
+            if old and new < old * 0.5:
+                print(f"::warning::{path} 相比上一版下降逾 50%（{old}->{new}），疑似上游源异常，请关注")
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("节点规模（上一版 -> 本次）：\n\n" + "\n".join(lines) + "\n")
+        PY
 
     - name: 提交更改
       run: |

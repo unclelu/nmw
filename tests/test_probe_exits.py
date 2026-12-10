@@ -281,19 +281,49 @@ def test_probe_engine_empty_nodes_no_subprocess():
 
 # ── Task 6: OutputBuilder A 节点集与 Clash 过滤（设计 §9.2 第 1 项，C2 回归基准）──
 
-def test_placeholder_uuid_nodes_survive_meta_and_regress_clash():
-    import yaml
+def test_filter_clash_indices_on_deterministic_mix():
+    # 确定性回归锁（fetch 前门禁）：合成节点钉死过滤语义，不读已提交产物。
+    # 上游订阅规模易变，但过滤行为（类型/回环/低端口）只能由代码决定，
+    # 故期望值在此固化、与上游波动无关，永不需随产物刷新。
+    from fetch import DEFAULT_UUID
     from probe_exits import filter_clash_indices
-    meta = yaml.safe_load(open("list.meta.yml", encoding="utf-8"))
-    clash = yaml.safe_load(open("list.yml", encoding="utf-8"))
+    nodes = [
+        {"name": "ok-ss", "type": "ss", "server": "de1.example.com",
+         "port": 8388, "password": "pw", "cipher": "aes-128-gcm"},
+        {"name": "ok-vmess-placeholder", "type": "vmess", "server": "tw1.example.com",
+         "port": 666, "uuid": DEFAULT_UUID, "alterId": 0, "cipher": "auto",
+         "network": "ws", "tls": False, "skip-cert-verify": False,
+         "servername": "", "ws-opts": {"path": "/tg@rootface"}},
+        {"name": "bad-loopback", "type": "ss", "server": "127.0.0.1",
+         "port": 8388, "password": "pw", "cipher": "aes-128-gcm"},
+        {"name": "bad-lowport", "type": "ss", "server": "de2.example.com",
+         "port": 10, "password": "pw", "cipher": "aes-128-gcm"},
+        {"name": "bad-anytls", "type": "anytls", "server": "de3.example.com",
+         "port": 443, "password": "pw"},
+    ]
+    assert filter_clash_indices(nodes) == [0, 1]  # placeholder uuid 节点存活，其余伪劣节点剔除
+    assert nodes[1]["uuid"] == DEFAULT_UUID  # 判定不得改动原节点（深拷贝口径）
+
+
+@pytest.mark.artifacts
+def test_generated_pair_consistent():
+    # 产物自洽检查（仅 fetch 后对刚生成的一对文件运行，见 fetch.yml）：
+    # 不设精确计数期望——上游规模正常波动（历史 1285→87→84→75…）不得触发失败，
+    # 否则测试读到的过期产物会锁死流水线（fetch 永远跑不到、无从刷新基线）。
+    # 这里只保留结构性下限：低一个数量级的灾难地板（近乎全灭才触发），
+    # 相对上一版的规模变化由 workflow 的「规模变化告警」步骤覆盖。
+    import yaml
+    from pathlib import Path
+    from probe_exits import filter_clash_indices
+    root = Path(__file__).resolve().parent.parent
+    meta = yaml.safe_load(open(root / "list.meta.yml", encoding="utf-8"))
+    clash = yaml.safe_load(open(root / "list.yml", encoding="utf-8"))
     nodes = meta["proxies"]
-    # Meta 零过滤：本任务不提供任何 meta 过滤路径；Clash 过滤须与现行 list.yml 名称集逐一一致
     kept = filter_clash_indices(nodes)
-    assert [nodes[i]["name"] for i in kept] == [p["name"] for p in clash["proxies"]]
-    # 基线刷新 2026-12-09: 上游关停订阅源后规模由 2296/1285 收缩为 244/87 (基线 fe55ab5, list.yml blob 380d25f)，
-    # 其后 c6d1e35 抓取产物为 238/84 (名称序相等断言仍过，仅规模 tripwire 需刷新)
-    # 名称序相等断言(上行)为真正的回归锁; 此计数仅为规模 tripwire
-    assert len(kept) == 84
+    assert [nodes[i]["name"] for i in kept] == [p["name"] for p in clash["proxies"]], (
+        "Clash 版与 Meta 版不一致：产物对与现行过滤逻辑漂移，请重新运行 fetch.py 生成"
+    )
+    assert len(nodes) >= 10 and len(kept) >= 10  # 灾难地板，非规模钉子
 
 def test_default_uuid_node_eligible_by_type_only():
     from fetch import DEFAULT_UUID
