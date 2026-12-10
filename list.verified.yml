@@ -438,7 +438,7 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: 🌐 未知-036·未测
+- name: 🌐 未知-028·未测
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -450,7 +450,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇸🇬 新加坡-005·未测
+- name: 🇩🇪 德国-052
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -492,7 +492,7 @@ proxies:
   - ''
   alterId: 0
   cipher: auto
-  name: 🇺🇸 美国-012·未测
+  name: 🇺🇸 美国-012
   network: ws
   port: 443
   server: 204.12.225.226
@@ -585,13 +585,13 @@ proxy-groups:
   - 🇿🇦 南非-002·未测
   - 🇿🇦 南非-001·未测
   - 🌐 未知-011·未测
-  - 🌐 未知-036·未测
-  - 🇸🇬 新加坡-005·未测
+  - 🌐 未知-028·未测
+  - 🇩🇪 德国-052
   - 🇲🇾 马来西亚-001·未测
   - 🇹🇼 台湾-005·未测
   - 🇨🇳 中国-001·未测
   - 🇭🇰 香港-002·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -665,13 +665,13 @@ proxy-groups:
   - 🇿🇦 南非-002·未测
   - 🇿🇦 南非-001·未测
   - 🌐 未知-011·未测
-  - 🌐 未知-036·未测
-  - 🇸🇬 新加坡-005·未测
+  - 🌐 未知-028·未测
+  - 🇩🇪 德国-052
   - 🇲🇾 马来西亚-001·未测
   - 🇹🇼 台湾-005·未测
   - 🇨🇳 中国-001·未测
   - 🇭🇰 香港-002·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -745,13 +745,13 @@ proxy-groups:
   - 🇿🇦 南非-002·未测
   - 🇿🇦 南非-001·未测
   - 🌐 未知-011·未测
-  - 🌐 未知-036·未测
-  - 🇸🇬 新加坡-005·未测
+  - 🌐 未知-028·未测
+  - 🇩🇪 德国-052
   - 🇲🇾 马来西亚-001·未测
   - 🇹🇼 台湾-005·未测
   - 🇨🇳 中国-001·未测
   - 🇭🇰 香港-002·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   type: select
 - name: 🗺️ 选择地区
   proxies:
@@ -862,10 +862,10 @@ proxy-groups:
   - 🇺🇸 美国-016·未测
   - 🇿🇦 南非-002·未测
   - 🇿🇦 南非-001·未测
-  - 🇸🇬 新加坡-005·未测
+  - 🇩🇪 德国-052
   - 🇲🇾 马来西亚-001·未测
   - 🇹🇼 台湾-005·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -936,10 +936,10 @@ proxy-groups:
   - 🇺🇸 美国-016·未测
   - 🇿🇦 南非-002·未测
   - 🇿🇦 南非-001·未测
-  - 🇸🇬 新加坡-005·未测
+  - 🇩🇪 德国-052
   - 🇲🇾 马来西亚-001·未测
   - 🇹🇼 台湾-005·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -951,7 +951,7 @@ proxy-groups:
   - 🇺🇸 美国-014·未测
   - 🇺🇸 美国-002·未测
   - 🇺🇸 美国-016·未测
-  - 🇺🇸 美国-012·未测
+  - 🇺🇸 美国-012
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -961,7 +961,6 @@ proxy-groups:
   - 🇸🇬 新加坡-002·未测
   - 🇸🇬 新加坡-004·未测
   - 🇸🇬 新加坡-003·未测
-  - 🇸🇬 新加坡-005·未测
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -1016,6 +1015,7 @@ proxy-groups:
   - 🇩🇪 德国-047·未测
   - 🇩🇪 德国-028·未测
   - 🇩🇪 德国-003·未测
+  - 🇩🇪 德国-052
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -1073,7 +1073,7 @@ proxy-groups:
   name: 🌐 未知归属
   proxies:
   - 🌐 未知-011·未测
-  - 🌐 未知-036·未测
+  - 🌐 未知-028·未测
   tolerance: 20
   type: url-test
   url: https://www.google.com/
