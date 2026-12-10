@@ -1,5 +1,5 @@
 proxies:
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -21,19 +21,19 @@ proxies:
   name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
@@ -41,6 +41,42 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇫🇷 法国 | FRA #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-ffr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: d91XKJU2awhSJj-b67lPDD5I
+  name: '🇫🇷 法国 | FRA #2'
+  password: d91XKJU2awhSJj-b67lPDD5I
+  port: 443
+  server: starlink-ffr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇫🇷 法国 | FRA #3'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-ffr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- auth: OcxQQbblgRmqwNzMVxFhGs7Q
+  name: '🇫🇷 法国 | FRA #4'
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-ffr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
