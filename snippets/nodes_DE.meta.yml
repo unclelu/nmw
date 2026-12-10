@@ -29,7 +29,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
   network: grpc
   port: 443
   server: 179.254.166.7
@@ -40,7 +40,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
   server: 179.254.166.6
@@ -51,7 +51,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -59,14 +59,14 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
   network: ws
   port: 2096
   server: 104.18.40.114
@@ -118,12 +118,6 @@ proxies:
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   port: 443
   server: 34.245.102.218
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.149.88
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
