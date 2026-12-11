@@ -208,6 +208,15 @@ class Node:
             self.data['password'] = str(self.data['password'])
         assert 'server' in self.data
         self.data['port'] = int(self.data['port'])
+        # 字符串型字段归一化: 订阅 YAML 未加引号的 off/no/on/yes 等会被
+        # yaml.full_load (YAML 1.1) 解析成 bool (如 `sni: off` -> False),
+        # 透传到产物会让 mihomo 以 "'sni' expected type 'string'" 整配置拒收。
+        # 非字符串值直接丢弃该字段 (不转字符串: sni="off" 本身无语义),
+        # 与 probe_exits.build_mihomo_config 的防御清洗口径一致。
+        for k in ('sni', 'servername', 'obfs', 'obfs-password',
+                  'client-fingerprint', 'fingerprint'):
+            if k in self.data and not isinstance(self.data[k], str):
+                del self.data[k]
         if self.type in ('http', 'socks5'):
             self.data = {k:v for k,v in self.data.items() if v not in ('', None)}
 

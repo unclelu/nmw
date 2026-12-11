@@ -57,3 +57,31 @@ def test_stop_fake_nodes_still_rejected():
     node = Node(STOP_FAKE_NODES.split()[0])
     assert node.data["server"] == "0.0.0.0"
     assert node.isfake is True
+
+
+def test_node_fix_drops_bool_sni_from_yaml_subscription():
+    # 回归 2026-12-11 sni:false 污染: Clash 订阅 YAML 里未加引号的 `sni: off`
+    # 经 yaml.full_load (YAML 1.1) 解析为布尔 False, mihomo 整配置拒收
+    # ("'sni' expected type 'string', got unconvertible type 'bool'")。
+    from fetch import Node
+
+    node = Node({
+        "type": "hysteria2", "name": "probe", "server": "128.254.186.146",
+        "port": 13337, "password": "p", "sni": False, "skip-cert-verify": True,
+    })
+    assert "sni" not in node.data
+
+
+def test_node_fix_drops_non_string_string_fields_keeps_strings():
+    from fetch import Node
+
+    node = Node({
+        "type": "vless", "name": "probe", "server": "1.2.3.4", "port": 443,
+        "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
+        "servername": True, "fingerprint": 123,
+        "sni": "example.com", "client-fingerprint": "chrome",
+    })
+    assert "servername" not in node.data
+    assert "fingerprint" not in node.data
+    assert node.data["sni"] == "example.com"
+    assert node.data["client-fingerprint"] == "chrome"
