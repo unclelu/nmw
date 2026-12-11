@@ -22,3 +22,18 @@ proxies:
   port: 10099
   server: 115.161.136.145
   type: ss
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 141.164.44.60
+  servername: senflarelink-node-2ott2x.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /

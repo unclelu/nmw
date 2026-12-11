@@ -264,7 +264,7 @@ proxies:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
 - auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: 新加坡2|@ripaojiedian
+  name: '🇸🇬 新加坡 | SGP #2'
   password: WYkP20f6ry2XbFsvQV1T4PPR
   port: 50000
   server: 13.214.136.57
@@ -273,12 +273,25 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
+- alpn:
+  - h3
+  auth: WYkP20f6ry2XbFsvQV1T4PPR
+  down: 200
+  name: 🇸🇬 新加坡 | SGP 2
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  type: hysteria2
+  udp: true
+  up: 100
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #2'
+  name: '🇸🇬 新加坡 | SGP #6'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 52.221.222.224
+  server: 56.10.178.56
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
