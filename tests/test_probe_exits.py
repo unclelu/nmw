@@ -263,6 +263,41 @@ def test_mihomo_config_deep_copy_and_loopback():
     assert "tun" not in cfg  # 不含 TUN
     assert "external-controller" not in cfg  # 不配控制端口
 
+def test_mihomo_config_drops_non_string_sni_and_servername():
+    # 回归 2026-12-11: 输入 meta 里 sni=False (YAML 1.1 把 off 解析成 bool) 会让
+    # mihomo 以 rc=1 整配置拒收; 拨测配置须防御性丢弃非字符串的字符串型字段,
+    # 且不得改动调用方原 dict。
+    from probe_exits import build_mihomo_config
+    orig = _node(type="hysteria2", sni=False, servername=123, **{"client-fingerprint": "chrome"})
+    cfg = build_mihomo_config([orig], 18000)
+    proxy = cfg["proxies"][0]
+    assert "sni" not in proxy
+    assert "servername" not in proxy
+    assert proxy["client-fingerprint"] == "chrome"
+    assert orig["sni"] is False and orig["servername"] == 123  # 调用方原 dict 不变
+    ok = _node(type="hysteria2", sni="example.com")
+    assert build_mihomo_config([ok], 18000)["proxies"][0]["sni"] == "example.com"
+
+def test_wait_ready_early_exit_includes_mihomo_output_tail(tmp_path):
+    # mihomo 早退时 RuntimeError 须带其输出尾行 (此前 DEVNULL 吞掉, 只剩 rc=1 无法排障)
+    from probe_exits import ProbeEngine
+    log = tmp_path / "mihomo.log"
+    log.write_text(
+        'time="2026-12-12T00:36:28+08:00" level=error '
+        'msg="proxy 244: \'sni\' expected type \'string\', got unconvertible type \'bool\'"\n',
+        encoding="utf-8",
+    )
+
+    class DeadProc:
+        def poll(self):
+            return 1
+
+    with pytest.raises(RuntimeError) as excinfo:
+        ProbeEngine._wait_ready(DeadProc(), 18000, str(log))
+    msg = str(excinfo.value)
+    assert "rc=1" in msg
+    assert "proxy 244" in msg
+
 def test_parse_trace_failure_fields_are_none():
     from probe_exits import parse_trace
     # §5.1「仅 ok 时有值」：parse 失败整体置 None，不半成功（ip 行在、loc 缺失亦然）

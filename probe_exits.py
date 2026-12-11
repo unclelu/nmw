@@ -418,6 +418,29 @@ class ServerGeoResolver:
 # 就绪轮询总时限（秒）：mihomo 加载数千节点也应在数秒内监听；超时抛 RuntimeError 指明阶段。
 _MIHOMO_READY_TIMEOUT_SEC = 30
 
+# mihomo 要求字符串值的代理字段：输入 meta 里非字符串值（如 YAML 1.1 把未加引号的
+# `sni: off` 解析成 bool False）会让整份拨测配置被拒收。build_mihomo_config 防御性
+# 丢弃这类字段（口径与 fetch.Node.fix 一致），只动深拷贝、不改调用方原 dict/产物。
+_MIHOMO_STRING_FIELDS = (
+    "sni", "servername", "obfs", "obfs-password",
+    "client-fingerprint", "fingerprint",
+)
+
+# mihomo 早退/超时时 RuntimeError 附带的输出尾行字符上限（只要最后一两行错误）。
+_MIHOMO_LOG_TAIL_CHARS = 2000
+
+
+def _mihomo_log_tail(log_path, limit: int = _MIHOMO_LOG_TAIL_CHARS) -> str:
+    """读 mihomo 日志文件尾部文本（空/不可读返回 ""）；仅供启动失败时附入报错信息。"""
+    if not log_path:
+        return ""
+    try:
+        with open(log_path, "rb") as f:
+            text = f.read().decode("utf-8", errors="replace").strip()
+    except OSError:
+        return ""
+    return text[-limit:] if text else ""
+
 
 def build_mihomo_config(nodes: list[dict], base_port: int) -> dict:
     """构造单实例多 listener 拨测配置（设计 §6.1）。
@@ -427,6 +450,9 @@ def build_mihomo_config(nodes: list[dict], base_port: int) -> dict:
     proxy: 别名}。实测（mihomo v1.19.34）：缺 listen 时运行时绑 0.0.0.0，故 listen
     为回环硬约束的实测必需键；顶层 allow-lan: false 一并置入作纵深防御。
     不含 TUN、不配控制端口、不开 LAN。
+
+    防御清洗：copied 里 _MIHOMO_STRING_FIELDS 的非字符串值直接丢弃（见该常量注释），
+    避免单个被 YAML 1.1 毒化的节点拖垮整份拨测配置；调用方原 dict 不受影响。
     """
     proxies = []
     listeners = []
@@ -434,6 +460,9 @@ def build_mihomo_config(nodes: list[dict], base_port: int) -> dict:
         alias = f"probe-{i:04d}"
         copied = copy.deepcopy(node)
         copied["name"] = alias
+        for k in _MIHOMO_STRING_FIELDS:
+            if k in copied and not isinstance(copied[k], str):
+                del copied[k]
         proxies.append(copied)
         listeners.append({
             "name": alias,
@@ -518,38 +547,52 @@ class ProbeEngine:
             cfg_path = f"{td}/config.yml"
             with open(cfg_path, "w", encoding="utf-8") as f:
                 yaml.safe_dump(cfg, f, allow_unicode=True)
-            proc = subprocess.Popen(
-                [CONFIG["MIHOMO_BIN"], "-f", cfg_path],
-                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-            )
-            try:
-                self._wait_ready(proc, base_port)
-                with ThreadPoolExecutor(max_workers=CONFIG["CONCURRENCY"]) as executor:
-                    return list(executor.map(
-                        lambda i: self._probe_port(base_port + i), range(len(nodes))
-                    ))
-            finally:
-                self._stop(proc)
+            # mihomo 输出落临时日志文件而非 DEVNULL/管道：管道在长跑拨测期间可能被
+            # 日志灌满阻塞子进程，落盘则无此问题；启动失败时尾行附入 RuntimeError。
+            log_path = f"{td}/mihomo.log"
+            with open(log_path, "wb") as log_fh:
+                proc = subprocess.Popen(
+                    [CONFIG["MIHOMO_BIN"], "-f", cfg_path],
+                    stdout=log_fh, stderr=subprocess.STDOUT,
+                )
+                try:
+                    self._wait_ready(proc, base_port, log_path)
+                    with ThreadPoolExecutor(max_workers=CONFIG["CONCURRENCY"]) as executor:
+                        return list(executor.map(
+                            lambda i: self._probe_port(base_port + i), range(len(nodes))
+                        ))
+                finally:
+                    self._stop(proc)
 
     @staticmethod
-    def _wait_ready(proc: subprocess.Popen, port: int) -> None:
-        """轮询连接回环 listener 端口直至可接受连接；子进程早退或超时抛 RuntimeError 指明阶段。"""
+    def _wait_ready(proc: subprocess.Popen, port: int, log_path=None) -> None:
+        """轮询连接回环 listener 端口直至可接受连接；子进程早退或超时抛 RuntimeError 指明阶段。
+
+        log_path 非空时，报错信息附 mihomo 日志尾行——此前输出被 DEVNULL 吞掉、
+        只剩 rc，整份配置为何被拒无从排障（2026-12-11 sni:false 事故）。
+        """
         deadline = time.monotonic() + _MIHOMO_READY_TIMEOUT_SEC
         while True:
             rc = proc.poll()
             if rc is not None:
-                raise RuntimeError(
-                    f"mihomo startup failed: process exited rc={rc} before listener ready"
-                )
+                msg = f"mihomo startup failed: process exited rc={rc} before listener ready"
+                tail = _mihomo_log_tail(log_path)
+                if tail:
+                    msg += f"; mihomo output tail: {tail}"
+                raise RuntimeError(msg)
             try:
                 with socket.create_connection(("127.0.0.1", port), timeout=0.5):
                     return
             except OSError:
                 if time.monotonic() >= deadline:
-                    raise RuntimeError(
+                    msg = (
                         f"mihomo not ready: listener port {port} not accepting "
                         f"within {_MIHOMO_READY_TIMEOUT_SEC}s"
                     )
+                    tail = _mihomo_log_tail(log_path)
+                    if tail:
+                        msg += f"; mihomo output tail: {tail}"
+                    raise RuntimeError(msg)
                 time.sleep(0.1)
 
     @staticmethod
