@@ -149,14 +149,3 @@ proxies:
   port: 5555
   server: 8.216.3.160
   type: ss
-- auth: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-  down: 0
-  name: 🇯🇵 日本 | JPN 4
-  password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
-  port: 22288
-  ports: 20000-30000
-  server: jp10.mtf.llc
-  skip-cert-verify: true
-  sni: jp10.mtf.llc
-  type: hysteria2
-  up: 0

@@ -7,7 +7,7 @@ conflicts:
   matched:
   - TW
   - CN
-  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  name: 🇹🇼 🇨🇳 台湾 | TWN
 - detail:
     CN:
     - 🇨🇳
@@ -16,16 +16,7 @@ conflicts:
   matched:
   - TW
   - CN
-  name: 🇹🇼 🇨🇳 台湾 | TWN 3
-- detail:
-    CN:
-    - 🇨🇳
-    TW:
-    - 🇹🇼
-  matched:
-  - TW
-  - CN
-  name: 🇹🇼 🇨🇳 台湾 | TWN 6
+  name: 🇹🇼 🇨🇳 台湾 | TWN 4
 nodes:
 - chosen: []
   name: https://alvin9999.com
@@ -856,8 +847,24 @@ nodes:
   name: 🇪🇪EE_1|2.2MB/s
   status: single
 - chosen:
-  - CH
-  name: 🇨🇭 瑞士 | CHE
+  - CA
+  name: 🇨🇦 加拿大 | CAN
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦 加拿大 | CAN 2
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦 加拿大 | CAN 3
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦 加拿大 | CAN 4
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU
   status: single
 - chosen:
   - DE
@@ -868,44 +875,49 @@ nodes:
   name: 🇩🇪 德国 | DEU 3
   status: single
 - chosen:
-  - FR
-  name: 🇫🇷 法国 | FRA
+  - GB
+  name: 🇬🇧 英国 | GBR
   status: single
 - chosen:
-  - HK
-  name: 🇭🇰 香港 | HKG
+  - GB
+  name: 🇬🇧 英国 | GBR 2
   status: single
 - chosen:
   - HK
   name: 🇭🇰 香港 | HKG 2
   status: single
-- chosen:
-  - HK
-  name: 🇭🇰 香港 | HKG 5
-  status: single
-- chosen:
-  - JP
-  name: 🇯🇵 日本 | JPN 4
-  status: single
-- chosen:
-  - KR
-  name: 🇰🇷 韩国 | KOR 2
-  status: single
 - chosen: []
-  name: 🇳🇱 荷兰 | NLD
+  name: 🇮🇹 意大利 | ITA
+  status: none
+- chosen: []
+  name: 🇮🇹 意大利 | ITA 10
   status: none
 - chosen:
-  - SG
-  name: 🇸🇬 新加坡 | SGP 3
+  - KR
+  name: 🇰🇷 韩国 | KOR
   status: single
 - chosen: []
-  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  name: 🇳🇱 荷兰 | NLD 2
+  status: none
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD 3
+  status: none
+- chosen: []
+  name: 🇳🇴 挪威 | NOR
+  status: none
+- chosen:
+  - RU
+  name: 🇷🇺 俄罗斯 | RUS 3
+  status: single
+- chosen:
+  - SG
+  name: 🇸🇬 新加坡 | SGP
+  status: single
+- chosen: []
+  name: 🇹🇼 🇨🇳 台湾 | TWN
   status: conflict
 - chosen: []
-  name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  status: conflict
-- chosen: []
-  name: 🇹🇼 🇨🇳 台湾 | TWN 6
+  name: 🇹🇼 🇨🇳 台湾 | TWN 4
   status: conflict
 - chosen:
   - US
@@ -922,6 +934,10 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 4
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸 美国 | USA 6
   status: single
 - chosen:
   - US
@@ -952,17 +968,16 @@ nodes:
   name: 🇺🇸 美国 | USA 13
   status: single
 - chosen:
-  - CH
-  name: 🇨🇭 瑞士 | CHE
-  status: single
-- chosen:
   - DE
   name: 🇩🇪 德国 | DEU
   status: single
 - chosen:
-  - FR
-  name: 🇫🇷 法国 | FRA
+  - GB
+  name: 🇬🇧 英国 | GBR
   status: single
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD
+  status: none
 - chosen: []
   name: BE_speednode_0001
   status: none
@@ -1026,10 +1041,10 @@ nodes:
   name: RO_speednode_0024
   status: none
 summary:
-  conflict: 3
-  none: 139
-  single: 143
-  total: 285
+  conflict: 2
+  none: 144
+  single: 146
+  total: 292
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -1151,6 +1166,11 @@ unclassified:
 - 🏳[www.v2nodes.com] trojan-
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
+- 🇮🇹 意大利 | ITA
+- 🇮🇹 意大利 | ITA 10
+- 🇳🇱 荷兰 | NLD 2
+- 🇳🇱 荷兰 | NLD 3
+- 🇳🇴 挪威 | NOR
 - 🇳🇱 荷兰 | NLD
 - BE_speednode_0001
 - BR_speednode_0002
