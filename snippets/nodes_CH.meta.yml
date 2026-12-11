@@ -20,21 +20,3 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- auth: G56238Q0EQESm3j5LFzql2DR
-  name: '🇨🇭 瑞士 | CHE #1'
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇨🇭 瑞士 | CHE #2'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
