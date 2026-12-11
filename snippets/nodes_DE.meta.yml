@@ -79,7 +79,7 @@ proxies:
       Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
+  name: '🇩🇪 德国 | DEU #2'
   network: tcp
   port: 443
   server: 216.106.187.170
@@ -137,12 +137,14 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- name: '🇩🇪 德国 | DEU #1'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -156,58 +158,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇩🇪 德国 | DEU #1'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fde2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: xtEhO9PxYujukjjVhHgsPhc7
-  name: '🇩🇪 德国 | DEU #4'
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-fde2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: fozIZtH5Plx3_baKO2REFvHq
-  name: '🇩🇪 德国 | DEU #6'
-  password: fozIZtH5Plx3_baKO2REFvHq
-  port: 443
-  server: starlink-fde3.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #7'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 13.38.64.168
-  type: ss
-  udp: true
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇩🇪 德国 | DEU #8'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-fde2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: d91XKJU2awhSJj-b67lPDD5I
-  name: '🇩🇪 德国 | DEU #9'
-  password: d91XKJU2awhSJj-b67lPDD5I
-  port: 443
-  server: starlink-fde2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
