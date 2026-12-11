@@ -14,3 +14,17 @@ proxies:
   sni: srv-17e124.21freedom.net
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #3'
+  network: xhttp
+  port: 443
+  server: ru-nltw1.wemakecode.ru
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/

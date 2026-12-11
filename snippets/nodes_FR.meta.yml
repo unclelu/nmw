@@ -41,30 +41,6 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 3fa1cdac1830d911
-  name: 🇫🇷 法国 | FRA
-  network: grpc
-  port: 443
-  server: 222.167.237.236
-  servername: tansy-crest.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇫🇷 法国 | FRA #1'
-  network: grpc
-  port: 443
-  server: 222.167.237.236
-  servername: tansy-crest.cdn.cachefleet.com
-  tls: true
-  type: vless
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

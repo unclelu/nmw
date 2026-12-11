@@ -68,17 +68,13 @@ proxies:
       Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #1'
-  network: tcp
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
   tls: true
   type: vless
-  udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    path: /
 - name: 🇩🇪[www.v2nodes.com] vless-DE-6...
   network: ws
   port: 80
@@ -151,6 +147,16 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- auth: 1028c3c4285a.ba256f2ad3bf32bb
+  name: 🇩🇪 德国 | DEU
+  obfs: salamander
+  obfs-password: 03746726cde807abcdd8a9ec7865afab
+  password: 1028c3c4285a.ba256f2ad3bf32bb
+  port: 500
+  server: 201.24.112.77
+  skip-cert-verify: true
+  sni: hy2.milyvpn.com
+  type: hysteria2
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -166,30 +172,27 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /EemSRXHD_7c8nGP8CzK00yKi
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国 | DEU 3
-  network: grpc
+- name: '🇩🇪 德国 | DEU #3'
+  network: tcp
+  packet-encoding: xudp
   port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
+  server: 89.124.251.222
+  tls: false
   type: vless
   udp: true
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #3'
-  network: grpc
-  port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  uuid: 878050b0-db24-44a0-9a08-de346862eced
+  ws-opts:
+    path: /
+- name: '🇩🇪 德国 | DEU #1'
+  obfs: salamander
+  obfs-password: salamander
+  password: 1028c3c4285a.ba256f2ad3bf32bb
+  port: 500
+  server: 201.24.112.77
+  skip-cert-verify: true
+  sni: hy2.milyvpn.com
+  tls: false
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
