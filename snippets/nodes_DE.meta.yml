@@ -79,17 +79,13 @@ proxies:
       Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #2'
-  network: tcp
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
   tls: true
   type: vless
-  udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    path: /
 - name: 🇩🇪[www.v2nodes.com] vless-DE-6...
   network: ws
   port: 80
@@ -137,14 +133,12 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: '🇩🇪 德国 | DEU #1'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -158,6 +152,74 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #1'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.188.78.227
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  name: 🇩🇪 德国 | DEU 2
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 2053
+  server: 159.69.25.32
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: lqf494l6wg00q71y
+  name: 🇩🇪 德国 | DEU 3
+  network: grpc
+  port: 443
+  server: 187.55.160.179
+  servername: alder-fen.cdn.cachefleet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.26.14.111
+  servername: v2n5.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n5.11676767.xyz
+    path: /doujin/channels/cb
+- name: '🇩🇪 德国 | DEU #2'
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 2053
+  server: 159.69.25.32
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #3'
+  network: grpc
+  port: 443
+  server: 187.55.160.179
+  servername: alder-fen.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
 - name: DE_speednode_0003
   password: None
   port: 443
