@@ -102,14 +102,12 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: '🇩🇪 德国 | DEU #3'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -123,11 +121,88 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #1'
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.38.181
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #2'
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.39.176
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
+- name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  tls: false
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #5'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: mintleaf.moltex.click
+    path: /api/de4/stream
+- client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw
+  name: '🇩🇪 德国 | DEU #6'
+  network: ws
+  port: 443
+  server: www.yearn.studio
+  servername: www.yearn.studio
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
+  ws-opts:
+    headers:
+      Host: d3h.ircloud.space
+    path: /up
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
+  port: 443
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
 - client-fingerprint: chrome
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: glush.de5.v1
-  name: 🇩🇪 德国 | DEU
+  name: 🇩🇪 德国 | DEU 8
   network: grpc
   port: 443
   server: cobblestone.merlano.monster
@@ -136,13 +211,20 @@ proxies:
   type: vless
   udp: true
   uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #9'
+  network: ws
   port: 443
-  server: 15.237.95.41
-  type: ss
+  server: spindle.filnex.baby
+  servername: elderglade.elvano.website
+  tls: true
+  type: vless
   udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: elderglade.elvano.website
+    path: /api/de5/stream
 - encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
   http-opts:
     headers:
@@ -151,7 +233,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '🇩🇪 德国 | DEU #4'
+  name: '🇩🇪 德国 | DEU #10'
   network: http
   port: 8880
   server: swe4.mlbaz.ir
@@ -162,7 +244,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #8'
   network: grpc
   port: 443
   server: cobblestone.merlano.monster

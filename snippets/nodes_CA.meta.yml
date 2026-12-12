@@ -17,15 +17,6 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇨🇦 加拿大 | CAN
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 7227
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
 - name: '🇨🇦 加拿大 | CAN #1'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27300
