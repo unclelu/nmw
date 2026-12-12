@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪12@exclavevpn
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
@@ -121,16 +129,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 0xJ5rAQVkpnQxcwec26DWh
-  name: '🇩🇪 德国 | DEU #1'
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  port: 443
-  server: 188.225.38.181
-  skip-cert-verify: true
-  sni: www.godotengine.org
-  tls: false
-  type: hysteria2
-  udp: true
 - auth: 0xJ5rAQVkpnQxcwec26DWh
   name: '🇩🇪 德国 | DEU #2'
   password: 0xJ5rAQVkpnQxcwec26DWh
