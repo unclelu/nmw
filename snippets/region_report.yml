@@ -22,8 +22,12 @@ nodes:
   name: 🇳🇱 11@shadowsockskeys
   status: none
 - chosen:
-  - US
-  name: 🇺🇸9@exclavevpn
+  - DE
+  name: 🇩🇪12@exclavevpn
+  status: single
+- chosen:
+  - RU
+  name: 🇷🇺12@exclavevpn
   status: single
 - chosen:
   - JP
@@ -43,14 +47,15 @@ nodes:
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
+- chosen:
+  - RU
+  name: 🇷🇺RU-🚀@VPNine1
+  status: single
 - chosen: []
   name: ' @VConfing'
   status: none
 - chosen: []
-  name: '@VPsave'
-  status: none
-- chosen: []
-  name: 🧊1@oneclickvpnkrys
+  name: 🇱🇻242874 | ⚡️Telegram = t.me/SOSkeyNET
   status: none
 - chosen: []
   name: 🚹97@v2ray_configs_pools
@@ -64,27 +69,21 @@ nodes:
 - chosen: []
   name: '@appsooner کانال تلگرام 🕊️'
   status: none
-- chosen: []
-  name: 💠95@oneclickvpnkeys
-  status: none
-- chosen: []
-  name: '@canfingV2rayNG'
-  status: none
+- chosen:
+  - SG
+  name: 🇸🇬SG-🚀@VPNine1
+  status: single
 - chosen: []
   name: '@OutlineReleasedKey'
+  status: none
+- chosen: []
+  name: 🇦🇪242828 | ⚡️Telegram = t.me/SOSkeyNET
   status: none
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
 - chosen: []
   name: 🚹100@v2ray_configs_pools
-  status: none
-- chosen:
-  - RU
-  name: 🇷🇺242326 | ⚡️Telegram = t.me/SOSkeyNET
-  status: single
-- chosen: []
-  name: 💠44@oneclickvpnkeys
   status: none
 - chosen: []
   name: '@OutlineReleasedKey'
@@ -98,6 +97,10 @@ nodes:
 - chosen: []
   name: 'Channel : @Daily_Configs'
   status: none
+- chosen:
+  - JP
+  name: 🇯🇵242841 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: '@prrofile_purple | ViP ⚡'
   status: none
@@ -123,9 +126,6 @@ nodes:
   name: Telegram@vpnjey
   status: none
 - chosen: []
-  name: '@canfingV2rayNG'
-  status: none
-- chosen: []
   name: '@KAFING_2'
   status: none
 - chosen: []
@@ -138,22 +138,35 @@ nodes:
   name: '@VPsave'
   status: none
 - chosen: []
-  name: '@OutlineReleasedKey'
+  name: '@V2rayNPVTConfig'
+  status: none
+- chosen: []
+  name: 🌍242842 | ⚡️Telegram = t.me/SOSkeyNET
+  status: none
+- chosen: []
+  name: 🧊94@oneclickvpnkrys
   status: none
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
 - chosen: []
-  name: 🇮🇱242388 | ⚡️Telegram = t.me/SOSkeyNET
-  status: none
-- chosen: []
   name: '@OutlineReleasedKey'
   status: none
+- chosen:
+  - US
+  name: 🇺🇸242877 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: '@confiig_hub'
   status: none
 - chosen: []
-  name: Telegram@vpnjey
+  name: 🇳🇱242826 | ⚡️Telegram = t.me/SOSkeyNET
+  status: none
+- chosen: []
+  name: '@V2rayNPVTConfig'
+  status: none
+- chosen: []
+  name: 🇳🇱242827 | ⚡️Telegram = t.me/SOSkeyNET
   status: none
 - chosen: []
   name: Telegram@vpnjey
@@ -796,10 +809,6 @@ nodes:
   status: single
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU
-  status: single
-- chosen:
-  - DE
   name: 🇩🇪 德国 | DEU 2
   status: single
 - chosen:
@@ -876,10 +885,6 @@ nodes:
 - chosen: []
   name: 🇵🇭 菲律宾 | PHL
   status: none
-- chosen:
-  - SG
-  name: 🇸🇬 新加坡 | SGP
-  status: single
 - chosen: []
   name: 🇹🇼 🇨🇳 台湾 | TWN
   status: conflict
@@ -983,9 +988,9 @@ nodes:
   status: none
 summary:
   conflict: 1
-  none: 143
-  single: 135
-  total: 279
+  none: 142
+  single: 137
+  total: 280
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -994,18 +999,15 @@ unclassified:
 - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
 - '@OutlineReleasedKey'
 - ' @VConfing'
-- '@VPsave'
-- 🧊1@oneclickvpnkrys
+- 🇱🇻242874 | ⚡️Telegram = t.me/SOSkeyNET
 - 🚹97@v2ray_configs_pools
 - '@confiig_hub'
 - '@EXPRESSVPN_420'
 - '@appsooner کانال تلگرام 🕊️'
-- 💠95@oneclickvpnkeys
-- '@canfingV2rayNG'
 - '@OutlineReleasedKey'
+- 🇦🇪242828 | ⚡️Telegram = t.me/SOSkeyNET
 - '@OutlineReleasedKey'
 - 🚹100@v2ray_configs_pools
-- 💠44@oneclickvpnkeys
 - '@OutlineReleasedKey'
 - 🩵+@Azarakhsh_Proxy+🩷
 - '@OutlineReleasedKey'
@@ -1018,17 +1020,19 @@ unclassified:
 - Telegram@vpnjey
 - Telegram@vpnjey
 - Telegram@vpnjey
-- '@canfingV2rayNG'
 - '@KAFING_2'
 - '@KAFING_2'
 - '@OutlineReleasedKey'
 - '@VPsave'
+- '@V2rayNPVTConfig'
+- 🌍242842 | ⚡️Telegram = t.me/SOSkeyNET
+- 🧊94@oneclickvpnkrys
 - '@OutlineReleasedKey'
-- '@OutlineReleasedKey'
-- 🇮🇱242388 | ⚡️Telegram = t.me/SOSkeyNET
 - '@OutlineReleasedKey'
 - '@confiig_hub'
-- Telegram@vpnjey
+- 🇳🇱242826 | ⚡️Telegram = t.me/SOSkeyNET
+- '@V2rayNPVTConfig'
+- 🇳🇱242827 | ⚡️Telegram = t.me/SOSkeyNET
 - Telegram@vpnjey
 - Telegram@vpnjey
 - Telegram@vpnjey
