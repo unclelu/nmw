@@ -1229,12 +1229,11 @@ proxies:
   server: 141.98.101.179
   type: ss
 - cipher: aes-256-gcm
-  name: '🇭🇰 香港 | HKG #2'
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
   password: itzvpn@321
@@ -1242,7 +1241,7 @@ proxies:
   server: 57.131.27.21
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #4'
+  name: '🇮🇹 意大利 | ITA #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -1256,48 +1255,49 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #2'
+  name: '🇮🇹 意大利 | ITA #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #7'
+  name: '🇮🇹 意大利 | ITA #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #5'
+  name: '🇮🇹 意大利 | ITA #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #6'
+  name: '🇮🇹 意大利 | ITA #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  name: '🇮🇹 意大利 | ITA #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #1'
+  name: '🇮🇹 意大利 | ITA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹 意大利 | ITA #8'
+  name: '🇮🇹 意大利 | ITA #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
@@ -1669,14 +1669,12 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: '🇩🇪 德国 | DEU #3'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - alpn:
   - http/1.1
   name: 🇫🇷[www.v2nodes.com] trojan-FR-...
@@ -1714,7 +1712,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 台湾3|@ripaojiedian
+- name: 🇹🇼 🇨🇳 台湾 | TWN 2
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1723,7 +1721,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN 6
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1741,7 +1739,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港 | HKG 3
+  name: 🇭🇰 香港 | HKG 5
   password: 0324fbc29561
   port: 443
   server: 5641sdds.df6h451rh.xin
@@ -1860,15 +1858,6 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇨🇦 加拿大 | CAN
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 7227
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
 - name: '🇨🇦 加拿大 | CAN #1'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27300
@@ -1877,11 +1866,88 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #1'
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.38.181
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #2'
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.39.176
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
+- name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  tls: false
+  type: vless
+  udp: true
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  ws-opts:
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #5'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: mintleaf.moltex.click
+    path: /api/de4/stream
+- client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw
+  name: '🇩🇪 德国 | DEU #6'
+  network: ws
+  port: 443
+  server: www.yearn.studio
+  servername: www.yearn.studio
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
+  ws-opts:
+    headers:
+      Host: d3h.ircloud.space
+    path: /up
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
+  port: 443
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
 - client-fingerprint: chrome
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: glush.de5.v1
-  name: 🇩🇪 德国 | DEU
+  name: 🇩🇪 德国 | DEU 8
   network: grpc
   port: 443
   server: cobblestone.merlano.monster
@@ -1890,13 +1956,20 @@ proxies:
   type: vless
   udp: true
   uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #9'
+  network: ws
   port: 443
-  server: 15.237.95.41
-  type: ss
+  server: spindle.filnex.baby
+  servername: elderglade.elvano.website
+  tls: true
+  type: vless
   udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: elderglade.elvano.website
+    path: /api/de5/stream
 - encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
   http-opts:
     headers:
@@ -1905,7 +1978,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '🇩🇪 德国 | DEU #4'
+  name: '🇩🇪 德国 | DEU #10'
   network: http
   port: 8880
   server: swe4.mlbaz.ir
@@ -1913,25 +1986,30 @@ proxies:
   type: vless
   udp: true
   uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇭🇰 香港 | HKG
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 56866
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 3fa1cdac1830d911
+  name: 🇫🇷 法国 | FRA
+  network: grpc
+  port: 443
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
   udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇭🇰 香港 | HKG 2
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 12514
-  server: hkbn2.piaomiaox.com
-  transport: TCP
-  type: mieru
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+- name: '🇭🇰 香港 | HKG #2'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27110
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- name: '🇭🇰 香港 | HKG #1'
+- name: '🇭🇰 香港 | HKG #3'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27100
   server: f01.fzvip1.com
@@ -1939,23 +2017,29 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇭🇰 香港 | HKG 5
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 13716
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- name: 🇭🇰 香港 | HKG 7
+- name: 🇭🇰 香港 | HKG 4
   password: 2902c46c8493
   port: 443
   server: 56481.df6h451rh.xin
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
-- name: '🇯🇵 日本 | JPN #2'
+- name: '🇮🇩 印尼 | IDN #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27315
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
+  udp: true
+- name: '🇯🇵 日本 | JPN #1'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27160
   server: f01.fzvip1.com
@@ -1963,7 +2047,17 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇰🇷 韩国 | KOR #1'
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 52.78.147.236
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇰🇷 韩国 | KOR #3'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
   server: f01.fzvip1.com
@@ -1971,70 +2065,40 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇰🇷 韩国 | KOR 2
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 11216
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
+- name: '🇲🇾 马来西亚 | MYS #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27312
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇰🇷 韩国 | KOR 3
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 51017
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇲🇾 马来西亚 | MYS
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 9137
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇲🇾 马来西亚 | MYS 2
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 9031
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇳🇱 荷兰 | NLD #2'
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #3'
   network: xhttp
   port: 443
-  server: 196.240.6.121
-  servername: 3b6238aa.ferrin.uk
+  server: 201.34.142.108
   tls: true
   type: vless
   udp: true
-  uuid: 3b6238aa-cd74-4798-8166-c57795a80c12
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   xhttp-opts:
     mode: auto
-    path: /
-- client-fingerprint: firefox
-  name: '🇳🇱 荷兰 | NLD #4'
+    path: /assets/nlrelay01/
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #6'
   network: xhttp
   port: 443
-  server: 196.240.6.120
-  servername: 20be5387.ferrin.uk
+  server: ru-nltw1.wemakecode.ru
+  servername: ru-nltw1.wemakecode.ru
   tls: true
   type: vless
   udp: true
-  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
     mode: auto
-    path: /
+    path: /api/v2/nl-xhttp/
 - name: '🇵🇭 菲律宾 | PHL #1'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27305
@@ -2043,104 +2107,54 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.pl.wifi.v1
-  name: 🇵🇱 波兰 | POL
-  network: grpc
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: fenjournal.novacelestia.live
-  servername: fenjournal.novacelestia.live
-  tls: true
-  type: vless
+  server: 54.151.210.160
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27150
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇹🇼 🇨🇳 台湾 | TWN
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 6613
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇹🇼 🇨🇳 台湾 | TWN 2
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 25105
-  server: mklds1.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 9619
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇹🇼 🇨🇳 台湾 | TWN 4
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 9269
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇹🇼 🇨🇳 台湾 | TWN 5
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 23209
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #2'
-  network: xhttp
-  port: 443
-  server: k7.huangshang.hidns.co
-  servername: k7.huangshang.hidns.co
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k7.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #3'
-  network: xhttp
-  port: 443
-  server: u1.iran.kz.ci
-  servername: u1.iran.kz.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: u1.iran.kz.ci
-    mode: auto
-    path: /dHDYcThDj41G04x5009
+- auth: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  fingerprint: 965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6
+  name: '🇺🇸 美国 | USA #1'
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  port: 8443
+  server: 16.216.65.131
+  skip-cert-verify: true
+  sni: video131.dxpros.space
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 4
+  name: 🇺🇸 美国 | USA 2
+  port: 20022
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 3
   port: 11008
   protocol: udp
   server: 38.6.222.132
@@ -2150,55 +2164,34 @@ proxies:
   udp: true
   up: 11
 - alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #4'
-  network: xhttp
-  port: 443
-  server: k8.huangshang.hidns.co
-  servername: k8.huangshang.hidns.co
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k8.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #5'
-  network: xhttp
-  port: 443
-  server: u8.iran.kz.ci
-  servername: u8.iran.kz.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: u8.iran.kz.ci
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #6'
-  network: http
-  port: 52080
-  server: 172.245.106.236
+  - h3
+  congestion-controller: bbr
+  disable-sni: false
+  name: 🇺🇸 美国 | USA 4
+  password: alvin9999.com
+  port: 33556
+  reduce-rtt: false
+  request-timeout: 0
+  server: 198.247.70.193
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: quick2.634570.xyz
+  type: tuic
+  udp-relay-mode: native
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
 - encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
   http-opts:
     headers:
@@ -2207,7 +2200,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '🇺🇸 美国 | USA #7'
+  name: '🇺🇸 美国 | USA #4'
   network: http
   port: 22
   server: hozix.ge.takrah.xyz
@@ -2215,75 +2208,7 @@ proxies:
   type: vless
   udp: true
   uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #8'
-  network: xhttp
-  port: 443
-  server: u7.iran.kz.ci
-  servername: u7.iran.kz.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: u7.iran.kz.ci
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #9'
-  network: xhttp
-  port: 443
-  server: k2.huangshang.hidns.co
-  servername: k2.huangshang.hidns.co
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: k2.huangshang.hidns.co
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #10'
-  network: xhttp
-  port: 443
-  server: u3.iran.kz.ci
-  servername: u3.iran.kz.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-  xhttp-opts:
-    host: u3.iran.kz.ci
-    mode: auto
-    path: /dHDYcThDj41G04x5009
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #11'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: '🇺🇸 美国 | USA #13'
+- name: '🇺🇸 美国 | USA #5'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27240
   server: f01.fzvip1.com
@@ -2291,19 +2216,10 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇻🇳 越南 | VNM
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 23814
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #8'
   network: grpc
   port: 443
   server: cobblestone.merlano.monster
@@ -2313,17 +2229,17 @@ proxies:
   uuid: 48289373-b721-437e-88bf-643d4ba37d5f
 - alpn:
   - h2
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
-  name: '🇵🇱 波兰 | POL #1'
+  name: '🇫🇷 法国 | FRA #1'
   network: grpc
   port: 443
-  server: fenjournal.novacelestia.live
-  servername: fenjournal.novacelestia.live
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
   tls: true
   type: vless
-  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
