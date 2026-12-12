@@ -102,12 +102,14 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- name: '🇩🇪 德国 | DEU #3'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -121,21 +123,26 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- alpn:
-  - http/1.1
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
   name: 🇩🇪 德国 | DEU
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 2053
-  server: 62.238.16.70
-  skip-cert-verify: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
   udp: true
-  ws-opts:
-    headers:
-      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #2'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 15.237.95.41
+  type: ss
+  udp: true
 - encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
   http-opts:
     headers:
@@ -144,7 +151,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '🇩🇪 德国 | DEU #7'
+  name: '🇩🇪 德国 | DEU #4'
   network: http
   port: 8880
   server: swe4.mlbaz.ir
@@ -152,74 +159,17 @@ proxies:
   type: vless
   udp: true
   uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: vosk-grpc
-  name: 🇩🇪 德国 | DEU 8
-  network: grpc
-  port: 20115
-  server: 82.26.79.192
-  servername: multilocation.voskvpn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92af69e0-1739-4149-a175-727276186064
-- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-  http-opts:
-    headers:
-      Host:
-      - ajax.googleapis.com
-    method: GET
-    path:
-    - /
-  name: '🇩🇪 德国 | DEU #11'
-  network: http
-  port: 8880
-  server: swe4.mlbaz.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 237563d5-7a43-4b10-b8c3-e456e974cc31
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #12'
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.95.41
-  type: ss
-  udp: true
-- name: '🇩🇪 德国 | DEU #1'
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 2053
-  server: 62.238.16.70
-  skip-cert-verify: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-- alpn:
-  - h2
-  client-fingerprint: firefox
+- client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #8'
+  name: '🇩🇪 德国 | DEU #1'
   network: grpc
-  port: 20115
-  server: 82.26.79.192
-  servername: multilocation.voskvpn.ru
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
   tls: true
   type: vless
-  uuid: 92af69e0-1739-4149-a175-727276186064
-- name: '🇩🇪 德国 | DEU #9'
-  obfs: salamander
-  obfs-password: salamander
-  password: 1028c3c4285a.ba256f2ad3bf32bb
-  port: 500
-  server: 201.24.112.77
-  skip-cert-verify: true
-  sni: hy2.milyvpn.com
-  tls: false
-  type: hysteria2
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
 - name: DE_speednode_0003
   password: None
   port: 443

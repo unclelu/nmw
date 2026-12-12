@@ -141,13 +141,11 @@ proxies:
   port: 5555
   server: 8.216.3.160
   type: ss
-- auth: FuxeHy2_2026Pass
-  name: '🇯🇵 日本 | JPN #1'
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
+- name: '🇯🇵 日本 | JPN #2'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27160
+  server: f01.fzvip1.com
   skip-cert-verify: true
-  sni: oracle.fuxe-source.top
-  tls: false
-  type: hysteria2
+  sni: www.biliimg.com
+  type: trojan
   udp: true

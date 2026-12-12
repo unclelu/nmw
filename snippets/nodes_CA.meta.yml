@@ -17,45 +17,20 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #1'
-  network: xhttp
-  port: 443
-  server: cf.090227.xyz
-  servername: assets.lvregina.top
-  tls: true
-  type: vless
+- multiplexing: MULTIPLEXING_LOW
+  name: 🇨🇦 加拿大 | CAN
+  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  port: 7227
+  server: mklds1.pmxu.net
+  transport: TCP
+  type: mieru
   udp: true
-  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #2'
-  network: xhttp
-  port: 443
-  server: icook.hk
-  servername: assets.lvregina.top
-  tls: true
-  type: vless
+  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+- name: '🇨🇦 加拿大 | CAN #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27300
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #3'
-  network: xhttp
-  port: 443
-  server: assets.lvregina.top
-  servername: assets.lvregina.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
