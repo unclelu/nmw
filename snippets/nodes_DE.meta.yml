@@ -147,52 +147,62 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 1028c3c4285a.ba256f2ad3bf32bb
-  name: 🇩🇪 德国 | DEU
-  obfs: salamander
-  obfs-password: 03746726cde807abcdd8a9ec7865afab
-  password: 1028c3c4285a.ba256f2ad3bf32bb
-  port: 500
-  server: 201.24.112.77
-  skip-cert-verify: true
-  sni: hy2.milyvpn.com
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #2'
-  network: xhttp
-  port: 8445
-  server: 179.254.160.10
-  servername: de.minon.pro
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪 德国 | DEU 2
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
   tls: true
   type: vless
   udp: true
-  uuid: 0d4fee0a-feb3-47c9-96d8-b44cd0d0969d
-  xhttp-opts:
-    mode: auto
-    path: /EemSRXHD_7c8nGP8CzK00yKi
-- name: '🇩🇪 德国 | DEU #3'
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  server: 89.124.251.222
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
+  http-opts:
+    headers:
+      Host:
+      - ajax.googleapis.com
+    method: GET
+    path:
+    - /
+  name: '🇩🇪 德国 | DEU #5'
+  network: http
+  port: 8880
+  server: swe4.mlbaz.ir
   tls: false
   type: vless
   udp: true
-  uuid: 878050b0-db24-44a0-9a08-de346862eced
+  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #6'
+  network: ws
+  port: 443
+  server: d2l5x8n8kpppv.cloudfront.net
+  servername: d2l5x8n8kpppv.cloudfront.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   ws-opts:
+    headers:
+      Host: d2l5x8n8kpppv.cloudfront.net
     path: /
-- name: '🇩🇪 德国 | DEU #1'
-  obfs: salamander
-  obfs-password: salamander
-  password: 1028c3c4285a.ba256f2ad3bf32bb
-  port: 500
-  server: 201.24.112.77
-  skip-cert-verify: true
-  sni: hy2.milyvpn.com
-  tls: false
-  type: hysteria2
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #2'
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
 - name: DE_speednode_0003
   password: None
   port: 443

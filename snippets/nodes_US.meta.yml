@@ -5,16 +5,6 @@ proxies:
   server: img.chesslore.wiki
   tls: false
   type: hysteria2
-- name: '@V2ray_Alpha🫑 5'
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: false
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -24,13 +14,14 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+  name: '🇺🇸 美国 | USA #11'
   network: tcp
   port: 443
   server: 199.102.217.41
   servername: www.microsoft.com
   tls: true
   type: vless
+  udp: true
   uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
   ws-opts:
     path: /
@@ -65,53 +56,91 @@ proxies:
   server: 15.204.247.124
   type: ss
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA
-  port: 20022
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #1'
+  network: xhttp
+  port: 443
+  server: s0.taiwan-3.ccwu.cc
+  servername: s0.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
   udp: true
-  up: 11
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: s0.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #2'
+  network: xhttp
+  port: 443
+  server: u3.iran.kz.ci
+  servername: u3.iran.kz.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: u3.iran.kz.ci
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #3'
+  network: xhttp
+  port: 443
+  server: k0.huangshang.hidns.co
+  servername: k0.huangshang.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: k0.huangshang.hidns.co
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #4'
+  network: xhttp
+  port: 443
+  server: h2.1xu.ccwu.cc
+  servername: h2.1xu.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  xhttp-opts:
+    host: h2.1xu.ccwu.cc
+    mode: auto
+    path: /fI7TY8M4lXR0IYNj2zxFS6
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #5'
+  network: xhttp
+  port: 443
+  server: r0.xxd-8.ccwu.cc
+  servername: r0.xxd-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: r0.xxd-8.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 2
-  port: 20022
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 3
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 4
+  name: 🇺🇸 美国 | USA 6
   port: 11008
   protocol: udp
   server: 38.6.222.132
@@ -120,93 +149,22 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
-  name: '🇺🇸 美国 | USA #2'
-  network: ws
-  port: 32728
-  server: 3.134.185.6
-  tls: false
-  type: vless
-  udp: true
-  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
-  ws-opts:
-    path: /ws
 - alpn:
   - http/1.1
   client-fingerprint: android
-  name: '🇺🇸 美国 | USA #3'
+  name: '🇺🇸 美国 | USA #6'
   network: xhttp
   port: 443
-  server: h0.xxd-6.ccwu.cc
-  servername: h0.xxd-6.ccwu.cc
+  server: u2.iran.kz.ci
+  servername: u2.iran.kz.ci
   tls: true
   type: vless
   udp: true
-  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
   xhttp-opts:
-    host: h0.xxd-6.ccwu.cc
+    host: u2.iran.kz.ci
     mode: auto
-    path: /n62obVJjMAsZQoBeO7w
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
-  network: ws
-  port: 443
-  server: h4.xxd-6.ccwu.cc
-  servername: h4.xxd-6.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
-  ws-opts:
-    headers:
-      Host: h4.xxd-6.ccwu.cc
-    path: /zjfHzHW2tAxBbB
-- name: '🇺🇸 美国 | USA #5'
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: www.hcaptcha.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 42c5efc2-9479-49c3-8f4a-88855427cb0c
-  ws-opts:
-    headers:
-      Host: worker3.cipek2755.workers.dev
-    path: /LOGZPldfDGZEtuMh
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #6'
-  network: ws
-  port: 8443
-  server: 107.172.3.234
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
-  ws-opts:
-    path: /609f98eb5e487534
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #7'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+    path: /dHDYcThDj41G04x5009
 - alpn:
   - ''
   alterId: 0
@@ -218,7 +176,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: '🇺🇸 美国 | USA #8'
+  name: '🇺🇸 美国 | USA #7'
   network: http
   port: 23567
   server: 172.245.106.236
@@ -227,10 +185,303 @@ proxies:
   type: vmess
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- name: 🇺🇸 美国 | USA 13
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #8'
+  network: xhttp
+  port: 443
+  server: s3.taiwan-3.ccwu.cc
+  servername: s3.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: s3.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #9'
+  network: xhttp
+  port: 443
+  server: u5.iran.kz.ci
+  servername: u5.iran.kz.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: u5.iran.kz.ci
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #10'
+  network: xhttp
+  port: 443
+  server: k7.huangshang.hidns.co
+  servername: k7.huangshang.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: k7.huangshang.hidns.co
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #12'
+  network: ws
+  port: 8443
+  server: 107.172.3.234
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  ws-opts:
+    path: /609f98eb5e487534
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #13'
+  network: xhttp
+  port: 443
+  server: x7.c0-8.ccwu.cc
+  servername: x7.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: x7.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #14'
+  network: xhttp
+  port: 443
+  server: b5.c0-8.ccwu.cc
+  servername: b5.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: b5.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #15'
+  network: xhttp
+  port: 443
+  server: f5.w-2.de5.net
+  servername: f5.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 64911c54-3cac-42ba-9b7d-9627941790d6
+  xhttp-opts:
+    host: f5.w-2.de5.net
+    mode: auto
+    path: /aGiFDmqbm6w6hZ50KkyGk0aBZ4iC
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #16'
+  network: xhttp
+  port: 443
+  server: k4.huangshang.hidns.co
+  servername: k4.huangshang.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: k4.huangshang.hidns.co
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- name: 🇺🇸 美国 | USA 19
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #17'
+  network: xhttp
+  port: 443
+  server: u1.iran.kz.ci
+  servername: u1.iran.kz.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: u1.iran.kz.ci
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #18'
+  network: ws
+  port: 443
+  server: r5.xxd-8.ccwu.cc
+  servername: r5.xxd-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  ws-opts:
+    headers:
+      Host: r5.xxd-8.ccwu.cc
+    path: /zjfHzHW2tAxBbB
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #19'
+  network: xhttp
+  port: 443
+  server: s3.taiwan-3.ccwu.cc
+  servername: s3.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  xhttp-opts:
+    host: s3.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- name: 🇺🇸 美国 | USA 23
   password: afacef5b14b6e315f63a996d
   port: 8443
   server: 72.249.200.68
   skip-cert-verify: true
   type: anytls
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #20'
+  network: xhttp
+  port: 443
+  server: g1.c0-8.ccwu.cc
+  servername: g1.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: g1.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #21'
+  network: xhttp
+  port: 443
+  server: u0.iran.kz.ci
+  servername: u0.iran.kz.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: u0.iran.kz.ci
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #23'
+  network: xhttp
+  port: 443
+  server: k5.huangshang.hidns.co
+  servername: k5.huangshang.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  xhttp-opts:
+    host: k5.huangshang.hidns.co
+    mode: auto
+    path: /dHDYcThDj41G04x5009
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #24'
+  network: xhttp
+  port: 443
+  server: s2.taiwan-3.ccwu.cc
+  servername: s2.taiwan-3.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: s2.taiwan-3.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #25'
+  network: xhttp
+  port: 443
+  server: g5.c0-8.ccwu.cc
+  servername: g5.c0-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  xhttp-opts:
+    host: g5.c0-8.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #26'
+  network: xhttp
+  port: 443
+  server: r2.xxd-8.ccwu.cc
+  servername: r2.xxd-8.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  xhttp-opts:
+    host: r2.xxd-8.ccwu.cc
+    mode: auto
+    path: /n62obVJjMAsZQoBeO7w
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #27'
+  network: xhttp
+  port: 443
+  server: y1.20260926-0x.ccwu.cc
+  servername: y1.20260926-0x.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+  xhttp-opts:
+    host: y1.20260926-0x.ccwu.cc
+    mode: auto
+    path: /YeG2uPgJMiscgv4o
