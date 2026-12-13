@@ -54,36 +54,25 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+- client-fingerprint: chrome
   name: '🇺🇸 美国 | USA #1'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  network: ws
   port: 443
-  server: starlink-fus10.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- encryption: mlkem768x25519plus.native.0rtt.9zPrclhhr5_5JCWC6uT0eeqxxfBqRnjKxVQ-XDtW1UE
-  http-opts:
-    headers:
-      Host:
-      - hubspot.com
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #5'
-  network: http
-  port: 22
-  server: hozix.ge.takrah.xyz
-  tls: false
+  server: 172.67.188.1
+  servername: youtube-user1980ai.894565.xyz
+  tls: true
   type: vless
   udp: true
-  uuid: 4bc774b9-d313-4db1-badf-8c11fca077ac
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+    path: /youtube-user1980ai
 - alpn:
   - h3
   congestion-controller: bbr
   disable-sni: false
-  name: 🇺🇸 美国 | USA 6
+  name: 🇺🇸 美国 | USA 2
   password: alvin9999.com
   port: 33556
   reduce-rtt: false
@@ -94,6 +83,121 @@ proxies:
   type: tuic
   udp-relay-mode: native
   uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 443
+  server: US032020.ssgreen.org
+  servername: US032020.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 440d8821-5ea0-4627-9e0b-f5401dec0c26
+  ws-opts:
+    headers:
+      Host: US032020.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #3'
+  network: ws
+  port: 443
+  server: US122208.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: f88f838a-b5b3-4f43-b04e-477cfbfdb0ed
+  ws-opts:
+    headers:
+      Host: US122208.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 443
+  server: US122202.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 8c11be8d-8226-4965-ac32-6a85d43cb4be
+  ws-opts:
+    headers:
+      Host: US122202.ssgreen.org
+    path: /wes
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 6
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #5'
+  network: ws
+  port: 443
+  server: JP032011.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6bf2115b-3e69-43bb-9e83-6c27f62b7a71
+  ws-opts:
+    headers:
+      Host: JP032011.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #6'
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 9
+  port: 20022
+  protocol: udp
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 20
 - alpn:
   - ''
   alterId: 0
@@ -114,41 +218,29 @@ proxies:
   type: vmess
   udp: true
   uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: '🇺🇸 美国 | USA #8'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fus4.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #11'
-  network: http
-  port: 23567
-  server: 172.245.106.236
+  name: '🇺🇸 美国 | USA #8'
+  network: ws
+  port: 443
+  server: US122206.ssgreen.org
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  uuid: 1e098421-14bc-4ec7-abea-fb846e9d8b61
+  ws-opts:
+    headers:
+      Host: US122206.ssgreen.org
+    path: /wes
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 20
-  name: 🇺🇸 美国 | USA 16
+  name: 🇺🇸 美国 | USA 12
   port: 20022
   protocol: udp
   server: 137.175.82.42
@@ -157,12 +249,47 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: '🇺🇸 美国 | USA #14'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #9'
+  network: ws
   port: 443
-  server: starlink-fus2.6send.com
+  server: US122207.ssgreen.org
+  servername: US122207.ssgreen.org
   skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 54f956c6-46f5-4f63-a677-25f9ae9d47cb
+  ws-opts:
+    headers:
+      Host: US122207.ssgreen.org
+    path: /wes
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #11'
+  network: ws
+  port: 443
+  server: 188.164.248.143
+  servername: youtube-user1980ai.894565.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  ws-opts:
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+    path: /youtube-user1980ai
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #12'
+  network: ws
+  port: 443
+  server: us.airchess.online
+  servername: us.airchess.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: ebeb1c77-9e7b-4e49-9b12-9eb06de1f409
+  ws-opts:
+    headers:
+      Host: us.airchess.online
+    path: /
