@@ -789,33 +789,44 @@ nodes:
   name: 🇪🇪EE_1|2.2MB/s
   status: single
 - chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 2
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 3
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 4
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 5
+  - DE
+  name: 🇩🇪 德国 | DEU 2
   status: single
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU 5
+  name: 🇩🇪 德国 | DEU 4
   status: single
 - chosen:
-  - GB
-  name: 🇬🇧 英国 | GBR 2
+  - HK
+  name: 🇭🇰 香港 | HKG 2
   status: single
+- chosen: []
+  name: 🇮🇹 意大利 | ITA 7
+  status: none
+- chosen:
+  - JP
+  name: 🇯🇵 日本 | JPN 2
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷 韩国 | KOR
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷 韩国 | KOR 2
+  status: single
+- chosen: []
+  name: 🇱🇻 拉脱维亚 | LVA
+  status: none
+- chosen: []
+  name: 🇱🇻 拉脱维亚 | LVA 2
+  status: none
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD
+  status: none
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD 3
+  status: none
 - chosen:
   - US
   name: 🇺🇸 美国 | USA
@@ -827,10 +838,6 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 3
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 4
   status: single
 - chosen:
   - US
@@ -854,19 +861,7 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 10
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 11
-  status: single
-- chosen:
-  - US
   name: 🇺🇸 美国 | USA 12
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 13
   status: single
 - chosen:
   - US
@@ -882,19 +877,11 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 17
-  status: single
-- chosen:
-  - US
   name: 🇺🇸 美国 | USA 18
   status: single
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 19
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 20
   status: single
 - chosen:
   - US
@@ -915,70 +902,6 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 25
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 27
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 28
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 29
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 30
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 31
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 32
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 33
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 34
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 35
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 36
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 37
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 38
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 39
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 40
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 41
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 42
   status: single
 - chosen: []
   name: BE_speednode_0001
@@ -1044,9 +967,9 @@ nodes:
   status: none
 summary:
   conflict: 0
-  none: 126
-  single: 166
-  total: 292
+  none: 131
+  single: 143
+  total: 274
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -1156,6 +1079,11 @@ unclassified:
 - 🇵🇭[www.v2nodes.com] trojan-PH-16254666
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
+- 🇮🇹 意大利 | ITA 7
+- 🇱🇻 拉脱维亚 | LVA
+- 🇱🇻 拉脱维亚 | LVA 2
+- 🇳🇱 荷兰 | NLD
+- 🇳🇱 荷兰 | NLD 3
 - BE_speednode_0001
 - BR_speednode_0002
 - DK_speednode_0004
