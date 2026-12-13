@@ -106,30 +106,12 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: '🇸🇬 新加坡 | SGP #2'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fsg7.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  name: '🇸🇬 新加坡 | SGP #5'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fsg3.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #6'
+  name: '🇸🇬 新加坡 | SGP #3'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 47.129.229.166
+  server: 13.212.57.11
   skip-cert-verify: true
   sni: www.bing.com
   tls: false

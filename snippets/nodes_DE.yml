@@ -23,12 +23,10 @@ proxies:
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: '🇩🇪 德国 | DEU #6'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
