@@ -1,6 +1,6 @@
 proxies:
 - auth: 0xJ5rAQVkpnQxcwec26DWh
-  name: '🇩🇪 德国 | DEU #4'
+  name: '🇩🇪 德国 | DEU #1'
   password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
   server: 188.225.83.219
@@ -123,15 +123,19 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- auth: 0b396097d052915ef304b40d2bda6a2d
-  name: '🇩🇪 德国 | DEU #5'
-  password: 0b396097d052915ef304b40d2bda6a2d
-  port: 8443
-  server: 179.254.94.184
-  skip-cert-verify: true
-  sni: 179.254.94.184
-  tls: false
-  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #2'
+  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
   udp: true
 - name: DE_speednode_0003
   password: None

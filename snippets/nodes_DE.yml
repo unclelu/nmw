@@ -23,3 +23,17 @@ proxies:
   server: sclass-c2.catcat321.com
   sni: hk.catxstar.com
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #2'
+  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+  udp: true

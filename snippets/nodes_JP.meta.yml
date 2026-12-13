@@ -168,3 +168,10 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- name: 🇯🇵 日本 | JPN 2
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55004
+  server: h1.woyaosongwaimai.top
+  skip-cert-verify: true
+  sni: atljp1.jueduibupao.top
+  type: anytls
