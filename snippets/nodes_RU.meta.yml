@@ -14,10 +14,39 @@ proxies:
   tls: false
   type: hysteria2
 - auth: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
+  name: '🇷🇺 俄罗斯 | RUS #3'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
   skip-cert-verify: true
   sni: srv-17e124.21freedom.net
+  tls: false
   type: hysteria2
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: ws
+  port: 443
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  ws-opts:
+    headers:
+      Host: mintleaf.moltex.click
+    path: /api/de4/stream
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #2'
+  network: xhttp
+  port: 443
+  server: 201.34.142.108
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
