@@ -90,14 +90,12 @@ proxies:
   port: 19999
   server: 185.176.204.18
   type: ss
-- name: '🇩🇪 德国 | DEU #7'
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
-  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -111,72 +109,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de5.v1
-  name: 🇩🇪 德国 | DEU
-  network: grpc
-  port: 443
-  server: 72.56.238.135
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  udp: true
-  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  port: 8443
-  server: 5.175.141.7
-  servername: speed.dulacloud.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  ws-opts:
-    headers:
-      Host: speed.dulacloud.store
-    path: /dula?Telegram-WangCai2
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: SabzGrpc
-  name: 🇩🇪 德国 | DEU 9
-  network: grpc
-  port: 443
-  server: zib.internetsab.cv
-  servername: zib.internetsab.cv
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #1'
-  network: grpc
-  port: 443
-  server: 72.56.238.135
-  servername: cobblestone.merlano.monster
-  tls: true
-  type: vless
-  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #9'
-  network: grpc
-  port: 443
-  server: zib.internetsab.cv
-  servername: zib.internetsab.cv
-  tls: true
-  type: vless
-  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
 - name: DE_speednode_0003
   password: None
   port: 443
