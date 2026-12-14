@@ -91,13 +91,103 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: cf.090227.xyz
+  servername: senflarelink-node-uhc0gl.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-uhc0gl.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: cf.008500.xyz
+  servername: senflarelink-node-s7a3wx.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-s7a3wx.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: mfa.gov.ua
+  servername: senflarelink-node-xir7tw.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-xir7tw.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 20.6.11.38
+  servername: senflarelink-node-irfn69.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-irfn69.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: store.ubi.com
+  servername: senflarelink-node-pdq82z.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-pdq82z.pages.dev
+    path: /
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #2'
+  name: '🇸🇬 新加坡 | SGP #6'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 52.77.240.139
+  server: 13.212.88.115
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #7'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.64.159.204
+  servername: senflarelink-node-85obl8.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-85obl8.pages.dev
+    path: /
