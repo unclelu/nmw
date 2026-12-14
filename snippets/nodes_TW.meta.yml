@@ -1,4 +1,19 @@
 proxies:
+- client-fingerprint: chrome
+  name: '🇹🇼 🇨🇳 台湾 | TWN #3'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 140.115.53.51
+  servername: senflarelink-node-p46avr.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-p46avr.pages.dev
+    path: /
 - name: 🇹🇼[www.v2nodes.com] trojan-TW-...
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150

@@ -1,19 +1,27 @@
 proxies:
 - client-fingerprint: chrome
-  name: 🇭🇰[www.v2nodes.com] vless-HK
+  name: '🇭🇰 香港 | HKG #2'
   network: ws
+  packet-encoding: xudp
   port: 443
-  server: 185.155.235.58
-  servername: senflarelink-node-ze0qm5.pages.dev
+  server: 43.159.4.43
+  servername: senflarelink-node-d0tqfk.pages.dev
   tls: true
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   ws-opts:
     headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
+      Host: senflarelink-node-d0tqfk.pages.dev
     path: /
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
@@ -71,19 +79,4 @@ proxies:
   ws-opts:
     headers:
       Host: senflarelink-node-zg8qg8.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #2'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 43.159.4.43
-  servername: senflarelink-node-d0tqfk.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-d0tqfk.pages.dev
     path: /
