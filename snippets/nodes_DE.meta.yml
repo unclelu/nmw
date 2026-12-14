@@ -90,7 +90,7 @@ proxies:
   port: 19999
   server: 185.176.204.18
   type: ss
-- name: '🇩🇪 德国 | DEU #3'
+- name: '🇩🇪 德国 | DEU #7'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -111,28 +111,72 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- encryption: mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  name: 🇩🇪 德国 | DEU
+  network: grpc
+  port: 443
+  server: 72.56.238.135
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
+- client-fingerprint: chrome
   name: '🇩🇪 德国 | DEU #4'
-  network: tcp
-  port: 47936
-  server: 91.107.181.45
-  tls: false
+  network: ws
+  port: 8443
+  server: 5.175.141.7
+  servername: speed.dulacloud.store
+  tls: true
   type: vless
   udp: true
-  uuid: 4cee6452-fc52-4fbb-b45a-b44831dbba3a
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
   ws-opts:
-    path: /
-- encryption: mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws
-  name: '🇩🇪 德国 | DEU #5'
-  network: tcp
-  port: 49345
-  server: 86.54.42.183
-  tls: false
+    headers:
+      Host: speed.dulacloud.store
+    path: /dula?Telegram-WangCai2
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: SabzGrpc
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
+  port: 443
+  server: zib.internetsab.cv
+  servername: zib.internetsab.cv
+  tls: true
   type: vless
   udp: true
-  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
-  ws-opts:
-    path: /
+  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #1'
+  network: grpc
+  port: 443
+  server: 72.56.238.135
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  uuid: 55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #9'
+  network: grpc
+  port: 443
+  server: zib.internetsab.cv
+  servername: zib.internetsab.cv
+  tls: true
+  type: vless
+  uuid: 66808f1f-28be-450d-bbc1-231ea740e0fa
 - name: DE_speednode_0003
   password: None
   port: 443
