@@ -111,16 +111,8 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇩🇪 德国 | DEU
-  password: 2dede7dc-3b34-4fcb-a52a-92771fb01ce8
-  port: 49993
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: dean.5560721.xyz
-  type: anytls
-  udp: true
 - encryption: mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #4'
   network: tcp
   port: 47936
   server: 91.107.181.45
@@ -131,7 +123,7 @@ proxies:
   ws-opts:
     path: /
 - encryption: mlkem768x25519plus.native.0rtt.WFh4FoFWbzlEhG2dPo0enynOVnf2rgeUAiNFy654Vws
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #5'
   network: tcp
   port: 49345
   server: 86.54.42.183
