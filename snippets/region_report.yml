@@ -1,4 +1,13 @@
-conflicts: []
+conflicts:
+- detail:
+    CN:
+    - 🇨🇳
+    TW:
+    - 🇹🇼
+  matched:
+  - TW
+  - CN
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
 nodes:
 - chosen: []
   name: https://alvin9999.com
@@ -711,46 +720,47 @@ nodes:
   status: single
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU
+  name: 🇩🇪 德国 | DEU 4
   status: single
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU 2
+  name: 🇩🇪 德国 | DEU 5
   status: single
 - chosen:
-  - DE
-  name: 🇩🇪 德国 | DEU 3
+  - FR
+  name: 🇫🇷 法国 | FRA 2
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA 3
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA 4
   status: single
 - chosen:
   - HK
-  name: 🇭🇰 香港 | HKG
-  status: single
-- chosen:
-  - HK
-  name: 🇭🇰 香港 | HKG 2
-  status: single
-- chosen:
-  - KR
-  name: 🇰🇷 韩国 | KOR 2
+  name: 🇭🇰 香港 | HKG 4
   status: single
 - chosen: []
   name: 🇱🇻 拉脱维亚 | LVA
   status: none
 - chosen: []
-  name: 🇱🇻 拉脱维亚 | LVA 2
-  status: none
-- chosen: []
   name: 🇳🇱 荷兰 | NLD
   status: none
 - chosen: []
-  name: 🇳🇱 荷兰 | NLD 2
-  status: none
-- chosen: []
-  name: 🇳🇱 荷兰 | NLD 5
+  name: 🇳🇱 荷兰 | NLD 4
   status: none
 - chosen:
+  - SG
+  name: 🇸🇬 新加坡 | SGP 2
+  status: single
+- chosen: []
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  status: conflict
+- chosen:
   - US
-  name: 🇺🇸 美国 | USA
+  name: 🇺🇸 美国 | USA 2
   status: single
 - chosen:
   - US
@@ -762,19 +772,7 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 5
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 6
-  status: single
-- chosen:
-  - US
   name: 🇺🇸 美国 | USA 7
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 8
   status: single
 - chosen:
   - US
@@ -791,54 +789,6 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 12
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 14
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 15
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 16
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 17
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 18
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 19
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 20
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 23
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 24
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 25
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 26
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 27
   status: single
 - chosen: []
   name: BE_speednode_0001
@@ -903,10 +853,10 @@ nodes:
   name: RO_speednode_0024
   status: none
 summary:
-  conflict: 0
-  none: 122
-  single: 134
-  total: 256
+  conflict: 1
+  none: 120
+  single: 120
+  total: 241
 unclassified:
 - https://alvin9999.com
 - https://alvin9999.com
@@ -1008,10 +958,8 @@ unclassified:
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
 - 🇱🇻 拉脱维亚 | LVA
-- 🇱🇻 拉脱维亚 | LVA 2
 - 🇳🇱 荷兰 | NLD
-- 🇳🇱 荷兰 | NLD 2
-- 🇳🇱 荷兰 | NLD 5
+- 🇳🇱 荷兰 | NLD 4
 - BE_speednode_0001
 - BR_speednode_0002
 - DK_speednode_0004
