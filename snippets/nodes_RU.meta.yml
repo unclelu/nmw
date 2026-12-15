@@ -21,17 +21,3 @@ proxies:
   skip-cert-verify: true
   sni: srv-17e124.21freedom.net
   type: hysteria2
-- client-fingerprint: firefox
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  network: xhttp
-  port: 443
-  server: ru-nltw1.wemakecode.ru
-  servername: ru-nltw1.wemakecode.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  xhttp-opts:
-    host: ru-nltw1.wemakecode.ru
-    mode: auto
-    path: /api/v2/nl-xhttp/

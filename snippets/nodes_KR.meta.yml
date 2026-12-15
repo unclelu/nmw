@@ -8,19 +8,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- client-fingerprint: chrome
-  name: 🇰🇷[www.v2nodes.com] vless-KR-3...
-  network: ws
-  port: 12238
-  server: 14.53.223.159
-  servername: senflarelink-node-bwi392.pages.dev
-  tls: true
-  type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-bwi392.pages.dev
-    path: /
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
@@ -43,3 +30,28 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷 韩国 | KOR 2
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇰🇷 韩国 | KOR #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇰🇷 韩国 | KOR #2'
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
