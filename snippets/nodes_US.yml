@@ -12,3 +12,10 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: aes-256-cfb
+  name: '🇺🇸 美国 | USA #2'
+  password: amazonskr05
+  port: 443
+  server: 47.251.252.188
+  type: ss
+  udp: true
