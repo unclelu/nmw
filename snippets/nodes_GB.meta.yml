@@ -79,17 +79,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #4'
-  network: ws
-  port: 443
-  server: 194.147.173.117
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
