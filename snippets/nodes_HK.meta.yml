@@ -102,15 +102,13 @@ proxies:
 - client-fingerprint: chrome
   name: '🇭🇰 香港 | HKG #2'
   network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 47.75.104.211
-  servername: senflarelink-node-66fnh3.pages.dev
+  port: 8443
+  server: 104.251.231.205
+  servername: senflarelink-node-2nkx0c.pages.dev
   tls: true
   type: vless
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
   ws-opts:
     headers:
-      Host: senflarelink-node-66fnh3.pages.dev
+      Host: senflarelink-node-2nkx0c.pages.dev
     path: /

@@ -79,17 +79,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇬🇧 英国 | GBR #1'
+- client-fingerprint: chrome
+  name: '🇬🇧 英国 | GBR #4'
   network: ws
-  port: 2083
-  server: 140.225.209.173
-  servername: speedtestmark.com
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
   tls: true
   type: vless
   udp: true
-  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   ws-opts:
-    path: /vless-ws
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
