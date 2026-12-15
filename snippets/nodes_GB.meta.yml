@@ -79,3 +79,17 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇬🇧 英国 | GBR #1'
+  network: ws
+  port: 2083
+  server: 140.225.209.173
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  ws-opts:
+    path: /vless-ws

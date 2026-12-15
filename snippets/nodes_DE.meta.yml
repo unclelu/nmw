@@ -104,13 +104,14 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+- name: '🇩🇪 德国 | DEU #8'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+  udp: true
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
@@ -124,6 +125,40 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- encryption: mlkem768x25519plus.native.0rtt.28b0YwgaNR1MV4PgMcwllYU38EjlMOqORqJWesum5Fo
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: clvrone.com
+  name: 🇩🇪 德国 | DEU 2
+  network: grpc
+  port: 4754
+  server: img.tworiverssoftware.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+- encryption: mlkem768x25519plus.native.0rtt.pPZwjH1DxEV2Edie9BtFzJ970-pTlVXJE6xVATb6kQM
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
+  port: 4751
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: vivace.ma
+    path: /
+- grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #2'
+  network: grpc
+  port: 4754
+  server: img.tworiverssoftware.com
+  tls: true
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
 - name: DE_speednode_0003
   password: None
   port: 443
