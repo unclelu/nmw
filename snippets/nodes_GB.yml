@@ -47,3 +47,22 @@ proxies:
   port: 443
   server: 141.98.101.179
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR 2
+  port: 1270
+  server: 158.173.134.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #2'
+  network: tcp
+  port: 1270
+  server: 158.173.134.208
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

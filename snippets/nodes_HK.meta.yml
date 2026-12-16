@@ -41,11 +41,3 @@ proxies:
   server: 151.247.44.9
   type: ss
   udp: true
-- name: 🇭🇰 香港 | HKG
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  port: 49999
-  server: jpaws.5560721.xyz
-  skip-cert-verify: true
-  sni: hkan.5560721.xyz
-  type: anytls
-  udp: true
