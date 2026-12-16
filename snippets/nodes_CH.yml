@@ -11,3 +11,9 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭 瑞士 | CHE #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.213.9
+  type: ss

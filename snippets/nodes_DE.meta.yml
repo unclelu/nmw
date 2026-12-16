@@ -165,6 +165,13 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- name: 🇩🇪 德国 | DEU
+  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
+  port: 65304
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
