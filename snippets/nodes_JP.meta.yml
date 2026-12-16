@@ -1,11 +1,4 @@
 proxies:
-- name: 🇯🇵 13@exclavevpn
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
-  sni: 8.209.253.145
-  tls: false
-  type: hysteria2
 - name: 🇯🇵[www.v2nodes.com] vless-JP-1...
   port: 443
   server: 23.175.24.62
