@@ -848,39 +848,52 @@ nodes:
   name: 🇪🇪EE_1|2.2MB/s
   status: single
 - chosen: []
-  name: 🇦🇺 澳大利亚 | AUS
+  name: TJ_144
   status: none
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 2
-  status: single
 - chosen:
   - CH
   name: 🇨🇭 瑞士 | CHE
   status: single
+- chosen: []
+  name: 🇨🇴 哥伦比亚 | COL
+  status: none
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU
+  name: 🇩🇪 德国 | DEU 4
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 6
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 8
   status: single
 - chosen: []
-  name: 🇬🇷 希腊 | GRC
+  name: 🇪🇬 埃及 | EGY
   status: none
+- chosen: []
+  name: 🇪🇸 西班牙 | ESP
+  status: none
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA
+  status: single
 - chosen:
   - HK
   name: 🇭🇰 香港 | HKG
   status: single
 - chosen: []
-  name: 🇭🇷 HR_177
+  name: 🇮🇪 爱尔兰 | IRL
   status: none
 - chosen: []
-  name: 🇭🇺 匈牙利 | HUN
+  name: 🇮🇪 爱尔兰 | IRL 2
   status: none
 - chosen: []
-  name: 🇮🇩 印尼 | IDN
+  name: 🇮🇱 以色列 | ISR
+  status: none
+- chosen: []
+  name: 🇮🇸 冰岛 | ISL
   status: none
 - chosen:
   - JP
@@ -895,41 +908,43 @@ nodes:
   name: 🇯🇵 日本 | JPN 3
   status: single
 - chosen:
-  - JP
-  name: 🇯🇵 日本 | JPN 4
+  - KR
+  name: 🇰🇷 韩国 | KOR
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷 韩国 | KOR 2
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷 韩国 | KOR 3
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷 韩国 | KOR 4
   status: single
 - chosen: []
-  name: 🇱🇰 LK_189
-  status: none
-- chosen: []
-  name: 🇲🇩 摩尔多瓦 | MDA
-  status: none
-- chosen: []
-  name: 🇲🇾 马来西亚 | MYS
+  name: 🇱🇺 卢森堡 | LUX
   status: none
 - chosen: []
   name: 🇳🇴 挪威 | NOR
   status: none
 - chosen: []
-  name: 🇵🇱 波兰 | POL
-  status: none
-- chosen: []
-  name: 🇵🇹 葡萄牙 | PRT
+  name: 🇳🇿 新西兰 | NZL
   status: none
 - chosen:
   - SE
   name: 🇸🇪 瑞典 | SWE
   status: single
 - chosen: []
-  name: 🇺🇦 乌克兰 | UKR
+  name: 🇹🇭 泰国 | THA
+  status: none
+- chosen: []
+  name: 🇹🇷 土耳其 | TUR
   status: none
 - chosen:
   - US
   name: 🇺🇸 美国 | USA
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 2
   status: single
 - chosen:
   - US
@@ -941,11 +956,11 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 6
+  name: 🇺🇸 美国 | USA 5
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 7
+  name: 🇺🇸 美国 | USA 6
   status: single
 - chosen:
   - US
@@ -957,15 +972,19 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 11
+  name: 🇺🇸 美国 | USA 10
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 14
+  name: 🇺🇸 美国 | USA 12
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 15
+  name: 🇺🇸 美国 | USA 13
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸 美国 | USA 16
   status: single
 - chosen:
   - US
@@ -975,66 +994,43 @@ nodes:
   - US
   name: 🇺🇸 美国 | USA 18
   status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 19
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 21
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 22
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 23
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 24
-  status: single
 - chosen: []
-  name: 🇬🇷 希腊 | GRC
+  name: 🇻🇳 越南 | VNM 2
   status: none
 - chosen: []
-  name: 🇭🇷 HR_177
+  name: TJ_144
+  status: none
+- chosen:
+  - CH
+  name: 🇨🇭 瑞士 | CHE
+  status: single
+- chosen: []
+  name: 🇨🇴 哥伦比亚 | COL
   status: none
 - chosen: []
-  name: 🇭🇺 匈牙利 | HUN
+  name: 🇪🇬 埃及 | EGY
   status: none
 - chosen: []
-  name: 🇮🇩 印尼 | IDN
+  name: 🇪🇸 西班牙 | ESP
   status: none
 - chosen: []
-  name: 🇱🇰 LK_189
+  name: 🇮🇪 爱尔兰 | IRL
   status: none
 - chosen: []
-  name: 🇲🇩 摩尔多瓦 | MDA
+  name: 🇱🇺 卢森堡 | LUX
   status: none
 - chosen: []
   name: 🇳🇴 挪威 | NOR
   status: none
 - chosen: []
-  name: 🇵🇹 葡萄牙 | PRT
+  name: 🇳🇿 新西兰 | NZL
   status: none
-- chosen:
-  - SE
-  name: 🇸🇪 瑞典 | SWE
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
+- chosen: []
+  name: 🇹🇭 泰国 | THA
+  status: none
+- chosen: []
+  name: 🇹🇷 土耳其 | TUR
+  status: none
 - chosen:
   - US
   name: 🇺🇸 美国 | USA
@@ -1119,8 +1115,8 @@ nodes:
   status: none
 summary:
   conflict: 0
-  none: 151
-  single: 166
+  none: 155
+  single: 162
   total: 317
 unclassified:
 - https://alvin9999.com
@@ -1236,26 +1232,30 @@ unclassified:
 - 🇵🇭[www.v2nodes.com] trojan-PH-16254666
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
-- 🇦🇺 澳大利亚 | AUS
-- 🇬🇷 希腊 | GRC
-- 🇭🇷 HR_177
-- 🇭🇺 匈牙利 | HUN
-- 🇮🇩 印尼 | IDN
-- 🇱🇰 LK_189
-- 🇲🇩 摩尔多瓦 | MDA
-- 🇲🇾 马来西亚 | MYS
+- TJ_144
+- 🇨🇴 哥伦比亚 | COL
+- 🇪🇬 埃及 | EGY
+- 🇪🇸 西班牙 | ESP
+- 🇮🇪 爱尔兰 | IRL
+- 🇮🇪 爱尔兰 | IRL 2
+- 🇮🇱 以色列 | ISR
+- 🇮🇸 冰岛 | ISL
+- 🇱🇺 卢森堡 | LUX
 - 🇳🇴 挪威 | NOR
-- 🇵🇱 波兰 | POL
-- 🇵🇹 葡萄牙 | PRT
-- 🇺🇦 乌克兰 | UKR
-- 🇬🇷 希腊 | GRC
-- 🇭🇷 HR_177
-- 🇭🇺 匈牙利 | HUN
-- 🇮🇩 印尼 | IDN
-- 🇱🇰 LK_189
-- 🇲🇩 摩尔多瓦 | MDA
+- 🇳🇿 新西兰 | NZL
+- 🇹🇭 泰国 | THA
+- 🇹🇷 土耳其 | TUR
+- 🇻🇳 越南 | VNM 2
+- TJ_144
+- 🇨🇴 哥伦比亚 | COL
+- 🇪🇬 埃及 | EGY
+- 🇪🇸 西班牙 | ESP
+- 🇮🇪 爱尔兰 | IRL
+- 🇱🇺 卢森堡 | LUX
 - 🇳🇴 挪威 | NOR
-- 🇵🇹 葡萄牙 | PRT
+- 🇳🇿 新西兰 | NZL
+- 🇹🇭 泰国 | THA
+- 🇹🇷 土耳其 | TUR
 - BE_speednode_0001
 - BR_speednode_0002
 - DK_speednode_0004

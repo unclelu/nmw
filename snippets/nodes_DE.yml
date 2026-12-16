@@ -29,3 +29,10 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
+  port: 443
+  server: 172.104.231.229
+  type: ss
+  udp: true
