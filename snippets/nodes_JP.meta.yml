@@ -128,7 +128,27 @@ proxies:
   sni: www.biliimg.com
   type: trojan
 - name: 🇯🇵 日本 | JPN
+  password: 2d4cc9df-494c-4d12-9d14-0bacf9829aba
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵 日本 | JPN #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
+- name: 🇯🇵 日本 | JPN 3
   password: 15267f34-bddc-46d2-b274-99a2bd276bad
+  port: 35404
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: 🇯🇵 日本 | JPN 4
+  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
   port: 35404
   server: see.dongliyun.click
   skip-cert-verify: true
