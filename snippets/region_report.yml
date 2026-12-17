@@ -76,13 +76,13 @@ nodes:
   name: '@OutlineReleasedKey'
   status: none
 - chosen: []
-  name: '@KAFING_2'
+  name: '@VPsave'
   status: none
 - chosen: []
   name: '@KAFING_2'
   status: none
 - chosen: []
-  name: '@OutlineReleasedKey'
+  name: '@KAFING_2'
   status: none
 - chosen: []
   name: '@OutlineReleasedKey'
@@ -99,9 +99,17 @@ nodes:
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
+- chosen:
+  - SG
+  name: 🇸🇬245694 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: '@confiig_hub'
   status: none
+- chosen:
+  - US
+  name: 🇺🇸245693 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: Telegram@vpnjey
   status: none
@@ -141,6 +149,10 @@ nodes:
 - chosen: []
   name: Telegram@vpnjey
   status: none
+- chosen:
+  - DE
+  name: 🇩🇪245692 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: 🇦🇪[www.v2nodes.com] vless-AE-15975087
   status: none
@@ -1262,8 +1274,8 @@ nodes:
 summary:
   conflict: 0
   none: 157
-  single: 197
-  total: 354
+  single: 200
+  total: 357
 unclassified:
 - https://alvin9999.com
 - '@VPsave'
@@ -1286,9 +1298,9 @@ unclassified:
 - Telegram@vpnjey
 - Telegram@vpnjey
 - '@OutlineReleasedKey'
+- '@VPsave'
 - '@KAFING_2'
 - '@KAFING_2'
-- '@OutlineReleasedKey'
 - '@OutlineReleasedKey'
 - '@OutlineReleasedKey'
 - '@OutlineReleasedKey'
