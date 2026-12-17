@@ -19,6 +19,9 @@ nodes:
   name: '@VPsave'
   status: none
 - chosen: []
+  name: '@VPsave'
+  status: none
+- chosen: []
   name: '@B2Hub'
   status: none
 - chosen: []
@@ -32,9 +35,6 @@ nodes:
   status: none
 - chosen: []
   name: '@appsooner کانال تلگرام 🕊️'
-  status: none
-- chosen: []
-  name: '@OutlineReleasedKey'
   status: none
 - chosen: []
   name: 🚹100@v2ray_configs_pools
@@ -99,17 +99,9 @@ nodes:
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
-- chosen:
-  - SG
-  name: 🇸🇬245694 | ⚡️Telegram = t.me/SOSkeyNET
-  status: single
 - chosen: []
   name: '@confiig_hub'
   status: none
-- chosen:
-  - US
-  name: 🇺🇸245693 | ⚡️Telegram = t.me/SOSkeyNET
-  status: single
 - chosen: []
   name: Telegram@vpnjey
   status: none
@@ -149,10 +141,6 @@ nodes:
 - chosen: []
   name: Telegram@vpnjey
   status: none
-- chosen:
-  - DE
-  name: 🇩🇪245692 | ⚡️Telegram = t.me/SOSkeyNET
-  status: single
 - chosen: []
   name: 🇦🇪[www.v2nodes.com] vless-AE-15975087
   status: none
@@ -1250,17 +1238,17 @@ nodes:
 summary:
   conflict: 0
   none: 145
-  single: 203
-  total: 348
+  single: 200
+  total: 345
 unclassified:
 - https://alvin9999.com
+- '@VPsave'
 - '@VPsave'
 - '@B2Hub'
 - 🚹97@v2ray_configs_pools
 - '@confiig_hub'
 - '@EXPRESSVPN_420'
 - '@appsooner کانال تلگرام 🕊️'
-- '@OutlineReleasedKey'
 - 🚹100@v2ray_configs_pools
 - '@OutlineReleasedKey'
 - 🩵+@Azarakhsh_Proxy+🩷
