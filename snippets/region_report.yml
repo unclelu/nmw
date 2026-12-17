@@ -153,9 +153,6 @@ nodes:
 - chosen: []
   name: 🇦🇪[www.v2nodes.com] vless-AE-15975087
   status: none
-- chosen: []
-  name: 🇦🇪[www.v2nodes.com] vless-AE-14889822
-  status: none
 - chosen:
   - SG
   name: 🇸🇬[www.v2nodes.com] vless-SG
@@ -213,9 +210,10 @@ nodes:
   - DE
   name: 🇩🇪[www.v2nodes.com] vless-DE-16257248
   status: single
-- chosen: []
-  name: 🏳[www.v2nodes.com] vless-
-  status: none
+- chosen:
+  - DE
+  name: 🇩🇪[www.v2nodes.com] vless-DE-16256847
+  status: single
 - chosen:
   - DE
   name: 🇩🇪[www.v2nodes.com] vless-DE-16256451
@@ -252,16 +250,8 @@ nodes:
   - DE
   name: 🇩🇪[www.v2nodes.com] vless-DE-15765541
   status: single
-- chosen:
-  - DE
-  name: 🇩🇪[www.v2nodes.com] vless-DE-626300
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪[www.v2nodes.com] vless-DE-414
-  status: single
 - chosen: []
-  name: 🇫🇮[www.v2nodes.com] vless-FI-16253991
+  name: 🏳[www.v2nodes.com] vless-
   status: none
 - chosen:
   - FR
@@ -346,44 +336,16 @@ nodes:
   - SG
   name: 🇸🇬[www.v2nodes.com] vless-SG-2194
   status: single
+- chosen:
+  - SG
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1746
+  status: single
 - chosen: []
-  name: 🏳[www.v2nodes.com] vless-
+  name: 🇹🇭[www.v2nodes.com] vless-TH-16257162
   status: none
 - chosen:
   - TW
   name: 🇹🇼[www.v2nodes.com] vless-TW-383121
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16256851
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16256161
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16256151
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16255670
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16255403
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16254965
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16250333
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] vless-US-16249319
   status: single
 - chosen: []
   name: 🇻🇳[www.v2nodes.com] vless-VN-16256180
@@ -401,7 +363,7 @@ nodes:
   name: 🇦🇹[www.v2nodes.com] ss-AT-16145983
   status: none
 - chosen: []
-  name: 🇦🇹[www.v2nodes.com] ss-AT-15954037
+  name: 🏳[www.v2nodes.com] ss-
   status: none
 - chosen: []
   name: 🇦🇺[www.v2nodes.com] ss-AU-16256861
@@ -420,6 +382,26 @@ nodes:
   status: single
 - chosen:
   - CH
+  name: 🇨🇭[www.v2nodes.com] ss-CH-16258117
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭[www.v2nodes.com] ss-CH-16258116
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭[www.v2nodes.com] ss-CH-16258115
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭[www.v2nodes.com] ss-CH-16258114
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭[www.v2nodes.com] ss-CH-16258113
+  status: single
+- chosen:
+  - CH
   name: 🇨🇭[www.v2nodes.com] ss-CH-16253528
   status: single
 - chosen:
@@ -433,6 +415,10 @@ nodes:
 - chosen: []
   name: 🇨🇿[www.v2nodes.com] ss-CZ-16257120
   status: none
+- chosen:
+  - DE
+  name: 🇩🇪[www.v2nodes.com] ss-DE-16258119
+  status: single
 - chosen:
   - DE
   name: 🇩🇪[www.v2nodes.com] ss-DE-16254957
@@ -454,6 +440,9 @@ nodes:
   name: 🇩🇪[www.v2nodes.com] ss-DE-15921686
   status: single
 - chosen: []
+  name: 🏳[www.v2nodes.com] ss-
+  status: none
+- chosen: []
   name: 🇪🇸[www.v2nodes.com] ss-ES-14434904
   status: none
 - chosen: []
@@ -471,10 +460,9 @@ nodes:
   - FR
   name: 🇫🇷[www.v2nodes.com] ss-FR-16159572
   status: single
-- chosen:
-  - FR
-  name: 🇫🇷[www.v2nodes.com] ss-FR-16159459
-  status: single
+- chosen: []
+  name: 🏳[www.v2nodes.com] ss-
+  status: none
 - chosen:
   - FR
   name: 🇫🇷[www.v2nodes.com] ss-FR-16159289
@@ -482,6 +470,14 @@ nodes:
 - chosen:
   - FR
   name: 🇫🇷[www.v2nodes.com] ss-FR-16158575
+  status: single
+- chosen:
+  - GB
+  name: 🇬🇧[www.v2nodes.com] ss-GB-16258331
+  status: single
+- chosen:
+  - GB
+  name: 🇬🇧[www.v2nodes.com] ss-GB-16258125
   status: single
 - chosen:
   - GB
@@ -527,16 +523,18 @@ nodes:
   - GB
   name: 🇬🇧[www.v2nodes.com] ss-GB-795751
   status: single
-- chosen: []
-  name: 🏳[www.v2nodes.com] ss-
-  status: none
+- chosen:
+  - HK
+  name: 🇭🇰[www.v2nodes.com] ss-HK-16256959
+  status: single
 - chosen:
   - HK
   name: 🇭🇰[www.v2nodes.com] ss-HK-16253508
   status: single
-- chosen: []
-  name: 🏳[www.v2nodes.com] ss-
-  status: none
+- chosen:
+  - HK
+  name: 🇭🇰[www.v2nodes.com] ss-HK-16252669
+  status: single
 - chosen: []
   name: 🇭🇷[www.v2nodes.com] ss-HR-16256974
   status: none
@@ -553,16 +551,13 @@ nodes:
   name: 🇮🇹[www.v2nodes.com] ss-IT-16197183
   status: none
 - chosen: []
-  name: 🇮🇹[www.v2nodes.com] ss-IT-16196609
-  status: none
-- chosen: []
   name: 🇮🇹[www.v2nodes.com] ss-IT-16196272
   status: none
 - chosen: []
   name: 🇮🇹[www.v2nodes.com] ss-IT-16196171
   status: none
 - chosen: []
-  name: 🇮🇹[www.v2nodes.com] ss-IT-16196046
+  name: 🏳[www.v2nodes.com] ss-
   status: none
 - chosen: []
   name: 🇮🇹[www.v2nodes.com] ss-IT-16196045
@@ -615,10 +610,9 @@ nodes:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253497
   status: single
-- chosen:
-  - JP
-  name: 🇯🇵[www.v2nodes.com] ss-JP-16253496
-  status: single
+- chosen: []
+  name: 🏳[www.v2nodes.com] ss-
+  status: none
 - chosen:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253495
@@ -634,9 +628,10 @@ nodes:
 - chosen: []
   name: 🏳[www.v2nodes.com] ss-
   status: none
-- chosen: []
-  name: 🏳[www.v2nodes.com] ss-
-  status: none
+- chosen:
+  - JP
+  name: 🇯🇵[www.v2nodes.com] ss-JP-16253490
+  status: single
 - chosen:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253489
@@ -645,17 +640,17 @@ nodes:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253488
   status: single
-- chosen: []
-  name: 🏳[www.v2nodes.com] ss-
-  status: none
+- chosen:
+  - JP
+  name: 🇯🇵[www.v2nodes.com] ss-JP-16253487
+  status: single
 - chosen:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253486
   status: single
-- chosen:
-  - JP
-  name: 🇯🇵[www.v2nodes.com] ss-JP-16253485
-  status: single
+- chosen: []
+  name: 🏳[www.v2nodes.com] ss-
+  status: none
 - chosen:
   - JP
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253484
@@ -665,8 +660,8 @@ nodes:
   name: 🇯🇵[www.v2nodes.com] ss-JP-16253481
   status: single
 - chosen:
-  - KR
-  name: 🇰🇷[www.v2nodes.com] ss-KR-11268392
+  - JP
+  name: 🇯🇵[www.v2nodes.com] ss-JP-16253480
   status: single
 - chosen: []
   name: 🇲🇩[www.v2nodes.com] ss-MD-16256864
@@ -690,7 +685,7 @@ nodes:
   name: 🇳🇱[www.v2nodes.com] ss-NL-15101190
   status: none
 - chosen: []
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇳🇱[www.v2nodes.com] ss-NL-14522724
   status: none
 - chosen: []
   name: 🇳🇱[www.v2nodes.com] ss-NL-14522588
@@ -714,20 +709,18 @@ nodes:
   name: 🇳🇱[www.v2nodes.com] ss-NL-14001608
   status: none
 - chosen: []
-  name: 🇳🇱[www.v2nodes.com] ss-NL-13944486
+  name: 🏳[www.v2nodes.com] ss-
   status: none
 - chosen: []
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇳🇱[www.v2nodes.com] ss-NL-13898370
   status: none
 - chosen: []
   name: 🇳🇱[www.v2nodes.com] ss-NL-12811423
   status: none
-- chosen: []
-  name: 🇳🇱[www.v2nodes.com] ss-NL-12750463
-  status: none
-- chosen: []
-  name: 🏳[www.v2nodes.com] ss-
-  status: none
+- chosen:
+  - SE
+  name: 🇸🇪[www.v2nodes.com] ss-SE-16256865
+  status: single
 - chosen:
   - SE
   name: 🇸🇪[www.v2nodes.com] ss-SE-16159988
@@ -745,50 +738,46 @@ nodes:
   name: 🇸🇬[www.v2nodes.com] ss-SG-16158716
   status: single
 - chosen: []
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇺🇦[www.v2nodes.com] ss-UA-16257364
   status: none
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16257838
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258350
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258153
   status: single
 - chosen: []
   name: 🏳[www.v2nodes.com] ss-
   status: none
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16257371
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258150
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16257366
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258149
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16257365
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258148
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16257357
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258147
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16256871
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258143
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16256870
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258135
   status: single
 - chosen:
   - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16256869
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16256868
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸[www.v2nodes.com] ss-US-16209023
+  name: 🇺🇸[www.v2nodes.com] ss-US-16258131
   status: single
 - chosen: []
   name: 🇻🇳[www.v2nodes.com] ss-VN-16256873
@@ -802,10 +791,6 @@ nodes:
 - chosen: []
   name: 🏳[www.v2nodes.com] trojan-
   status: none
-- chosen:
-  - SG
-  name: 🇸🇬[www.v2nodes.com] trojan-SG
-  status: single
 - chosen:
   - DE
   name: 🇩🇪[www.v2nodes.com] trojan-DE-16250401
@@ -858,13 +843,32 @@ nodes:
   name: 🇹🇼 台湾4|@ripaojiedian
   status: single
 - chosen:
+  - JP
+  name: 🇯🇵 日本6|@ripaojiedian
+  status: single
+- chosen:
+  - HK
+  name: 🇭🇰 香港3|@ripaojiedian
+  status: single
+- chosen:
   - TW
   name: 台湾4|@ripaojiedian
+  status: single
+- chosen:
+  - JP
+  name: 日本6|@ripaojiedian
+  status: single
+- chosen:
+  - HK
+  name: 香港3|@ripaojiedian
   status: single
 - chosen:
   - RU
   name: 🇷🇺RU_1|3.2MB/s
   status: single
+- chosen: []
+  name: 🇮🇹IT_1|1022KB/s
+  status: none
 - chosen: []
   name: 🇷🇸RS_1|1.3MB/s
   status: none
@@ -1232,8 +1236,8 @@ nodes:
   status: none
 summary:
   conflict: 1
-  none: 146
-  single: 195
+  none: 142
+  single: 199
   total: 342
 unclassified:
 - https://alvin9999.com
@@ -1280,39 +1284,36 @@ unclassified:
 - Telegram@vpnjey
 - Telegram@vpnjey
 - 🇦🇪[www.v2nodes.com] vless-AE-15975087
-- 🇦🇪[www.v2nodes.com] vless-AE-14889822
 - 🏳[www.v2nodes.com] vless-
 - 🏳[www.v2nodes.com] vless-
 - 🇨🇿[www.v2nodes.com] vless-CZ-16246916
 - 🏳[www.v2nodes.com] vless-
-- 🇫🇮[www.v2nodes.com] vless-FI-16253991
 - 🇮🇳[www.v2nodes.com] vless-IN-15979060
 - 🇱🇰[www.v2nodes.com] vless-LK-7536472
 - 🇳🇱[www.v2nodes.com] vless-NL-16256159
 - 🇳🇱[www.v2nodes.com] vless-NL-13413840
 - 🇵🇱[www.v2nodes.com] vless-PL-16256175
-- 🏳[www.v2nodes.com] vless-
+- 🇹🇭[www.v2nodes.com] vless-TH-16257162
 - 🇻🇳[www.v2nodes.com] vless-VN-16256180
 - 🇻🇳[www.v2nodes.com] vless-VN-16041869
 - 🏳[www.v2nodes.com] ss-
 - 🇦🇷[www.v2nodes.com] ss-AR-16256860
 - 🇦🇹[www.v2nodes.com] ss-AT-16145983
-- 🇦🇹[www.v2nodes.com] ss-AT-15954037
+- 🏳[www.v2nodes.com] ss-
 - 🇦🇺[www.v2nodes.com] ss-AU-16256861
 - 🇨🇿[www.v2nodes.com] ss-CZ-16257120
+- 🏳[www.v2nodes.com] ss-
 - 🇪🇸[www.v2nodes.com] ss-ES-14434904
 - 🇫🇮[www.v2nodes.com] ss-FI-16217803
-- 🏳[www.v2nodes.com] ss-
 - 🏳[www.v2nodes.com] ss-
 - 🇭🇷[www.v2nodes.com] ss-HR-16256974
 - 🇮🇱[www.v2nodes.com] ss-IL-16257827
 - 🇮🇸[www.v2nodes.com] ss-IS-16257828
 - 🇮🇹[www.v2nodes.com] ss-IT-16237017
 - 🇮🇹[www.v2nodes.com] ss-IT-16197183
-- 🇮🇹[www.v2nodes.com] ss-IT-16196609
 - 🇮🇹[www.v2nodes.com] ss-IT-16196272
 - 🇮🇹[www.v2nodes.com] ss-IT-16196171
-- 🇮🇹[www.v2nodes.com] ss-IT-16196046
+- 🏳[www.v2nodes.com] ss-
 - 🇮🇹[www.v2nodes.com] ss-IT-16196045
 - 🇮🇹[www.v2nodes.com] ss-IT-16196044
 - 🇮🇹[www.v2nodes.com] ss-IT-16196039
@@ -1328,7 +1329,7 @@ unclassified:
 - 🇳🇱[www.v2nodes.com] ss-NL-16145900
 - 🇳🇱[www.v2nodes.com] ss-NL-15649470
 - 🇳🇱[www.v2nodes.com] ss-NL-15101190
-- 🏳[www.v2nodes.com] ss-
+- 🇳🇱[www.v2nodes.com] ss-NL-14522724
 - 🇳🇱[www.v2nodes.com] ss-NL-14522588
 - 🇳🇱[www.v2nodes.com] ss-NL-14522529
 - 🇳🇱[www.v2nodes.com] ss-NL-14522151
@@ -1336,18 +1337,17 @@ unclassified:
 - 🇳🇱[www.v2nodes.com] ss-NL-14521746
 - 🇳🇱[www.v2nodes.com] ss-NL-14517263
 - 🇳🇱[www.v2nodes.com] ss-NL-14001608
-- 🇳🇱[www.v2nodes.com] ss-NL-13944486
 - 🏳[www.v2nodes.com] ss-
+- 🇳🇱[www.v2nodes.com] ss-NL-13898370
 - 🇳🇱[www.v2nodes.com] ss-NL-12811423
-- 🇳🇱[www.v2nodes.com] ss-NL-12750463
-- 🏳[www.v2nodes.com] ss-
-- 🏳[www.v2nodes.com] ss-
+- 🇺🇦[www.v2nodes.com] ss-UA-16257364
 - 🏳[www.v2nodes.com] ss-
 - 🇻🇳[www.v2nodes.com] ss-VN-16256873
 - 🇿🇦[www.v2nodes.com] ss-ZA-13367935
 - 🇿🇦[www.v2nodes.com] ss-ZA-13333993
 - 🏳[www.v2nodes.com] trojan-
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
+- 🇮🇹IT_1|1022KB/s
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
 - 🇦🇹 奥地利 | AUT
