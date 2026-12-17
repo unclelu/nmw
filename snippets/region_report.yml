@@ -878,33 +878,27 @@ nodes:
   name: 🇪🇪EE_1|2.2MB/s
   status: single
 - chosen: []
-  name: 🇦🇹 奥地利 | AUT
-  status: none
-- chosen: []
   name: 🇧🇪 比利时 | BEL
   status: none
-- chosen: []
-  name: 🇧🇪 比利时 | BEL 2
-  status: none
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 2
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN 3
-  status: single
 - chosen:
   - CH
   name: 🇨🇭 瑞士 | CHE
   status: single
 - chosen:
   - CH
-  name: 🇨🇭 瑞士 | CHE 2
+  name: 🇨🇭 瑞士 | CHE 3
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭 瑞士 | CHE 4
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭 瑞士 | CHE 5
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭 瑞士 | CHE 6
   status: single
 - chosen:
   - DE
@@ -920,7 +914,19 @@ nodes:
   status: single
 - chosen:
   - DE
-  name: 🇩🇪 德国 | DEU 5
+  name: 🇩🇪 德国 | DEU 6
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 7
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 9
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA
   status: single
 - chosen:
   - FR
@@ -934,30 +940,24 @@ nodes:
   - GB
   name: 🇬🇧 英国 | GBR
   status: single
-- chosen:
-  - GB
-  name: 🇬🇧 英国 | GBR 2
-  status: single
-- chosen: []
-  name: 🇮🇸 冰岛 | ISL
-  status: none
 - chosen: []
   name: 🇮🇹 意大利 | ITA
   status: none
 - chosen: []
-  name: 🇮🇹 意大利 | ITA 2
+  name: 🇱🇹 立陶宛 | LTU
   status: none
 - chosen: []
-  name: 🇵🇱 波兰 | POL
+  name: 🇳🇱 荷兰 | NLD
   status: none
-- chosen:
-  - SG
-  name: 🇸🇬 新加坡 | SGP
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD 4
+  status: none
+- chosen: []
+  name: 🇳🇴 挪威 | NOR
+  status: none
+- chosen: []
+  name: 🇸🇰 斯洛伐克 | SVK
+  status: none
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 2
@@ -968,11 +968,11 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 5
+  name: 🇺🇸 美国 | USA 4
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 6
+  name: 🇺🇸 美国 | USA 5
   status: single
 - chosen:
   - US
@@ -980,23 +980,15 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 9
-  status: single
-- chosen:
-  - US
   name: 🇺🇸 美国 | USA 10
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 12
+  name: 🇺🇸 美国 | USA 11
   status: single
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 13
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 14
   status: single
 - chosen:
   - US
@@ -1008,7 +1000,7 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 18
+  name: 🇺🇸 美国 | USA 17
   status: single
 - chosen:
   - US
@@ -1050,58 +1042,16 @@ nodes:
   - US
   name: 🇺🇸 美国 | USA 28
   status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 29
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 30
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 31
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 32
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 34
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 35
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 36
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 37
-  status: single
-- chosen: []
-  name: 🇦🇹 奥地利 | AUT
-  status: none
-- chosen: []
-  name: 🇧🇪 比利时 | BEL
-  status: none
 - chosen: []
   name: 🇧🇪 比利时 | BEL
   status: none
 - chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
+  - CH
+  name: 🇨🇭 瑞士 | CHE
   status: single
 - chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦 加拿大 | CAN
+  - CH
+  name: 🇨🇭 瑞士 | CHE
   status: single
 - chosen:
   - CH
@@ -1120,14 +1070,28 @@ nodes:
   name: 🇩🇪 德国 | DEU
   status: single
 - chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA
+  status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA
+  status: single
+- chosen:
   - GB
   name: 🇬🇧 英国 | GBR
   status: single
 - chosen: []
-  name: 🇮🇹 意大利 | ITA
+  name: 🇱🇹 立陶宛 | LTU
   status: none
 - chosen: []
-  name: 🇮🇹 意大利 | ITA
+  name: 🇳🇱 荷兰 | NLD
+  status: none
+- chosen: []
+  name: 🇳🇴 挪威 | NOR
+  status: none
+- chosen: []
+  name: 🇸🇰 斯洛伐克 | SVK
   status: none
 - chosen:
   - US
@@ -1242,8 +1206,8 @@ nodes:
 summary:
   conflict: 0
   none: 157
-  single: 192
-  total: 349
+  single: 183
+  total: 340
 unclassified:
 - https://alvin9999.com
 - '@B2Hub'
@@ -1372,18 +1336,18 @@ unclassified:
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
 - 🇷🇸RS_1|1.3MB/s
 - 🇧🇦BA_1|1.5MB/s|P002-260618
-- 🇦🇹 奥地利 | AUT
-- 🇧🇪 比利时 | BEL
-- 🇧🇪 比利时 | BEL 2
-- 🇮🇸 冰岛 | ISL
-- 🇮🇹 意大利 | ITA
-- 🇮🇹 意大利 | ITA 2
-- 🇵🇱 波兰 | POL
-- 🇦🇹 奥地利 | AUT
-- 🇧🇪 比利时 | BEL
 - 🇧🇪 比利时 | BEL
 - 🇮🇹 意大利 | ITA
-- 🇮🇹 意大利 | ITA
+- 🇱🇹 立陶宛 | LTU
+- 🇳🇱 荷兰 | NLD
+- 🇳🇱 荷兰 | NLD 4
+- 🇳🇴 挪威 | NOR
+- 🇸🇰 斯洛伐克 | SVK
+- 🇧🇪 比利时 | BEL
+- 🇱🇹 立陶宛 | LTU
+- 🇳🇱 荷兰 | NLD
+- 🇳🇴 挪威 | NOR
+- 🇸🇰 斯洛伐克 | SVK
 - BE_speednode_0001
 - BR_speednode_0002
 - DK_speednode_0004
