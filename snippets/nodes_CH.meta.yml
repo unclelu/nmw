@@ -1,4 +1,10 @@
 proxies:
+- name: 🇨🇭[www.v2nodes.com] vless-CH-1...
+  port: 52014
+  server: 178.83.209.106
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
