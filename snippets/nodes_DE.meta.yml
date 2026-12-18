@@ -81,13 +81,13 @@ proxies:
   ws-opts:
     path: /cdn/v3/live
 - cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #3'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.225
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.208.179.9
@@ -163,8 +163,24 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 2
+  port: 1270
+  server: 82.153.62.89
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.163
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 4
   port: 11371
-  server: 185.176.204.6
+  server: 82.153.62.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -172,9 +188,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 4
+  name: 🇩🇪 德国 | DEU 5
   port: 11371
-  server: 82.153.62.151
+  server: 151.242.31.60
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -184,8 +200,8 @@ proxies:
   cipher: auto
   name: '🇩🇪 德国 | DEU #2'
   network: tcp
-  port: 11371
-  server: 185.176.204.6
+  port: 1270
+  server: 82.153.62.89
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -194,7 +210,16 @@ proxies:
   name: '🇩🇪 德国 | DEU #4'
   network: tcp
   port: 11371
-  server: 82.153.62.151
+  server: 82.153.62.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #5'
+  network: tcp
+  port: 11371
+  server: 151.242.31.60
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
