@@ -19,6 +19,9 @@ nodes:
   name: '@VPsave'
   status: none
 - chosen: []
+  name: '@OutlineReleasedKey'
+  status: none
+- chosen: []
   name: '@VPsave'
   status: none
 - chosen: []
@@ -99,6 +102,10 @@ nodes:
 - chosen: []
   name: '@OutlineReleasedKey'
   status: none
+- chosen:
+  - US
+  name: 🇺🇸245999 | ⚡️Telegram = t.me/SOSkeyNET
+  status: single
 - chosen: []
   name: '@confiig_hub'
   status: none
@@ -1121,12 +1128,13 @@ nodes:
   status: none
 summary:
   conflict: 0
-  none: 169
-  single: 153
-  total: 322
+  none: 170
+  single: 154
+  total: 324
 unclassified:
 - https://alvin9999.com
 - '@VPsave'
+- '@OutlineReleasedKey'
 - '@VPsave'
 - '@B2Hub'
 - 🚹97@v2ray_configs_pools
