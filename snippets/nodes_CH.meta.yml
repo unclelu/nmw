@@ -35,15 +35,19 @@ proxies:
   port: 19999
   server: 23.166.88.63
   type: ss
-- name: 🇨🇭CH_2|2.3MB/s|K001-260618
-  port: 9443
-  server: 149.88.27.33
-  skip-cert-verify: true
-  sub_tag: K001-260618
+- alterId: 0
+  cipher: auto
+  name: '🇨🇭 瑞士 | CHE #7'
+  network: tcp
+  port: 11371
+  server: 82.153.233.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: http
+  type: vmess
   udp: true
-  x-toolall-mihomo: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇨🇭 瑞士 | CHE
@@ -134,15 +138,6 @@ proxies:
   network: tcp
   port: 1270
   server: 82.153.233.35
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 瑞士 | CHE #7'
-  network: tcp
-  port: 11371
-  server: 82.153.233.33
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
