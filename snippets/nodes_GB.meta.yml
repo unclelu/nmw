@@ -13,11 +13,12 @@ proxies:
   type: vless
   uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
 - cipher: aes-256-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1626...
+  name: 🇺🇸US_2|1.0MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.122.130.9
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
