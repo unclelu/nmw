@@ -808,295 +808,240 @@ nodes:
   status: single
 - chosen:
   - CH
-  name: 🇨🇭CH_2|1.3MB/s
+  name: 🇨🇭CH_2|3.5MB/s
+  status: single
+- chosen: []
+  name: 🇮🇹IT_3|1.8MB/s
+  status: none
+- chosen:
+  - US
+  name: 🇺🇸US_2|2.3MB/s
   status: single
 - chosen:
   - DE
-  name: 🇩🇪DE_2|1.5MB/s
+  name: 🇩🇪DE_1|2.7MB/s
   status: single
 - chosen:
-  - SE
-  name: 🇸🇪SE_1|1.2MB/s
+  - DE
+  name: 🇩🇪DE_2|1.9MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_6|1.2MB/s
   status: single
 - chosen:
   - US
-  name: 🇺🇸US_1|2.7MB/s
+  name: 🇺🇸US_4|2.3MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_7|1.9MB/s
   status: single
 - chosen: []
-  name: 🇧🇪BE_1|2.6MB/s
+  name: 🇪🇸ES_4|1.1MB/s
   status: none
-- chosen: []
-  name: 🇮🇹IT_2|2.1MB/s
-  status: none
-- chosen: []
-  name: 🇮🇹IT_3|1.5MB/s
-  status: none
-- chosen:
-  - DE
-  name: 🇩🇪DE_4|1.8MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_6|3.8MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_7|2.5MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_8|1.5MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_9|1.7MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_12|1.5MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_13|1.4MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_14|1.3MB/s
-  status: single
-- chosen: []
-  name: 🇦🇹AT_1|2.7MB/s
-  status: none
-- chosen:
-  - CH
-  name: 🇨🇭CH_3|1.2MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_15|2.1MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_16|1.3MB/s
-  status: single
 - chosen:
   - US
-  name: 🇺🇸US_3|2.0MB/s
+  name: 🇺🇸US_5|1.4MB/s
   status: single
 - chosen: []
-  name: 🇧🇪BE_2|1.0MB/s
+  name: 🇧🇪BE_1|2.3MB/s
   status: none
+- chosen:
+  - US
+  name: 🇺🇸US_6|2.4MB/s
+  status: single
 - chosen:
   - CA
-  name: 🇨🇦CA_2|1.2MB/s
+  name: 🇨🇦CA_2|1.5MB/s
   status: single
 - chosen:
   - US
-  name: 🇺🇸US_4|1.8MB/s
+  name: 🇺🇸US_7|1.2MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_8|1.1MB/s
   status: single
 - chosen:
   - US
-  name: 🇺🇸US_5|2.6MB/s
+  name: 🇺🇸US_8|1.5MB/s
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦CA_3|1.5MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_9|1.7MB/s
   status: single
 - chosen: []
-  name: 🇧🇪BE_3|2.2MB/s
+  name: 🇮🇹IT_7|1.1MB/s
   status: none
 - chosen:
-  - US
-  name: 🇺🇸US_6|2.5MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_7|1.7MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_8|2.1MB/s
+  - DE
+  name: 🇩🇪DE_9|2.6MB/s
   status: single
 - chosen:
   - DE
-  name: 🇩🇪DE_17|1.5MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_18|1.8MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_9|2.1MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_19|2.3MB/s
+  name: 🇩🇪DE_10|1.6MB/s
   status: single
 - chosen:
   - CH
-  name: 🇨🇭CH_4|1.7MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_12|2.5MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_20|2.8MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_13|2.1MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_14|3.1MB/s
-  status: single
-- chosen: []
-  name: 🇳🇱NL_1|2.8MB/s
-  status: none
-- chosen:
-  - DE
-  name: 🇩🇪DE_21|1.2MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_22|1.7MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_15|2.2MB/s
-  status: single
-- chosen: []
-  name: 🇧🇪BE_4|2.2MB/s
-  status: none
-- chosen:
-  - US
-  name: 🇺🇸US_18|3.2MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_19|1.9MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_21|1.4MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_22|1.4MB/s
+  name: 🇨🇭CH_3|2.9MB/s
   status: single
 - chosen:
   - CA
-  name: 🇨🇦CA_3|1.1MB/s
+  name: 🇨🇦CA_4|3.4MB/s
   status: single
 - chosen:
   - CA
-  name: 🇨🇦CA_4|3.7MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_5|1.2MB/s
+  name: 🇨🇦CA_5|1.9MB/s
   status: single
 - chosen:
   - DE
-  name: 🇩🇪DE_23|1.3MB/s
+  name: 🇩🇪DE_11|2.1MB/s
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭CH_4|2.4MB/s|K001-260618
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_12|1.2MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_13|2.1MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_10|1.4MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_11|1.3MB/s
   status: single
 - chosen: []
-  name: 🇪🇸ES_3|1.9MB/s
+  name: 🇧🇪BE_2|2.1MB/s
+  status: none
+- chosen: []
+  name: 🇳🇱NL_1|2.0MB/s
+  status: none
+- chosen:
+  - DE
+  name: 🇩🇪DE_14|1.7MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_15|1.2MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_16|3.3MB/s
+  status: single
+- chosen: []
+  name: 🇳🇱NL_3|1.7MB/s
   status: none
 - chosen:
   - US
-  name: 🇺🇸US_23|1.8MB/s
+  name: 🇺🇸US_12|2.4MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_15|3.6MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_18|2.3MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_19|3.6MB/s
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦CA_6|4.1MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_20|1.8MB/s
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦CA_7|2.1MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_21|2.7MB/s
+  status: single
+- chosen: []
+  name: 🇮🇹IT_8|2.5MB/s
+  status: none
+- chosen:
+  - US
+  name: 🇺🇸US_20|2.8MB/s|R002-260618
+  status: single
+- chosen: []
+  name: 🇷🇴RO_1|1.0MB/s
+  status: none
+- chosen:
+  - US
+  name: 🇺🇸US_21|1.2MB/s
+  status: single
+- chosen:
+  - CA
+  name: 🇨🇦CA_8|1014KB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_22|1.2MB/s
+  status: single
+- chosen: []
+  name: 🇪🇨EC_1|1.5MB/s
+  status: none
+- chosen:
+  - US
+  name: 🇺🇸US_23|2.3MB/s
   status: single
 - chosen:
   - TW
-  name: 🇹🇼TW_1|2.4MB/s
+  name: 🇹🇼TW_1|1.8MB/s
+  status: single
+- chosen: []
+  name: 🇦🇺AU_1|1.5MB/s
+  status: none
+- chosen:
+  - US
+  name: 🇺🇸US_24|1.2MB/s
   status: single
 - chosen:
   - US
-  name: 🇺🇸US_24|3.2MB/s
+  name: 🇺🇸US_25|1.6MB/s
   status: single
 - chosen: []
-  name: 🇳🇱NL_3|3.3MB/s|R002-260618
+  name: 🇪🇸ES_5|3.6MB/s
   status: none
-- chosen:
-  - CA
-  name: 🇨🇦CA_6|1.4MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_7|1.3MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_8|1.7MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_9|2.3MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_10|3.8MB/s
-  status: single
-- chosen:
-  - HK
-  name: 🇭🇰HK_1|1.5MB/s
-  status: single
+- chosen: []
+  name: 🇲🇽MX_1|1.4MB/s
+  status: none
+- chosen: []
+  name: 🇧🇪BE_3|1.5MB/s
+  status: none
 - chosen:
   - DE
-  name: 🇩🇪DE_24|3.7MB/s
+  name: 🇩🇪DE_25|1012KB/s
+  status: single
+- chosen:
+  - CH
+  name: 🇨🇭CH_6|1.0MB/s
   status: single
 - chosen: []
-  name: 🇻🇳VN_1|3.4MB/s
+  name: 🇳🇱NL_8|2.6MB/s
   status: none
-- chosen:
-  - US
-  name: 🇺🇸US_25|2.0MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_26|1.4MB/s
-  status: single
-- chosen:
-  - CN
-  name: 🇨🇳CN_1|1.4MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_27|1.7MB/s
-  status: single
-- chosen:
-  - CN
-  name: 🇨🇳CN_2|2.4MB/s
-  status: single
-- chosen:
-  - CN
-  name: 🇨🇳CN_3|1.5MB/s
-  status: single
 - chosen: []
-  name: ❓Other_2|1015KB/s
+  name: 🇳🇴NO_1|1.3MB/s
   status: none
-- chosen:
-  - SE
-  name: 🇸🇪SE_2|2.6MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_26|1.9MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_27|2.1MB/s
-  status: single
-- chosen: []
-  name: 🇦🇺AU_1|1016KB/s
-  status: none
-- chosen:
-  - CA
-  name: 🇨🇦CA_11|3.2MB/s
-  status: single
-- chosen:
-  - CA
-  name: 🇨🇦CA_12|1.3MB/s
-  status: single
 - chosen: []
   name: 🇧🇪 比利时 | BEL
   status: none
@@ -1117,11 +1062,11 @@ nodes:
   status: single
 - chosen:
   - CH
-  name: 🇨🇭 瑞士 | CHE 3
+  name: 🇨🇭 瑞士 | CHE 5
   status: single
 - chosen:
   - CH
-  name: 🇨🇭 瑞士 | CHE 4
+  name: 🇨🇭 瑞士 | CHE 7
   status: single
 - chosen:
   - DE
@@ -1142,6 +1087,10 @@ nodes:
 - chosen:
   - DE
   name: 🇩🇪 德国 | DEU 9
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 10
   status: single
 - chosen:
   - DE
@@ -1166,12 +1115,13 @@ nodes:
 - chosen: []
   name: 🇮🇹 意大利 | ITA 6
   status: none
-- chosen: []
-  name: 🇮🇹 意大利 | ITA 7
-  status: none
 - chosen:
   - SE
   name: 🇸🇪 瑞典 | SWE
+  status: single
+- chosen:
+  - SE
+  name: 🇸🇪 瑞典 | SWE 2
   status: single
 - chosen: []
   name: 🇹🇼 🇨🇳 台湾 | TWN
@@ -1199,6 +1149,10 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 8
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸 美国 | USA 9
   status: single
 - chosen:
   - US
@@ -1246,8 +1200,8 @@ nodes:
   name: 🇨🇭 瑞士 | CHE
   status: single
 - chosen:
-  - DE
-  name: 🇩🇪 德国 | DEU
+  - CH
+  name: 🇨🇭 瑞士 | CHE
   status: single
 - chosen:
   - DE
@@ -1265,9 +1219,10 @@ nodes:
   - DE
   name: 🇩🇪 德国 | DEU
   status: single
-- chosen: []
-  name: 🇪🇸 西班牙 | ESP
-  status: none
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU
+  status: single
 - chosen: []
   name: 🇪🇸 西班牙 | ESP
   status: none
@@ -1308,19 +1263,8 @@ nodes:
   - US
   name: 🇺🇸 美国 | USA
   status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
 - chosen: []
   name: 🇿🇦 南非 | ZAF
-  status: none
-- chosen: []
-  name: BE_speednode_0001
   status: none
 - chosen: []
   name: BR_speednode_0002
@@ -1353,13 +1297,16 @@ nodes:
   name: IE_speednode_0010
   status: none
 - chosen: []
-  name: NL_speednode_0014
-  status: none
-- chosen: []
   name: NL_speednode_0015
   status: none
 - chosen: []
+  name: NL_speednode_0016
+  status: none
+- chosen: []
   name: NL_speednode_0017
+  status: none
+- chosen: []
+  name: NL_speednode_0018
   status: none
 - chosen: []
   name: NL_speednode_0019
@@ -1385,9 +1332,9 @@ nodes:
   status: single
 summary:
   conflict: 1
-  none: 161
-  single: 222
-  total: 384
+  none: 162
+  single: 208
+  total: 371
 unclassified:
 - https://alvin9999.com
 - '@VPsave'
@@ -1504,19 +1451,22 @@ unclassified:
 - 🇿🇦[www.v2nodes.com] ss-ZA-13367935
 - 🇿🇦[www.v2nodes.com] ss-ZA-13333993
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
-- 🇧🇪BE_1|2.6MB/s
-- 🇮🇹IT_2|2.1MB/s
-- 🇮🇹IT_3|1.5MB/s
-- 🇦🇹AT_1|2.7MB/s
-- 🇧🇪BE_2|1.0MB/s
-- 🇧🇪BE_3|2.2MB/s
-- 🇳🇱NL_1|2.8MB/s
-- 🇧🇪BE_4|2.2MB/s
-- 🇪🇸ES_3|1.9MB/s
-- 🇳🇱NL_3|3.3MB/s|R002-260618
-- 🇻🇳VN_1|3.4MB/s
-- ❓Other_2|1015KB/s
-- 🇦🇺AU_1|1016KB/s
+- 🇮🇹IT_3|1.8MB/s
+- 🇪🇸ES_4|1.1MB/s
+- 🇧🇪BE_1|2.3MB/s
+- 🇮🇹IT_7|1.1MB/s
+- 🇧🇪BE_2|2.1MB/s
+- 🇳🇱NL_1|2.0MB/s
+- 🇳🇱NL_3|1.7MB/s
+- 🇮🇹IT_8|2.5MB/s
+- 🇷🇴RO_1|1.0MB/s
+- 🇪🇨EC_1|1.5MB/s
+- 🇦🇺AU_1|1.5MB/s
+- 🇪🇸ES_5|3.6MB/s
+- 🇲🇽MX_1|1.4MB/s
+- 🇧🇪BE_3|1.5MB/s
+- 🇳🇱NL_8|2.6MB/s
+- 🇳🇴NO_1|1.3MB/s
 - 🇧🇪 比利时 | BEL
 - 🇧🇷 巴西 | BRA
 - 🇪🇸 西班牙 | ESP 3
@@ -1524,26 +1474,24 @@ unclassified:
 - 🇮🇹 意大利 | ITA 2
 - 🇮🇹 意大利 | ITA 4
 - 🇮🇹 意大利 | ITA 6
-- 🇮🇹 意大利 | ITA 7
 - 🇿🇦 南非 | ZAF
 - 🇧🇪 比利时 | BEL
 - 🇧🇷 巴西 | BRA
 - 🇪🇸 西班牙 | ESP
-- 🇪🇸 西班牙 | ESP
 - 🇮🇹 意大利 | ITA
 - 🇮🇹 意大利 | ITA
 - 🇮🇹 意大利 | ITA
 - 🇿🇦 南非 | ZAF
-- BE_speednode_0001
 - BR_speednode_0002
 - DK_speednode_0004
 - DK_speednode_0005
 - DK_speednode_0006
 - IE_speednode_0009
 - IE_speednode_0010
-- NL_speednode_0014
 - NL_speednode_0015
+- NL_speednode_0016
 - NL_speednode_0017
+- NL_speednode_0018
 - NL_speednode_0019
 - NL_speednode_0020
 - NL_speednode_0021

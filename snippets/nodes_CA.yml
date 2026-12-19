@@ -12,11 +12,12 @@ proxies:
   server: 178.93.212.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  name: 🇨🇦CA_1|3.2MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.162
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -31,10 +32,10 @@ proxies:
   type: ss
 - alterId: '0'
   cipher: auto
-  name: 🇨🇦CA_2|1.2MB/s
+  name: 🇨🇦CA_2|1.5MB/s
   network: tcp
   port: 11371
-  server: 178.93.212.204
+  server: 178.93.212.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -44,99 +45,68 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_3|1.1MB/s
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_4|3.7MB/s
-  port: 1270
-  server: 178.93.212.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_5|1.2MB/s
-  port: 1270
-  server: 178.93.212.98
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_6|1.4MB/s
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_7|1.3MB/s
+  name: 🇨🇦CA_3|1.5MB/s
+  network: raw
   port: 11371
   server: 178.93.212.123
   servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_8|1.7MB/s
+  name: 🇨🇦CA_4|3.4MB/s
   port: 11371
-  server: 178.93.212.51
+  server: 178.93.212.195
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  delay: 1833
-  name: 🇨🇦CA_9|2.3MB/s
-  network: raw
-  port: 11371
-  server: 178.93.212.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_5|1.9MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.234
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  delay: 1209
-  name: 🇨🇦CA_10|3.8MB/s
-  network: raw
+  name: 🇨🇦CA_6|4.1MB/s
   port: 11371
-  server: 178.93.212.96
+  server: 178.93.212.177
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
+  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_7|2.1MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.27
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_8|1014KB/s
+  port: 11371
+  server: 178.93.212.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: '🇨🇦 加拿大 | CAN #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
