@@ -1,11 +1,10 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇨🇭CH_3|1.1MB/s
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.63
+  server: 82.153.233.9
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -19,22 +18,29 @@ proxies:
   server: 178.94.213.18
   type: ss
 - cipher: aes-256-gcm
+  name: 🇨🇭CH_2|1.2MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.171
+  type: ss
+- cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.60
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
+  name: 🇨🇭CH_3|1.1MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.177
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇭CH_2|1.2MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.81
+  server: 82.153.233.63
   type: ss
   udp: true
 - alterId: '0'
@@ -95,37 +101,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭CH_9|1.8MB/s
+  name: 🇨🇭 瑞士 | CHE
   port: 1270
   server: 82.153.233.35
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | CHE
-  port: 11371
-  server: 82.153.233.60
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇨🇭 瑞士 | CHE #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.36
-  type: ss
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '🇨🇭 瑞士 | CHE #1'
   network: tcp
-  port: 11371
-  server: 82.153.233.60
+  port: 1270
+  server: 82.153.233.35
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
