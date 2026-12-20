@@ -74,3 +74,13 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- name: 🇸🇬SG_1|1.1MB/s|R002-260618
+  port: 8443
+  server: 66.42.49.247
+  skip-cert-verify: true
+  sni: 66.42.49.247
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true

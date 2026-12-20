@@ -116,6 +116,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇯🇵JP_1|1011KB/s
+  port: 443
+  server: 14.137.237.91
+  skip-cert-verify: true
+  tls: true
+  type: http
 - auth: vn6ur865fuguzrhm
   name: 🇯🇵 日本 | JPN
   obfs: salamander
