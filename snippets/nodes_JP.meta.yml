@@ -128,23 +128,10 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇳🇬 尼日利亚 | NGA
-  port: 11371
-  server: 31.57.98.6
-  servername: xmfhlpy.com
+- name: 🇯🇵 日本 | JPN
+  password: 66a215f0-173b-4d85-9951-fad8140f3c5c
+  port: 55530
+  server: dnsjp.85s.me
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  type: anytls
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇳🇬 尼日利亚 | NGA #1'
-  network: tcp
-  port: 11371
-  server: 31.57.98.6
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
