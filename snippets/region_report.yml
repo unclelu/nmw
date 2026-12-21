@@ -805,34 +805,45 @@ nodes:
   - US
   name: 美国4|@ripaojiedian
   status: single
-- chosen:
-  - US
-  name: 🇺🇸US_1|1.6MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_1|1.2MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_4|1.2MB/s
-  status: single
 - chosen: []
-  name: 🇳🇱NL_2|2.3MB/s
+  name: 🇦🇹AT_1|1.1MB/s
   status: none
 - chosen:
-  - TW
-  name: 🇹🇼TW_1|2.9MB/s
+  - FR
+  name: 🇫🇷FR_1|1013KB/s
   status: single
 - chosen:
   - GB
-  name: 🇬🇧GB_1|1.2MB/s
+  name: 🇬🇧GB_1|1.3MB/s
+  status: single
+- chosen:
+  - US
+  name: 🇺🇸US_1|1007KB/s
+  status: single
+- chosen: []
+  name: 🇳🇱NL_1|1.6MB/s
+  status: none
+- chosen: []
+  name: 🇳🇱NL_2|1.4MB/s
+  status: none
+- chosen:
+  - DE
+  name: 🇩🇪DE_1|1.6MB/s
+  status: single
+- chosen:
+  - GB
+  name: 🇬🇧GB_2|1.9MB/s
+  status: single
+- chosen:
+  - GB
+  name: 🇬🇧GB_3|1.9MB/s
+  status: single
+- chosen:
+  - KR
+  name: 🇰🇷KR_1|1.6MB/s
   status: single
 - chosen: []
   name: 🇦🇱 AL_38
-  status: none
-- chosen: []
-  name: 🇦🇹 奥地利 | AUT
   status: none
 - chosen: []
   name: 🇧🇪 比利时 | BEL
@@ -907,14 +918,6 @@ nodes:
   name: 🇪🇸 西班牙 | ESP
   status: none
 - chosen:
-  - FR
-  name: 🇫🇷 法国 | FRA
-  status: single
-- chosen:
-  - GB
-  name: 🇬🇧 英国 | GBR
-  status: single
-- chosen:
   - GB
   name: 🇬🇧 英国 | GBR 2
   status: single
@@ -977,15 +980,7 @@ nodes:
   status: single
 - chosen:
   - US
-  name: 🇺🇸 美国 | USA 3
-  status: single
-- chosen:
-  - US
   name: 🇺🇸 美国 | USA 4
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 5
   status: single
 - chosen:
   - US
@@ -1014,10 +1009,6 @@ nodes:
 - chosen:
   - US
   name: 🇺🇸 美国 | USA 13
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 14
   status: single
 - chosen:
   - US
@@ -1194,10 +1185,6 @@ nodes:
   - FR
   name: FR_speednode_0007
   status: single
-- chosen:
-  - GB
-  name: GB_speednode_0008
-  status: single
 - chosen: []
   name: IE_speednode_0009
   status: none
@@ -1243,9 +1230,9 @@ nodes:
   status: single
 summary:
   conflict: 0
-  none: 163
-  single: 188
-  total: 351
+  none: 164
+  single: 184
+  total: 348
 unclassified:
 - https://alvin9999.com
 - '@VPsave'
@@ -1366,9 +1353,10 @@ unclassified:
 - 🏳[www.v2nodes.com] trojan-
 - 🇮🇳 印度|@ripaojiedian
 - 印度|@ripaojiedian
-- 🇳🇱NL_2|2.3MB/s
+- 🇦🇹AT_1|1.1MB/s
+- 🇳🇱NL_1|1.6MB/s
+- 🇳🇱NL_2|1.4MB/s
 - 🇦🇱 AL_38
-- 🇦🇹 奥地利 | AUT
 - 🇧🇪 比利时 | BEL
 - 🇧🇪 比利时 | BEL 2
 - 🇧🇬 保加利亚 | BGR
