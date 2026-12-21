@@ -54,47 +54,31 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_1|1.6MB/s
-  port: 11371
-  server: 173.232.182.96
+  name: 🇺🇸 美国 | USA 8
+  port: 1270
+  server: 185.155.103.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #11'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_3|3.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.9
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #12'
-  network: tcp
+  name: 🇺🇸 美国 | USA 12
   port: 1270
   server: 173.232.182.116
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇺🇸US_7|3.3MB/s
+  name: 🇺🇸US_5|1.2MB/s
   network: tcp
   port: 11371
-  server: 173.232.182.132
+  server: 176.126.194.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -104,10 +88,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_8|1.2MB/s
+  name: 🇺🇸US_6|1.7MB/s
   network: tcp
   port: 1270
-  server: 173.232.182.134
+  server: 176.126.194.26
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -117,10 +101,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_9|2.0MB/s
+  name: 🇺🇸US_7|2.0MB/s
   network: tcp
   port: 11371
-  server: 173.232.182.159
+  server: 176.126.194.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -130,10 +114,10 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇺🇸US_10|1.2MB/s
+  name: 🇺🇸US_8|1.1MB/s
   network: tcp
   port: 11371
-  server: 173.232.182.78
+  server: 176.126.194.42
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -143,9 +127,37 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_11|3.2MB/s
-  port: 11371
-  server: 173.232.182.33
+  name: '🇺🇸 美国 | USA #18'
+  network: tcp
+  port: 1270
+  server: 40.27.216.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_10|1.1MB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
+  port: 443
+  server: 185.18.250.252
+  skip-cert-verify: false
+  sni: unnes.ac.id.r3xxe.eu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /au-mt
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_11|1.4MB/s
+  port: 1270
+  server: 173.232.182.134
   servername: xmfhlpy.com
   skip-cert-verify: true
   sni: xmfhlpy.com
@@ -155,117 +167,87 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_12|1.6MB/s
+  name: 🇺🇸US_12|1.5MB/s
   port: 1270
-  server: 173.232.182.134
+  server: 173.232.182.98
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_13|1.1MB/s
+  name: 🇺🇸US_13|1.4MB/s
   port: 11371
-  server: 173.232.182.159
-  skip-cert-verify: true
+  server: 173.232.182.168
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 🇺🇸US_14|1.5MB/s
-  port: 25672
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11 Mbps
-- name: 🇺🇸US_15|2.4MB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_16|1.1MB/s
-  port: 20022
-  protocol: udp
-  server: 137.175.82.44
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 76.9.109.72
-  type: ss
-  udp: true
-- alpn:
-  - h3
+  - h2
   client-fingerprint: chrome
   encryption: none
-  name: 🇺🇸US_22|1.0MB/s
+  name: 🇺🇸US_16|1.2MB/s
   network: xhttp
   port: 443
-  server: u3.0k0.ccwu.cc
-  servername: u3.0k0.ccwu.cc
+  server: u6.000000805.kdns.fr
+  servername: u6.000000805.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: u6.000000805.kdns.fr
+    mode: auto
+    path: /ZDHKVKJ11njw4WRzm
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: unsafe
+  encryption: none
+  name: 🇺🇸US_18|2.0MB/s
+  network: xhttp
+  port: 443
+  server: 188.114.98.0
+  servername: h3.1xu.ccwu.cc
   tls: true
   type: vless
   udp: true
   uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
   xhttp-opts:
-    host: u3.0k0.ccwu.cc
+    host: h3.1xu.ccwu.cc
     mode: auto
     path: /kF81GTyEIKl5kCFh9lbczbn
   xudp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_23|1.4MB/s
-  password: dongtaiwang.com
-  port: 20022
-  server: 137.175.82.44
-  servername: bing.com
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_19|3.0MB/s
+  port: 11371
+  server: 173.232.182.33
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: bing.com
   tls: true
-  type: hysteria
-  up: '11'
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_24|2.5MB/s
-  network: xhttp
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇺🇸US_20|1.0MB/s
+  network: ws
   port: 443
-  server: ssss.qw14.kdns.fr
-  servername: ssss.qw14.kdns.fr
+  server: 181.36.229.212
+  servername: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  xhttp-opts:
-    host: ssss.qw14.kdns.fr
-    mode: auto
-    path: /0eKnWgE6daSzKsF8HiqLbm
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/66.0.3359.139 Safari/537.36
+    path: /?ed=2560
   xudp: true
 - alterId: 0
   cipher: auto
@@ -317,17 +299,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 8
-  port: 1270
-  server: 185.155.103.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.72
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 10
@@ -338,16 +315,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 12
-  port: 1270
-  server: 173.232.182.116
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #11'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.9
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 15
@@ -455,6 +428,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '🇺🇸 美国 | USA #12'
+  network: tcp
+  port: 1270
+  server: 173.232.182.116
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: '🇺🇸 美国 | USA #15'
   network: tcp
   port: 11371
@@ -477,15 +459,6 @@ proxies:
   network: tcp
   port: 1270
   server: 173.232.182.80
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #18'
-  network: tcp
-  port: 1270
-  server: 40.27.216.71
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
