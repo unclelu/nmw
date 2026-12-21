@@ -36,19 +36,13 @@ proxies:
   server: 158.173.18.209
   type: ss
 - cipher: aes-256-gcm
-  name: 🇧🇪[www.v2nodes.com] ss-BE-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 188.191.111.39
-  type: ss
-- cipher: aes-256-gcm
   name: 🇧🇪[www.v2nodes.com] ss-BE-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.191.111.29
   type: ss
 - cipher: aes-256-gcm
-  name: 🇧🇬[www.v2nodes.com] ss-BG-1625...
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.22.99.9
@@ -72,31 +66,19 @@ proxies:
   server: 178.93.212.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  name: '🏳[www.v2nodes.com] ss- #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.99
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.162
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.117
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
@@ -108,7 +90,7 @@ proxies:
   server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  name: '🏳[www.v2nodes.com] ss- #2'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
@@ -123,22 +105,28 @@ proxies:
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.25
+  server: 82.153.233.63
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.18
+  server: 186.190.215.25
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.81
+  server: 178.94.213.18
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.171
@@ -189,85 +177,67 @@ proxies:
   name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.27
+  server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.54
+  server: 64.204.147.135
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.135
+  server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.81
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.72
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.99
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.198
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #8'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.117
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #9'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.234
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.36
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #11'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #12'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.207
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳[www.v2nodes.com] ss-
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.36
   type: ss
 - cipher: aes-256-gcm
   name: 🇪🇸[www.v2nodes.com] ss-ES-1626...
@@ -288,25 +258,31 @@ proxies:
   server: 151.247.78.45
   type: ss
 - cipher: aes-256-gcm
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.63
+  type: ss
+- cipher: aes-256-gcm
   name: 🇪🇸[www.v2nodes.com] ss-ES-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.45
   type: ss
 - cipher: aes-256-gcm
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  name: '🏳[www.v2nodes.com] ss- #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.81
   type: ss
 - cipher: aes-256-gcm
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.9
@@ -402,25 +378,25 @@ proxies:
   server: 185.122.130.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1626... #1'
+  name: '🏳[www.v2nodes.com] ss- #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.134.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.13
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.7.16.30
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #1'
+  name: '🏳[www.v2nodes.com] ss- #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.149
@@ -444,7 +420,7 @@ proxies:
   server: 38.114.120.191
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  name: '🏳[www.v2nodes.com] ss- #8'
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
@@ -456,7 +432,7 @@ proxies:
   server: 198.244.201.129
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
@@ -485,20 +461,14 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
 - cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
   type: ss
 - cipher: aes-256-gcm
-  name: 🇭🇷[www.v2nodes.com] ss-HR-1625...
+  name: '🏳[www.v2nodes.com] ss- #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.47.142.9
@@ -528,25 +498,19 @@ proxies:
   server: 45.133.192.254
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
+  name: '🏳[www.v2nodes.com] ss- #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.101
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1625... #1'
+  name: 🇮🇹[www.v2nodes.com] ss-IT-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.119
   type: ss
 - cipher: aes-256-gcm
-  name: 🇮🇹[www.v2nodes.com] ss-IT-1623...
+  name: '🏳[www.v2nodes.com] ss- #11'
   password: itzvpn@321
   port: 8388
   server: 57.131.27.21
@@ -590,14 +554,8 @@ proxies:
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.47
+  port: 2999
+  server: 202.50.253.54
   type: ss
 - cipher: aes-256-gcm
   name: 🇮🇹[www.v2nodes.com] ss-IT-1597...
@@ -618,55 +576,55 @@ proxies:
   server: 8.209.245.25
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   password: '123456'
   port: 5555
   server: 8.216.16.102
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
   password: '123456'
   port: 5555
   server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   password: '123456'
   port: 5555
   server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   password: '123456'
   port: 5555
   server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
   password: '123456'
   port: 5555
   server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '123456'
   port: 5555
   server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   password: '123456'
   port: 5555
   server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   password: '123456'
   port: 5555
   server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  name: '🏳[www.v2nodes.com] ss- #12'
   password: '123456'
   port: 5555
   server: 8.216.15.30
@@ -726,22 +684,28 @@ proxies:
   server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
+  name: '🏳[www.v2nodes.com] ss- #13'
   password: '123456'
   port: 5555
   server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   password: '123456'
   port: 5555
   server: 8.209.221.90
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   password: '123456'
   port: 5555
   server: 8.216.17.189
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
   type: ss
 - cipher: aes-256-gcm
   name: 🇲🇩[www.v2nodes.com] ss-MD-1626...
@@ -750,7 +714,7 @@ proxies:
   server: 158.173.196.82
   type: ss
 - cipher: aes-256-gcm
-  name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  name: '🏳[www.v2nodes.com] ss- #14'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.196.73
@@ -816,31 +780,31 @@ proxies:
   server: 82.38.31.181
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  name: '🏳[www.v2nodes.com] ss- #15'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.207
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.203
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 193.29.139.198
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.213
@@ -900,13 +864,6 @@ proxies:
   server: 158.173.142.9
   type: ss
 - cipher: aes-256-gcm
-  name: 新加坡3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -928,31 +885,19 @@ proxies:
   name: 🇺🇸[www.v2nodes.com] ss-US-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 76.9.109.81
+  server: 40.27.216.63
   type: ss
 - cipher: aes-256-gcm
   name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 40.27.216.63
+  server: 40.27.216.54
   type: ss
 - cipher: aes-256-gcm
   name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 40.27.216.54
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 40.27.216.81
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.72
   type: ss
 - cipher: aes-256-gcm
   name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
@@ -974,7 +919,7 @@ proxies:
   type: ss
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -991,7 +936,7 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1092,6 +1037,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 新加坡3|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国4|@ripaojiedian
