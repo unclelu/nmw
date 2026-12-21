@@ -92,26 +92,10 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇫🇷 法国 | FRA #2'
-  network: xhttp
-  port: 30001
-  server: 213.152.171.12
-  servername: mama7a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-    path: /
-- alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇫🇷FR_2|1.4MB/s
+  name: 🇫🇷FR_1|1.2MB/s
   port: 24667
   server: 62.210.124.132
   skip-cert-verify: true
@@ -119,6 +103,38 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_2|1.4MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA
+  port: 1270
+  server: 178.93.91.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 1270
+  server: 178.93.91.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

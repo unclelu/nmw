@@ -136,25 +136,17 @@ proxies:
   - http/1.1
   name: 🇯🇵 日本 | JPN
   password: 1aec6745-e793-4326-9b0a-486175a8adb8
-  port: 11987
+  port: 51299
   server: taiji.lol
   skip-cert-verify: true
   type: anytls
   udp: true
-- name: '🇯🇵 日本 | JPN #1'
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27175
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - alpn:
   - h2
   - http/1.1
-  name: 🇯🇵 日本 | JPN 3
+  name: 🇯🇵 日本 | JPN 2
   password: 06def026-5c0e-4161-b983-54c1d700964b
-  port: 51299
+  port: 11987
   server: taiji.lol
   skip-cert-verify: true
   type: anytls

@@ -67,7 +67,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | CHE
+  name: 🇨🇭CH_1|2.6MB/s
   port: 11371
   server: 178.83.209.132
   servername: xmfhlpy.com
@@ -77,9 +77,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | CHE 2
-  port: 11371
-  server: 82.153.233.15
+  name: 🇨🇭 瑞士 | CHE
+  port: 1270
+  server: 134.195.199.25
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -89,17 +89,8 @@ proxies:
   cipher: auto
   name: '🇨🇭 瑞士 | CHE #1'
   network: tcp
-  port: 11371
-  server: 178.83.209.132
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 瑞士 | CHE #2'
-  network: tcp
-  port: 11371
-  server: 82.153.233.15
+  port: 1270
+  server: 134.195.199.25
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

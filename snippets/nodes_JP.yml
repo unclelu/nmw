@@ -131,11 +131,3 @@ proxies:
   port: 5555
   server: 8.216.17.189
   type: ss
-- name: '🇯🇵 日本 | JPN #1'
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27175
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
