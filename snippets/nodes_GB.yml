@@ -67,9 +67,9 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国 | GBR
-  port: 11371
-  server: 87.82.61.78
+  name: 🇬🇧GB_1|2.3MB/s
+  port: 1270
+  server: 87.83.1.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -78,9 +78,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇬🇧GB_2|1.9MB/s
-  port: 1270
-  server: 87.83.1.8
+  name: 🇬🇧 英国 | GBR
+  port: 11371
+  server: 87.82.61.78
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -120,13 +120,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇬🇧 英国 | GBR #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.122.130.27
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: '🇬🇧 英国 | GBR #1'
