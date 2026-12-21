@@ -89,10 +89,10 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇫🇷FR_1|2.7MB/s
-  port: 24667
+  name: 🇫🇷FR_1|1.0MB/s
+  port: 36699
   protocol: udp
-  server: 62.210.70.191
+  server: 163.172.117.163
   skip-cert-verify: true
   type: hysteria
   up: '11'
