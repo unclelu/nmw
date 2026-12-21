@@ -92,69 +92,6 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_1|1.0MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_2|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_3|1.0MB/s
-  password: dongtaiwang.com
-  port: 36699
-  server: 163.172.117.163
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- client-fingerprint: firefox
-  name: 🇫🇷FR_4|1.3MB/s
-  network: xhttp
-  port: 30001
-  server: 213.152.171.12
-  servername: mama7a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇫🇷FR_5|1.0MB/s
-  network: xhttp
-  port: 30004
-  server: 188.95.52.5
-  servername: mama6a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-  xudp: true
-- alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
@@ -170,6 +107,18 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_2|1.4MB/s
+  port: 24667
+  server: 62.210.124.132
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

@@ -84,3 +84,9 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇬🇧GB_2|1.4MB/s
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
