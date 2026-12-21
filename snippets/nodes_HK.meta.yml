@@ -38,3 +38,13 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
+- auth: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  name: 🇭🇰 香港 | HKG
+  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  port: 20000
+  ports: 20000-50000
+  server: 209.9.200.67
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
+  udp: true
