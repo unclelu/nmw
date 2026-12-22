@@ -14,7 +14,6 @@ from nomorewalls.domain.filters import (
     is_valid_host,
 )
 from nomorewalls.domain.models import NameAllocator, Node, NodeView, format_name, name_rate
-from nomorewalls.settings import Settings
 
 
 def _ss(**overrides):

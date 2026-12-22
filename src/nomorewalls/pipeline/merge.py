@@ -115,7 +115,7 @@ class MergeContext:
                 stats.new_unique_nodes += 1
             stats.contributed_nodes += 1
             self.used.setdefault(key, {})[source_id] = output_name
-        if isfake(node.data, stop=self.settings.stop):
+            if isfake(node.data, stop=self.settings.stop):
                 stats.poison_count += 1
         return stats
 
