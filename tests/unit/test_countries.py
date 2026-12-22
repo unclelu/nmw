@@ -35,3 +35,10 @@ def test_unlisted_and_none_codes():
     assert countries.flag_for(None) == "🌐"
     assert countries.display_name(None) == "未知"
     assert countries.node_label("TW") == "🇹🇼 台湾"
+
+
+def test_flag_for_length_guard():
+    assert countries.flag_for("USA") == "🌐"
+    assert countries.flag_for("U") == "🌐"
+    assert countries.flag_for("US") == "🇺🇸"
+    assert countries.flag_for("XX") == "🇽🇽"

@@ -148,10 +148,19 @@ class MergeContext:
                 self.merged[node.key] = node
             self.used = {}
         elif self.settings.name_show_src:
-            for key, node in self.merged.items():
+            for key, node in list(self.merged.items()):
                 if key in self.used:
                     prefix = ",".join(str(i) for i in sorted(self.used[key]))
-                    node.data["name"] = prefix + "|" + str(node.data["name"])
+                    renamed = Node(
+                        {**dict(node.data), "name": prefix + "|" + str(node.data["name"])},
+                        names=node.names,
+                        classify_name=node.classify_name,
+                    )
+                    if renamed.key != key:
+                        del self.merged[key]
+                        self.merged[renamed.key] = renamed
+                    else:
+                        self.merged[key] = renamed
         return MergeResult(
             merged=self.merged,
             used=self.used,

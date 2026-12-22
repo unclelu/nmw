@@ -238,3 +238,52 @@ def test_node_view_caches():
     assert view.ray_ok is True
     assert view.share_uri == node.url
     assert view.category == ()
+
+
+def test_trojan_never_gets_forced_tls():
+    trojan = {
+        "name": "T", "type": "trojan", "server": "example.com", "port": 443,
+        "password": "pw", "network": "grpc",
+    }
+    out = clash_output_for(trojan, meta=False)
+    assert out is not None
+    assert "tls" not in out
+    reality = {
+        "name": "T2", "type": "trojan", "server": "example.com", "port": 443,
+        "password": "pw", "reality-opts": {"public-key": "k" * 43},
+    }
+    out2 = clash_output_for(reality, meta=False)
+    assert out2 is not None
+    assert "tls" not in out2
+
+
+def test_node_data_is_readonly_view():
+    node = Node(_ss())
+    with pytest.raises(TypeError):
+        node.data["password"] = "mutated"  # pyright: ignore[reportIndexIssue]
+    assert node.data["password"] == "pw"
+
+
+def test_wireguard_private_key_distinguishes_identity():
+    from nomorewalls.domain.identity import identity_key
+
+    base = {
+        "type": "wireguard", "server": "example.com", "port": 51820,
+        "public-key": "PUB", "private-key": "PRIV1",
+    }
+    other = dict(base, **{"private-key": "PRIV2"})
+    assert identity_key(base) != identity_key(other)
+    assert identity_key(base) == identity_key(dict(base))
+
+
+def test_vmess_alterid_str_int_same_identity_output_untouched():
+    from nomorewalls.domain.identity import identity_key
+
+    base = {
+        "type": "vmess", "server": "example.com", "port": 443,
+        "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d", "alterId": "0",
+        "cipher": "auto",
+    }
+    as_int = dict(base, alterId=0)
+    assert identity_key(base) == identity_key(as_int)
+    assert base["alterId"] == "0"

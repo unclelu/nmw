@@ -24,7 +24,15 @@ def freeze_value(value: Any) -> Any:
     return value
 
 
-_GENERIC_IDENTITY_FIELDS = ("server", "port", "uuid", "password", "public-key")
+_GENERIC_IDENTITY_FIELDS = (
+    "server",
+    "port",
+    "uuid",
+    "password",
+    "public-key",
+    "private-key",
+    "reserved",
+)
 
 
 def identity_fields(data: Mapping[str, Any]) -> tuple[Any, ...]:

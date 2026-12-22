@@ -50,6 +50,27 @@ class VmessCodec(ProtocolCodec):
         data["type"] = "vmess"
         return data
 
+    def identity_fields(self, data: Mapping[str, Any]) -> tuple[Any, ...]:
+        # Output keeps dict-origin alterId verbatim (old parity), but the
+        # identity key coerces it to int so a dict-origin '0' and a
+        # URI-origin 0 of the same node merge instead of duplicating.
+        fields = tuple(data.get(field_name) for field_name in self.identity_field_names)
+        try:
+            position = self.identity_field_names.index("alterId")
+            raw_alter = fields[position]
+            if raw_alter is None:
+                return fields
+            try:
+                coerced = int(raw_alter)
+            except (TypeError, ValueError):
+                return fields
+            fields = (
+                fields[:position] + (coerced,) + fields[position + 1 :]
+            )
+        except (TypeError, ValueError):
+            pass
+        return fields
+
     def normalize(self, data: Mapping[str, Any]) -> dict[str, Any]:
         # alterId coercion happens only on the URI path (parse_uri above,
         # mirroring old fetch.py); dict-origin values pass through unchanged

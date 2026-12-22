@@ -11,6 +11,7 @@ import copy
 import dataclasses
 import re
 from collections.abc import Iterable, Mapping
+from types import MappingProxyType
 from typing import Any
 
 from nomorewalls.domain import capabilities
@@ -231,8 +232,9 @@ class Node:
         return cls(uri)
 
     @property
-    def data(self) -> dict[str, Any]:
-        return self._data
+    def data(self) -> Mapping[str, Any]:
+        """Read-only view of the owned data (Node is frozen; rename via a new Node)."""
+        return MappingProxyType(self._data)
 
     @property
     def type(self) -> str:
@@ -356,7 +358,7 @@ class NodeView:
         object.__setattr__(self, "strong_detail", strong_detail)
 
     @property
-    def data(self) -> dict[str, Any]:
+    def data(self) -> Mapping[str, Any]:
         return self.node.data
 
     @property

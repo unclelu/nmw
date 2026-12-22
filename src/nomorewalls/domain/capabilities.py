@@ -203,11 +203,14 @@ def clash_output_for(
         return None
     out = clash_config(data)
     # Old side-effects, applied to this copy only: network h2/grpc or a
-    # reality-opts block forces tls on.
-    if out.get("network") in ("h2", "grpc"):
-        out["tls"] = True
-    if "reality-opts" in out:
-        out["tls"] = True
+    # reality-opts block forces tls on. Trojan returns early in the old
+    # supports_clash (both branches) before those side-effects, so trojan
+    # nodes never get tls forced here (design §4.2: (True, False)).
+    if data.get("type") != "trojan":
+        if out.get("network") in ("h2", "grpc"):
+            out["tls"] = True
+        if "reality-opts" in out:
+            out["tls"] = True
     return out
 
 

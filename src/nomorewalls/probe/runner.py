@@ -107,6 +107,7 @@ def run_probe(
     probe_engine: _ProbeEngineLike | None = None,
     server_resolver: _ResolverLike | None = None,
 ) -> int:
+    owns_resolver = server_resolver is None
     if server_resolver is not None:
         resolver: _ResolverLike = server_resolver
     else:
@@ -120,78 +121,83 @@ def run_probe(
         probe_engine if probe_engine is not None else ProbeEngine(settings, http_client, clock)
     )
     try:
-        meta, clash = load_inputs(meta_path, clash_path)
-    except ValueError as exc:
-        print(str(exc), file=sys.stderr)
-        print(format_reconciliation([], [], [], 0, resolver.available))
-        return 1
-    nodes: list[Mapping[str, Any]] = list(meta.get("proxies") or [])
-    sliced = nodes[:limit] if limit is not None else nodes
-    if not sliced:
-        print("输入节点为空，未生成 verified 产物", file=sys.stderr)
-        print(format_reconciliation([], [], [], 0, resolver.available))
-        return 1
-    servers = [str(node.get("server") or "") for node in sliced]
-    geo_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="probe-geo")
-    geo_future = geo_executor.submit(resolver.resolve_many, servers)
-    try:
-        probes = list(engine.probe_all(sliced))
-    except BaseException:
-        geo_future.cancel()
-        geo_executor.shutdown(wait=False)
-        raise
-    try:
-        server_countries = list(geo_future.result())
-    finally:
-        geo_executor.shutdown(wait=True)
-    attributions = [
-        AttributionResolver.decide(probe, server_country)
-        for probe, server_country in zip(probes, server_countries, strict=False)
-    ]
-    names = build_names(sliced, attributions)
-    entries: list[tuple[Mapping[str, Any], Attribution, str]] = list(
-        zip(sliced, attributions, names, strict=True)
-    )
-    clash_indices = filter_clash_indices(sliced)
-    meta_out: dict[str, Any] = {
-        **meta,
-        "proxies": rename_nodes(sliced, names),
-        "proxy-groups": rebuild_groups(
-            list(meta.get("proxy-groups") or []),
-            entries,
-            list(range(len(sliced))),
-            settings,
-        ),
-    }
-    clash_out: dict[str, Any] = {
-        **clash,
-        "proxies": rename_nodes(
-            [sliced[i] for i in clash_indices], [names[i] for i in clash_indices]
-        ),
-        "proxy-groups": rebuild_groups(
-            list(clash.get("proxy-groups") or []),
-            entries,
-            list(clash_indices),
-            settings,
-        ),
-    }
-    _txt_text, txt_dropped = build_txt(list(meta_out["proxies"]))
-    reconciliation = format_reconciliation(
-        probes, attributions, server_countries, txt_dropped, resolver.available
-    )
-    try:
-        assert_invariants(meta_out, clash_out, entries, names, clash_indices, settings)
-    except AssertionError as exc:
-        print(str(exc), file=sys.stderr)
-        print(reconciliation)
-        return 1
-    if not dry_run:
-        artifacts = build_probe_artifacts(meta, clash, entries, names, clash_indices, settings)
-        commit_files_atomically(
-            {Path(out_dir) / relative: content for relative, content in artifacts.items()}
+        try:
+            meta, clash = load_inputs(meta_path, clash_path)
+        except ValueError as exc:
+            print(str(exc), file=sys.stderr)
+            print(format_reconciliation([], [], [], 0, resolver.available))
+            return 1
+        nodes: list[Mapping[str, Any]] = list(meta.get("proxies") or [])
+        sliced = nodes[:limit] if limit is not None else nodes
+        if not sliced:
+            print("输入节点为空，未生成 verified 产物", file=sys.stderr)
+            print(format_reconciliation([], [], [], 0, resolver.available))
+            return 1
+        servers = [str(node.get("server") or "") for node in sliced]
+        geo_executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="probe-geo")
+        geo_future = geo_executor.submit(resolver.resolve_many, servers)
+        try:
+            probes = list(engine.probe_all(sliced))
+        except BaseException:
+            geo_future.cancel()
+            geo_executor.shutdown(wait=False)
+            raise
+        try:
+            server_countries = list(geo_future.result())
+        finally:
+            geo_executor.shutdown(wait=True)
+        attributions = [
+            AttributionResolver.decide(probe, server_country)
+            for probe, server_country in zip(probes, server_countries, strict=False)
+        ]
+        names = build_names(sliced, attributions)
+        entries: list[tuple[Mapping[str, Any], Attribution, str]] = list(
+            zip(sliced, attributions, names, strict=True)
         )
-    print(reconciliation)
-    if dry_run:
-        for node, attr, new_name in entries:
-            print(f"{node.get('name') or ''} -> {new_name} [{attr.source}]")
-    return 0
+        clash_indices = filter_clash_indices(sliced)
+        meta_out: dict[str, Any] = {
+            **meta,
+            "proxies": rename_nodes(sliced, names),
+            "proxy-groups": rebuild_groups(
+                list(meta.get("proxy-groups") or []),
+                entries,
+                list(range(len(sliced))),
+                settings,
+            ),
+        }
+        clash_out: dict[str, Any] = {
+            **clash,
+            "proxies": rename_nodes(
+                [sliced[i] for i in clash_indices], [names[i] for i in clash_indices]
+            ),
+            "proxy-groups": rebuild_groups(
+                list(clash.get("proxy-groups") or []),
+                entries,
+                list(clash_indices),
+                settings,
+            ),
+        }
+        _txt_text, txt_dropped = build_txt(list(meta_out["proxies"]))
+        reconciliation = format_reconciliation(
+            probes, attributions, server_countries, txt_dropped, resolver.available
+        )
+        try:
+            assert_invariants(meta_out, clash_out, entries, names, clash_indices, settings)
+        except AssertionError as exc:
+            print(str(exc), file=sys.stderr)
+            print(reconciliation)
+            return 1
+        if not dry_run:
+            artifacts = build_probe_artifacts(meta, clash, entries, names, clash_indices, settings)
+            commit_files_atomically(
+                {Path(out_dir) / relative: content for relative, content in artifacts.items()}
+            )
+        print(reconciliation)
+        if dry_run:
+            for node, attr, new_name in entries:
+                print(f"{node.get('name') or ''} -> {new_name} [{attr.source}]")
+        return 0
+    finally:
+        _close_resolver = getattr(resolver, "close", None)
+        if owns_resolver and callable(_close_resolver):
+            _close_resolver()

@@ -143,3 +143,15 @@ def test_http_response_raise_for_status():
     with pytest.raises(HttpStatusError) as excinfo:
         bad.raise_for_status()
     assert excinfo.value.status_code == 404
+
+
+def test_pyproject_package_data_points_at_domain():
+    from pathlib import Path
+
+    import tomllib
+
+    root = Path(__file__).resolve().parents[2]
+    data = tomllib.loads((root / "pyproject.toml").read_text(encoding="utf-8"))
+    package_data = data["tool"]["setuptools"]["package-data"]
+    assert package_data == {"nomorewalls.domain": ["countries.yml"]}
+    assert (root / "src/nomorewalls/domain/countries.yml").is_file()

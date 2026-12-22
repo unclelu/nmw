@@ -53,7 +53,7 @@ def flag_for(code: str | None) -> str:
     entry = _countries().get(code)
     if entry is not None:
         return str(entry["flag"])
-    if code and all("A" <= char <= "Z" for char in code):
+    if len(code) == 2 and all("A" <= char <= "Z" for char in code):
         return "".join(chr(0x1F1E6 + ord(char) - ord("A")) for char in code)
     return "🌐"
 

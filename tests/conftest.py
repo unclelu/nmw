@@ -51,7 +51,30 @@ class FakeHttpClient:
         pass
 
 
-RecordedHttpClient = FakeHttpClient
+class RecordedHttpClient:
+    """Replay client backed by a recorded {(method-less) request URL: response} map.
+
+    Keys are exact request URLs (fragment already stripped by the caller).
+    A miss raises AssertionError so a replay test can never silently hit the
+    real network (the socket guard also blocks it). Exceptions recorded in
+    the map are re-raised, mirroring how they were recorded live.
+    """
+
+    def __init__(self, recording: dict[str, HttpResponse | BaseException] | None = None) -> None:
+        self.recording = dict(recording or {})
+        self.calls: list[dict[str, object]] = []
+
+    def get(self, url, *, timeout=None, proxies=None, headers=None):
+        self.calls.append({"url": url, "timeout": timeout, "proxies": proxies, "headers": headers})
+        if url not in self.recording:
+            raise AssertionError(f"RecordedHttpClient: no recorded response for {url!r}")
+        planned = self.recording[url]
+        if isinstance(planned, BaseException):
+            raise planned
+        return planned
+
+    def close(self) -> None:
+        pass
 
 
 @pytest.fixture
