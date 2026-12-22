@@ -28,7 +28,7 @@ def test_encoding_roundtrip():
     assert b64encodes("a") == "YQ=="
 
 
-def test_yamlio_roundtrip_and_full_load_guard():
+def test_yamlio_roundtrip_and_loader_guard():
     text = dump_yaml({"b": 1, "a": "中文"})
     assert load_yaml(text) == {"a": "中文", "b": 1}
     with pytest.raises(yaml.YAMLError):
