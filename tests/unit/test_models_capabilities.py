@@ -1,3 +1,5 @@
+import pytest
+
 from nomorewalls.domain.capabilities import (
     clash_config,
     clash_output_for,
@@ -7,7 +9,7 @@ from nomorewalls.domain.capabilities import (
     supports_meta,
     supports_ray,
 )
-from nomorewalls.domain.constants import DEFAULT_UUID, SYNTHETIC_UUID
+from nomorewalls.domain.constants import DEFAULT_UUID, STOP_FAKE_NODES, SYNTHETIC_UUID
 from nomorewalls.domain.filters import (
     is_non_routable_server,
     is_placeholder_uuid,
@@ -152,6 +154,79 @@ def test_substitute_placeholder_uuid():
     data = {"type": "vless", "uuid": DEFAULT_UUID}
     assert substitute_placeholder_uuid(data)["uuid"] == SYNTHETIC_UUID
     assert data["uuid"] == DEFAULT_UUID
+
+
+# --- migrated from tests/test_poison_gate.py (deduped, new APIs) ---
+
+POISON_URL = (
+    "vmess://eyJ2IjogIjIiLCJwcyI6ICJcdTk2MzJcdTgzMDNcdTU4ODNcdTU5MTZcdTUyQkZcdTUyOUJcdTZFMTdcdTkwMEYiLCJhZGQiOiAiMTI3LjAuMC41MyIsInBvcnQiOiAiODAiLCJpZCI6ICI4ODg4ODg4OC04ODg4LTg4ODgtODg4ODg4ODg4ODg4IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIndlYi41MS5sYSIsDQogICJhbHBuIjogImh0dHAvMS4xIiwNCiAgImZwIjogImNocm9tZSINCn0="
+)  # noqa: E501
+
+
+def test_full_poison_vmess_url_is_fake():
+    node = Node(POISON_URL)
+    assert node.data["server"] == "127.0.0.53"
+    assert isfake(node.data) is True
+
+
+def test_loopback_variants_rejected():
+    assert is_non_routable_server("127.0.0.53") is True
+    assert is_non_routable_server("::1") is True
+    vmess = {
+        "name": "probe", "type": "vmess", "server": "127.0.0.53", "port": 80,
+        "uuid": DEFAULT_UUID,
+    }
+    assert isfake(vmess) is True
+
+
+@pytest.mark.parametrize(
+    "server",
+    ["10.0.0.1", "192.168.1.1", "172.16.0.1", "0.0.0.0", "224.0.0.1", "240.0.0.1", "::", "169.254.1.1"],
+)
+def test_non_routable_ranges_rejected(server):
+    assert is_non_routable_server(server) is True
+
+
+@pytest.mark.parametrize("server", ["1.2.3.4", "ru1.meowcat.me"])
+def test_routable_servers_pass(server):
+    assert is_non_routable_server(server) is False
+    vmess = {
+        "name": "probe", "type": "vmess", "server": server, "port": 443,
+        "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
+    }
+    assert isfake(vmess) is False
+
+
+def test_placeholder_uuid_rejected_for_vmess_vless():
+    assert is_placeholder_uuid(DEFAULT_UUID) is True
+    assert is_placeholder_uuid("a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d") is False
+    for ntype in ("vmess", "vless"):
+        data = {
+            "name": "probe", "type": ntype, "server": "1.2.3.4", "port": 443,
+            "uuid": DEFAULT_UUID,
+        }
+        assert isfake(data) is True
+
+
+def test_stop_fake_nodes_still_rejected():
+    node = Node(STOP_FAKE_NODES[0])  # tuple form in new constants
+    assert node.data["server"] == "0.0.0.0"
+    assert isfake(node.data) is True
+
+
+def test_node_drops_non_string_string_fields_keeps_strings():
+    node = Node(
+        {
+            "type": "vless", "name": "probe", "server": "1.2.3.4", "port": 443,
+            "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
+            "servername": True, "fingerprint": 123,
+            "sni": "example.com", "client-fingerprint": "chrome",
+        }
+    )
+    assert "servername" not in node.data
+    assert "fingerprint" not in node.data
+    assert node.data["sni"] == "example.com"
+    assert node.data["client-fingerprint"] == "chrome"
 
 
 def test_node_view_caches():

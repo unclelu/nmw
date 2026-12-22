@@ -3,6 +3,7 @@
 import threading
 from datetime import datetime
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -21,7 +22,7 @@ def fixed_clock() -> datetime:
 
 
 def _resp(status: int, text: str = "") -> HttpResponse:
-    return HttpResponse(status_code=status, content=text.encode("utf-8"), headers={}, elapsed_ms=1.0)
+    return HttpResponse(status_code=status, content=text.encode("utf-8"), headers={}, elapsed_ms=1)
 
 
 class FakeHttp:
@@ -32,7 +33,14 @@ class FakeHttp:
         self.calls: list[str] = []
         self._lock = threading.Lock()
 
-    def get(self, url, *, timeout=(6.0, 5.0), proxies=None, headers=None):
+    def get(
+        self,
+        url: str,
+        *,
+        timeout: tuple[float, float] = (6.0, 5.0),
+        proxies: Any = None,
+        headers: Any = None,
+    ) -> HttpResponse:
         with self._lock:
             self.calls.append(url)
             planned = self.routes.get(url)
@@ -44,6 +52,7 @@ class FakeHttp:
             item = planned
         if isinstance(item, BaseException):
             raise item
+        assert isinstance(item, HttpResponse)
         return item
 
 

@@ -3,6 +3,7 @@
 import threading
 import time
 from datetime import datetime
+from typing import Any
 
 from nomorewalls.infra.net import (
     HttpConnectError,
@@ -21,7 +22,7 @@ from nomorewalls.settings import NetworkMode, Settings
 
 
 def _response(status: int, content: bytes = b"ok") -> HttpResponse:
-    return HttpResponse(status_code=status, content=content, headers={}, elapsed_ms=1.0)
+    return HttpResponse(status_code=status, content=content, headers={}, elapsed_ms=1)
 
 
 def _text_response(status: int, text: str) -> HttpResponse:
@@ -30,7 +31,7 @@ def _text_response(status: int, text: str) -> HttpResponse:
         status_code=status,
         content=text.encode("utf-8"),
         headers={},
-        elapsed_ms=1.0,
+        elapsed_ms=1,
     )
 
 
@@ -43,7 +44,14 @@ class FakeHttp:
         self.calls: list[tuple[str, object]] = []
         self._lock = threading.Lock()
 
-    def get(self, url, *, timeout=(6.0, 5.0), proxies=None, headers=None):
+    def get(
+        self,
+        url: str,
+        *,
+        timeout: tuple[float, float] = (6.0, 5.0),
+        proxies: Any = None,
+        headers: Any = None,
+    ) -> HttpResponse:
         with self._lock:
             self.calls.append((url, timeout))
             planned = self.routes.get(url)
@@ -57,6 +65,7 @@ class FakeHttp:
             time.sleep(self.delay)
         if isinstance(item, BaseException):
             raise item
+        assert isinstance(item, HttpResponse)
         return item
 
     @property
@@ -421,9 +430,12 @@ def test_fetch_all_budget_timeout_marks_undone_and_returns_promptly():
     elapsed = time.monotonic() - started
     assert elapsed < 0.22
     assert len(outcomes) == 2
-    assert all(isinstance(o, FetchFailure) for o in outcomes)
-    assert all(o.reason == "timeout" for o in outcomes)
-    assert outcomes[1].detail == "超过本轮抓取总预算"
+    for outcome in outcomes:
+        assert isinstance(outcome, FetchFailure)
+        assert outcome.reason == "timeout"
+    second = outcomes[1]
+    assert isinstance(second, FetchFailure)
+    assert second.detail == "超过本轮抓取总预算"
 
 
 def test_fetch_all_empty():
