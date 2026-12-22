@@ -830,6 +830,10 @@ nodes:
   name: 🇺🇸 美国4|@ripaojiedian
   status: single
 - chosen:
+  - TW
+  name: 台湾1|@ripaojiedian
+  status: single
+- chosen:
   - CA
   name: 加拿大2|@ripaojiedian
   status: single
@@ -837,9 +841,17 @@ nodes:
   - CA
   name: 加拿大3|@ripaojiedian
   status: single
+- chosen:
+  - HK
+  name: 香港1|@ripaojiedian
+  status: single
 - chosen: []
   name: 印度|@ripaojiedian
   status: none
+- chosen:
+  - KR
+  name: 韩国|@ripaojiedian
+  status: single
 - chosen:
   - SG
   name: 新加坡|@ripaojiedian
@@ -978,6 +990,10 @@ nodes:
 - chosen:
   - JP
   name: 🇯🇵JP_1|1.5MB/s
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪DE_18|1.0MB/s
   status: single
 - chosen: []
   name: 🇨🇿CZ_1|3.2MB/s
@@ -1343,6 +1359,10 @@ nodes:
   name: 🇩🇪 德国 | DEU
   status: single
 - chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU
+  status: single
+- chosen:
   - EE
   name: 🇪🇪 爱沙尼亚 | EST
   status: single
@@ -1465,8 +1485,8 @@ nodes:
 summary:
   conflict: 0
   none: 194
-  single: 220
-  total: 414
+  single: 225
+  total: 419
 unclassified:
 - https://alvin9999.com
 - '@VPsave'

@@ -92,14 +92,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_18|1.0MB/s
+  name: 🇩🇪DE_11|1.1MB/s
   network: tcp
   port: 11371
   server: 151.242.31.87
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -127,6 +127,16 @@ proxies:
   port: 19999
   server: 151.242.31.18
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_18|1.0MB/s
+  network: tcp
+  port: 11371
+  server: 151.242.31.87
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: '🇩🇪 德国 | DEU #2'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
