@@ -71,7 +71,7 @@
 - [JsDelivr Cloudflare CDN](https://testingcf.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
 - [JsDelivr GCore CDN](https://gcore.jsdelivr.net/gh/unclelu/nmw@master/list.meta.yml)
 
-或添加**本地实测版** Clash Meta 订阅（按真实出口归属重命名与分组，节点数不足 3 的冷门国家合并为 🌐 其他地区组；文件由本地脚本 `probe_exits.py` 探测生成并推送，归属与存活为探测时刻快照；原版 Clash 请将 `.meta.yml` 替换为 `.yml`）：
+或添加**本地实测版** Clash Meta 订阅（按真实出口归属重命名与分组，节点数不足 3 的冷门国家合并为 🌐 其他地区组；文件由本地命令 `python -m nomorewalls probe` 探测生成并推送，归属与存活为探测时刻快照；原版 Clash 请将 `.meta.yml` 替换为 `.yml`）：
 - [原始链接](https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.meta.yml)
 - [GhProxy.org](https://gh-proxy.org/https://raw.githubusercontent.com/unclelu/nmw/master/list.verified.meta.yml)
 - [JsDelivr 默认 (当前 Fastly)](https://cdn.jsdelivr.net/gh/unclelu/nmw@master/list.verified.meta.yml)
@@ -98,11 +98,11 @@
 
 ## 关于 Fork 和在线部署
 
-不是说不能 Fork，但是请记得定时点击仓库中的 Sync fork 来同步更新主程序。这个项目是有时效性的，老版本基本都不能用了。
+不是说不能 Fork，但是请记得定时点击仓库中的 Sync fork 来同步更新仓库内容。这个项目是有时效性的，老版本基本都不能用了。
 
 ## 本地部署
 
-请确保你安装了 Python 且版本大于等于 3.8。
+请确保你安装了 Python 且版本大于等于 3.10。
 
 1. 使用 Git 克隆本仓库，由于本仓库的完整 Commit 历史极大，请务必指定 `--depth=1`：
     ```bash
@@ -112,21 +112,22 @@
 2. 安装依赖库
     ```bash
     pip install -r requirements.txt
+    pip install --no-deps -e .
     ```
 3. 如果你所在地区没有墙或你在使用 Tun 模式或透明代理：创建空白文件 `local_proxy.conf`，填入 `NONE`，然后跳到第 9 步
 4. 如果你已有代理，请跳到第 8 步
 5. 创建空白文件 `local_proxy.conf`
-6. 运行 `fetch.py`
+6. 运行 `python -m nomorewalls fetch`
 7. 将生成的订阅导入代理工具并正确配置好代理
 8. 在 `local_proxy.conf` 中按如下格式填入你的代理工具的 http(s) 地址，如：
     ```plain
     http://127.0.0.1:7890/
     ```
 9. 如有需要，可将 `fetch_config.yml` 复制为 `local_fetch_config.yml` 并调整相关设置
-10. 运行 `fetch.py`
+10. 运行 `python -m nomorewalls fetch`
 11. 你已获得完整订阅
 
-> **本地实测版（已实现）**：按真实出口归属（拨测实测 > 服务器归属兜底）重命名节点的派生订阅，实现为本地脚本 `probe_exits.py`。实测版文件为 `list.verified.txt` / `list.verified.yml` / `list.verified.meta.yml`，由该脚本探测后生成并推送，与上方按节点名标注分组的原始版并存、互不覆盖。
+> **本地实测版（已实现）**：按真实出口归属（拨测实测 > 服务器归属兜底）重命名节点的派生订阅，实现为本地命令 `python -m nomorewalls probe`。实测版文件为 `list.verified.txt` / `list.verified.yml` / `list.verified.meta.yml`，由该命令探测后生成并推送，与上方按节点名标注分组的原始版并存、互不覆盖。
 
 如果本地仓库长期未更新，也请使用 `--depth=1` 更新仓库：
 
