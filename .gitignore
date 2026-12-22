@@ -12,8 +12,7 @@ trigger_github_actions.py
 # 用户本地源列表，不入库
 订阅链接.txt
 
-# 源站量化筛选的运行时状态与报告，不入库
-source_state.yml
+# 源站量化筛选的运行时报告，不入库（source_state.yml 为已追踪账本）
 snippets/source_report.yml
 snippets/source_metrics.csv
 

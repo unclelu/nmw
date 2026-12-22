@@ -1,0 +1,1019 @@
+round_seq: 0
+sources:
+  https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/1/config.yaml?ref_type=heads:
+    history:
+    - contributed_nodes: 1
+      elapsed_ms: 9410
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 1002
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 5826
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9002
+    status: active
+  https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/3/config.yaml?ref_type=heads:
+    history:
+    - contributed_nodes: 1
+      elapsed_ms: 2833
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 4880
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 1350
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9002
+    status: active
+  https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/4/config.yaml?ref_type=heads:
+    history:
+    - contributed_nodes: 1
+      elapsed_ms: 5389
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 1003
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 4272
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 1
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9002
+    status: active
+  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt:
+    history:
+    - contributed_nodes: 192
+      elapsed_ms: 30602
+      fetch_ok: true
+      new_unique_nodes: 181
+      poison_count: 0
+      raw_count: 9974
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.901
+    - contributed_nodes: 9123
+      elapsed_ms: 13080
+      fetch_ok: true
+      new_unique_nodes: 8061
+      poison_count: 22
+      raw_count: 9974
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.6852
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.6852
+    status: quarantined
+  https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt:
+    history:
+    - contributed_nodes: 1734
+      elapsed_ms: 15710
+      fetch_ok: true
+      new_unique_nodes: 505
+      poison_count: 0
+      raw_count: 1734
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9029
+    - contributed_nodes: 1734
+      elapsed_ms: 5184
+      fetch_ok: true
+      new_unique_nodes: 246
+      poison_count: 0
+      raw_count: 1734
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9011
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9011
+    status: active
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.txt:
+    history:
+    - contributed_nodes: 444
+      elapsed_ms: 9885
+      fetch_ok: true
+      new_unique_nodes: 361
+      poison_count: 1
+      raw_count: 521
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6521
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6521
+    status: quarantined
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.txt:
+    history:
+    - contributed_nodes: 510
+      elapsed_ms: 13400
+      fetch_ok: true
+      new_unique_nodes: 51
+      poison_count: 1
+      raw_count: 588
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6503
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6503
+    status: quarantined
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashstair.txt:
+    history:
+    - contributed_nodes: 25
+      elapsed_ms: 6267
+      fetch_ok: true
+      new_unique_nodes: 8
+      poison_count: 0
+      raw_count: 25
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 25
+      elapsed_ms: 1789
+      fetch_ok: true
+      new_unique_nodes: 14
+      poison_count: 0
+      raw_count: 25
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9001
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9001
+    status: active
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/freeclashnode.txt:
+    history:
+    - contributed_nodes: 545
+      elapsed_ms: 12493
+      fetch_ok: true
+      new_unique_nodes: 76
+      poison_count: 1
+      raw_count: 626
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6504
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6504
+    status: quarantined
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt:
+    history:
+    - contributed_nodes: 702
+      elapsed_ms: 12617
+      fetch_ok: true
+      new_unique_nodes: 165
+      poison_count: 1
+      raw_count: 764
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.651
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.651
+    status: quarantined
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt:
+    history:
+    - contributed_nodes: 639
+      elapsed_ms: 12142
+      fetch_ok: true
+      new_unique_nodes: 7
+      poison_count: 1
+      raw_count: 720
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.65
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.65
+    status: quarantined
+  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/oneclash.txt:
+    history:
+    - contributed_nodes: 50
+      elapsed_ms: 5403
+      fetch_ok: true
+      new_unique_nodes: 18
+      poison_count: 0
+      raw_count: 50
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9001
+    - contributed_nodes: 50
+      elapsed_ms: 1448
+      fetch_ok: true
+      new_unique_nodes: 49
+      poison_count: 0
+      raw_count: 50
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9002
+    status: active
+  https://raw.githubusercontent.com/HakurouKen/free-node/main/public:
+    history:
+    - contributed_nodes: 156
+      elapsed_ms: 6074
+      fetch_ok: true
+      new_unique_nodes: 39
+      poison_count: 0
+      raw_count: 156
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 156
+      elapsed_ms: 2309
+      fetch_ok: true
+      new_unique_nodes: 47
+      poison_count: 0
+      raw_count: 156
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9002
+    status: active
+  https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/verified.txt:
+    history:
+    - contributed_nodes: 54
+      elapsed_ms: 4562
+      fetch_ok: true
+      new_unique_nodes: 34
+      poison_count: 0
+      raw_count: 54
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 54
+      elapsed_ms: 2525
+      fetch_ok: true
+      new_unique_nodes: 35
+      poison_count: 0
+      raw_count: 54
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9002
+    status: active
+  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt:
+    history:
+    - contributed_nodes: 3980
+      elapsed_ms: 24532
+      fetch_ok: true
+      new_unique_nodes: 3594
+      poison_count: 9
+      raw_count: 4004
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6708
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6708
+    status: quarantined
+  https://raw.githubusercontent.com/MrTelepathic/v2ray-sub/main/configs.txt:
+    history:
+    - contributed_nodes: 34
+      elapsed_ms: 5962
+      fetch_ok: true
+      new_unique_nodes: 34
+      poison_count: 0
+      raw_count: 34
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 34
+      elapsed_ms: 1491
+      fetch_ok: true
+      new_unique_nodes: 34
+      poison_count: 0
+      raw_count: 34
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9001
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9001
+    status: active
+  https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt:
+    history:
+    - contributed_nodes: 4425
+      elapsed_ms: 37226
+      fetch_ok: true
+      new_unique_nodes: 1277
+      poison_count: 0
+      raw_count: 10000
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9074
+    - contributed_nodes: 9102
+      elapsed_ms: 17822
+      fetch_ok: true
+      new_unique_nodes: 2058
+      poison_count: 1
+      raw_count: 10000
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.659
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.659
+    status: quarantined
+  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub:
+    history:
+    - contributed_nodes: 11
+      elapsed_ms: 4558
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 11
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 11
+      elapsed_ms: 1670
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 11
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hy2:
+    history:
+    - contributed_nodes: 2
+      elapsed_ms: 5006
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 2
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 2
+      elapsed_ms: 1429
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 2
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 2
+      elapsed_ms: 1633
+      fetch_ok: true
+      new_unique_nodes: 2
+      poison_count: 0
+      raw_count: 2
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9003
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9003
+    status: active
+  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hysteria2:
+    history:
+    - contributed_nodes: 68
+      elapsed_ms: 5263
+      fetch_ok: true
+      new_unique_nodes: 31
+      poison_count: 0
+      raw_count: 68
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 68
+      elapsed_ms: 2292
+      fetch_ok: true
+      new_unique_nodes: 30
+      poison_count: 0
+      raw_count: 68
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9001
+    - contributed_nodes: 68
+      elapsed_ms: 2319
+      fetch_ok: true
+      new_unique_nodes: 54
+      poison_count: 0
+      raw_count: 68
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.909
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.909
+    status: active
+  https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt:
+    history:
+    - contributed_nodes: 606
+      elapsed_ms: 41773
+      fetch_ok: true
+      new_unique_nodes: 249
+      poison_count: 0
+      raw_count: 8933
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9014
+    - contributed_nodes: 7184
+      elapsed_ms: 21895
+      fetch_ok: true
+      new_unique_nodes: 362
+      poison_count: 3
+      raw_count: 8933
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.6516
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.6516
+    status: quarantined
+  https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt:
+    history:
+    - contributed_nodes: 362
+      elapsed_ms: 9874
+      fetch_ok: true
+      new_unique_nodes: 176
+      poison_count: 10
+      raw_count: 369
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.651
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.651
+    status: quarantined
+  https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/base64.txt:
+    history:
+    - contributed_nodes: 731
+      elapsed_ms: 13214
+      fetch_ok: true
+      new_unique_nodes: 174
+      poison_count: 0
+      raw_count: 741
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.901
+    - contributed_nodes: 731
+      elapsed_ms: 4301
+      fetch_ok: true
+      new_unique_nodes: 143
+      poison_count: 0
+      raw_count: 741
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9006
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9006
+    status: active
+  https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/sub/subs.txt:
+    history:
+    - contributed_nodes: 6
+      elapsed_ms: 5388
+      fetch_ok: true
+      new_unique_nodes: 6
+      poison_count: 0
+      raw_count: 8
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 6
+      elapsed_ms: 1508
+      fetch_ok: true
+      new_unique_nodes: 6
+      poison_count: 0
+      raw_count: 8
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub:
+    history:
+    - contributed_nodes: 51
+      elapsed_ms: 7107
+      fetch_ok: true
+      new_unique_nodes: 12
+      poison_count: 0
+      raw_count: 61
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9001
+    - contributed_nodes: 51
+      elapsed_ms: 1615
+      fetch_ok: true
+      new_unique_nodes: 9
+      poison_count: 0
+      raw_count: 61
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt:
+    history:
+    - contributed_nodes: 1348
+      elapsed_ms: 16800
+      fetch_ok: true
+      new_unique_nodes: 455
+      poison_count: 1
+      raw_count: 1359
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6526
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6526
+    status: quarantined
+  https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt:
+    history:
+    - contributed_nodes: 1
+      elapsed_ms: 4360
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 2
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 1
+      elapsed_ms: 1290
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 2
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/subscription-all.b64:
+    history:
+    - contributed_nodes: 157
+      elapsed_ms: 8112
+      fetch_ok: true
+      new_unique_nodes: 6
+      poison_count: 0
+      raw_count: 157
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 157
+      elapsed_ms: 2571
+      fetch_ok: true
+      new_unique_nodes: 3
+      poison_count: 0
+      raw_count: 157
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 157
+      elapsed_ms: 3674
+      fetch_ok: true
+      new_unique_nodes: 145
+      poison_count: 0
+      raw_count: 157
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9241
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9241
+    status: active
+  https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.b64:
+    history:
+    - contributed_nodes: 186
+      elapsed_ms: 7775
+      fetch_ok: true
+      new_unique_nodes: 26
+      poison_count: 0
+      raw_count: 186
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 186
+      elapsed_ms: 1832
+      fetch_ok: true
+      new_unique_nodes: 20
+      poison_count: 0
+      raw_count: 186
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9001
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9001
+    status: active
+  https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity:
+    history:
+    - contributed_nodes: 200
+      elapsed_ms: 7542
+      fetch_ok: true
+      new_unique_nodes: 3
+      poison_count: 0
+      raw_count: 200
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 200
+      elapsed_ms: 1552
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 200
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub:
+    history:
+    - contributed_nodes: 55
+      elapsed_ms: 6753
+      fetch_ok: true
+      new_unique_nodes: 19
+      poison_count: 1
+      raw_count: 133
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6501
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6501
+    status: quarantined
+  https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt:
+    history:
+    - contributed_nodes: 523
+      elapsed_ms: 12767
+      fetch_ok: true
+      new_unique_nodes: 277
+      poison_count: 0
+      raw_count: 530
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9016
+    - contributed_nodes: 523
+      elapsed_ms: 3859
+      fetch_ok: true
+      new_unique_nodes: 157
+      poison_count: 0
+      raw_count: 530
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9007
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9007
+    status: active
+  https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt:
+    history:
+    - contributed_nodes: 2519
+      elapsed_ms: 24603
+      fetch_ok: true
+      new_unique_nodes: 658
+      poison_count: 1
+      raw_count: 3000
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.6538
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.6538
+    status: quarantined
+  https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt:
+    history:
+    - contributed_nodes: 317
+      elapsed_ms: 10247
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 10
+      raw_count: 325
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.65
+    last_run: '2026-12-08T22:32:43.646689+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 1
+    score: 0.65
+    status: quarantined
+  https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash:
+    history:
+    - contributed_nodes: 17
+      elapsed_ms: 10201
+      fetch_ok: true
+      new_unique_nodes: 7
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 17
+      elapsed_ms: 3115
+      fetch_ok: true
+      new_unique_nodes: 8
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 17
+      elapsed_ms: 3066
+      fetch_ok: true
+      new_unique_nodes: 17
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9028
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9028
+    status: active
+  https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub:
+    history:
+    - contributed_nodes: 10
+      elapsed_ms: 4351
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 10
+      elapsed_ms: 1346
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 10
+      elapsed_ms: 1219
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 17
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9
+    status: active
+  https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt:
+    history:
+    - contributed_nodes: 304
+      elapsed_ms: 9725
+      fetch_ok: true
+      new_unique_nodes: 86
+      poison_count: 0
+      raw_count: 304
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9005
+    - contributed_nodes: 304
+      elapsed_ms: 2871
+      fetch_ok: true
+      new_unique_nodes: 76
+      poison_count: 0
+      raw_count: 304
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9003
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9003
+    status: active
+  https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/verified.txt:
+    history:
+    - contributed_nodes: 477
+      elapsed_ms: 12821
+      fetch_ok: true
+      new_unique_nodes: 45
+      poison_count: 0
+      raw_count: 477
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9003
+    - contributed_nodes: 477
+      elapsed_ms: 3749
+      fetch_ok: true
+      new_unique_nodes: 43
+      poison_count: 0
+      raw_count: 477
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9002
+    last_run: '2026-12-08T22:33:41.423393+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 2
+    score: 0.9002
+    status: active
+  https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml:
+    history:
+    - contributed_nodes: 3
+      elapsed_ms: 5785
+      fetch_ok: true
+      new_unique_nodes: 1
+      poison_count: 0
+      raw_count: 3
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 3
+      elapsed_ms: 1787
+      fetch_ok: true
+      new_unique_nodes: 0
+      poison_count: 0
+      raw_count: 3
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 3
+      elapsed_ms: 2218
+      fetch_ok: true
+      new_unique_nodes: 2
+      poison_count: 0
+      raw_count: 3
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9003
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9003
+    status: active
+  https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml:
+    history:
+    - contributed_nodes: 63
+      elapsed_ms: 14701
+      fetch_ok: true
+      new_unique_nodes: 38
+      poison_count: 0
+      raw_count: 63
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9002
+    - contributed_nodes: 63
+      elapsed_ms: 4687
+      fetch_ok: true
+      new_unique_nodes: 39
+      poison_count: 0
+      raw_count: 63
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9002
+    - contributed_nodes: 63
+      elapsed_ms: 5210
+      fetch_ok: true
+      new_unique_nodes: 52
+      poison_count: 0
+      raw_count: 63
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9086
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9086
+    status: active
+  https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt:
+    history:
+    - contributed_nodes: 61
+      elapsed_ms: 6630
+      fetch_ok: true
+      new_unique_nodes: 3
+      poison_count: 0
+      raw_count: 61
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9
+    - contributed_nodes: 61
+      elapsed_ms: 1637
+      fetch_ok: true
+      new_unique_nodes: 3
+      poison_count: 0
+      raw_count: 61
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9
+    - contributed_nodes: 61
+      elapsed_ms: 1714
+      fetch_ok: true
+      new_unique_nodes: 3
+      poison_count: 0
+      raw_count: 61
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9005
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9005
+    status: active
+  https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml#ignore=vmess,ss,ssr:
+    history:
+    - contributed_nodes: 23
+      elapsed_ms: 6143
+      fetch_ok: true
+      new_unique_nodes: 11
+      poison_count: 0
+      raw_count: 27
+      run_at: '2026-12-08T22:32:43.646689+08:00'
+      score: 0.9001
+    - contributed_nodes: 23
+      elapsed_ms: 2862
+      fetch_ok: true
+      new_unique_nodes: 19
+      poison_count: 0
+      raw_count: 27
+      run_at: '2026-12-08T22:33:41.423393+08:00'
+      score: 0.9001
+    - contributed_nodes: 23
+      elapsed_ms: 3127
+      fetch_ok: true
+      new_unique_nodes: 23
+      poison_count: 0
+      raw_count: 27
+      run_at: '2026-12-08T22:46:43.796491+08:00'
+      score: 0.9038
+    last_run: '2026-12-08T22:46:43.796491+08:00'
+    last_skip_round_seq: null
+    quarantine_rounds: 0
+    runs: 3
+    score: 0.9038
+    status: active
+version: 2
