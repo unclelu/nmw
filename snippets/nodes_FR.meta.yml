@@ -88,23 +88,14 @@ proxies:
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷 法国 | FRA
+  down: '20'
+  name: 🇫🇷FR_2|1.0MB/s
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
   type: hysteria
-  up: 20
+  up: '20'
   x-toolall-mihomo: true
-- name: '🇫🇷 法国 | FRA #1'
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
