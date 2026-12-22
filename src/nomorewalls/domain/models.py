@@ -302,7 +302,7 @@ class NodeView:
     ray_ok: bool = False
     share_uri: str | None = None
     category: tuple[str, ...] = ()
-    strong_detail: str | None = None
+    strong_detail: dict[str, Any] | None = None
 
     def __init__(
         self,
@@ -315,9 +315,10 @@ class NodeView:
         ray_ok: bool | None = None,
         share_uri: str | None = None,
         classify_name: str | None = None,
-        strong_detail: str | None = None,
+        strong_detail: dict[str, Any] | None = None,
     ) -> None:
         data = node.data
+        stop = bool(getattr(settings, "stop", False)) if settings is not None else False
         object.__setattr__(self, "node", node)
         object.__setattr__(
             self, "classify_name", node.classify_name if classify_name is None else classify_name
@@ -325,21 +326,21 @@ class NodeView:
         object.__setattr__(
             self,
             "clash_out",
-            capabilities.clash_output_for(data, settings=settings)
+            capabilities.clash_output_for(data, stop=stop)
             if clash_out is None
             else clash_out,
         )
         object.__setattr__(
             self,
             "meta_out",
-            capabilities.meta_output_for(data, settings=settings)
+            capabilities.meta_output_for(data, stop=stop)
             if meta_out is None
             else meta_out,
         )
         object.__setattr__(
             self,
             "ray_ok",
-            capabilities.supports_ray(data, settings=settings)
+            capabilities.supports_ray(data, stop=stop)
             if ray_ok is None
             else ray_ok,
         )

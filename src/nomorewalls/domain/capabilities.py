@@ -45,13 +45,9 @@ __all__ = [
 ]
 
 
-def _is_stopped(settings: Any) -> bool:
-    return bool(getattr(settings, "stop", False)) if settings is not None else False
-
-
-def isfake(data: Mapping[str, Any], settings: Any = None) -> bool:
+def isfake(data: Mapping[str, Any], *, stop: bool = False) -> bool:
     """Port of old Node.isfake (pure: no SNI mutation; normalize() cleans SNI)."""
-    if _is_stopped(settings):
+    if stop:
         return False
     try:
         server = data["server"]
@@ -81,24 +77,24 @@ def isfake(data: Mapping[str, Any], settings: Any = None) -> bool:
 is_fake = isfake
 
 
-def _evaluate(data: Mapping[str, Any], settings: Any = None) -> tuple[bool, bool, bool]:
+def _evaluate(data: Mapping[str, Any], *, stop: bool = False) -> tuple[bool, bool, bool]:
     """(clash_ok, meta_ok, ray_ok) following the old supports_* order."""
     return (
-        supports_clash(data, settings=settings),
-        supports_meta(data, settings=settings),
-        supports_ray(data, settings=settings),
+        supports_clash(data, stop=stop),
+        supports_meta(data, stop=stop),
+        supports_ray(data, stop=stop),
     )
 
 
 def evaluate_capabilities(
-    data: Mapping[str, Any], settings: Any = None
+    data: Mapping[str, Any], *, stop: bool = False
 ) -> tuple[bool, bool, bool]:
-    return _evaluate(data, settings)
+    return _evaluate(data, stop=stop)
 
 
-def supports_clash(data: Mapping[str, Any], meta: bool = False, settings: Any = None) -> bool:
+def supports_clash(data: Mapping[str, Any], *, meta: bool = False, stop: bool = False) -> bool:
     """Port of old Node.supports_clash (pure; tls side-effects dropped)."""
-    if isfake(data, settings):
+    if isfake(data, stop=stop):
         return False
     if "obfs" in data and "obfs-password" not in data:
         return False
@@ -151,12 +147,12 @@ def supports_clash(data: Mapping[str, Any], meta: bool = False, settings: Any = 
     return True
 
 
-def supports_meta(data: Mapping[str, Any], settings: Any = None) -> bool:
-    return supports_clash(data, meta=True, settings=settings)
+def supports_meta(data: Mapping[str, Any], *, stop: bool = False) -> bool:
+    return supports_clash(data, meta=True, stop=stop)
 
 
-def supports_ray(data: Mapping[str, Any], settings: Any = None) -> bool:
-    if isfake(data, settings):
+def supports_ray(data: Mapping[str, Any], *, stop: bool = False) -> bool:
+    if isfake(data, stop=stop):
         return False
     if data.get("type") == "socks5" and data.get("tls"):
         return False
@@ -194,15 +190,16 @@ def clash_config(data: Mapping[str, Any]) -> dict[str, Any]:
     return ret
 
 
-def clash_eligible(data: Mapping[str, Any], meta: bool = False, settings: Any = None) -> bool:
-    return supports_clash(data, meta=meta, settings=settings)
+def clash_eligible(data: Mapping[str, Any], *, stop: bool = False) -> bool:
+    d = substitute_placeholder_uuid(data)
+    return supports_clash(d, meta=False, stop=stop)
 
 
 def clash_output_for(
-    data: Mapping[str, Any], meta: bool = False, settings: Any = None
+    data: Mapping[str, Any], *, meta: bool = False, stop: bool = False
 ) -> dict[str, Any] | None:
     """Clash/meta output dict for `data`, or None when unsupported."""
-    if not supports_clash(data, meta=meta, settings=settings):
+    if not supports_clash(data, meta=meta, stop=stop):
         return None
     out = clash_config(data)
     # Old side-effects, applied to this copy only: network h2/grpc or a
@@ -214,8 +211,8 @@ def clash_output_for(
     return out
 
 
-def meta_output_for(data: Mapping[str, Any], settings: Any = None) -> dict[str, Any] | None:
-    return clash_output_for(data, meta=True, settings=settings)
+def meta_output_for(data: Mapping[str, Any], *, stop: bool = False) -> dict[str, Any] | None:
+    return clash_output_for(data, meta=True, stop=stop)
 
 
 def substitute_placeholder_uuid(data: Mapping[str, Any]) -> dict[str, Any]:

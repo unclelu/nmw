@@ -93,8 +93,7 @@ def test_isfake_rules():
         "tls": False,
     }
     assert isfake(vmess) is True
-    stopped = Settings(stop=True)
-    assert isfake(_ss(server="8.8.8.8"), settings=stopped) is False
+    assert isfake(_ss(server="8.8.8.8"), stop=True) is False
 
 
 def test_supports_clash_cipher_and_types():
