@@ -1,6 +1,11 @@
-PyYAML
-requests
-requests-file
-typing_extensions
-PySocks
-geoip2
+geoip2==5.4.0
+PySocks==1.7.1
+PyYAML==6.0.3
+pytest==9.2.0
+pyright==1.1.414
+requests==2.34.2
+requests-file==3.0.1
+ruff==0.17.8
+types-PyYAML==6.0.12.20261220
+types-requests==2.33.0.20261030
+typing_extensions==4.16.0

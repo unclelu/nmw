@@ -1,0 +1,1266 @@
+# 唯一国家数据源：250 个国家码的 name_zh/flag/display/enabled_in_main。
+# TW.display 刻意为「🇨🇳 台湾」（D8 已拍板的统一约定，非笔误）；TW 节点名前缀仍用 flag「🇹🇼」+「台湾」。
+verified_priority:
+- JP
+- US
+- HK
+- TW
+- SG
+- CA
+- FR
+- GB
+- KR
+- DE
+- CN
+- RU
+countries:
+  JP:
+    name_zh: 日本
+    flag: 🇯🇵
+    display: 🇯🇵 日本
+    enabled_in_main: true
+  US:
+    name_zh: 美国
+    flag: 🇺🇸
+    display: 🇺🇸 美国
+    enabled_in_main: true
+  HK:
+    name_zh: 香港
+    flag: 🇭🇰
+    display: 🇭🇰 香港
+    enabled_in_main: true
+  TW:
+    name_zh: 台湾
+    flag: 🇹🇼
+    display: 🇨🇳 台湾
+    enabled_in_main: true
+  SG:
+    name_zh: 新加坡
+    flag: 🇸🇬
+    display: 🇸🇬 新加坡
+    enabled_in_main: true
+  CA:
+    name_zh: 加拿大
+    flag: 🇨🇦
+    display: 🇨🇦 加拿大
+    enabled_in_main: true
+  FR:
+    name_zh: 法国
+    flag: 🇫🇷
+    display: 🇫🇷 法国
+    enabled_in_main: true
+  GB:
+    name_zh: 英国
+    flag: 🇬🇧
+    display: 🇬🇧 英国
+    enabled_in_main: true
+  KR:
+    name_zh: 韩国
+    flag: 🇰🇷
+    display: 🇰🇷 韩国
+    enabled_in_main: true
+  DE:
+    name_zh: 德国
+    flag: 🇩🇪
+    display: 🇩🇪 德国
+    enabled_in_main: true
+  CN:
+    name_zh: 中国
+    flag: 🇨🇳
+    display: 🇨🇳 中国
+    enabled_in_main: true
+  RU:
+    name_zh: 俄罗斯
+    flag: 🇷🇺
+    display: 🇷🇺 俄罗斯
+    enabled_in_main: true
+  AD:
+    name_zh: 安道尔
+    flag: 🇦🇩
+    display: 🇦🇩 安道尔
+    enabled_in_main: false
+  AE:
+    name_zh: 阿拉伯联合酋长国
+    flag: 🇦🇪
+    display: 🇦🇪 阿拉伯联合酋长国
+    enabled_in_main: false
+  AF:
+    name_zh: 阿富汗
+    flag: 🇦🇫
+    display: 🇦🇫 阿富汗
+    enabled_in_main: false
+  AG:
+    name_zh: 安提瓜和巴布达
+    flag: 🇦🇬
+    display: 🇦🇬 安提瓜和巴布达
+    enabled_in_main: false
+  AI:
+    name_zh: 安圭拉
+    flag: 🇦🇮
+    display: 🇦🇮 安圭拉
+    enabled_in_main: false
+  AL:
+    name_zh: 阿尔巴尼亚
+    flag: 🇦🇱
+    display: 🇦🇱 阿尔巴尼亚
+    enabled_in_main: false
+  AM:
+    name_zh: 亚美尼亚
+    flag: 🇦🇲
+    display: 🇦🇲 亚美尼亚
+    enabled_in_main: false
+  AO:
+    name_zh: 安哥拉
+    flag: 🇦🇴
+    display: 🇦🇴 安哥拉
+    enabled_in_main: false
+  AQ:
+    name_zh: 南极洲
+    flag: 🇦🇶
+    display: 🇦🇶 南极洲
+    enabled_in_main: false
+  AR:
+    name_zh: 阿根廷
+    flag: 🇦🇷
+    display: 🇦🇷 阿根廷
+    enabled_in_main: false
+  AS:
+    name_zh: 美属萨摩亚
+    flag: 🇦🇸
+    display: 🇦🇸 美属萨摩亚
+    enabled_in_main: false
+  AT:
+    name_zh: 奥地利
+    flag: 🇦🇹
+    display: 🇦🇹 奥地利
+    enabled_in_main: false
+  AU:
+    name_zh: 澳大利亚
+    flag: 🇦🇺
+    display: 🇦🇺 澳大利亚
+    enabled_in_main: false
+  AW:
+    name_zh: 阿鲁巴
+    flag: 🇦🇼
+    display: 🇦🇼 阿鲁巴
+    enabled_in_main: false
+  AX:
+    name_zh: 奥兰群岛
+    flag: 🇦🇽
+    display: 🇦🇽 奥兰群岛
+    enabled_in_main: false
+  AZ:
+    name_zh: 阿塞拜疆
+    flag: 🇦🇿
+    display: 🇦🇿 阿塞拜疆
+    enabled_in_main: false
+  BA:
+    name_zh: 波斯尼亚和黑塞哥维那
+    flag: 🇧🇦
+    display: 🇧🇦 波斯尼亚和黑塞哥维那
+    enabled_in_main: false
+  BB:
+    name_zh: 巴巴多斯
+    flag: 🇧🇧
+    display: 🇧🇧 巴巴多斯
+    enabled_in_main: false
+  BD:
+    name_zh: 孟加拉国
+    flag: 🇧🇩
+    display: 🇧🇩 孟加拉国
+    enabled_in_main: false
+  BE:
+    name_zh: 比利时
+    flag: 🇧🇪
+    display: 🇧🇪 比利时
+    enabled_in_main: false
+  BF:
+    name_zh: 布基纳法索
+    flag: 🇧🇫
+    display: 🇧🇫 布基纳法索
+    enabled_in_main: false
+  BG:
+    name_zh: 保加利亚
+    flag: 🇧🇬
+    display: 🇧🇬 保加利亚
+    enabled_in_main: false
+  BH:
+    name_zh: 巴林
+    flag: 🇧🇭
+    display: 🇧🇭 巴林
+    enabled_in_main: false
+  BI:
+    name_zh: 布隆迪
+    flag: 🇧🇮
+    display: 🇧🇮 布隆迪
+    enabled_in_main: false
+  BJ:
+    name_zh: 贝宁
+    flag: 🇧🇯
+    display: 🇧🇯 贝宁
+    enabled_in_main: false
+  BL:
+    name_zh: 圣巴泰勒米
+    flag: 🇧🇱
+    display: 🇧🇱 圣巴泰勒米
+    enabled_in_main: false
+  BM:
+    name_zh: 百慕大
+    flag: 🇧🇲
+    display: 🇧🇲 百慕大
+    enabled_in_main: false
+  BN:
+    name_zh: 文莱
+    flag: 🇧🇳
+    display: 🇧🇳 文莱
+    enabled_in_main: false
+  BO:
+    name_zh: 玻利维亚
+    flag: 🇧🇴
+    display: 🇧🇴 玻利维亚
+    enabled_in_main: false
+  BQ:
+    name_zh: 荷蘭加勒比區
+    flag: 🇧🇶
+    display: 🇧🇶 荷蘭加勒比區
+    enabled_in_main: false
+  BR:
+    name_zh: 巴西
+    flag: 🇧🇷
+    display: 🇧🇷 巴西
+    enabled_in_main: false
+  BS:
+    name_zh: 巴哈马
+    flag: 🇧🇸
+    display: 🇧🇸 巴哈马
+    enabled_in_main: false
+  BT:
+    name_zh: 不丹
+    flag: 🇧🇹
+    display: 🇧🇹 不丹
+    enabled_in_main: false
+  BV:
+    name_zh: 布维岛
+    flag: 🇧🇻
+    display: 🇧🇻 布维岛
+    enabled_in_main: false
+  BW:
+    name_zh: 博茨瓦纳
+    flag: 🇧🇼
+    display: 🇧🇼 博茨瓦纳
+    enabled_in_main: false
+  BY:
+    name_zh: 白俄罗斯
+    flag: 🇧🇾
+    display: 🇧🇾 白俄罗斯
+    enabled_in_main: false
+  BZ:
+    name_zh: 伯利兹
+    flag: 🇧🇿
+    display: 🇧🇿 伯利兹
+    enabled_in_main: false
+  CC:
+    name_zh: 科科斯
+    flag: 🇨🇨
+    display: 🇨🇨 科科斯
+    enabled_in_main: false
+  CD:
+    name_zh: 民主刚果
+    flag: 🇨🇩
+    display: 🇨🇩 民主刚果
+    enabled_in_main: false
+  CF:
+    name_zh: 中非共和国
+    flag: 🇨🇫
+    display: 🇨🇫 中非共和国
+    enabled_in_main: false
+  CG:
+    name_zh: 刚果
+    flag: 🇨🇬
+    display: 🇨🇬 刚果
+    enabled_in_main: false
+  CH:
+    name_zh: 瑞士
+    flag: 🇨🇭
+    display: 🇨🇭 瑞士
+    enabled_in_main: false
+  CI:
+    name_zh: 科特迪瓦
+    flag: 🇨🇮
+    display: 🇨🇮 科特迪瓦
+    enabled_in_main: false
+  CK:
+    name_zh: 库克群岛
+    flag: 🇨🇰
+    display: 🇨🇰 库克群岛
+    enabled_in_main: false
+  CL:
+    name_zh: 智利
+    flag: 🇨🇱
+    display: 🇨🇱 智利
+    enabled_in_main: false
+  CM:
+    name_zh: 喀麦隆
+    flag: 🇨🇲
+    display: 🇨🇲 喀麦隆
+    enabled_in_main: false
+  CO:
+    name_zh: 哥伦比亚
+    flag: 🇨🇴
+    display: 🇨🇴 哥伦比亚
+    enabled_in_main: false
+  CR:
+    name_zh: 哥斯达黎加
+    flag: 🇨🇷
+    display: 🇨🇷 哥斯达黎加
+    enabled_in_main: false
+  CU:
+    name_zh: 古巴
+    flag: 🇨🇺
+    display: 🇨🇺 古巴
+    enabled_in_main: false
+  CV:
+    name_zh: 佛得角
+    flag: 🇨🇻
+    display: 🇨🇻 佛得角
+    enabled_in_main: false
+  CW:
+    name_zh: 库拉索
+    flag: 🇨🇼
+    display: 🇨🇼 库拉索
+    enabled_in_main: false
+  CX:
+    name_zh: 圣诞岛
+    flag: 🇨🇽
+    display: 🇨🇽 圣诞岛
+    enabled_in_main: false
+  CY:
+    name_zh: 塞浦路斯
+    flag: 🇨🇾
+    display: 🇨🇾 塞浦路斯
+    enabled_in_main: false
+  CZ:
+    name_zh: 捷克
+    flag: 🇨🇿
+    display: 🇨🇿 捷克
+    enabled_in_main: false
+  DJ:
+    name_zh: 吉布提
+    flag: 🇩🇯
+    display: 🇩🇯 吉布提
+    enabled_in_main: false
+  DK:
+    name_zh: 丹麦
+    flag: 🇩🇰
+    display: 🇩🇰 丹麦
+    enabled_in_main: false
+  DM:
+    name_zh: 多米尼加
+    flag: 🇩🇲
+    display: 🇩🇲 多米尼加
+    enabled_in_main: false
+  DO:
+    name_zh: 多明尼加
+    flag: 🇩🇴
+    display: 🇩🇴 多明尼加
+    enabled_in_main: false
+  DZ:
+    name_zh: 阿尔及利亚
+    flag: 🇩🇿
+    display: 🇩🇿 阿尔及利亚
+    enabled_in_main: false
+  EC:
+    name_zh: 厄瓜多尔
+    flag: 🇪🇨
+    display: 🇪🇨 厄瓜多尔
+    enabled_in_main: false
+  EE:
+    name_zh: 爱沙尼亚
+    flag: 🇪🇪
+    display: 🇪🇪 爱沙尼亚
+    enabled_in_main: false
+  EG:
+    name_zh: 埃及
+    flag: 🇪🇬
+    display: 🇪🇬 埃及
+    enabled_in_main: false
+  EH:
+    name_zh: 西撒哈拉
+    flag: 🇪🇭
+    display: 🇪🇭 西撒哈拉
+    enabled_in_main: false
+  ER:
+    name_zh: 厄立特里亚
+    flag: 🇪🇷
+    display: 🇪🇷 厄立特里亚
+    enabled_in_main: false
+  ES:
+    name_zh: 西班牙
+    flag: 🇪🇸
+    display: 🇪🇸 西班牙
+    enabled_in_main: false
+  ET:
+    name_zh: 埃塞俄比亚
+    flag: 🇪🇹
+    display: 🇪🇹 埃塞俄比亚
+    enabled_in_main: false
+  FI:
+    name_zh: 芬兰
+    flag: 🇫🇮
+    display: 🇫🇮 芬兰
+    enabled_in_main: false
+  FJ:
+    name_zh: 斐济
+    flag: 🇫🇯
+    display: 🇫🇯 斐济
+    enabled_in_main: false
+  FK:
+    name_zh: 福克兰群岛
+    flag: 🇫🇰
+    display: 🇫🇰 福克兰群岛
+    enabled_in_main: false
+  FM:
+    name_zh: 密克罗尼西亚
+    flag: 🇫🇲
+    display: 🇫🇲 密克罗尼西亚
+    enabled_in_main: false
+  FO:
+    name_zh: 法罗群岛
+    flag: 🇫🇴
+    display: 🇫🇴 法罗群岛
+    enabled_in_main: false
+  GA:
+    name_zh: 加蓬
+    flag: 🇬🇦
+    display: 🇬🇦 加蓬
+    enabled_in_main: false
+  GD:
+    name_zh: 格林纳达
+    flag: 🇬🇩
+    display: 🇬🇩 格林纳达
+    enabled_in_main: false
+  GE:
+    name_zh: 格鲁吉亚
+    flag: 🇬🇪
+    display: 🇬🇪 格鲁吉亚
+    enabled_in_main: false
+  GF:
+    name_zh: 法属圭亚那
+    flag: 🇬🇫
+    display: 🇬🇫 法属圭亚那
+    enabled_in_main: false
+  GG:
+    name_zh: 根西岛
+    flag: 🇬🇬
+    display: 🇬🇬 根西岛
+    enabled_in_main: false
+  GH:
+    name_zh: 加纳
+    flag: 🇬🇭
+    display: 🇬🇭 加纳
+    enabled_in_main: false
+  GI:
+    name_zh: 直布罗陀
+    flag: 🇬🇮
+    display: 🇬🇮 直布罗陀
+    enabled_in_main: false
+  GL:
+    name_zh: 格陵兰
+    flag: 🇬🇱
+    display: 🇬🇱 格陵兰
+    enabled_in_main: false
+  GM:
+    name_zh: 冈比亚
+    flag: 🇬🇲
+    display: 🇬🇲 冈比亚
+    enabled_in_main: false
+  GN:
+    name_zh: 几内亚
+    flag: 🇬🇳
+    display: 🇬🇳 几内亚
+    enabled_in_main: false
+  GP:
+    name_zh: 瓜德罗普岛
+    flag: 🇬🇵
+    display: 🇬🇵 瓜德罗普岛
+    enabled_in_main: false
+  GQ:
+    name_zh: 赤道几内亚
+    flag: 🇬🇶
+    display: 🇬🇶 赤道几内亚
+    enabled_in_main: false
+  GR:
+    name_zh: 希腊
+    flag: 🇬🇷
+    display: 🇬🇷 希腊
+    enabled_in_main: false
+  GS:
+    name_zh: 南乔治亚
+    flag: 🇬🇸
+    display: 🇬🇸 南乔治亚
+    enabled_in_main: false
+  GT:
+    name_zh: 危地马拉
+    flag: 🇬🇹
+    display: 🇬🇹 危地马拉
+    enabled_in_main: false
+  GU:
+    name_zh: 关岛
+    flag: 🇬🇺
+    display: 🇬🇺 关岛
+    enabled_in_main: false
+  GW:
+    name_zh: 几内亚比绍
+    flag: 🇬🇼
+    display: 🇬🇼 几内亚比绍
+    enabled_in_main: false
+  GY:
+    name_zh: 圭亚那
+    flag: 🇬🇾
+    display: 🇬🇾 圭亚那
+    enabled_in_main: false
+  HM:
+    name_zh: 赫德岛和麦当劳群岛
+    flag: 🇭🇲
+    display: 🇭🇲 赫德岛和麦当劳群岛
+    enabled_in_main: false
+  HN:
+    name_zh: 洪都拉斯
+    flag: 🇭🇳
+    display: 🇭🇳 洪都拉斯
+    enabled_in_main: false
+  HR:
+    name_zh: 克罗地亚
+    flag: 🇭🇷
+    display: 🇭🇷 克罗地亚
+    enabled_in_main: false
+  HT:
+    name_zh: 海地
+    flag: 🇭🇹
+    display: 🇭🇹 海地
+    enabled_in_main: false
+  HU:
+    name_zh: 匈牙利
+    flag: 🇭🇺
+    display: 🇭🇺 匈牙利
+    enabled_in_main: false
+  ID:
+    name_zh: 印度尼西亚
+    flag: 🇮🇩
+    display: 🇮🇩 印度尼西亚
+    enabled_in_main: false
+  IE:
+    name_zh: 爱尔兰
+    flag: 🇮🇪
+    display: 🇮🇪 爱尔兰
+    enabled_in_main: false
+  IL:
+    name_zh: 以色列
+    flag: 🇮🇱
+    display: 🇮🇱 以色列
+    enabled_in_main: false
+  IM:
+    name_zh: 马恩岛
+    flag: 🇮🇲
+    display: 🇮🇲 马恩岛
+    enabled_in_main: false
+  IN:
+    name_zh: 印度
+    flag: 🇮🇳
+    display: 🇮🇳 印度
+    enabled_in_main: false
+  IO:
+    name_zh: 英属印度洋领地
+    flag: 🇮🇴
+    display: 🇮🇴 英属印度洋领地
+    enabled_in_main: false
+  IQ:
+    name_zh: 伊拉克
+    flag: 🇮🇶
+    display: 🇮🇶 伊拉克
+    enabled_in_main: false
+  IR:
+    name_zh: 伊朗
+    flag: 🇮🇷
+    display: 🇮🇷 伊朗
+    enabled_in_main: false
+  IS:
+    name_zh: 冰岛
+    flag: 🇮🇸
+    display: 🇮🇸 冰岛
+    enabled_in_main: false
+  IT:
+    name_zh: 意大利
+    flag: 🇮🇹
+    display: 🇮🇹 意大利
+    enabled_in_main: false
+  JE:
+    name_zh: 泽西岛
+    flag: 🇯🇪
+    display: 🇯🇪 泽西岛
+    enabled_in_main: false
+  JM:
+    name_zh: 牙买加
+    flag: 🇯🇲
+    display: 🇯🇲 牙买加
+    enabled_in_main: false
+  JO:
+    name_zh: 约旦
+    flag: 🇯🇴
+    display: 🇯🇴 约旦
+    enabled_in_main: false
+  KE:
+    name_zh: 肯尼亚
+    flag: 🇰🇪
+    display: 🇰🇪 肯尼亚
+    enabled_in_main: false
+  KG:
+    name_zh: 吉尔吉斯斯坦
+    flag: 🇰🇬
+    display: 🇰🇬 吉尔吉斯斯坦
+    enabled_in_main: false
+  KH:
+    name_zh: 柬埔寨
+    flag: 🇰🇭
+    display: 🇰🇭 柬埔寨
+    enabled_in_main: false
+  KI:
+    name_zh: 基里巴斯
+    flag: 🇰🇮
+    display: 🇰🇮 基里巴斯
+    enabled_in_main: false
+  KM:
+    name_zh: 科摩罗
+    flag: 🇰🇲
+    display: 🇰🇲 科摩罗
+    enabled_in_main: false
+  KN:
+    name_zh: 圣基茨和尼维斯
+    flag: 🇰🇳
+    display: 🇰🇳 圣基茨和尼维斯
+    enabled_in_main: false
+  KP:
+    name_zh: 朝鲜
+    flag: 🇰🇵
+    display: 🇰🇵 朝鲜
+    enabled_in_main: false
+  KW:
+    name_zh: 科威特
+    flag: 🇰🇼
+    display: 🇰🇼 科威特
+    enabled_in_main: false
+  KY:
+    name_zh: 开曼群岛
+    flag: 🇰🇾
+    display: 🇰🇾 开曼群岛
+    enabled_in_main: false
+  KZ:
+    name_zh: 哈萨克斯坦
+    flag: 🇰🇿
+    display: 🇰🇿 哈萨克斯坦
+    enabled_in_main: false
+  LA:
+    name_zh: 老挝
+    flag: 🇱🇦
+    display: 🇱🇦 老挝
+    enabled_in_main: false
+  LB:
+    name_zh: 黎巴嫩
+    flag: 🇱🇧
+    display: 🇱🇧 黎巴嫩
+    enabled_in_main: false
+  LC:
+    name_zh: 圣卢西亚
+    flag: 🇱🇨
+    display: 🇱🇨 圣卢西亚
+    enabled_in_main: false
+  LI:
+    name_zh: 列支敦士登
+    flag: 🇱🇮
+    display: 🇱🇮 列支敦士登
+    enabled_in_main: false
+  LK:
+    name_zh: 斯里兰卡
+    flag: 🇱🇰
+    display: 🇱🇰 斯里兰卡
+    enabled_in_main: false
+  LR:
+    name_zh: 利比里亚
+    flag: 🇱🇷
+    display: 🇱🇷 利比里亚
+    enabled_in_main: false
+  LS:
+    name_zh: 莱索托
+    flag: 🇱🇸
+    display: 🇱🇸 莱索托
+    enabled_in_main: false
+  LT:
+    name_zh: 立陶宛
+    flag: 🇱🇹
+    display: 🇱🇹 立陶宛
+    enabled_in_main: false
+  LU:
+    name_zh: 卢森堡
+    flag: 🇱🇺
+    display: 🇱🇺 卢森堡
+    enabled_in_main: false
+  LV:
+    name_zh: 拉脱维亚
+    flag: 🇱🇻
+    display: 🇱🇻 拉脱维亚
+    enabled_in_main: false
+  LY:
+    name_zh: 利比亚
+    flag: 🇱🇾
+    display: 🇱🇾 利比亚
+    enabled_in_main: false
+  MA:
+    name_zh: 摩洛哥
+    flag: 🇲🇦
+    display: 🇲🇦 摩洛哥
+    enabled_in_main: false
+  MC:
+    name_zh: 摩纳哥
+    flag: 🇲🇨
+    display: 🇲🇨 摩纳哥
+    enabled_in_main: false
+  MD:
+    name_zh: 摩尔多瓦
+    flag: 🇲🇩
+    display: 🇲🇩 摩尔多瓦
+    enabled_in_main: false
+  ME:
+    name_zh: 黑山
+    flag: 🇲🇪
+    display: 🇲🇪 黑山
+    enabled_in_main: false
+  MF:
+    name_zh: 圣马丁
+    flag: 🇲🇫
+    display: 🇲🇫 圣马丁
+    enabled_in_main: false
+  MG:
+    name_zh: 马达加斯加
+    flag: 🇲🇬
+    display: 🇲🇬 马达加斯加
+    enabled_in_main: false
+  MH:
+    name_zh: 马绍尔群岛
+    flag: 🇲🇭
+    display: 🇲🇭 马绍尔群岛
+    enabled_in_main: false
+  MK:
+    name_zh: 北馬其頓
+    flag: 🇲🇰
+    display: 🇲🇰 北馬其頓
+    enabled_in_main: false
+  ML:
+    name_zh: 马里
+    flag: 🇲🇱
+    display: 🇲🇱 马里
+    enabled_in_main: false
+  MM:
+    name_zh: 缅甸
+    flag: 🇲🇲
+    display: 🇲🇲 缅甸
+    enabled_in_main: false
+  MN:
+    name_zh: 蒙古
+    flag: 🇲🇳
+    display: 🇲🇳 蒙古
+    enabled_in_main: false
+  MO:
+    name_zh: 澳门
+    flag: 🇲🇴
+    display: 🇲🇴 澳门
+    enabled_in_main: false
+  MP:
+    name_zh: 北马里亚纳群岛
+    flag: 🇲🇵
+    display: 🇲🇵 北马里亚纳群岛
+    enabled_in_main: false
+  MQ:
+    name_zh: 马提尼克
+    flag: 🇲🇶
+    display: 🇲🇶 马提尼克
+    enabled_in_main: false
+  MR:
+    name_zh: 毛里塔尼亚
+    flag: 🇲🇷
+    display: 🇲🇷 毛里塔尼亚
+    enabled_in_main: false
+  MS:
+    name_zh: 蒙特塞拉特
+    flag: 🇲🇸
+    display: 🇲🇸 蒙特塞拉特
+    enabled_in_main: false
+  MT:
+    name_zh: 马耳他
+    flag: 🇲🇹
+    display: 🇲🇹 马耳他
+    enabled_in_main: false
+  MU:
+    name_zh: 毛里求斯
+    flag: 🇲🇺
+    display: 🇲🇺 毛里求斯
+    enabled_in_main: false
+  MV:
+    name_zh: 马尔代夫
+    flag: 🇲🇻
+    display: 🇲🇻 马尔代夫
+    enabled_in_main: false
+  MW:
+    name_zh: 马拉维
+    flag: 🇲🇼
+    display: 🇲🇼 马拉维
+    enabled_in_main: false
+  MX:
+    name_zh: 墨西哥
+    flag: 🇲🇽
+    display: 🇲🇽 墨西哥
+    enabled_in_main: false
+  MY:
+    name_zh: 马来西亚
+    flag: 🇲🇾
+    display: 🇲🇾 马来西亚
+    enabled_in_main: false
+  MZ:
+    name_zh: 莫桑比克
+    flag: 🇲🇿
+    display: 🇲🇿 莫桑比克
+    enabled_in_main: false
+  NA:
+    name_zh: 纳米比亚
+    flag: 🇳🇦
+    display: 🇳🇦 纳米比亚
+    enabled_in_main: false
+  NC:
+    name_zh: 新喀里多尼亚
+    flag: 🇳🇨
+    display: 🇳🇨 新喀里多尼亚
+    enabled_in_main: false
+  NE:
+    name_zh: 尼日尔
+    flag: 🇳🇪
+    display: 🇳🇪 尼日尔
+    enabled_in_main: false
+  NF:
+    name_zh: 诺福克岛
+    flag: 🇳🇫
+    display: 🇳🇫 诺福克岛
+    enabled_in_main: false
+  NG:
+    name_zh: 尼日利亚
+    flag: 🇳🇬
+    display: 🇳🇬 尼日利亚
+    enabled_in_main: false
+  NI:
+    name_zh: 尼加拉瓜
+    flag: 🇳🇮
+    display: 🇳🇮 尼加拉瓜
+    enabled_in_main: false
+  NL:
+    name_zh: 荷兰
+    flag: 🇳🇱
+    display: 🇳🇱 荷兰
+    enabled_in_main: false
+  'NO':
+    name_zh: 挪威
+    flag: 🇳🇴
+    display: 🇳🇴 挪威
+    enabled_in_main: false
+  NP:
+    name_zh: 尼泊尔
+    flag: 🇳🇵
+    display: 🇳🇵 尼泊尔
+    enabled_in_main: false
+  NR:
+    name_zh: 瑙鲁
+    flag: 🇳🇷
+    display: 🇳🇷 瑙鲁
+    enabled_in_main: false
+  NU:
+    name_zh: 纽埃
+    flag: 🇳🇺
+    display: 🇳🇺 纽埃
+    enabled_in_main: false
+  NZ:
+    name_zh: 新西兰
+    flag: 🇳🇿
+    display: 🇳🇿 新西兰
+    enabled_in_main: false
+  OM:
+    name_zh: 阿曼
+    flag: 🇴🇲
+    display: 🇴🇲 阿曼
+    enabled_in_main: false
+  PA:
+    name_zh: 巴拿马
+    flag: 🇵🇦
+    display: 🇵🇦 巴拿马
+    enabled_in_main: false
+  PE:
+    name_zh: 秘鲁
+    flag: 🇵🇪
+    display: 🇵🇪 秘鲁
+    enabled_in_main: false
+  PF:
+    name_zh: 法属波利尼西亚
+    flag: 🇵🇫
+    display: 🇵🇫 法属波利尼西亚
+    enabled_in_main: false
+  PG:
+    name_zh: 巴布亚新几内亚
+    flag: 🇵🇬
+    display: 🇵🇬 巴布亚新几内亚
+    enabled_in_main: false
+  PH:
+    name_zh: 菲律宾
+    flag: 🇵🇭
+    display: 🇵🇭 菲律宾
+    enabled_in_main: false
+  PK:
+    name_zh: 巴基斯坦
+    flag: 🇵🇰
+    display: 🇵🇰 巴基斯坦
+    enabled_in_main: false
+  PL:
+    name_zh: 波兰
+    flag: 🇵🇱
+    display: 🇵🇱 波兰
+    enabled_in_main: false
+  PM:
+    name_zh: 圣皮埃尔和密克隆
+    flag: 🇵🇲
+    display: 🇵🇲 圣皮埃尔和密克隆
+    enabled_in_main: false
+  PN:
+    name_zh: 皮特凯恩群岛
+    flag: 🇵🇳
+    display: 🇵🇳 皮特凯恩群岛
+    enabled_in_main: false
+  PR:
+    name_zh: 波多黎各
+    flag: 🇵🇷
+    display: 🇵🇷 波多黎各
+    enabled_in_main: false
+  PS:
+    name_zh: 巴勒斯坦
+    flag: 🇵🇸
+    display: 🇵🇸 巴勒斯坦
+    enabled_in_main: false
+  PT:
+    name_zh: 葡萄牙
+    flag: 🇵🇹
+    display: 🇵🇹 葡萄牙
+    enabled_in_main: false
+  PW:
+    name_zh: 帕劳
+    flag: 🇵🇼
+    display: 🇵🇼 帕劳
+    enabled_in_main: false
+  PY:
+    name_zh: 巴拉圭
+    flag: 🇵🇾
+    display: 🇵🇾 巴拉圭
+    enabled_in_main: false
+  QA:
+    name_zh: 卡塔尔
+    flag: 🇶🇦
+    display: 🇶🇦 卡塔尔
+    enabled_in_main: false
+  RE:
+    name_zh: 留尼旺岛
+    flag: 🇷🇪
+    display: 🇷🇪 留尼旺岛
+    enabled_in_main: false
+  RO:
+    name_zh: 罗马尼亚
+    flag: 🇷🇴
+    display: 🇷🇴 罗马尼亚
+    enabled_in_main: false
+  RS:
+    name_zh: 塞尔维亚
+    flag: 🇷🇸
+    display: 🇷🇸 塞尔维亚
+    enabled_in_main: false
+  RW:
+    name_zh: 卢旺达
+    flag: 🇷🇼
+    display: 🇷🇼 卢旺达
+    enabled_in_main: false
+  SA:
+    name_zh: 沙特阿拉伯
+    flag: 🇸🇦
+    display: 🇸🇦 沙特阿拉伯
+    enabled_in_main: false
+  SB:
+    name_zh: 所罗门群岛
+    flag: 🇸🇧
+    display: 🇸🇧 所罗门群岛
+    enabled_in_main: false
+  SC:
+    name_zh: 塞舌尔
+    flag: 🇸🇨
+    display: 🇸🇨 塞舌尔
+    enabled_in_main: false
+  SD:
+    name_zh: 苏丹
+    flag: 🇸🇩
+    display: 🇸🇩 苏丹
+    enabled_in_main: false
+  SE:
+    name_zh: 瑞典
+    flag: 🇸🇪
+    display: 🇸🇪 瑞典
+    enabled_in_main: false
+  SH:
+    name_zh: 圣赫勒拿、阿森松和特里斯坦-达库尼亚
+    flag: 🇸🇭
+    display: 🇸🇭 圣赫勒拿、阿森松和特里斯坦-达库尼亚
+    enabled_in_main: false
+  SI:
+    name_zh: 斯洛文尼亚
+    flag: 🇸🇮
+    display: 🇸🇮 斯洛文尼亚
+    enabled_in_main: false
+  SJ:
+    name_zh: 斯瓦尔巴特
+    flag: 🇸🇯
+    display: 🇸🇯 斯瓦尔巴特
+    enabled_in_main: false
+  SK:
+    name_zh: 斯洛伐克
+    flag: 🇸🇰
+    display: 🇸🇰 斯洛伐克
+    enabled_in_main: false
+  SL:
+    name_zh: 塞拉利昂
+    flag: 🇸🇱
+    display: 🇸🇱 塞拉利昂
+    enabled_in_main: false
+  SM:
+    name_zh: 圣马力诺
+    flag: 🇸🇲
+    display: 🇸🇲 圣马力诺
+    enabled_in_main: false
+  SN:
+    name_zh: 塞内加尔
+    flag: 🇸🇳
+    display: 🇸🇳 塞内加尔
+    enabled_in_main: false
+  SO:
+    name_zh: 索马里
+    flag: 🇸🇴
+    display: 🇸🇴 索马里
+    enabled_in_main: false
+  SR:
+    name_zh: 苏里南
+    flag: 🇸🇷
+    display: 🇸🇷 苏里南
+    enabled_in_main: false
+  SS:
+    name_zh: 南苏丹
+    flag: 🇸🇸
+    display: 🇸🇸 南苏丹
+    enabled_in_main: false
+  ST:
+    name_zh: 圣多美和普林西比
+    flag: 🇸🇹
+    display: 🇸🇹 圣多美和普林西比
+    enabled_in_main: false
+  SV:
+    name_zh: 萨尔瓦多
+    flag: 🇸🇻
+    display: 🇸🇻 萨尔瓦多
+    enabled_in_main: false
+  SX:
+    name_zh: 圣马丁岛
+    flag: 🇸🇽
+    display: 🇸🇽 圣马丁岛
+    enabled_in_main: false
+  SY:
+    name_zh: 叙利亚
+    flag: 🇸🇾
+    display: 🇸🇾 叙利亚
+    enabled_in_main: false
+  SZ:
+    name_zh: 斯威士兰
+    flag: 🇸🇿
+    display: 🇸🇿 斯威士兰
+    enabled_in_main: false
+  TC:
+    name_zh: 特克斯和凯科斯群岛
+    flag: 🇹🇨
+    display: 🇹🇨 特克斯和凯科斯群岛
+    enabled_in_main: false
+  TD:
+    name_zh: 乍得
+    flag: 🇹🇩
+    display: 🇹🇩 乍得
+    enabled_in_main: false
+  TF:
+    name_zh: 法国南部和南极土地
+    flag: 🇹🇫
+    display: 🇹🇫 法国南部和南极土地
+    enabled_in_main: false
+  TG:
+    name_zh: 多哥
+    flag: 🇹🇬
+    display: 🇹🇬 多哥
+    enabled_in_main: false
+  TH:
+    name_zh: 泰国
+    flag: 🇹🇭
+    display: 🇹🇭 泰国
+    enabled_in_main: false
+  TJ:
+    name_zh: 塔吉克斯坦
+    flag: 🇹🇯
+    display: 🇹🇯 塔吉克斯坦
+    enabled_in_main: false
+  TK:
+    name_zh: 托克劳
+    flag: 🇹🇰
+    display: 🇹🇰 托克劳
+    enabled_in_main: false
+  TL:
+    name_zh: 东帝汶
+    flag: 🇹🇱
+    display: 🇹🇱 东帝汶
+    enabled_in_main: false
+  TM:
+    name_zh: 土库曼斯坦
+    flag: 🇹🇲
+    display: 🇹🇲 土库曼斯坦
+    enabled_in_main: false
+  TN:
+    name_zh: 突尼斯
+    flag: 🇹🇳
+    display: 🇹🇳 突尼斯
+    enabled_in_main: false
+  TO:
+    name_zh: 汤加
+    flag: 🇹🇴
+    display: 🇹🇴 汤加
+    enabled_in_main: false
+  TR:
+    name_zh: 土耳其
+    flag: 🇹🇷
+    display: 🇹🇷 土耳其
+    enabled_in_main: false
+  TT:
+    name_zh: 特立尼达和多巴哥
+    flag: 🇹🇹
+    display: 🇹🇹 特立尼达和多巴哥
+    enabled_in_main: false
+  TV:
+    name_zh: 图瓦卢
+    flag: 🇹🇻
+    display: 🇹🇻 图瓦卢
+    enabled_in_main: false
+  TZ:
+    name_zh: 坦桑尼亚
+    flag: 🇹🇿
+    display: 🇹🇿 坦桑尼亚
+    enabled_in_main: false
+  UA:
+    name_zh: 乌克兰
+    flag: 🇺🇦
+    display: 🇺🇦 乌克兰
+    enabled_in_main: false
+  UG:
+    name_zh: 乌干达
+    flag: 🇺🇬
+    display: 🇺🇬 乌干达
+    enabled_in_main: false
+  UM:
+    name_zh: 美国本土外小岛屿
+    flag: 🇺🇲
+    display: 🇺🇲 美国本土外小岛屿
+    enabled_in_main: false
+  UY:
+    name_zh: 乌拉圭
+    flag: 🇺🇾
+    display: 🇺🇾 乌拉圭
+    enabled_in_main: false
+  UZ:
+    name_zh: 乌兹别克斯坦
+    flag: 🇺🇿
+    display: 🇺🇿 乌兹别克斯坦
+    enabled_in_main: false
+  VA:
+    name_zh: 梵蒂冈
+    flag: 🇻🇦
+    display: 🇻🇦 梵蒂冈
+    enabled_in_main: false
+  VC:
+    name_zh: 圣文森特和格林纳丁斯
+    flag: 🇻🇨
+    display: 🇻🇨 圣文森特和格林纳丁斯
+    enabled_in_main: false
+  VE:
+    name_zh: 委内瑞拉
+    flag: 🇻🇪
+    display: 🇻🇪 委内瑞拉
+    enabled_in_main: false
+  VG:
+    name_zh: 英属维尔京群岛
+    flag: 🇻🇬
+    display: 🇻🇬 英属维尔京群岛
+    enabled_in_main: false
+  VI:
+    name_zh: 美属维尔京群岛
+    flag: 🇻🇮
+    display: 🇻🇮 美属维尔京群岛
+    enabled_in_main: false
+  VN:
+    name_zh: 越南
+    flag: 🇻🇳
+    display: 🇻🇳 越南
+    enabled_in_main: false
+  VU:
+    name_zh: 瓦努阿图
+    flag: 🇻🇺
+    display: 🇻🇺 瓦努阿图
+    enabled_in_main: false
+  WF:
+    name_zh: 瓦利斯和富图纳群岛
+    flag: 🇼🇫
+    display: 🇼🇫 瓦利斯和富图纳群岛
+    enabled_in_main: false
+  WS:
+    name_zh: 萨摩亚
+    flag: 🇼🇸
+    display: 🇼🇸 萨摩亚
+    enabled_in_main: false
+  XK:
+    name_zh: 科索沃
+    flag: 🇽🇰
+    display: 🇽🇰 科索沃
+    enabled_in_main: false
+  YE:
+    name_zh: 也门
+    flag: 🇾🇪
+    display: 🇾🇪 也门
+    enabled_in_main: false
+  YT:
+    name_zh: 马约特
+    flag: 🇾🇹
+    display: 🇾🇹 马约特
+    enabled_in_main: false
+  ZA:
+    name_zh: 南非
+    flag: 🇿🇦
+    display: 🇿🇦 南非
+    enabled_in_main: false
+  ZM:
+    name_zh: 赞比亚
+    flag: 🇿🇲
+    display: 🇿🇲 赞比亚
+    enabled_in_main: false
+  ZW:
+    name_zh: 津巴布韦
+    flag: 🇿🇼
+    display: 🇿🇼 津巴布韦
+    enabled_in_main: false
