@@ -19,3 +19,5 @@ snippets/source_metrics.csv
 # probe_exits 本地运行时资产（mihomo 二进制与 GeoIP 库），不入库
 tools/bin/
 *.mmdb
+
+*.egg-info/
