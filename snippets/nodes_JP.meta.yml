@@ -128,7 +128,7 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  name: 🇯🇵JP_1|1.5MB/s
+  name: 🇯🇵 日本 | JPN 2
   password: 1aec6745-e793-4326-9b0a-486175a8adb8
   port: 51299
   server: taiji.lol
@@ -154,11 +154,11 @@ proxies:
   skip-cert-verify: true
   type: socks5
   username: tB4vN7qP
-- name: '🇯🇵 日本 | JPN #1'
-  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
-  port: 443
-  server: aws-jp02v4.52pokemon66.cc
+- name: '🇳🇬 尼日利亚 | NGA #1'
+  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+  port: 55619
+  server: 152.175.12.244
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: www.biliimg.com
   type: trojan
   udp: true
