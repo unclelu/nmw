@@ -133,6 +133,10 @@ def parse_adblock_rules(
             continue
         if _is_valid_ipv4(domain):
             ip_rules.append(f"IP-CIDR,{domain}/32")
+        elif domain.replace(".", "").isdigit() and len(domain.split(".")) == 4:
+            # 四段纯数字但非标准（如前导零 1.2.3.020）：旧 merge_adblock 的
+            # for-else 整条丢弃，不入域名后缀树（影子比对裁决，对齐旧语义）。
+            continue
         else:
             domain_root.insert(domain)
     for domain in unblock:

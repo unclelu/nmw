@@ -51,13 +51,10 @@ class VmessCodec(ProtocolCodec):
         return data
 
     def normalize(self, data: Mapping[str, Any]) -> dict[str, Any]:
-        normalized = normalize_common(data)
-        if "alterId" in normalized:
-            try:
-                normalized["alterId"] = int(normalized["alterId"])
-            except (TypeError, ValueError):
-                pass
-        return normalized
+        # alterId coercion happens only on the URI path (parse_uri above,
+        # mirroring old fetch.py); dict-origin values pass through unchanged
+        # (e.g. alterId: '0' stays a string), exactly as the old code did.
+        return normalize_common(data)
 
     def to_share_uri(self, data: Mapping[str, Any]) -> str:
         v = dict(VMESS_TEMPLATE)

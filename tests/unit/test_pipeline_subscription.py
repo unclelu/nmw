@@ -185,13 +185,38 @@ def test_convert_unknown_uri_scheme_goes_to_unknown_set():
     assert result.bad_line_count == 0
 
 
-def test_convert_unknown_dict_type_counts_unsupported_only():
+def test_convert_unknown_dict_type_kept_for_meta_passthrough():
+    # 影子比对裁决: 无 codec 的 dict 类型 (hysteria/anytls/wireguard 等)
+    # 在 meta 路径放行 (设计 4.2), 不丢弃; 准入由能力检查决定。
     result = convert_items(
         [{"name": "X", "type": "unknownproto", "server": "e.example", "port": 1}]
     )
-    assert result.unsupported_count == 1
+    assert result.unsupported_count == 0
     assert result.unknown == set()
-    assert result.parsed_count == 0
+    assert result.parsed_count == 1
+    assert result.items_data[0]["type"] == "unknownproto"
+
+
+def test_convert_unknown_dict_types_distinct_identity():
+    from nomorewalls.domain.identity import identity_key
+
+    result = convert_items([
+        {"name": "A", "type": "anytls", "server": "a.example", "port": 443, "password": "p1"},
+        {"name": "B", "type": "anytls", "server": "b.example", "port": 443, "password": "p1"},
+    ])
+    assert result.parsed_count == 2
+    keys = [identity_key(d) for d in result.items_data]
+    assert keys[0] != keys[1]
+
+
+def test_convert_vmess_dict_alterid_passes_through():
+    # 旧语义: dict 路径 alterId 不强制 int ('0' 保持字符串), 仅 URI 路径 int()。
+    result = convert_items([{
+        "name": "V", "type": "vmess", "server": "v.example", "port": 443,
+        "uuid": "11111111-2222-3333-4444-555555555555", "alterId": "0",
+        "cipher": "auto", "network": "tcp",
+    }])
+    assert result.items_data[0]["alterId"] == "0"
 
 
 def test_convert_str_without_scheme_separator_skipped_silently():

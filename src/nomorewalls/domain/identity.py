@@ -24,11 +24,18 @@ def freeze_value(value: Any) -> Any:
     return value
 
 
+_GENERIC_IDENTITY_FIELDS = ("server", "port", "uuid", "password", "public-key")
+
+
 def identity_fields(data: Mapping[str, Any]) -> tuple[Any, ...]:
     try:
         codec = codec_for_type(str(data.get("type", "")))
     except UnsupportedProtocolError:
-        return (str(data.get("type", "")),)
+        # Types without a codec (hysteria/anytls/wireguard dicts kept for the
+        # meta list): fall back to generic identifying fields that are present.
+        return tuple(
+            data[field] for field in _GENERIC_IDENTITY_FIELDS if field in data
+        )
     return codec.identity_fields(data)
 
 

@@ -203,10 +203,11 @@ def test_parse_adblock_keyword_contains_domain_suppresses_suffix():
 
 
 def test_parse_adblock_all_suffix_strip_and_leading_zero_ip_not_ip():
-    # 设计口径: 非标准 IP 段不记 IP 规则, 作为域名进后缀树
+    # 影子比对裁决: 非标准 IP 段整条丢弃 (对齐旧 merge_adblock for-else 语义),
+    # 不记 IP 规则也不入后缀树。
     rules = parse_adblock_rules(["||1.2.3.020^\n||all.com$all\n"], [], "POLICY")
     assert ("IP-CIDR,1.2.3.020/32", "POLICY") not in rules
-    assert ("DOMAIN-SUFFIX,1.2.3.020", "POLICY") in rules
+    assert ("DOMAIN-SUFFIX,1.2.3.020", "POLICY") not in rules
     assert ("DOMAIN-SUFFIX,all.com", "POLICY") in rules
 
 

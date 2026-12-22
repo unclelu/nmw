@@ -16,11 +16,7 @@ from typing import Any
 from nomorewalls.infra.encoding import b64decodes, b64decodes_safe
 from nomorewalls.infra.yamlio import clean_string_fields, load_yaml
 from nomorewalls.protocols.base import ProtocolParseError, UnsupportedProtocolError
-from nomorewalls.protocols.registry import (
-    codec_for_type,
-    normalize_data,
-    parse_uri,
-)
+from nomorewalls.protocols.registry import normalize_data, parse_uri
 
 logger = logging.getLogger(__name__)
 
@@ -141,9 +137,11 @@ def convert_items(items: Sequence[Any]) -> ItemParseResult:
     """Convert raw subscription items to normalized node data dicts.
 
     Strings without ``://`` are skipped silently.  Unknown URI schemes add
-    the original string to ``unknown`` and increment
-    ``unsupported_count``; dicts with an unknown ``type`` increment
-    ``unsupported_count`` only (dicts cannot go into the string set).
+    the original string to ``unknown`` and increment ``unsupported_count``.
+    Dict items are kept verbatim (after normalize) regardless of ``type``:
+    meta-side capability checks decide admissibility (design 4.2: types
+    without a codec are meta-passthrough, matching the old fetch.py path
+    which kept hysteria/anytls/wireguard dicts in the meta list).
     :class:`ProtocolParseError` and other conversion failures (including
     non-string/non-dict items) increment ``bad_line_count``.
     """
@@ -169,16 +167,6 @@ def convert_items(items: Sequence[Any]) -> ItemParseResult:
                 continue
             result.items_data.append(normalized)
         elif isinstance(item, dict):
-            type_name = item.get("type", "")
-            try:
-                codec_for_type(str(type_name))
-            except UnsupportedProtocolError:
-                result.unsupported_count += 1
-                continue
-            except Exception as exc:
-                logger.warning("订阅 dict 类型检查失败: %r (%r)", item, exc)
-                result.bad_line_count += 1
-                continue
             try:
                 normalized = _normalize_dict(item)
             except Exception as exc:
