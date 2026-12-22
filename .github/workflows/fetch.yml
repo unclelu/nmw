@@ -1,25 +1,15 @@
 name: Fetch
 
+# 手动触发的抓取发布流水线（设计 4.8）：门禁测试 -> 抓取 -> 产物自洽验证 ->
+# 规模告警 -> 固定名单 git add -> 提交 -> 变基 -> 原生 push -> CDN 清缓存。
+# 发布与抓取串行化（cancel-in-progress: false），避免并发推送互相覆盖。
+
 on:
   workflow_dispatch:
-  schedule:
-    # 表达式生成 https://crontab.guru/
-    # 用 23 分避开整点拥堵(GitHub schedule 高负载时整点易延迟/跳过)
-    # UTC 00:23/03:23/06:23... 对应北京 08:23/11:23/14:23...，仍每3小时
-    - cron: '23 */3 * * *'
-  push:
-    paths:
-      - 'sources.list'
-      - 'config.yml'
-      - 'abpwhite.txt'
-      - '.github/workflows/fetch.yml'
-      - '**.py'
-      - 'tests/**'
-      - 'pytest.ini'
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: fetch-publish
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,81 +21,84 @@ jobs:
     env:
       TZ: Asia/Shanghai
     steps:
-    - name: 迁出代码
-      uses: actions/checkout@v7
-    - name: 安装 Python
-      uses: actions/setup-python@v7
-      with:
-        python-version: '3.x'
-        cache: 'pip'
-    - name: 安装依赖
-      run: pip install -r requirements.txt
-    - name: 运行测试
-      # 门禁只跑确定性测试（合成 fixture）：不得读已提交产物，
-      # 否则产物过期/过滤变更会让流水线在生成前死锁（历史 84 计数事故）。
-      run: |
-        pip install pytest
-        pytest tests/ -m "not artifacts"
-    - name: 执行任务
-      run: python ./fetch.py
-    - name: 验证生成产物
-      # 对本次刚生成的一对文件做自洽检查；失败则在提交前停下，保留上一版已发布产物
-      run: pytest tests/test_probe_exits.py -m artifacts
-    - name: 规模变化告警
-      # 与 HEAD 已提交版对比规模（基线随每次成功生成自动刷新，不再硬编码期望值）；
-      # 下降逾 50% 只告警不阻断，避免打地鼠式刷新计数
-      run: |
-        python3 - <<'PY'
-        import os, subprocess, yaml
-        def count(text):
-            return len(yaml.safe_load(text)["proxies"])
-        lines = []
-        for path in ("list.meta.yml", "list.yml"):
-            new = count(open(path, encoding="utf-8").read())
-            try:
-                old = count(subprocess.check_output(["git", "show", f"HEAD:{path}"], text=True))
-            except Exception as e:
-                print(f"::warning::{path} 无上一版可比（{e}），跳过")
-                continue
-            lines.append(f"{path}: {old} -> {new}")
-            if old and new < old * 0.5:
-                print(f"::warning::{path} 相比上一版下降逾 50%（{old}->{new}），疑似上游源异常，请关注")
-        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-            f.write("节点规模（上一版 -> 本次）：\n\n" + "\n".join(lines) + "\n")
-        PY
+      - name: 迁出代码（完整历史，供上一版基线对比与变基推送）
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - name: 安装 Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install --no-deps -e .
+      - name: 运行确定性测试（门禁）
+        # 只跑合成 fixture，不得读已提交产物，否则产物过期会让流水线在生成前死锁。
+        run: python -m pytest -m "not artifacts"
+      - name: 抓取订阅节点
+        run: python -m nomorewalls fetch
+      - name: 验证生成产物自洽性
+        # 对本次刚生成的文件做自洽检查；失败则在提交前停下，保留上一版已发布产物。
+        run: python -m pytest tests/artifacts -m artifacts
+      - name: 规模变化检查
+        # 与 HEAD 已提交版对比节点数：产物缺失/损坏阻断（非零退出）；
+        # 下降逾 50% 只告警并写步骤摘要，不阻断普通稿/停摆期 3 节点稿发布。
+        run: python -m nomorewalls check
+      - name: 提交更改
+        id: commit
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          python3 - <<'PY'
+          import subprocess
+          from pathlib import Path
 
-    - name: 提交更改
-      run: |
-        git config --local user.email "actions@github.com"
-        git config --local user.name "GitHub Actions"
-        git add list*
-        git add snippets/
-        if git diff --cached --quiet; then
-          echo "no changes, skip commit"
-        else
-          git commit -m "$(date '+%Y-%m-%d %H:%M:%S') 抓取节点"
-        fi
-        git pull --rebase --autostash origin master
-    - name: 推送更改
-      uses: ad-m/github-push-action@master
-      with:
-        branch: master
-
-    - name: 计算要清除缓存的文件
-      id: purge_urls
-      run: |
-        sleep 5
-        baseUrl="https://cdn.jsdelivr.net/gh/${{ github.repository }}@master"
-        urls=""
-        for f in `find snippets -name "*.yml" -type f`; do
-          urls+="${baseUrl}/${f},"
-        done
-        for f in `find . -name "list*" -type f -maxdepth 1`; do
-          urls+="${baseUrl}/${f},"
-        done
-        echo "urls=${urls%,*}" >> $GITHUB_OUTPUT
-    - name: 清除 JsDelivr CDN 缓存
-      uses: egad13/purge-jsdelivr-cache@v1
-      with:
-        url: ${{ steps.purge_urls.outputs.urls }}
-      continue-on-error: true
+          # 固定名单（设计 4.8）：只加入抓取产物，禁止 snippets/*.yml 一类通配，
+          # 避免误提交手工片段（如 example.yml）。被 .gitignore 排除的 2 份报告
+          # （snippets/source_report.yml、snippets/source_metrics.csv）不在名单内。
+          # categories 与 fetch_config.yml 的 categories 一一对应（16 个）。
+          categories = [
+              "JP", "US", "TW", "CN", "HK", "CA", "FR", "SG", "GB",
+              "KR", "RU", "DE", "SE", "CH", "EE", "redir",
+          ]
+          paths = [
+              "source_state.yml",
+              "list.yml", "list.meta.yml", "list.txt", "list_raw.txt", "list_result.csv",
+              "list.verified.yml", "list.verified.meta.yml", "list.verified.txt",
+              "snippets/nodes.yml", "snippets/nodes.meta.yml",
+              "snippets/region_report.yml", "snippets/rules.yml", "snippets/rules_online.yml",
+              "snippets/adblock.yml", "snippets/proxy.yml", "snippets/region.yml",
+              "snippets/malware.yml", "snippets/direct.yml",
+          ]
+          paths += [f"snippets/nodes_{c}.yml" for c in categories]
+          paths += [f"snippets/nodes_{c}.meta.yml" for c in categories]
+          existing = [p for p in paths if Path(p).is_file()]
+          subprocess.run(["git", "add", "--", *existing], check=True)
+          PY
+          if git diff --cached --quiet; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            echo "no changes, skip commit"
+          else
+            git commit -m "$(date '+%Y-%m-%d %H:%M:%S') 抓取节点"
+            echo "committed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: 变基到远端主干
+        if: steps.commit.outputs.committed == 'true'
+        # 变基冲突即非零退出停下，绝不强推覆盖他人提交。
+        run: git pull --rebase origin master
+      - name: 推送更改
+        if: steps.commit.outputs.committed == 'true'
+        run: git push origin HEAD:master
+      - name: 清除 JsDelivr CDN 缓存
+        if: steps.commit.outputs.committed == 'true'
+        # 只清本次提交实际变更的文件；失败只告警不阻断（CDN 最终会自然过期）。
+        continue-on-error: true
+        run: |
+          base="https://purge.jsdelivr.net/gh/${{ github.repository }}@master"
+          git show --name-only --format= HEAD | while read -r f; do
+            [ -n "$f" ] || continue
+            curl -fsS "$base/$f" > /dev/null || echo "::warning::purge 失败: $f"
+          done
