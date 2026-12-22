@@ -1,4 +1,4 @@
-round_seq: 1
+round_seq: 2
 sources:
   https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/1/config.yaml?ref_type=heads:
     history:
@@ -33,10 +33,17 @@ sources:
       raw_count: 1
       round_seq: 1
       score: 0.9001
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 1
+      parse_ok: true
+      poison_count: 0
+      raw_count: 1
+      round_seq: 2
+      score: 0.9001
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9001
     status: active
   https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/3/config.yaml?ref_type=heads:
@@ -72,10 +79,17 @@ sources:
       raw_count: 1
       round_seq: 1
       score: 0.9
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 0
+      parse_ok: true
+      poison_count: 0
+      raw_count: 1
+      round_seq: 2
+      score: 0.9
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9
     status: active
   https://gitlab.com/free9999/ipupdate/-/raw/master/backup/img/1/2/ipp/clash.meta2/4/config.yaml?ref_type=heads:
@@ -111,10 +125,17 @@ sources:
       raw_count: 1
       round_seq: 1
       score: 0.9
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 0
+      parse_ok: true
+      poison_count: 0
+      raw_count: 1
+      round_seq: 2
+      score: 0.9
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9
     status: active
   https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hy2:
@@ -150,10 +171,17 @@ sources:
       raw_count: 1
       round_seq: 1
       score: 0.9001
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 1
+      parse_ok: true
+      poison_count: 0
+      raw_count: 1
+      round_seq: 2
+      score: 0.9001
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9001
     status: active
   https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/hysteria2:
@@ -189,10 +217,17 @@ sources:
       raw_count: 46
       round_seq: 1
       score: 0.9038
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 38
+      parse_ok: true
+      poison_count: 0
+      raw_count: 46
+      round_seq: 2
+      score: 0.9038
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9038
     status: active
   https://raw.githubusercontent.com/lagzian/SS-Collector/main/configs/subscription-all.b64:
@@ -228,10 +263,17 @@ sources:
       raw_count: 208
       round_seq: 1
       score: 0.9204
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 203
+      parse_ok: true
+      poison_count: 0
+      raw_count: 208
+      round_seq: 2
+      score: 0.9204
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9204
     status: active
   https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash:
@@ -267,10 +309,17 @@ sources:
       raw_count: 28
       round_seq: 1
       score: 0.9028
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 28
+      parse_ok: true
+      poison_count: 0
+      raw_count: 28
+      round_seq: 2
+      score: 0.9028
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9028
     status: active
   https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub:
@@ -306,10 +355,17 @@ sources:
       raw_count: 28
       round_seq: 1
       score: 0.9021
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 21
+      parse_ok: true
+      poison_count: 0
+      raw_count: 28
+      round_seq: 2
+      score: 0.9021
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9021
     status: active
   https://raw.githubusercontent.com/shaoyouvip/free/refs/heads/main/all.yaml:
@@ -345,10 +401,17 @@ sources:
       raw_count: 101
       round_seq: 1
       score: 0.9095
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 94
+      parse_ok: true
+      poison_count: 0
+      raw_count: 101
+      round_seq: 2
+      score: 0.9095
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9095
     status: active
   https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml:
@@ -384,10 +447,17 @@ sources:
       raw_count: 64
       round_seq: 1
       score: 0.9058
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 58
+      parse_ok: true
+      poison_count: 0
+      raw_count: 64
+      round_seq: 2
+      score: 0.9058
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9058
     status: active
   https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt:
@@ -423,10 +493,17 @@ sources:
       raw_count: 54
       round_seq: 1
       score: 0.9035
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 35
+      parse_ok: true
+      poison_count: 0
+      raw_count: 54
+      round_seq: 2
+      score: 0.9035
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9035
     status: active
   https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml#ignore=vmess,ss,ssr:
@@ -462,10 +539,17 @@ sources:
       raw_count: 27
       round_seq: 1
       score: 0.9018
-    last_run: '2026-12-23T02:02:15.383691+08:00'
+    - fetch_ok: true
+      new_unique_nodes: 18
+      parse_ok: true
+      poison_count: 0
+      raw_count: 27
+      round_seq: 2
+      score: 0.9018
+    last_run: '2026-12-23T02:06:52.448253+08:00'
     last_skip_round_seq: null
     quarantine_rounds: 0
-    runs: 4
+    runs: 5
     score: 0.9018
     status: active
 version: 2
