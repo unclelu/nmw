@@ -65,14 +65,13 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- name: '🇫🇷 法国 | FRA #1'
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'

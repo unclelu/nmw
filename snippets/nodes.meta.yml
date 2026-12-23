@@ -1141,7 +1141,7 @@ proxies:
   server: 202.50.253.90
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
+  name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.38
@@ -1507,12 +1507,11 @@ proxies:
   server: 76.9.109.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #1'
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.4.9
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1537,14 +1536,13 @@ proxies:
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: '🇫🇷 法国 | FRA #1'
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
@@ -1571,15 +1569,14 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: '🇳🇴 挪威 | NOR #1'
+- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
-- name: '🇵🇱 波兰 | POL #2'
+- name: '🇵🇱 波兰 | POL #1'
   password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
   port: 55619
   server: 152.175.12.244
@@ -1599,13 +1596,14 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇹🇷[www.v2nodes.com] trojan-TR-...
+- name: '🇹🇷 土耳其 | TUR #1'
   password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+  udp: true
 - name: 🇺🇦[www.v2nodes.com] trojan-UA-...
   password: e9f9014a-5c7e-4110-92bf-3823df3d1398
   port: 55619
@@ -2038,13 +2036,14 @@ proxies:
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_2|1.0MB/s
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA 2
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
   type: hysteria
-  up: '20'
+  up: 20
   x-toolall-mihomo: true
 - name: 🇸🇬SG_1|1.8MB/s
   port: 9443
@@ -2285,15 +2284,13 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 7
+  down: '20'
+  name: 🇺🇸US_17|1.4MB/s
   port: 20022
   server: 137.175.82.42
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
-  up: 20
+  up: '20'
   x-toolall-mihomo: true
 - name: 🇹🇭TH_1|1.5MB/s
   password: YlRoWvE0dL_cUqS94wPeKnA4
@@ -2644,25 +2641,21 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇧🇪 比利时 | BEL #1'
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+- name: '🇧🇷 巴西 | BRA #1'
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 加拿大 | CAN 3
-  port: 1270
-  server: 178.93.212.206
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: '🇨🇦 加拿大 | CAN #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.153
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   grpc-opts:
     grpc-mode: gun
@@ -2676,140 +2669,94 @@ proxies:
   type: vless
   udp: true
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU
-  port: 11371
-  server: 64.204.147.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  port: 443
-  server: 18.169.167.139
-  type: ss
-  udp: true
 - alpn:
-  - http/1.1
-  client-fingerprint: random
-  name: '🇩🇪 德国 | DEU #4'
-  network: ws
-  packet-encoding: xudp
+  - h3
+  auth: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
+  name: 🇨🇿 捷克 | CZE 2
+  password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
   port: 8443
-  server: 104.17.129.181
-  servername: uk.safebridge.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
-  ws-opts:
-    headers:
-      Host: uk.safebridge.ir
-    path: /
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: 🇩🇪 德国 | DEU 5
-  network: xhttp
-  port: 443
-  server: vpnosiris-id-2.avngshop.ir
-  servername: office.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-  xhttp-opts:
-    host: ulvqimer.global.ssl.fastly.net
-    mode: auto
-    path: /
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 5
-    x-padding-bytes: 32-256
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 1270
-  server: 151.242.31.143
-  servername: xmfhlpy.com
+  server: 144.31.174.180
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇩🇪 德国 | DEU #7'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
-  name: 🇩🇪 德国 | DEU 10
-  network: xhttp
+  sni: speedtestmark.com
+  type: hysteria2
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 67h2o3erm0t9imsj
+  name: 🇩🇪 德国 | DEU
+  network: grpc
   port: 443
-  server: fastly2.mobilekiyani.ir
-  servername: cdn.akamai.steamstatic.com
+  server: 187.55.160.223
+  servername: thistle-reach.cdn.cachefleet.com
   tls: true
   type: vless
   udp: true
-  uuid: 0d38017e-68da-49c6-b966-8907b9363bad
-  xhttp-opts:
-    host: gage.global.ssl.fastly.net
-    mode: auto
-    path: /
-- http-opts:
-    headers:
-      Host:
-      - newde2.setmedia.ir
-    method: GET
-    path:
-    - /digikala
-  name: '🇩🇪 德国 | DEU #12'
-  network: http
-  port: 8080
-  server: 65.109.210.149
+  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
+- encryption: mlkem768x25519plus.native.0rtt.ZLVeuMhnwItZYyfnhekxRamAfj2RB1rm4o3zD1bz-D8
+  name: 🇩🇪 德国 | DEU 4
+  network: ws
+  port: 2052
+  server: img.tworiverssoftware.com
   tls: false
   type: vless
   udp: true
-  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-- alpn:
-  - http/1.1
-  client-fingerprint: random
-  name: '🇩🇪 德国 | DEU #13'
-  network: ws
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: domainpunch.com
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.5KN6aou956FeA6iEHSX1zYgtzrU9Et_CuQ1aquSdoyM
+  name: 🇩🇪 德国 | DEU 5
+  network: xhttp
+  port: 2086
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
+  xhttp-opts:
+    host: cloud2.stoewer.me
+    mode: auto
+    path: /
+    x-padding-bytes: 100-1000
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: yjeyys0xs3d98qcd
+  name: 🇩🇪 德国 | DEU 9
+  network: grpc
   packet-encoding: xudp
-  port: 8443
-  server: 162.159.128.248
-  servername: uk.safebridge.ir
+  port: 443
+  server: 187.55.160.57
+  servername: dune-vale.cdn.cachefleet.com
   tls: true
   type: vless
   udp: true
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=
+  port: 443
+  server: 108.133.99.62
+  type: ss
+  udp: true
+- encryption: mlkem768x25519plus.native.0rtt._Zo03aaONr2LOzZ6t2shWuu_gFbn8-sS5Xeyb7pXYAY
+  name: 🇩🇪 德国 | DEU 11
+  network: ws
+  port: 2095
+  server: img.tworiverssoftware.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     headers:
-      Host: uk.safebridge.ir
+      Host: zhiyoupacking.com
     path: /
+    v2ray-http-upgrade: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 14
-  port: 11371
-  server: 151.242.31.105
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 15
+  name: 🇩🇪 德国 | DEU 12
   port: 1270
   server: 64.204.147.71
   servername: xmfhlpy.com
@@ -2817,52 +2764,40 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - http/1.1
-  client-fingerprint: random
-  name: '🇩🇪 德国 | DEU #16'
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 104.17.145.43
-  servername: uk.safebridge.ir
-  tls: true
-  type: vless
+- name: '🇪🇸 西班牙 | ESP #1'
+  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
-  ws-opts:
-    headers:
-      Host: uk.safebridge.ir
-    path: /
-- client-fingerprint: chrome
-  name: '🇪🇸 西班牙 | ESP #1'
-  network: xhttp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  xhttp-opts:
-    host: es1.efv.me
-    mode: stream-one
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA 2
-  port: 24667
-  server: 62.210.124.132
+  name: 🇫🇷 法国 | FRA
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
   up: 11
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | GBR
+  port: 1270
+  server: 176.126.194.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR 2
   port: 11371
   server: 185.122.130.6
   servername: xmfhlpy.com
@@ -2879,40 +2814,6 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 英国 | GBR 4
-  port: 1270
-  server: 185.122.130.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇭🇰 香港 | HKG #1'
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: grpc
-  name: 🇮🇱 以色列 | ISR
-  network: grpc
-  port: 25012
-  server: daa92e0e9a3f276b529e6a07.excloud.fun
-  servername: daa92e0e9a3f276b529e6a07.excloud.fun
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
 - name: '🇮🇳 印度 | IND #1'
   password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
   port: 55619
@@ -2923,7 +2824,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA
+  name: 🇮🇹 意大利 | ITA 2
   port: 11371
   server: 185.164.175.114
   servername: xmfhlpy.com
@@ -2932,9 +2833,27 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇱🇹 立陶宛 | LTU
+  network: tcp
+  port: 443
+  server: app.streamru19.net
+  servername: app.streamru19.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+- cipher: aes-256-gcm
+  name: '🇲🇽 墨西哥 | MEX #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.231.9
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥 | MEX
+  name: 🇲🇽 墨西哥 | MEX 2
   port: 1270
   server: 151.242.20.8
   servername: xmfhlpy.com
@@ -2945,9 +2864,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 墨西哥 | MEX 2
+  name: 🇲🇽 墨西哥 | MEX 3
   port: 11371
-  server: 151.242.20.24
+  server: 151.242.20.33
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -2963,7 +2882,21 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #1'
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: es1.efv.me
+  servername: es1.efv.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #2'
   network: xhttp
   port: 443
   server: 201.34.142.108
@@ -2975,49 +2908,14 @@ proxies:
   xhttp-opts:
     mode: auto
     path: /assets/nlrelay01/
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: VideoRenderer
-  name: 🇳🇱 荷兰 | NLD 2
-  network: grpc
-  port: 443
-  server: renderer-bridge-1-707.mirra.now
-  servername: renderer-bridge-1-707.mirra.now
-  tls: true
-  type: vless
-  udp: true
-  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
-- name: '🇳🇱 荷兰 | NLD #4'
-  password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
+- name: '🇸🇪 瑞典 | SWE #1'
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: 🇸🇪 瑞典 | SWE
-  network: xhttp
-  port: 443
-  server: vpnosiris-id-3.avngshop.ir
-  servername: office.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-  xhttp-opts:
-    host: ulvazoren.global.ssl.fastly.net
-    mode: auto
-    path: /
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 5
-    x-padding-bytes: 32-256
 - alterId: 0
   cipher: auto
   name: 🇸🇪 瑞典 | SWE 2
@@ -3029,65 +2927,9 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇹🇼 🇨🇳 台湾 | TWN
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇺🇸 美国 | USA 2
-  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
-  port: 10022
-  server: noded13.gykisjdcth.top
-  skip-cert-verify: true
-  sni: noded13.gykisjdcth.top
-  type: anytls
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 4
-  port: 20022
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: 11
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 5
-  port: 11371
-  server: 76.9.109.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 6
-  port: 1270
-  server: 76.9.109.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 40.27.216.36
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 9
+  name: 🇺🇸 美国 | USA
   port: 1270
   server: 76.9.109.80
   servername: xmfhlpy.com
@@ -3096,6 +2938,136 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 美国 | USA 2
+  password: a490467c-f9cc-48a8-a70f-cee03377b971
+  port: 10022
+  server: noded10.gykisjdcth.top
+  skip-cert-verify: true
+  sni: noded10.gykisjdcth.top
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 4
+  port: 1270
+  server: 40.27.216.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 美国 | USA 5
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  port: 10022
+  server: noded13.gykisjdcth.top
+  skip-cert-verify: true
+  sni: noded13.gykisjdcth.top
+  type: anytls
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 6
+  port: 11371
+  server: 40.27.216.51
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 7
+  port: 11371
+  server: 76.9.109.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 8
+  port: 20022
+  protocol: none
+  server: 137.175.82.43
+  skip-cert-verify: true
+  sni: 137.175.82.43
+  type: hysteria
+  udp: true
+  up: 20
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 9
+  port: 1270
+  server: 40.27.216.80
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 10
+  port: 11008
+  server: 38.6.222.131
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 11
+  port: 1270
+  server: 193.151.160.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 12
+  port: 1270
+  server: 76.9.109.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 13
+  port: 20022
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
+- alpn:
+  - h3
+  auth: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  name: 🇺🇸 美国 | USA 14
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 443
+  server: 217.60.149.150
+  skip-cert-verify: true
+  sni: in-hy2.static-s3.org
+  type: hysteria2
 - name: '🇿🇦 南非 | ZAF #1'
   password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
   port: 55619
@@ -3104,15 +3076,6 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇨🇦 加拿大 | CAN #3'
-  network: tcp
-  port: 1270
-  server: 178.93.212.206
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
@@ -3124,58 +3087,39 @@ proxies:
   tls: true
   type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-- alterId: 0
-  cipher: auto
+- name: '🇨🇿 捷克 | CZE #2'
+  password: d5e2df6a-c586-4395-ad29-6c7ccb80cb49
+  port: 8443
+  server: 144.31.174.180
+  skip-cert-verify: true
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
   name: '🇩🇪 德国 | DEU #1'
-  network: tcp
-  port: 11371
-  server: 64.204.147.42
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
+  network: grpc
   port: 443
-  server: vpnosiris-id-2.avngshop.ir
-  servername: office.net
+  server: 187.55.160.223
+  servername: thistle-reach.cdn.cachefleet.com
   tls: true
   type: vless
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
-  port: 1270
-  server: 151.242.31.143
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: ios
-  name: '🇩🇪 德国 | DEU #10'
-  network: xhttp
+  uuid: 87eba22d-a232-4c12-8a80-a79aad0707d6
+- client-fingerprint: qq
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #7'
+  network: grpc
   port: 443
-  server: fastly2.mobilekiyani.ir
-  servername: cdn.akamai.steamstatic.com
+  server: 187.55.160.57
+  servername: dune-vale.cdn.cachefleet.com
   tls: true
   type: vless
-  uuid: 0d38017e-68da-49c6-b966-8907b9363bad
+  uuid: a29ca7fc-725e-4210-b933-526a211e57bd
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #14'
-  network: tcp
-  port: 11371
-  server: 151.242.31.105
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #15'
+  name: '🇩🇪 德国 | DEU #9'
   network: tcp
   port: 1270
   server: 64.204.147.71
@@ -3186,6 +3130,15 @@ proxies:
   cipher: auto
   name: '🇬🇧 英国 | GBR #1'
   network: tcp
+  port: 1270
+  server: 176.126.194.35
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #2'
+  network: tcp
   port: 11371
   server: 185.122.130.6
   tls: true
@@ -3193,29 +3146,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇬🇧 英国 | GBR #4'
-  network: tcp
-  port: 1270
-  server: 185.122.130.17
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇮🇱 以色列 | ISR #1'
-  network: grpc
-  port: 25012
-  server: daa92e0e9a3f276b529e6a07.excloud.fun
-  servername: daa92e0e9a3f276b529e6a07.excloud.fun
-  tls: true
-  type: vless
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #1'
+  name: '🇮🇹 意大利 | ITA #2'
   network: tcp
   port: 11371
   server: 185.164.175.114
@@ -3224,7 +3155,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇲🇽 墨西哥 | MEX #1'
+  name: '🇲🇽 墨西哥 | MEX #2'
   network: tcp
   port: 1270
   server: 151.242.20.8
@@ -3233,37 +3164,13 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇲🇽 墨西哥 | MEX #2'
+  name: '🇲🇽 墨西哥 | MEX #3'
   network: tcp
   port: 11371
-  server: 151.242.20.24
+  server: 151.242.20.33
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇳🇱 荷兰 | NLD #2'
-  network: grpc
-  port: 443
-  server: renderer-bridge-1-707.mirra.now
-  servername: renderer-bridge-1-707.mirra.now
-  tls: true
-  type: vless
-  uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇸🇪 瑞典 | SWE #1'
-  network: xhttp
-  port: 443
-  server: vpnosiris-id-3.avngshop.ir
-  servername: office.net
-  tls: true
-  type: vless
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
 - alterId: 0
   cipher: auto
   name: '🇸🇪 瑞典 | SWE #2'
@@ -3275,7 +3182,34 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '🇺🇸 美国 | USA #1'
+  network: tcp
+  port: 1270
+  server: 76.9.109.80
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: '🇺🇸 美国 | USA #3'
+  network: tcp
+  port: 1270
+  server: 40.27.216.62
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #4'
+  network: tcp
+  port: 11371
+  server: 40.27.216.51
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #5'
   network: tcp
   port: 11371
   server: 76.9.109.42
@@ -3284,22 +3218,39 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #4'
+  name: '🇺🇸 美国 | USA #6'
+  network: tcp
+  port: 1270
+  server: 40.27.216.80
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #7'
+  network: tcp
+  port: 1270
+  server: 193.151.160.17
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #8'
   network: tcp
   port: 1270
   server: 76.9.109.35
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #6'
-  network: tcp
-  port: 1270
-  server: 76.9.109.80
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇺🇸 美国 | USA #9'
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 443
+  server: 217.60.149.150
+  skip-cert-verify: true
+  sni: in-hy2.static-s3.org
+  tls: false
+  type: hysteria2
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98
