@@ -154,6 +154,34 @@ proxies:
   skip-cert-verify: true
   type: socks5
   username: tB4vN7qP
+- alpn:
+  - h3
+  auth: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
+  name: 🇯🇵 日本 | JPN
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
+  port: 443
+  server: 199.30.91.45
+  skip-cert-verify: true
+  sni: 199.30.91.45
+  type: hysteria2
+- name: '🇯🇵 日本 | JPN #2'
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- alpn:
+  - h3
+  auth: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.2e44befe-579e-462e-b78e-6d093a81daa1.1.Ak-l-iOSK24dTkPWhN4tv7-GuFEFHDKExgQyiNHTnVY
+  name: 🇯🇵 日本 | JPN 3
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.2e44befe-579e-462e-b78e-6d093a81daa1.1.Ak-l-iOSK24dTkPWhN4tv7-GuFEFHDKExgQyiNHTnVY
+  port: 443
+  server: 217.217.88.46
+  skip-cert-verify: true
+  sni: 217.217.88.46
+  type: hysteria2
 - name: '🇳🇬 尼日利亚 | NGA #1'
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
@@ -162,3 +190,19 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- name: '🇯🇵 日本 | JPN #1'
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
+  port: 443
+  server: 199.30.91.45
+  skip-cert-verify: true
+  sni: 199.30.91.45
+  tls: false
+  type: hysteria2
+- name: '🇯🇵 日本 | JPN #3'
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.2e44befe-579e-462e-b78e-6d093a81daa1.1.Ak-l-iOSK24dTkPWhN4tv7-GuFEFHDKExgQyiNHTnVY
+  port: 443
+  server: 217.217.88.46
+  skip-cert-verify: true
+  sni: 217.217.88.46
+  tls: false
+  type: hysteria2

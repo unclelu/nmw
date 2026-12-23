@@ -125,6 +125,14 @@ proxies:
   port: 5555
   server: 8.209.221.90
   type: ss
+- name: '🇯🇵 日本 | JPN #2'
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
 - name: '🇳🇬 尼日利亚 | NGA #1'
   password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
   port: 55619
