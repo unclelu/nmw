@@ -1,9 +1,9 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
+  name: '🇩🇪 德国 | DEU #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.180
+  server: 151.242.31.108
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
@@ -155,12 +155,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.108
-  type: ss
 - alterId: 0
   cipher: auto
   name: '🇩🇪 德国 | DEU #4'

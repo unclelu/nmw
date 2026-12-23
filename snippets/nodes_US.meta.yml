@@ -7,6 +7,23 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
+- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  sni: hysteria2.local,us
+  tls: false
+  type: hysteria2
+- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: vpndanger
+  port: 443
+  server: 45.38.19.76
+  skip-cert-verify: true
+  sni: dl.google.com
+  tls: false
+  type: hysteria2
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -46,6 +63,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1|2.0MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.27
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_2|2.1MB/s
@@ -358,13 +382,6 @@ proxies:
     host: us05.333210.best
     mode: stream-one
     path: /
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.4.9
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇺🇸 美国 | USA #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
