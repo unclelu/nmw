@@ -86,17 +86,25 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | GBR
-  port: 1270
-  server: 176.126.194.35
+  port: 11371
+  server: 185.122.130.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇬🇧 英国 | GBR #3'
+  password: e2f2d48f-de70-4854-a877-61accde2ede8
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国 | GBR 2
+  name: 🇬🇧 英国 | GBR 4
   port: 1270
   server: 185.122.130.17
   servername: xmfhlpy.com
@@ -109,14 +117,14 @@ proxies:
   cipher: auto
   name: '🇬🇧 英国 | GBR #1'
   network: tcp
-  port: 1270
-  server: 176.126.194.35
+  port: 11371
+  server: 185.122.130.6
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇬🇧 英国 | GBR #2'
+  name: '🇬🇧 英国 | GBR #4'
   network: tcp
   port: 1270
   server: 185.122.130.17

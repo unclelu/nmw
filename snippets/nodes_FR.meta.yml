@@ -102,47 +102,26 @@ proxies:
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷 法国 | FRA 4
+  down: '20'
+  name: 🇫🇷FR_2|1.0MB/s
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
   type: hysteria
-  up: 20
+  up: '20'
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | FRA 2
-  port: 1270
-  server: 178.92.58.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA 3
+  name: 🇫🇷 法国 | FRA 2
   port: 24667
   server: 62.210.124.132
   skip-cert-verify: true
   sni: bing.com
   type: hysteria
   up: 11
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #2'
-  network: tcp
-  port: 1270
-  server: 178.92.58.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
