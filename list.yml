@@ -1,4 +1,4 @@
-# Update: 2026-12-24 23:14
+# Update: 2026-12-25 02:14
 allow-lan: false
 dns:
   enable: true
@@ -1133,13 +1133,31 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 8
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
+  type: ss
 - client-fingerprint: chrome
-  name: 🇩🇪DE_2|2.1MB/s
+  name: 🇩🇪DE_3|1.7MB/s
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  sni: hk.catxstar.com
   type: trojan
   udp: true
 - alterId: 0
@@ -1237,23 +1255,6 @@ proxies:
     headers:
       Host: djdjdj-7wo.pages.dev
     path: /?ed=2560
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 8
-  port: 1270
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #10'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 11
@@ -1730,7 +1731,9 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - 🇦🇹 奥地利 | AUT
   - '🇧🇷 巴西 | BRA #2'
   - 🇧🇷 巴西 | BRA 3
@@ -1741,8 +1744,6 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - 🇪🇸 西班牙 | ESP
@@ -1956,7 +1957,9 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - 🇦🇹 奥地利 | AUT
   - '🇧🇷 巴西 | BRA #2'
   - 🇧🇷 巴西 | BRA 3
@@ -1967,8 +1970,6 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - 🇪🇸 西班牙 | ESP
@@ -2182,7 +2183,9 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - 🇦🇹 奥地利 | AUT
   - '🇧🇷 巴西 | BRA #2'
   - 🇧🇷 巴西 | BRA 3
@@ -2193,8 +2196,6 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - 🇪🇸 西班牙 | ESP
@@ -2446,7 +2447,9 @@ proxy-groups:
   - 🇺🇸 美国4|@ripaojiedian
   - 台湾1|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - 🇦🇹 奥地利 | AUT
   - '🇧🇷 巴西 | BRA #2'
   - 🇧🇷 巴西 | BRA 3
@@ -2457,8 +2460,6 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - 🇪🇸 西班牙 | ESP
@@ -2668,7 +2669,9 @@ proxy-groups:
   - 🇺🇸 美国4|@ripaojiedian
   - 台湾1|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - 🇦🇹 奥地利 | AUT
   - '🇧🇷 巴西 | BRA #2'
   - 🇧🇷 巴西 | BRA 3
@@ -2679,8 +2682,6 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - 🇪🇸 西班牙 | ESP
@@ -2875,12 +2876,12 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
-  - 🇩🇪DE_2|2.1MB/s
+  - 🇩🇪 德国 | DEU 8
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪DE_3|1.7MB/s
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 8
-  - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - 🇩🇪 德国 | DEU 12
   - '🇩🇪 德国 | DEU #4'
