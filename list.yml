@@ -1,4 +1,4 @@
-# Update: 2026-12-24 08:13
+# Update: 2026-12-24 11:14
 allow-lan: false
 dns:
   enable: true
@@ -978,7 +978,7 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇫🇷 法国 | FRA #3'
+- name: '🇫🇷 法国 | FRA #1'
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
@@ -1045,14 +1045,13 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇭🇰 香港 | HKG #1'
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
 - name: '🇹🇷 土耳其 | TUR #1'
   password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   port: 55619
@@ -1141,17 +1140,9 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: '🇧🇷 巴西 | BRA #1'
-  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 13
+  name: 🇩🇪 德国 | DEU 9
   port: 11371
   server: 151.242.31.105
   servername: xmfhlpy.com
@@ -1161,7 +1152,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 14
+  name: 🇩🇪 德国 | DEU 10
   port: 1270
   server: 64.204.147.71
   servername: xmfhlpy.com
@@ -1196,7 +1187,7 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇳🇱 荷兰 | NLD #2'
+- name: '🇳🇱 荷兰 | NLD #3'
   password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
   port: 55619
   server: 152.175.12.244
@@ -1206,7 +1197,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #13'
+  name: '🇩🇪 德国 | DEU #9'
   network: tcp
   port: 11371
   server: 151.242.31.105
@@ -1215,7 +1206,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #14'
+  name: '🇩🇪 德国 | DEU #10'
   network: tcp
   port: 1270
   server: 64.204.147.71
@@ -1399,7 +1390,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   - '🇪🇸 西班牙 | ESP #1'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - '🇬🇧 英国 | GBR #1'
   - '🇮🇹 意大利 | ITA #4'
@@ -1407,7 +1398,7 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇳🇴 挪威 | NOR #1'
   - '🇵🇱 波兰 | POL #3'
-  - '🇭🇰 香港 | HKG #1'
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - '🇹🇷 土耳其 | TUR #1'
   - '🇺🇦 乌克兰 | UKR #1'
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
@@ -1418,15 +1409,14 @@ proxy-groups:
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇲🇽MX_1|1.2MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
   - '🇮🇳 印度 | IND #1'
   - 🇮🇹 意大利 | ITA 5
   - '🇳🇬 尼日利亚 | NGA #1'
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   - '🇮🇹 意大利 | ITA #5'
   type: fallback
   url: https://www.google.com/
@@ -1590,7 +1580,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   - '🇪🇸 西班牙 | ESP #1'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - '🇬🇧 英国 | GBR #1'
   - '🇮🇹 意大利 | ITA #4'
@@ -1598,7 +1588,7 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇳🇴 挪威 | NOR #1'
   - '🇵🇱 波兰 | POL #3'
-  - '🇭🇰 香港 | HKG #1'
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - '🇹🇷 土耳其 | TUR #1'
   - '🇺🇦 乌克兰 | UKR #1'
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
@@ -1609,15 +1599,14 @@ proxy-groups:
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇲🇽MX_1|1.2MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
   - '🇮🇳 印度 | IND #1'
   - 🇮🇹 意大利 | ITA 5
   - '🇳🇬 尼日利亚 | NGA #1'
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   - '🇮🇹 意大利 | ITA #5'
   tolerance: 20
   type: url-test
@@ -1781,7 +1770,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   - '🇪🇸 西班牙 | ESP #1'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - '🇬🇧 英国 | GBR #1'
   - '🇮🇹 意大利 | ITA #4'
@@ -1789,7 +1778,7 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇳🇴 挪威 | NOR #1'
   - '🇵🇱 波兰 | POL #3'
-  - '🇭🇰 香港 | HKG #1'
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - '🇹🇷 土耳其 | TUR #1'
   - '🇺🇦 乌克兰 | UKR #1'
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
@@ -1800,15 +1789,14 @@ proxy-groups:
   - 香港|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇲🇽MX_1|1.2MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
   - '🇮🇳 印度 | IND #1'
   - 🇮🇹 意大利 | ITA 5
   - '🇳🇬 尼日利亚 | NGA #1'
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   - '🇮🇹 意大利 | ITA #5'
   type: select
 - name: 🗺️ 选择地区
@@ -2012,7 +2000,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   - '🇪🇸 西班牙 | ESP #1'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - '🇬🇧 英国 | GBR #1'
   - '🇮🇹 意大利 | ITA #4'
@@ -2028,15 +2016,14 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇲🇽MX_1|1.2MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
   - '🇮🇳 印度 | IND #1'
   - 🇮🇹 意大利 | ITA 5
   - '🇳🇬 尼日利亚 | NGA #1'
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   - '🇮🇹 意大利 | ITA #5'
   tolerance: 20
   type: url-test
@@ -2198,7 +2185,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   - '🇪🇸 西班牙 | ESP #1'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - '🇬🇧 英国 | GBR #1'
   - '🇮🇹 意大利 | ITA #4'
@@ -2214,15 +2201,14 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇲🇽MX_1|1.2MB/s
-  - '🇧🇷 巴西 | BRA #1'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
   - '🇮🇳 印度 | IND #1'
   - 🇮🇹 意大利 | ITA 5
   - '🇳🇬 尼日利亚 | NGA #1'
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   - '🇮🇹 意大利 | ITA #5'
   type: fallback
   url: https://www.google.com/
@@ -2319,7 +2305,7 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #1'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   tolerance: 20
   type: url-test
@@ -2364,7 +2350,7 @@ proxy-groups:
 - interval: 300
   name: 🇷🇺 俄罗斯
   proxies:
-  - '🇭🇰 香港 | HKG #1'
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2376,10 +2362,10 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
-  - 🇩🇪 德国 | DEU 13
-  - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #13'
-  - '🇩🇪 德国 | DEU #14'
+  - 🇩🇪 德国 | DEU 9
+  - 🇩🇪 德国 | DEU 10
+  - '🇩🇪 德国 | DEU #9'
+  - '🇩🇪 德国 | DEU #10'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -4312,6 +4298,7 @@ rules:
 - DOMAIN-SUFFIX,c1.chajiaotong.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,c1.china.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,c1.czcol.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,c13yw0ft3l.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,c166fuy29o.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,c1qm3mg41.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,c2vodqlmy.com,⛔ 广告拦截
@@ -5791,6 +5778,7 @@ rules:
 - DOMAIN-SUFFIX,insights.hotjar.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,inte.sogou.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,intercede77.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,interesting29.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,interesting44.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,invalidation93.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,invocation22.com,⛔ 广告拦截
@@ -6674,6 +6662,7 @@ rules:
 - DOMAIN-SUFFIX,notify.bugsnag.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,notify.sec.miui.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,notlwkjg8.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,nowcuebnkd.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,noxtzixkdg.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,nplsxlziftfbnk.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,npunr.cn,⛔ 广告拦截
@@ -8241,6 +8230,7 @@ rules:
 - DOMAIN-SUFFIX,vmn05pnuh.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vmyv.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,vnlozunyvl.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,vohhkihneg.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,volcano93.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,volcsirius.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,volleyball32.com,⛔ 广告拦截

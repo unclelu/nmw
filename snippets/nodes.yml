@@ -957,7 +957,7 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇫🇷 法国 | FRA #3'
+- name: '🇫🇷 法国 | FRA #1'
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
@@ -1024,14 +1024,13 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇭🇰 香港 | HKG #1'
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true
 - name: '🇹🇷 土耳其 | TUR #1'
   password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   port: 55619
@@ -1120,17 +1119,9 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: '🇧🇷 巴西 | BRA #1'
-  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 13
+  name: 🇩🇪 德国 | DEU 9
   port: 11371
   server: 151.242.31.105
   servername: xmfhlpy.com
@@ -1140,7 +1131,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 14
+  name: 🇩🇪 德国 | DEU 10
   port: 1270
   server: 64.204.147.71
   servername: xmfhlpy.com
@@ -1175,7 +1166,7 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- name: '🇳🇱 荷兰 | NLD #2'
+- name: '🇳🇱 荷兰 | NLD #3'
   password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
   port: 55619
   server: 152.175.12.244
@@ -1185,7 +1176,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #13'
+  name: '🇩🇪 德国 | DEU #9'
   network: tcp
   port: 11371
   server: 151.242.31.105
@@ -1194,7 +1185,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #14'
+  name: '🇩🇪 德国 | DEU #10'
   network: tcp
   port: 1270
   server: 64.204.147.71
