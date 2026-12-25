@@ -57,3 +57,10 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: 🇸🇬SG_3|4.1MB/s
+  password: aqfNMqGyxRTHwXOy
+  port: 49899
+  server: e.node001.download
+  type: ss
+  udp: true
