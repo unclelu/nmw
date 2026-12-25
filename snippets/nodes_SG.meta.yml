@@ -126,27 +126,38 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #7'
-  network: ws
-  port: 443
-  server: 104.18.40.199
-  servername: xx.jimobenpao.com
+- alterId: 0
+  cipher: auto
+  name: '新加坡|@ripaojiedian #1'
+  network: tcp
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇸🇬SG_2|1.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
+- multiplexing: MULTIPLEXING_LOW
+  name: 🇸🇬 新加坡 | SGP 8
+  password: f90461e2-72e5-475c-8271-0b87d98697ae
+  port: 41000
+  server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
+  transport: TCP
+  type: mieru
+  username: f90461e2-72e5-475c-8271-0b87d98697ae
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
+  name: '🇸🇬 新加坡 | SGP #1'
   network: ws
   port: 443
-  server: cu.877774.xyz
+  server: 172.64.152.138
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -156,40 +167,18 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: 🇸🇬 新加坡 | SGP
-  network: ws
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  port: 443
-  server: cdns.doon.eu.org
-  skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- client-fingerprint: firefox
+- cipher: chacha20-ietf-poly1305
   name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  port: 443
-  server: www.shopify.com
-  servername: djdjdj-7wo.pages.dev
-  tls: true
-  type: vless
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 13.229.94.83
+  type: ss
   udp: true
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
+- client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #3'
   network: ws
   port: 443
-  server: 188.164.248.143
+  server: 188.164.248.18
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -205,7 +194,61 @@ proxies:
   name: '🇸🇬 新加坡 | SGP #4'
   network: ws
   port: 443
+  server: www.wto.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  port: 443
+  server: 172.64.151.178
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #6'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 13.229.94.83
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #7'
+  network: ws
+  port: 443
   server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #8'
+  network: ws
+  port: 443
+  server: 104.18.40.199
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -218,10 +261,10 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #5'
+  name: '🇸🇬 新加坡 | SGP #9'
   network: ws
   port: 443
-  server: 172.64.150.17
+  server: cu.877774.xyz
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -231,44 +274,171 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- client-fingerprint: firefox
-  name: '🇸🇬 新加坡 | SGP #6'
-  network: ws
+- name: SG_speednode_0125
   port: 443
-  server: cdns.doon.eu.org
-  servername: djdjdj-7wo.pages.dev
+  server: 185.250.38.137
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- name: 🇸🇬 新加坡 | SGP 8
-  network: ws
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+- name: SG_speednode_0126
   port: 443
-  server: www.nexusmods.com
+  server: 154.26.139.29
   skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
+  tls: true
+  type: http
   udp: true
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- name: '🇸🇬 新加坡 | SGP #1'
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+- name: SG_speednode_0127
   port: 443
-  server: cdns.doon.eu.org
+  server: 154.26.138.157
   skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
-- name: '🇸🇬 新加坡 | SGP #8'
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0128
   port: 443
-  server: www.nexusmods.com
+  server: 154.26.138.241
   skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0130
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0131
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0132
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0133
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0134
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0135
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0139
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0140
+  port: 443
+  server: 154.26.139.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0141
+  port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0142
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0143
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0144
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0145
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0146
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0147
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
