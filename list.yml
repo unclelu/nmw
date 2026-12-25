@@ -1,4 +1,4 @@
-# Update: 2026-12-25 14:14
+# Update: 2026-12-25 17:14
 allow-lan: false
 dns:
   enable: true
@@ -1144,6 +1144,24 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
+  name: 🇩🇪DE_2|1.2MB/s
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
   name: 🇦🇹 奥地利 | AUT
   port: 1270
   server: 82.110.60.44
@@ -1153,6 +1171,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇧🇪 比利时 | BEL #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.212.54
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇧🇪 比利时 | BEL 2
@@ -1164,47 +1188,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇳🇴 挪威 | NOR
-  port: 1270
-  server: 84.75.165.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_9|1.3MB/s
-  network: tcp
-  port: 1270
-  server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_12|1.1MB/s
-  port: 1270
-  server: 87.86.208.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇧🇪 比利时 | BEL #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.212.54
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇧🇷 巴西 | BRA 2
@@ -1370,6 +1353,17 @@ proxies:
   name: 🇲🇽 墨西哥 | MEX 3
   port: 11371
   server: 178.93.231.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇳🇴 挪威 | NOR
+  port: 1270
+  server: 84.75.165.26
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -1732,13 +1726,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -1928,12 +1915,11 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -1950,6 +1936,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -1987,7 +1974,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - JP_speednode_0047
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -2171,12 +2157,11 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -2193,6 +2178,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -2230,7 +2216,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2414,12 +2399,11 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -2436,6 +2420,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -2473,7 +2458,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - JP_speednode_0047
   type: select
 - name: 🗺️ 选择地区
   proxies:
@@ -2696,12 +2680,11 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -2718,6 +2701,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -2755,7 +2739,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2936,12 +2919,11 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -2958,6 +2940,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -2995,7 +2978,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
-  - JP_speednode_0047
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -3024,7 +3006,6 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #22'
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -3176,8 +3157,8 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - JP_speednode_0046
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇩🇪DE_12|1.1MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 5

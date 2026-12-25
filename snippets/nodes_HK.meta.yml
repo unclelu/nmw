@@ -35,18 +35,6 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- down: ''
-  fingerprint: ''
-  name: 🇭🇰HK_1|1.4MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  port: 8443
-  server: 204.115.18.151
-  skip-cert-verify: false
-  sni: hk01.static-s3.org
-  type: hysteria2
-  up: ''
 - name: 🇭🇰 香港 | HKG
   password: 0324fbc29561
   port: 443

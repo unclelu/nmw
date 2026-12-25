@@ -249,22 +249,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇸🇬SG_1|2.1MB/s
-  network: ws
-  port: 2096
-  server: news.zoom.us
-  servername: specialforces.asia
-  tls: true
-  type: vless
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: 🇸🇬 新加坡 | SGP

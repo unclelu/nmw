@@ -1,4 +1,4 @@
-# Update: 2026-12-25 14:14
+# Update: 2026-12-25 17:14
 allow-lan: false
 dns:
   enable: true
@@ -1826,7 +1826,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 台湾3|@ripaojiedian
+- name: 🇹🇼TW_1|1.3MB/s
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1950,43 +1950,6 @@ proxies:
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇦🇹 奥地利 | AUT
-  port: 1270
-  server: 82.110.60.44
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇧🇪 比利时 | BEL 2
-  port: 1270
-  server: 82.152.192.52
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.199.166.160
-  type: ss
-  udp: true
-- name: 🇫🇷 法国 | FRA
-  password: dongtaiwang.com
-  port: 45550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
 - auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
   name: 🇳🇱 荷兰 | NLD
   obfs: salamander
@@ -1997,80 +1960,7 @@ proxies:
   skip-cert-verify: true
   sni: api.push.apple.com
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🇳🇴 挪威 | NOR
-  port: 1270
-  server: 84.75.165.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|1.8MB/s
-  password: 1D5X8ualiJ/ce/3+wgcKASZlj+OC7zIoHYUUkTuQ3N8=
-  port: 443
-  server: 54.247.210.198
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_3|1.3MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.196.46.76
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_4|1.2MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 3.69.231.117
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_5|2.4MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.182.150
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|3.2MB/s
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
-  port: 443
-  server: 54.195.132.67
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_7|1.4MB/s
-  password: vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8=
-  port: 443
-  server: 34.244.181.74
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_8|1.9MB/s
-  password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
-  port: 443
-  server: 108.130.109.144
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_9|1.3MB/s
-  network: tcp
-  port: 1270
-  server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 🇹🇼TW_1|3.4MB/s
+- name: 🇹🇼TW_2|1.3MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
@@ -2079,14 +1969,7 @@ proxies:
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇧🇪BE_2|1.8MB/s
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇨🇿CZ_1|1.0MB/s
+- name: 🇨🇿CZ_1|1.1MB/s
   port: 443
   server: 185.216.35.66
   skip-cert-verify: true
@@ -2094,16 +1977,26 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇯🇵JP_1|5.3MB/s
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '100'
+  name: 🇺🇸US_1|1.0MB/s
+  port: 35678
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  up: '100'
+  x-toolall-mihomo: true
+- name: 🇯🇵JP_1|4.8MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: DK_speednode_0014
-  password: None
-  port: 9002
-  server: 158.173.154.4
+- name: 🇳🇱NL_2|1022KB/s
+  port: 443
+  server: 149.36.51.129
   skip-cert-verify: true
   tls: true
   type: http
@@ -2115,43 +2008,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0021
-  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  port: 443
-  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
-  tls: true
-  type: http
-  udp: true
-  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_12|1.1MB/s
+  name: 🇩🇪DE_2|1.2MB/s
   port: 1270
-  server: 87.86.208.17
+  server: 82.153.62.44
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: trojan
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_14|1.0MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.57.86
-  type: ss
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸US_3|1.2MB/s
+  name: 🇺🇸US_2|1.3MB/s
   port: 35678
   protocol: udp
   server: 204.202.24.21
@@ -2162,59 +2041,22 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_3|2.3MB/s
-  port: 24667
-  server: 62.210.124.132
+  down: '20'
+  name: 🇺🇸US_3|1.0MB/s
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.21
+  servername: www.bing.com
   skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇸🇬SG_1|2.1MB/s
-  network: ws
-  port: 2096
-  server: news.zoom.us
-  servername: specialforces.asia
+  sni: www.bing.com
   tls: true
-  type: vless
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /
+  type: hysteria
+  up: '20'
   x-toolall-mihomo: true
-- down: ''
-  fingerprint: ''
-  name: 🇭🇰HK_1|1.4MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  port: 8443
-  server: 204.115.18.151
-  skip-cert-verify: false
-  sni: hk01.static-s3.org
-  type: hysteria2
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇸🇪SE_1|3.3MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
-  port: 8443
-  server: 187.54.13.69
-  skip-cert-verify: false
-  sni: se02.static-s3.org
-  type: hysteria2
-  up: ''
 - ip: 172.16.0.2/32
   ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
-  name: ❓Other_1|1.1MB/s
+  name: 🇨🇳CN_1|2.3MB/s
   port: 8742
   private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
@@ -2226,111 +2068,84 @@ proxies:
   type: wireguard
   udp: true
 - ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_1|1.4MB/s
-  port: 4198
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  ipv6: 2606:4700:110:8af2:447b:a9b9:b420:ebff/128
+  mtu: 1420
+  name: ❓Other_1|1.0MB/s
+  port: 7559
+  private-key: eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.200
+  server: 8.6.112.51
   type: wireguard
   udp: true
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: ❓Other_2|1.8MB/s
-  port: 1180
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.246
-  type: wireguard
-  udp: true
-- client-fingerprint: edge
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 67h2o3erm0t9imsj
-  name: 🇪🇪EE_1|1.2MB/s
-  network: grpc
+- name: 🇳🇱NL_3|3.5MB/s
+  port: 1005
+  server: 57.128.231.218
+  skip-cert-verify: true
+  type: socks5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_4|3.1MB/s
+  network: tcp
   port: 443
-  server: 201.10.76.172
-  servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
+  server: app.streamru16.net
+  servername: app.streamru16.net
   tls: true
   type: vless
   udp: true
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
   xudp: true
-- alpn:
-  - h2
-  client-fingerprint: qq
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 5562b356fd09309f
-  name: 🇩🇪DE_15|1.6MB/s
-  network: grpc
-  port: 443
-  server: 135.126.85.18
-  servername: quill-harbor.cdn.cachefleet.com
+- name: 🇺🇸US_4|2.3MB/s
+  port: 9000
+  server: 23.236.66.34
+  skip-cert-verify: true
   tls: true
-  type: vless
-  udp: true
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  xudp: true
-- name: 🇫🇷FR_4|3.1MB/s
+  type: http
+- name: 🇫🇷FR_2|2.8MB/s
   port: 9443
   server: 213.139.9.142
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇵🇹PT_1|1.5MB/s
-  port: 443
-  server: 149.22.86.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇬🇧GB_1|1.2MB/s
-  port: 9443
-  server: 37.120.233.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_16|1.3MB/s
+- name: 🇩🇪DE_4|1.2MB/s
   port: 9443
   server: 135.136.0.98
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸US_4|1.3MB/s
+- name: 🇺🇸US_5|2.1MB/s
   port: 443
   server: 104.168.83.114
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇪🇸ES_1|1.3MB/s
-  port: 443
-  server: 130.195.250.18
+- alterId: 0
+  cipher: auto
+  name: 🇦🇹 奥地利 | AUT
+  port: 1270
+  server: 82.110.60.44
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  type: http
-- name: 🇨🇭CH_1|2.2MB/s
-  port: 443
-  server: 31.7.62.50
-  skip-cert-verify: true
-  tls: true
-  type: http
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: '🇧🇪 比利时 | BEL #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.217.212.54
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪 比利时 | BEL 2
+  port: 1270
+  server: 82.152.192.52
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇧🇷 巴西 | BRA 2
@@ -2442,6 +2257,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #6'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 18.199.166.160
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 7
@@ -2477,6 +2299,14 @@ proxies:
   port: 443
   server: 18.170.86.246
   type: ss
+  udp: true
+- name: 🇫🇷 法国 | FRA
+  password: dongtaiwang.com
+  port: 45550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
   udp: true
 - alterId: 0
   cipher: auto
@@ -2534,6 +2364,17 @@ proxies:
   name: 🇲🇽 墨西哥 | MEX 3
   port: 11371
   server: 178.93.231.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇳🇴 挪威 | NOR
+  port: 1270
+  server: 84.75.165.26
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -3089,6 +2930,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: DK_speednode_0014
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196
@@ -3127,6 +2976,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: FR_speednode_0021
+  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+  port: 443
+  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
+  tls: true
+  type: http
+  udp: true
+  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
@@ -3141,13 +2998,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
   udp: true
 - name: NL_speednode_0048
   password: 'null'
@@ -3909,6 +3759,13 @@ proxies:
 - name: SG_speednode_0149
   port: 443
   server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -4819,7 +4676,7 @@ proxy-groups:
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 🇭🇰 香港3|@ripaojiedian
@@ -4833,48 +4690,28 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇹🇼TW_1|3.4MB/s
-  - 🇧🇪BE_2|1.8MB/s
-  - 🇨🇿CZ_1|1.0MB/s
-  - 🇯🇵JP_1|5.3MB/s
-  - DK_speednode_0014
+  - 🇹🇼TW_2|1.3MB/s
+  - 🇨🇿CZ_1|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇯🇵JP_1|4.8MB/s
+  - 🇳🇱NL_2|1022KB/s
   - US_speednode_0170
-  - FR_speednode_0021
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇸🇬SG_1|2.1MB/s
-  - 🇭🇰HK_1|1.4MB/s
-  - 🇸🇪SE_1|3.3MB/s
-  - ❓Other_1|1.1MB/s
-  - 🇨🇳CN_1|1.4MB/s
-  - ❓Other_2|1.8MB/s
-  - 🇪🇪EE_1|1.2MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇫🇷FR_4|3.1MB/s
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇬🇧GB_1|1.2MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - 🇺🇸US_4|1.3MB/s
-  - 🇪🇸ES_1|1.3MB/s
-  - 🇨🇭CH_1|2.2MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - 🇨🇳CN_1|2.3MB/s
+  - ❓Other_1|1.0MB/s
+  - 🇳🇱NL_3|3.5MB/s
+  - 🇳🇱NL_4|3.1MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇫🇷FR_2|2.8MB/s
+  - 🇩🇪DE_4|1.2MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - 🇦🇹 奥地利 | AUT
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -4885,16 +4722,19 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - '🇩🇪 德国 | DEU #12'
+  - 🇫🇷 法国 | FRA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG
   - 🇮🇩 印尼 | IDN
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - '🇵🇱 波兰 | POL #1'
   - '🇷🇺 俄罗斯 | RUS #1'
   - 🇸🇬 新加坡 | SGP
@@ -4953,14 +4793,15 @@ proxy-groups:
   - DK_speednode_0011
   - DK_speednode_0012
   - DK_speednode_0013
+  - DK_speednode_0014
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
-  - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -5060,6 +4901,7 @@ proxy-groups:
   - SG_speednode_0146
   - SG_speednode_0147
   - SG_speednode_0149
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -5390,7 +5232,7 @@ proxy-groups:
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 🇭🇰 香港3|@ripaojiedian
@@ -5404,48 +5246,28 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇹🇼TW_1|3.4MB/s
-  - 🇧🇪BE_2|1.8MB/s
-  - 🇨🇿CZ_1|1.0MB/s
-  - 🇯🇵JP_1|5.3MB/s
-  - DK_speednode_0014
+  - 🇹🇼TW_2|1.3MB/s
+  - 🇨🇿CZ_1|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇯🇵JP_1|4.8MB/s
+  - 🇳🇱NL_2|1022KB/s
   - US_speednode_0170
-  - FR_speednode_0021
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇸🇬SG_1|2.1MB/s
-  - 🇭🇰HK_1|1.4MB/s
-  - 🇸🇪SE_1|3.3MB/s
-  - ❓Other_1|1.1MB/s
-  - 🇨🇳CN_1|1.4MB/s
-  - ❓Other_2|1.8MB/s
-  - 🇪🇪EE_1|1.2MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇫🇷FR_4|3.1MB/s
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇬🇧GB_1|1.2MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - 🇺🇸US_4|1.3MB/s
-  - 🇪🇸ES_1|1.3MB/s
-  - 🇨🇭CH_1|2.2MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - 🇨🇳CN_1|2.3MB/s
+  - ❓Other_1|1.0MB/s
+  - 🇳🇱NL_3|3.5MB/s
+  - 🇳🇱NL_4|3.1MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇫🇷FR_2|2.8MB/s
+  - 🇩🇪DE_4|1.2MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - 🇦🇹 奥地利 | AUT
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -5456,16 +5278,19 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - '🇩🇪 德国 | DEU #12'
+  - 🇫🇷 法国 | FRA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG
   - 🇮🇩 印尼 | IDN
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - '🇵🇱 波兰 | POL #1'
   - '🇷🇺 俄罗斯 | RUS #1'
   - 🇸🇬 新加坡 | SGP
@@ -5524,14 +5349,15 @@ proxy-groups:
   - DK_speednode_0011
   - DK_speednode_0012
   - DK_speednode_0013
+  - DK_speednode_0014
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
-  - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -5631,6 +5457,7 @@ proxy-groups:
   - SG_speednode_0146
   - SG_speednode_0147
   - SG_speednode_0149
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -5961,7 +5788,7 @@ proxy-groups:
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 🇭🇰 香港3|@ripaojiedian
@@ -5975,48 +5802,28 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇹🇼TW_1|3.4MB/s
-  - 🇧🇪BE_2|1.8MB/s
-  - 🇨🇿CZ_1|1.0MB/s
-  - 🇯🇵JP_1|5.3MB/s
-  - DK_speednode_0014
+  - 🇹🇼TW_2|1.3MB/s
+  - 🇨🇿CZ_1|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇯🇵JP_1|4.8MB/s
+  - 🇳🇱NL_2|1022KB/s
   - US_speednode_0170
-  - FR_speednode_0021
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇸🇬SG_1|2.1MB/s
-  - 🇭🇰HK_1|1.4MB/s
-  - 🇸🇪SE_1|3.3MB/s
-  - ❓Other_1|1.1MB/s
-  - 🇨🇳CN_1|1.4MB/s
-  - ❓Other_2|1.8MB/s
-  - 🇪🇪EE_1|1.2MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇫🇷FR_4|3.1MB/s
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇬🇧GB_1|1.2MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - 🇺🇸US_4|1.3MB/s
-  - 🇪🇸ES_1|1.3MB/s
-  - 🇨🇭CH_1|2.2MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - 🇨🇳CN_1|2.3MB/s
+  - ❓Other_1|1.0MB/s
+  - 🇳🇱NL_3|3.5MB/s
+  - 🇳🇱NL_4|3.1MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇫🇷FR_2|2.8MB/s
+  - 🇩🇪DE_4|1.2MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - 🇦🇹 奥地利 | AUT
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -6027,16 +5834,19 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - '🇩🇪 德国 | DEU #12'
+  - 🇫🇷 法国 | FRA
   - 🇬🇧 英国 | GBR 2
   - 🇭🇰 香港 | HKG
   - 🇮🇩 印尼 | IDN
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - '🇵🇱 波兰 | POL #1'
   - '🇷🇺 俄罗斯 | RUS #1'
   - 🇸🇬 新加坡 | SGP
@@ -6095,14 +5905,15 @@ proxy-groups:
   - DK_speednode_0011
   - DK_speednode_0012
   - DK_speednode_0013
+  - DK_speednode_0014
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
-  - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -6202,6 +6013,7 @@ proxy-groups:
   - SG_speednode_0146
   - SG_speednode_0147
   - SG_speednode_0149
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -6571,7 +6383,7 @@ proxy-groups:
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 🇰🇷 韩国|@ripaojiedian
@@ -6583,46 +6395,27 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇹🇼TW_1|3.4MB/s
-  - 🇧🇪BE_2|1.8MB/s
-  - 🇨🇿CZ_1|1.0MB/s
-  - 🇯🇵JP_1|5.3MB/s
-  - DK_speednode_0014
+  - 🇹🇼TW_2|1.3MB/s
+  - 🇨🇿CZ_1|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇯🇵JP_1|4.8MB/s
+  - 🇳🇱NL_2|1022KB/s
   - US_speednode_0170
-  - FR_speednode_0021
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇸🇬SG_1|2.1MB/s
-  - 🇸🇪SE_1|3.3MB/s
-  - ❓Other_1|1.1MB/s
-  - ❓Other_2|1.8MB/s
-  - 🇪🇪EE_1|1.2MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇫🇷FR_4|3.1MB/s
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇬🇧GB_1|1.2MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - 🇺🇸US_4|1.3MB/s
-  - 🇪🇸ES_1|1.3MB/s
-  - 🇨🇭CH_1|2.2MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - ❓Other_1|1.0MB/s
+  - 🇳🇱NL_3|3.5MB/s
+  - 🇳🇱NL_4|3.1MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇫🇷FR_2|2.8MB/s
+  - 🇩🇪DE_4|1.2MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - 🇦🇹 奥地利 | AUT
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -6633,15 +6426,18 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - '🇩🇪 德国 | DEU #12'
+  - 🇫🇷 法国 | FRA
   - 🇬🇧 英国 | GBR 2
   - 🇮🇩 印尼 | IDN
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - '🇵🇱 波兰 | POL #1'
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
@@ -6699,14 +6495,15 @@ proxy-groups:
   - DK_speednode_0011
   - DK_speednode_0012
   - DK_speednode_0013
+  - DK_speednode_0014
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
-  - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -6806,6 +6603,7 @@ proxy-groups:
   - SG_speednode_0146
   - SG_speednode_0147
   - SG_speednode_0149
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -7133,7 +6931,7 @@ proxy-groups:
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 🇰🇷 韩国|@ripaojiedian
@@ -7145,46 +6943,27 @@ proxy-groups:
   - '新加坡|@ripaojiedian #1'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇦🇹 奥地利 | AUT
-  - 🇧🇪 比利时 | BEL 2
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇷 法国 | FRA
   - 🇳🇱 荷兰 | NLD
-  - 🇳🇴 挪威 | NOR
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - 🇹🇼TW_1|3.4MB/s
-  - 🇧🇪BE_2|1.8MB/s
-  - 🇨🇿CZ_1|1.0MB/s
-  - 🇯🇵JP_1|5.3MB/s
-  - DK_speednode_0014
+  - 🇹🇼TW_2|1.3MB/s
+  - 🇨🇿CZ_1|1.1MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇯🇵JP_1|4.8MB/s
+  - 🇳🇱NL_2|1022KB/s
   - US_speednode_0170
-  - FR_speednode_0021
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇸🇬SG_1|2.1MB/s
-  - 🇸🇪SE_1|3.3MB/s
-  - ❓Other_1|1.1MB/s
-  - ❓Other_2|1.8MB/s
-  - 🇪🇪EE_1|1.2MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇫🇷FR_4|3.1MB/s
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇬🇧GB_1|1.2MB/s
-  - 🇩🇪DE_16|1.3MB/s
-  - 🇺🇸US_4|1.3MB/s
-  - 🇪🇸ES_1|1.3MB/s
-  - 🇨🇭CH_1|2.2MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - ❓Other_1|1.0MB/s
+  - 🇳🇱NL_3|3.5MB/s
+  - 🇳🇱NL_4|3.1MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇫🇷FR_2|2.8MB/s
+  - 🇩🇪DE_4|1.2MB/s
+  - 🇺🇸US_5|2.1MB/s
+  - 🇦🇹 奥地利 | AUT
   - '🇧🇪 比利时 | BEL #1'
+  - 🇧🇪 比利时 | BEL 2
   - 🇧🇷 巴西 | BRA 2
   - '🇧🇷 巴西 | BRA #3'
   - 🇧🇷 巴西 | BRA 4
@@ -7195,15 +6974,18 @@ proxy-groups:
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11
   - '🇩🇪 德国 | DEU #12'
+  - 🇫🇷 法国 | FRA
   - 🇬🇧 英国 | GBR 2
   - 🇮🇩 印尼 | IDN
   - 🇱🇹 立陶宛 | LTU
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽 墨西哥 | MEX 3
+  - 🇳🇴 挪威 | NOR
   - '🇵🇱 波兰 | POL #1'
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
@@ -7261,14 +7043,15 @@ proxy-groups:
   - DK_speednode_0011
   - DK_speednode_0012
   - DK_speednode_0013
+  - DK_speednode_0014
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
-  - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -7368,6 +7151,7 @@ proxy-groups:
   - SG_speednode_0146
   - SG_speednode_0147
   - SG_speednode_0149
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -7477,8 +7261,7 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #22'
-  - 🇯🇵JP_1|5.3MB/s
-  - JP_speednode_0047
+  - 🇯🇵JP_1|4.8MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7495,8 +7278,11 @@ proxy-groups:
   - 🇺🇸 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|1.3MB/s
+  - 🇺🇸US_1|1.0MB/s
+  - 🇺🇸US_2|1.3MB/s
+  - 🇺🇸US_3|1.0MB/s
+  - 🇺🇸US_4|2.3MB/s
+  - 🇺🇸US_5|2.1MB/s
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
@@ -7516,6 +7302,7 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #9'
   - '🇺🇸 美国 | USA #10'
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -7604,18 +7391,18 @@ proxy-groups:
   name: 🇨🇳 台湾
   proxies:
   - 🇹🇼 台湾2|@ripaojiedian
-  - 🇹🇼 台湾3|@ripaojiedian
+  - 🇹🇼TW_1|1.3MB/s
   - 🇹🇼 台湾|@ripaojiedian
   - 🇹🇼 台湾1|@ripaojiedian
   - 台湾1|@ripaojiedian
-  - 🇹🇼TW_1|3.4MB/s
+  - 🇹🇼TW_2|1.3MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
 - interval: 300
   name: 🇨🇳 中国
   proxies:
-  - 🇨🇳CN_1|1.4MB/s
+  - 🇨🇳CN_1|2.3MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7627,7 +7414,6 @@ proxy-groups:
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
   - 🇭🇰 香港3|@ripaojiedian
   - 🇭🇰 香港2|@ripaojiedian
-  - 🇭🇰HK_1|1.4MB/s
   - 🇭🇰 香港 | HKG
   tolerance: 20
   type: url-test
@@ -7665,15 +7451,14 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 🇫🇷FR_2|2.8MB/s
   - 🇫🇷 法国 | FRA
-  - FR_speednode_0021
-  - 🇫🇷FR_3|2.3MB/s
-  - 🇫🇷FR_4|3.1MB/s
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
+  - FR_speednode_0021
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7703,7 +7488,6 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian 2
   - 新加坡2|@ripaojiedian
   - '新加坡|@ripaojiedian #1'
-  - 🇸🇬SG_1|2.1MB/s
   - 🇸🇬 新加坡 | SGP
   - '🇸🇬 新加坡 | SGP #3'
   - 🇸🇬 新加坡 | SGP 4
@@ -7753,7 +7537,6 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1602...
-  - 🇬🇧GB_1|1.2MB/s
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #2'
   - GB_speednode_0028
@@ -7790,26 +7573,15 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
   - JP_speednode_0046
-  - '🇩🇪 德国 | DEU #6'
-  - 🇩🇪DE_2|1.8MB/s
-  - 🇩🇪DE_3|1.3MB/s
-  - 🇩🇪DE_4|1.2MB/s
-  - 🇩🇪DE_5|2.4MB/s
-  - 🇩🇪DE_6|3.2MB/s
-  - 🇩🇪DE_7|1.4MB/s
-  - 🇩🇪DE_8|1.9MB/s
-  - 🇩🇪DE_9|1.3MB/s
-  - DK_speednode_0014
   - US_speednode_0170
-  - 🇩🇪DE_12|1.1MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_14|1.0MB/s
-  - 🇩🇪DE_15|1.6MB/s
-  - 🇩🇪DE_16|1.3MB/s
+  - 🇩🇪DE_2|1.2MB/s
+  - JP_speednode_0047
+  - 🇩🇪DE_4|1.2MB/s
   - 🇩🇪 德国 | DEU
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
   - '🇩🇪 德国 | DEU #10'
   - 🇩🇪 德国 | DEU 11

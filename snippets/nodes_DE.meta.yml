@@ -55,83 +55,6 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #6'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.199.166.160
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|1.8MB/s
-  password: 1D5X8ualiJ/ce/3+wgcKASZlj+OC7zIoHYUUkTuQ3N8=
-  port: 443
-  server: 54.247.210.198
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_3|1.3MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.196.46.76
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_4|1.2MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 3.69.231.117
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_5|2.4MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.182.150
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|3.2MB/s
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
-  port: 443
-  server: 54.195.132.67
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_7|1.4MB/s
-  password: vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8=
-  port: 443
-  server: 34.244.181.74
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_8|1.9MB/s
-  password: x1WCLDGbNF+B51OKTuk3f3QXMUrMp3egH/0RIhX95Po=
-  port: 443
-  server: 108.130.109.144
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_9|1.3MB/s
-  network: tcp
-  port: 1270
-  server: 64.204.147.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: DK_speednode_0014
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -141,45 +64,23 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_12|1.1MB/s
+  name: 🇩🇪DE_2|1.2MB/s
   port: 1270
-  server: 87.86.208.17
+  server: 82.153.62.44
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
+- name: JP_speednode_0047
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: trojan
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_14|1.0MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.57.86
-  type: ss
-- alpn:
-  - h2
-  client-fingerprint: qq
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 5562b356fd09309f
-  name: 🇩🇪DE_15|1.6MB/s
-  network: grpc
-  port: 443
-  server: 135.126.85.18
-  servername: quill-harbor.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  xudp: true
-- name: 🇩🇪DE_16|1.3MB/s
+- name: 🇩🇪DE_4|1.2MB/s
   port: 9443
   server: 135.136.0.98
   skip-cert-verify: true
@@ -234,6 +135,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #6'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 18.199.166.160
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 7

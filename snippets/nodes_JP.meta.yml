@@ -137,16 +137,9 @@ proxies:
   port: 5555
   server: 8.209.253.213
   type: ss
-- name: 🇯🇵JP_1|5.3MB/s
+- name: 🇯🇵JP_1|4.8MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true

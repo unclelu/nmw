@@ -18,17 +18,3 @@ proxies:
   port: 19999
   server: 158.173.197.18
   type: ss
-- client-fingerprint: edge
-  encryption: none
-  grpc-opts:
-    grpc-service-name: 67h2o3erm0t9imsj
-  name: 🇪🇪EE_1|1.2MB/s
-  network: grpc
-  port: 443
-  server: 201.10.76.172
-  servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
-  xudp: true

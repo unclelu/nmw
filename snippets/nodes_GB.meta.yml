@@ -83,12 +83,6 @@ proxies:
   port: 19999
   server: 185.176.206.9
   type: ss
-- name: 🇬🇧GB_1|1.2MB/s
-  port: 9443
-  server: 37.120.233.34
-  skip-cert-verify: true
-  tls: true
-  type: http
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | GBR 2
