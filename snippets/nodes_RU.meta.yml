@@ -6,19 +6,17 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
+- client-fingerprint: chrome
   name: '🇷🇺 俄罗斯 | RUS #1'
-  network: ws
+  network: xhttp
   port: 443
-  server: cdn.playremote.stream
-  servername: cdn.playremote.stream
+  server: es1.efv.me
+  servername: es1.efv.me
   tls: true
   type: vless
   udp: true
-  uuid: 00000000-0000-0001-0000-000000000000
-  ws-opts:
-    headers:
-      Host: cdn.playremote.stream
-    path: /session-ws
+  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+  xhttp-opts:
+    host: es1.efv.me
+    mode: stream-one
+    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
