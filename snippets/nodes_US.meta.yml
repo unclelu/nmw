@@ -59,11 +59,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #10'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #6'
   network: ws
   port: 443
-  server: www.garmin.com
+  server: 104.17.139.125
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -74,23 +76,33 @@ proxies:
       Host: xx.jimobenpao.com
     path: /
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_8|1.5MB/s
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7'
+  network: ws
+  port: 443
+  server: 104.18.94.107
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇺🇸 美国 | USA 13
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
+  type: anytls
+  udp: true
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 🇺🇸US_4|1.6MB/s
+  name: 🇺🇸US_6|1.1MB/s
   network: xhttp
   port: 8443
   server: us1.relaysurf.icu
@@ -103,78 +115,13 @@ proxies:
     host: us1.relaysurf.icu
     mode: packet-up
     path: /connect
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_5|1.5MB/s
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
+- name: 🇺🇸US_7|2.9MB/s
+  port: 9002
+  server: 138.199.35.216
   skip-cert-verify: true
-  sni: bing.com
   tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_6|1.6MB/s
-  password: dongtaiwang.com
-  port: 25674
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_7|1.5MB/s
-  password: dongtaiwang.com
-  port: 25674
-  server: 38.174.184.195
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_9|1.4MB/s
-  port: 35678
-  server: 204.202.24.20
-  skip-cert-verify: true
-  type: hysteria
-  up: '100'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_10|1.4MB/s
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.21
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_11|3.0MB/s
+  type: http
+- name: 🇺🇸US_8|3.2MB/s
   port: 9443
   server: 38.95.111.226
   skip-cert-verify: true
@@ -185,77 +132,68 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_12|1.5MB/s
+  down: '100'
+  name: 🇺🇸US_9|1.5MB/s
   password: dongtaiwang.com
   port: 35678
-  server: 204.202.24.22
+  server: 204.202.24.20
   servername: www.bing.com
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: hysteria
-  up: '20'
+  up: '100'
   x-toolall-mihomo: true
-- name: 🇺🇸US_13|1.7MB/s|R002-260618
+- name: 🇺🇸US_10|1.2MB/s|R002-260618
   port: 9002
   server: 138.199.35.196
   skip-cert-verify: true
+  sni: 138.199.35.196
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_14|1.3MB/s|R002-260618
-  password: 'null'
+- name: 🇺🇸US_11|1.6MB/s
   port: 9002
-  server: 138.199.35.202
+  server: 138.199.35.197
   skip-cert-verify: true
-  sni: 138.199.35.202
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_12|1.8MB/s|R002-260618
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: 🇺🇸US_15|2.9MB/s
-  password: 'null'
+- name: 🇺🇸US_13|1.4MB/s|R002-260618
   port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_16|2.7MB/s
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_17|2.6MB/s|K001-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_18|2.5MB/s|R002-260618
-  port: 9002
-  server: 138.199.35.201
+  server: 138.199.35.205
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_19|1.1MB/s|R002-260618
+- name: 🇺🇸US_14|1.5MB/s|R002-260618
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_15|2.1MB/s|R002-260618
+  password: None
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
@@ -263,24 +201,32 @@ proxies:
   tls: true
   type: http
   udp: true
+  username: 'null'
   x-toolall-mihomo: true
-- name: 🇺🇸US_20|3.0MB/s
+- name: 🇺🇸US_16|1.7MB/s|K001-260618
   password: 'null'
   port: 9002
-  server: 138.199.35.216
+  server: 138.199.35.219
   skip-cert-verify: true
+  sub_tag: K001-260618
   tls: true
   type: http
+  udp: true
   username: 'null'
-- name: 🇺🇸US_21|2.9MB/s
+  x-toolall-mihomo: true
+- name: 🇺🇸US_17|2.7MB/s|R002-260618
   password: 'null'
   port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.214
   skip-cert-verify: true
+  sni: 138.199.35.214
+  sub_tag: R002-260618
   tls: true
   type: http
+  udp: true
   username: 'null'
-- name: 🇺🇸US_22|3.1MB/s|R002-260618
+  x-toolall-mihomo: true
+- name: 🇺🇸US_18|3.3MB/s|R002-260618
   password: 'null'
   port: 9002
   server: 138.199.35.195
@@ -292,30 +238,10 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: 🇺🇸US_23|4.0MB/s|R002-260618
+- name: 🇺🇸US_19|3.0MB/s|R002-260618
+  password: None
   port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_24|3.3MB/s|R002-260618
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_25|2.6MB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
+  server: 138.199.35.219
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
@@ -323,15 +249,7 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: 🇺🇸US_26|2.5MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_27|3.3MB/s|R002-260618
+- name: 🇺🇸US_22|2.9MB/s|R002-260618
   port: 9002
   server: 138.199.35.220
   skip-cert-verify: true
@@ -341,7 +259,15 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_28|1.7MB/s
+- name: 🇺🇸US_21|2.9MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_23|2.7MB/s
   port: 443
   server: 149.88.21.129
   skip-cert-verify: true
@@ -352,20 +278,21 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_29|1.4MB/s
-  port: 35678
-  server: 204.202.24.22
+  down: 20 Mbps
+  name: 🇺🇸US_24|1.2MB/s
+  port: 25674
+  protocol: udp
+  server: 137.175.82.41
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
+  up: 20 Mbps
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 🇺🇸US_30|1.6MB/s
-  port: 25672
+  name: 🇺🇸US_25|1.2MB/s
+  port: 45678
   protocol: udp
   server: 137.175.82.41
   skip-cert-verify: true
@@ -376,7 +303,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 🇺🇸US_31|1.6MB/s
+  name: 🇺🇸US_26|1.6MB/s
   port: 25673
   protocol: udp
   server: 137.175.82.44
@@ -388,7 +315,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 🇺🇸US_32|1.2MB/s
+  name: 🇺🇸US_27|1.3MB/s
   port: 25672
   protocol: udp
   server: 137.175.82.43
@@ -396,12 +323,26 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11 Mbps
-- name: 🇺🇸US_33|2.6MB/s
-  password: test123
-  port: 1080
-  server: 104.168.249.36
-  type: socks5
-  username: test123
+- name: 🇺🇸US_28|2.1MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_29|2.9MB/s
+  port: 443
+  server: 64.98.50.100
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_30|2.7MB/s
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: 🇺🇸 美国 | USA
   network: ws
   password: f0ebd662-288e-42cd-b679-87c4b4f587e4
@@ -427,22 +368,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #6'
-  network: ws
-  port: 443
-  server: 104.17.139.125
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
@@ -454,22 +379,6 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #7'
-  network: ws
-  port: 443
-  server: 104.18.94.107
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 9
@@ -492,6 +401,20 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #10'
+  network: ws
+  port: 443
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -508,13 +431,6 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: 🇺🇸 美国 | USA 13
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  type: anytls
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 14
@@ -596,3 +512,10 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

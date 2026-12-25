@@ -11,6 +11,12 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -102,21 +108,14 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇫🇷FR_1|2.5MB/s
+  name: 🇫🇷FR_1|3.1MB/s
   port: 24667
+  protocol: udp
   server: 62.210.124.132
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- name: 🇫🇷FR_2|2.4MB/s
-  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-  port: 443
-  server: 12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com
-  tls: true
-  type: http
-  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
 - alpn:
   - h3
   auth-str: dongtaiwang.com
