@@ -1667,11 +1667,14 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: JP_speednode_0047
+- client-fingerprint: chrome
+  name: JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
+  servername: sclass-c2.catcat321.com
   skip-cert-verify: true
+  tls: true
   type: trojan
   udp: true
 - alpn:
@@ -1826,20 +1829,16 @@ proxies:
   skip-cert-verify: true
   sni: qwec35.sadmartini.com
   type: trojan
-- name: 🇯🇵JP_1|5.1MB/s
+- name: 🇯🇵JP_1|4.9MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇹🇼TW_1|1.9MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇰🇷KR_1|1.5MB/s
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
 - cipher: aes-256-gcm
   name: '🇧🇷 巴西 | BRA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
