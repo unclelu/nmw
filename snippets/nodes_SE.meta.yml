@@ -40,6 +40,18 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- down: ''
+  fingerprint: ''
+  name: 🇸🇪SE_1|3.3MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 8443
+  server: 187.54.13.69
+  skip-cert-verify: false
+  sni: se02.static-s3.org
+  type: hysteria2
+  up: ''
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60

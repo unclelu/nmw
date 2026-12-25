@@ -18,27 +18,17 @@ proxies:
   port: 19999
   server: 158.173.197.18
   type: ss
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
+- client-fingerprint: edge
   encryption: none
-  name: 🇪🇪EE_1|2.1MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.36
-  servername: ee1.relayhub.icu
+  grpc-opts:
+    grpc-service-name: 67h2o3erm0t9imsj
+  name: 🇪🇪EE_1|1.2MB/s
+  network: grpc
+  port: 443
+  server: 201.10.76.172
+  servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
+  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
   xudp: true
-- name: 🇪🇪EE_2|1.2MB/s
-  port: 9443
-  server: 192.159.101.178
-  skip-cert-verify: true
-  tls: true
-  type: http
