@@ -29,10 +29,3 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_1|2.0MB/s
-  password: aqfNMqGyxRTHwXOy
-  port: 33878
-  server: e.node001.download
-  type: ss
-  udp: true

@@ -64,7 +64,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_16|2.7MB/s
+  name: 美国4|@ripaojiedian
   network: tcp
   port: 11371
   server: 188.208.49.6
@@ -78,65 +78,17 @@ proxies:
   port: 19999
   server: 188.208.49.18
   type: ss
-- client-fingerprint: chrome
-  name: 🇺🇸US_1|1.7MB/s
-  network: ws
-  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
-  port: 443
-  server: 104.16.72.70
-  skip-cert-verify: false
-  sni: unnes.ac.id.r3xxe.eu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /au-mt
-- client-fingerprint: chrome
-  name: 🇺🇸US_2|3.3MB/s
-  network: ws
-  password: 45c47cfa-67da-47e0-b20b-5efa674e6a9b
-  port: 443
-  server: 104.16.75.127
-  skip-cert-verify: false
-  sni: unnes.ac.id.r3xxe.eu.cc
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    path: /us-gllc
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇺🇸US_24|1.2MB/s
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 8443
-  server: 108.62.160.192
-  skip-cert-verify: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸US_28|1.2MB/s
-  password: aqfNMqGyxRTHwXOy
-  port: 28172
-  server: e.node001.download
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.163.114.246
   type: ss
-  udp: true
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 2
+  name: 🇺🇸 美国 | USA 7
   port: 55590
   server: hs.tkgcloud.cn
   skip-cert-verify: true
@@ -146,7 +98,7 @@ proxies:
   uuid: 0ce793cc-4078-4518-960a-892130488fd0
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇺🇸 美国 | USA #7'
   network: tcp
   port: 55590
   server: hs.tkgcloud.cn
