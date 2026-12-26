@@ -40,12 +40,11 @@ proxies:
   server: zhilegelian444.bpca2026.top
   sni: zhilegelian444.bpca2026.top
   type: trojan
-- name: 🇹🇼TW_1|1.6MB/s
+- name: 🇹🇼TW_1|2.9MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
   type: http
+  udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
