@@ -1,16 +1,4 @@
 proxies:
-- name: 🇬🇧[www.v2nodes.com] vless-GB-1...
-  port: 4443
-  server: 57.129.131.200
-  tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- cipher: aes-256-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.134.9
-  type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -82,12 +70,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.206.9
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
   type: ss
 - name: 🇬🇧[www.v2nodes.com] trojan-GB-...
   password: e2f2d48f-de70-4854-a877-61accde2ede8
