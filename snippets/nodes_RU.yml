@@ -1,8 +1,8 @@
 proxies:
-- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇷🇺RU_1|1.4MB/s
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
+  type: ss
+  udp: true
