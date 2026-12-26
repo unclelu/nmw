@@ -100,17 +100,6 @@ proxies:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - alpn:
   - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷 法国 | FRA 2
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
-- alpn:
-  - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
@@ -121,6 +110,17 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 11
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA 2
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196

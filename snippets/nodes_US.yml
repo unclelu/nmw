@@ -95,18 +95,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 6
-  port: 55590
-  server: hs.tkgcloud.cn
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
 - alterId: 0
   cipher: auto
   name: '🇺🇸 美国 | USA #5'
@@ -116,12 +104,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #6'
-  network: tcp
-  port: 55590
-  server: hs.tkgcloud.cn
-  tls: false
-  type: vmess
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0

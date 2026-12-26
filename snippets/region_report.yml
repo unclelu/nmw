@@ -900,33 +900,12 @@ nodes:
   name: 美国4|@ripaojiedian
   status: single
 - chosen:
-  - FR
-  name: 🇫🇷FR_1|1010KB/s
-  status: single
-- chosen: []
-  name: 🇳🇱NL_1|1.0MB/s
-  status: none
-- chosen:
-  - DE
-  name: 🇩🇪DE_2|2.3MB/s
-  status: single
-- chosen:
   - JP
-  name: 🇯🇵JP_1|5.0MB/s
+  name: 🇯🇵JP_1|4.7MB/s
   status: single
 - chosen:
   - DE
-  name: 🇩🇪DE_3|1.2MB/s
-  status: single
-- chosen: []
-  name: 🇧🇦BA_1|1.0MB/s|P002-260618
-  status: none
-- chosen: []
-  name: 🇫🇮FI_1|1.7MB/s
-  status: none
-- chosen:
-  - US
-  name: 🇺🇸US_1|1000KB/s
+  name: 🇩🇪DE_2|3.5MB/s
   status: single
 - chosen: []
   name: 🇦🇪 阿联酋 | ARE
@@ -948,12 +927,6 @@ nodes:
   status: none
 - chosen: []
   name: 🇧🇷 巴西 | BRA 13
-  status: none
-- chosen: []
-  name: 🇧🇷 巴西 | BRA 14
-  status: none
-- chosen: []
-  name: 🇧🇷 巴西 | BRA 15
   status: none
 - chosen:
   - DE
@@ -980,10 +953,6 @@ nodes:
   name: 🇩🇪 德国 | DEU 8
   status: single
 - chosen:
-  - DE
-  name: 🇩🇪 德国 | DEU 9
-  status: single
-- chosen:
   - EE
   name: 🇪🇪 爱沙尼亚 | EST
   status: single
@@ -995,23 +964,19 @@ nodes:
   - FR
   name: 🇫🇷 法国 | FRA
   status: single
+- chosen:
+  - FR
+  name: 🇫🇷 法国 | FRA 2
+  status: single
 - chosen: []
   name: 🇮🇹 意大利 | ITA
   status: none
 - chosen: []
-  name: 🇮🇹 意大利 | ITA 2
-  status: none
-- chosen: []
   name: 🇲🇽 墨西哥 | MEX
   status: none
-- chosen:
-  - RU
-  name: 🇷🇺 俄罗斯 | RUS
-  status: single
-- chosen:
-  - SG
-  name: 🇸🇬 新加坡 | SGP
-  status: single
+- chosen: []
+  name: 🇳🇱 荷兰 | NLD
+  status: none
 - chosen:
   - US
   name: 🇺🇸 美国 | USA
@@ -1028,18 +993,8 @@ nodes:
   - US
   name: 🇺🇸 美国 | USA 5
   status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA 6
-  status: single
 - chosen: []
   name: 🇦🇪 阿联酋 | ARE
-  status: none
-- chosen: []
-  name: 🇧🇷 巴西 | BRA
-  status: none
-- chosen: []
-  name: 🇧🇷 巴西 | BRA
   status: none
 - chosen: []
   name: 🇧🇷 巴西 | BRA
@@ -1089,14 +1044,6 @@ nodes:
 - chosen: []
   name: 🇳🇱 荷兰 | NLD
   status: none
-- chosen:
-  - SG
-  name: 🇸🇬 新加坡 | SGP
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸 美国 | USA
-  status: single
 - chosen:
   - US
   name: 🇺🇸 美国 | USA
@@ -1178,6 +1125,10 @@ nodes:
 - chosen: []
   name: IR_speednode_0034
   status: none
+- chosen:
+  - JP
+  name: JP_speednode_0046
+  status: single
 - chosen: []
   name: NL_speednode_0048
   status: none
@@ -1506,6 +1457,10 @@ nodes:
   status: single
 - chosen:
   - US
+  name: US_speednode_0179
+  status: single
+- chosen:
+  - US
   name: US_speednode_0184
   status: single
 - chosen:
@@ -1830,9 +1785,9 @@ nodes:
   status: single
 summary:
   conflict: 0
-  none: 232
-  single: 283
-  total: 515
+  none: 225
+  single: 277
+  total: 502
 unclassified:
 - https://alvin9999.com
 - '@OutlineReleasedKey'
@@ -1959,9 +1914,6 @@ unclassified:
 - 🇳🇴[www.v2nodes.com] trojan-NO-16267171
 - 🇵🇱[www.v2nodes.com] trojan-PL-16266701
 - 🇹🇷[www.v2nodes.com] trojan-TR-16267173
-- 🇳🇱NL_1|1.0MB/s
-- 🇧🇦BA_1|1.0MB/s|P002-260618
-- 🇫🇮FI_1|1.7MB/s
 - 🇦🇪 阿联酋 | ARE
 - 🇦🇺 澳大利亚 | AUS
 - 🇧🇷 巴西 | BRA 9
@@ -1969,14 +1921,10 @@ unclassified:
 - 🇧🇷 巴西 | BRA 11
 - 🇧🇷 巴西 | BRA 12
 - 🇧🇷 巴西 | BRA 13
-- 🇧🇷 巴西 | BRA 14
-- 🇧🇷 巴西 | BRA 15
 - 🇮🇹 意大利 | ITA
-- 🇮🇹 意大利 | ITA 2
 - 🇲🇽 墨西哥 | MEX
+- 🇳🇱 荷兰 | NLD
 - 🇦🇪 阿联酋 | ARE
-- 🇧🇷 巴西 | BRA
-- 🇧🇷 巴西 | BRA
 - 🇧🇷 巴西 | BRA
 - 🇧🇷 巴西 | BRA
 - 🇧🇷 巴西 | BRA

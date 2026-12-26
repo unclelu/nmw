@@ -1,4 +1,4 @@
-# Update: 2026-12-26 20:15
+# Update: 2026-12-26 23:15
 allow-lan: false
 dns:
   enable: true
@@ -1717,12 +1717,11 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: JP_speednode_0047
+- name: JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
+  servername: sclass-c2.catcat321.com
   skip-cert-verify: true
   tls: true
   type: trojan
@@ -1925,79 +1924,26 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷 法国 | FRA 2
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
-- auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  name: 🇳🇱 荷兰 | NLD
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_2|2.3MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 152.233.20.235
-  type: ss
-  udp: true
-- name: 🇯🇵JP_1|5.0MB/s
+- name: 🇯🇵JP_1|4.7MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇧🇦BA_1|1.0MB/s|P002-260618
-  password: None
-  port: 9443
-  server: 185.164.35.16
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
-  name: 🇫🇮FI_1|1.7MB/s
+  name: 🇩🇪DE_2|3.5MB/s
   network: tcp
-  port: 9443
-  server: s.vnexjet.ir
-  servername: s.vnexjet.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
-  xudp: true
-- name: 🇺🇸US_1|1000KB/s
-  port: 443
-  server: 45.33.55.200
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇦🇪 阿联酋 | ARE
   port: 11371
-  server: 151.244.213.42
+  server: 151.244.213.51
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -2020,28 +1966,6 @@ proxies:
   cipher: auto
   name: 🇧🇷 巴西 | BRA 9
   port: 11371
-  server: 151.244.213.24
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇧🇷 巴西 | BRA 10
-  port: 1270
-  server: 151.244.213.26
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇧🇷 巴西 | BRA 11
-  port: 11371
   server: 151.244.213.33
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -2051,9 +1975,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西 | BRA 12
+  name: 🇧🇷 巴西 | BRA 10
   port: 11371
-  server: 151.244.213.51
+  server: 151.244.213.42
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -2062,7 +1986,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西 | BRA 13
+  name: 🇧🇷 巴西 | BRA 11
   port: 1270
   server: 151.244.213.53
   servername: xmfhlpy.com
@@ -2073,7 +1997,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西 | BRA 14
+  name: 🇧🇷 巴西 | BRA 12
   port: 11371
   server: 151.244.213.60
   servername: xmfhlpy.com
@@ -2084,7 +2008,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇧🇷 巴西 | BRA 15
+  name: 🇧🇷 巴西 | BRA 13
   port: 1270
   server: 151.244.213.62
   servername: xmfhlpy.com
@@ -2159,14 +2083,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP_speednode_0046
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - alpn:
   - h2
   - http/1.1
@@ -2208,23 +2124,20 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 11
-- client-fingerprint: chrome
-  name: '🇮🇹 意大利 | ITA #1'
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA 2
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 2
+  name: 🇮🇹 意大利 | ITA
   port: 11371
   server: 202.50.253.69
   servername: xmfhlpy.com
@@ -2244,25 +2157,16 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  password: wVLeGJNfDXwqQflLCSryq2
-  port: 41697
-  server: 31.77.143.194
-  type: ss
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇸🇬 新加坡 | SGP
-  network: tcp
-  port: 443
-  server: specialforces.asia
-  servername: m.zoom.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+- auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  name: 🇳🇱 荷兰 | NLD
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.91
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
 - cipher: aes-256-gcm
   name: '🇺🇸 美国 | USA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2304,57 +2208,9 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 6
-  port: 55590
-  server: hs.tkgcloud.cn
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
 - alterId: 0
   cipher: auto
   name: '🇦🇪 阿联酋 | ARE #1'
-  network: tcp
-  port: 11371
-  server: 151.244.213.42
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #9'
-  network: tcp
-  port: 11371
-  server: 151.244.213.24
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #10'
-  network: tcp
-  port: 1270
-  server: 151.244.213.26
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #11'
-  network: tcp
-  port: 11371
-  server: 151.244.213.33
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #12'
   network: tcp
   port: 11371
   server: 151.244.213.51
@@ -2363,7 +2219,25 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #13'
+  name: '🇧🇷 巴西 | BRA #9'
+  network: tcp
+  port: 11371
+  server: 151.244.213.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇧🇷 巴西 | BRA #10'
+  network: tcp
+  port: 11371
+  server: 151.244.213.42
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇧🇷 巴西 | BRA #11'
   network: tcp
   port: 1270
   server: 151.244.213.53
@@ -2372,7 +2246,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #14'
+  name: '🇧🇷 巴西 | BRA #12'
   network: tcp
   port: 11371
   server: 151.244.213.60
@@ -2381,7 +2255,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #15'
+  name: '🇧🇷 巴西 | BRA #13'
   network: tcp
   port: 1270
   server: 151.244.213.62
@@ -2444,7 +2318,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇮🇹 意大利 | ITA #2'
+  name: '🇮🇹 意大利 | ITA #1'
   network: tcp
   port: 11371
   server: 202.50.253.69
@@ -2470,21 +2344,6 @@ proxies:
   sni: api.push.apple.com
   tls: false
   type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #1'
-  network: tcp
-  port: 443
-  server: specialforces.asia
-  servername: m.zoom.us
-  tls: true
-  type: vless
-  uuid: ced310d4-b55a-484a-a048-7d5151347c55
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-    path: /
 - alterId: 0
   cipher: auto
   name: '🇺🇸 美国 | USA #5'
@@ -2494,15 +2353,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #6'
-  network: tcp
-  port: 55590
-  server: hs.tkgcloud.cn
-  tls: false
-  type: vmess
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
 - name: CA_speednode_0001
   port: 443
   server: 142.44.210.129
@@ -2658,6 +2508,14 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
   udp: true
 - name: NL_speednode_0048
   password: 'null'
@@ -3426,6 +3284,13 @@ proxies:
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -4348,14 +4213,8 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇫🇷 法国 | FRA 2
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_2|2.3MB/s
-  - 🇯🇵JP_1|5.0MB/s
-  - US_speednode_0179
-  - 🇧🇦BA_1|1.0MB/s|P002-260618
-  - 🇫🇮FI_1|1.7MB/s
-  - 🇺🇸US_1|1000KB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - 🇩🇪DE_2|3.5MB/s
   - 🇦🇪 阿联酋 | ARE
   - '🇦🇺 澳大利亚 | AUS #1'
   - 🇧🇷 巴西 | BRA 9
@@ -4363,48 +4222,39 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 11
   - 🇧🇷 巴西 | BRA 12
   - 🇧🇷 巴西 | BRA 13
-  - 🇧🇷 巴西 | BRA 14
-  - 🇧🇷 巴西 | BRA 15
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇫🇷 法国 | FRA
-  - '🇮🇹 意大利 | ITA #1'
-  - 🇮🇹 意大利 | ITA 2
+  - 🇫🇷 法国 | FRA 2
+  - 🇮🇹 意大利 | ITA
   - 🇲🇽 墨西哥 | MEX
-  - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇸🇬 新加坡 | SGP
+  - 🇳🇱 荷兰 | NLD
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇦🇪 阿联酋 | ARE #1'
   - '🇧🇷 巴西 | BRA #9'
   - '🇧🇷 巴西 | BRA #10'
   - '🇧🇷 巴西 | BRA #11'
   - '🇧🇷 巴西 | BRA #12'
   - '🇧🇷 巴西 | BRA #13'
-  - '🇧🇷 巴西 | BRA #14'
-  - '🇧🇷 巴西 | BRA #15'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #8'
-  - '🇮🇹 意大利 | ITA #2'
+  - '🇮🇹 意大利 | ITA #1'
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇸🇬 新加坡 | SGP #1'
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - CA_speednode_0001
   - DE_speednode_0003
   - DE_speednode_0004
@@ -4426,6 +4276,7 @@ proxy-groups:
   - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
+  - JP_speednode_0046
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -4526,6 +4377,7 @@ proxy-groups:
   - SG_speednode_0147
   - SG_speednode_0149
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -4868,14 +4720,8 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇫🇷 法国 | FRA 2
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_2|2.3MB/s
-  - 🇯🇵JP_1|5.0MB/s
-  - US_speednode_0179
-  - 🇧🇦BA_1|1.0MB/s|P002-260618
-  - 🇫🇮FI_1|1.7MB/s
-  - 🇺🇸US_1|1000KB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - 🇩🇪DE_2|3.5MB/s
   - 🇦🇪 阿联酋 | ARE
   - '🇦🇺 澳大利亚 | AUS #1'
   - 🇧🇷 巴西 | BRA 9
@@ -4883,48 +4729,39 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 11
   - 🇧🇷 巴西 | BRA 12
   - 🇧🇷 巴西 | BRA 13
-  - 🇧🇷 巴西 | BRA 14
-  - 🇧🇷 巴西 | BRA 15
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇫🇷 法国 | FRA
-  - '🇮🇹 意大利 | ITA #1'
-  - 🇮🇹 意大利 | ITA 2
+  - 🇫🇷 法国 | FRA 2
+  - 🇮🇹 意大利 | ITA
   - 🇲🇽 墨西哥 | MEX
-  - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇸🇬 新加坡 | SGP
+  - 🇳🇱 荷兰 | NLD
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇦🇪 阿联酋 | ARE #1'
   - '🇧🇷 巴西 | BRA #9'
   - '🇧🇷 巴西 | BRA #10'
   - '🇧🇷 巴西 | BRA #11'
   - '🇧🇷 巴西 | BRA #12'
   - '🇧🇷 巴西 | BRA #13'
-  - '🇧🇷 巴西 | BRA #14'
-  - '🇧🇷 巴西 | BRA #15'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #8'
-  - '🇮🇹 意大利 | ITA #2'
+  - '🇮🇹 意大利 | ITA #1'
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇸🇬 新加坡 | SGP #1'
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - CA_speednode_0001
   - DE_speednode_0003
   - DE_speednode_0004
@@ -4946,6 +4783,7 @@ proxy-groups:
   - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
+  - JP_speednode_0046
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -5046,6 +4884,7 @@ proxy-groups:
   - SG_speednode_0147
   - SG_speednode_0149
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -5388,14 +5227,8 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇫🇷 法国 | FRA 2
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_2|2.3MB/s
-  - 🇯🇵JP_1|5.0MB/s
-  - US_speednode_0179
-  - 🇧🇦BA_1|1.0MB/s|P002-260618
-  - 🇫🇮FI_1|1.7MB/s
-  - 🇺🇸US_1|1000KB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - 🇩🇪DE_2|3.5MB/s
   - 🇦🇪 阿联酋 | ARE
   - '🇦🇺 澳大利亚 | AUS #1'
   - 🇧🇷 巴西 | BRA 9
@@ -5403,48 +5236,39 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 11
   - 🇧🇷 巴西 | BRA 12
   - 🇧🇷 巴西 | BRA 13
-  - 🇧🇷 巴西 | BRA 14
-  - 🇧🇷 巴西 | BRA 15
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇫🇷 法国 | FRA
-  - '🇮🇹 意大利 | ITA #1'
-  - 🇮🇹 意大利 | ITA 2
+  - 🇫🇷 法国 | FRA 2
+  - 🇮🇹 意大利 | ITA
   - 🇲🇽 墨西哥 | MEX
-  - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇸🇬 新加坡 | SGP
+  - 🇳🇱 荷兰 | NLD
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇦🇪 阿联酋 | ARE #1'
   - '🇧🇷 巴西 | BRA #9'
   - '🇧🇷 巴西 | BRA #10'
   - '🇧🇷 巴西 | BRA #11'
   - '🇧🇷 巴西 | BRA #12'
   - '🇧🇷 巴西 | BRA #13'
-  - '🇧🇷 巴西 | BRA #14'
-  - '🇧🇷 巴西 | BRA #15'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #8'
-  - '🇮🇹 意大利 | ITA #2'
+  - '🇮🇹 意大利 | ITA #1'
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇸🇬 新加坡 | SGP #1'
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - CA_speednode_0001
   - DE_speednode_0003
   - DE_speednode_0004
@@ -5466,6 +5290,7 @@ proxy-groups:
   - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
+  - JP_speednode_0046
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -5566,6 +5391,7 @@ proxy-groups:
   - SG_speednode_0147
   - SG_speednode_0149
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -5946,14 +5772,8 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇫🇷 法国 | FRA 2
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_2|2.3MB/s
-  - 🇯🇵JP_1|5.0MB/s
-  - US_speednode_0179
-  - 🇧🇦BA_1|1.0MB/s|P002-260618
-  - 🇫🇮FI_1|1.7MB/s
-  - 🇺🇸US_1|1000KB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - 🇩🇪DE_2|3.5MB/s
   - 🇦🇪 阿联酋 | ARE
   - '🇦🇺 澳大利亚 | AUS #1'
   - 🇧🇷 巴西 | BRA 9
@@ -5961,47 +5781,39 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 11
   - 🇧🇷 巴西 | BRA 12
   - 🇧🇷 巴西 | BRA 13
-  - 🇧🇷 巴西 | BRA 14
-  - 🇧🇷 巴西 | BRA 15
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇫🇷 法国 | FRA
-  - '🇮🇹 意大利 | ITA #1'
-  - 🇮🇹 意大利 | ITA 2
+  - 🇫🇷 法国 | FRA 2
+  - 🇮🇹 意大利 | ITA
   - 🇲🇽 墨西哥 | MEX
-  - 🇸🇬 新加坡 | SGP
+  - 🇳🇱 荷兰 | NLD
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇦🇪 阿联酋 | ARE #1'
   - '🇧🇷 巴西 | BRA #9'
   - '🇧🇷 巴西 | BRA #10'
   - '🇧🇷 巴西 | BRA #11'
   - '🇧🇷 巴西 | BRA #12'
   - '🇧🇷 巴西 | BRA #13'
-  - '🇧🇷 巴西 | BRA #14'
-  - '🇧🇷 巴西 | BRA #15'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #8'
-  - '🇮🇹 意大利 | ITA #2'
+  - '🇮🇹 意大利 | ITA #1'
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇸🇬 新加坡 | SGP #1'
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - CA_speednode_0001
   - DE_speednode_0003
   - DE_speednode_0004
@@ -6023,6 +5835,7 @@ proxy-groups:
   - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
+  - JP_speednode_0046
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -6123,6 +5936,7 @@ proxy-groups:
   - SG_speednode_0147
   - SG_speednode_0149
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -6461,14 +6275,8 @@ proxy-groups:
   - 台湾1|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇫🇷 法国 | FRA 2
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_2|2.3MB/s
-  - 🇯🇵JP_1|5.0MB/s
-  - US_speednode_0179
-  - 🇧🇦BA_1|1.0MB/s|P002-260618
-  - 🇫🇮FI_1|1.7MB/s
-  - 🇺🇸US_1|1000KB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - 🇩🇪DE_2|3.5MB/s
   - 🇦🇪 阿联酋 | ARE
   - '🇦🇺 澳大利亚 | AUS #1'
   - 🇧🇷 巴西 | BRA 9
@@ -6476,47 +6284,39 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 11
   - 🇧🇷 巴西 | BRA 12
   - 🇧🇷 巴西 | BRA 13
-  - 🇧🇷 巴西 | BRA 14
-  - 🇧🇷 巴西 | BRA 15
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇫🇷 法国 | FRA
-  - '🇮🇹 意大利 | ITA #1'
-  - 🇮🇹 意大利 | ITA 2
+  - 🇫🇷 法国 | FRA 2
+  - 🇮🇹 意大利 | ITA
   - 🇲🇽 墨西哥 | MEX
-  - 🇸🇬 新加坡 | SGP
+  - 🇳🇱 荷兰 | NLD
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇦🇪 阿联酋 | ARE #1'
   - '🇧🇷 巴西 | BRA #9'
   - '🇧🇷 巴西 | BRA #10'
   - '🇧🇷 巴西 | BRA #11'
   - '🇧🇷 巴西 | BRA #12'
   - '🇧🇷 巴西 | BRA #13'
-  - '🇧🇷 巴西 | BRA #14'
-  - '🇧🇷 巴西 | BRA #15'
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
   - '🇩🇪 德国 | DEU #6'
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #8'
-  - '🇮🇹 意大利 | ITA #2'
+  - '🇮🇹 意大利 | ITA #1'
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇸🇬 新加坡 | SGP #1'
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - CA_speednode_0001
   - DE_speednode_0003
   - DE_speednode_0004
@@ -6538,6 +6338,7 @@ proxy-groups:
   - FR_speednode_0021
   - GB_speednode_0028
   - IR_speednode_0034
+  - JP_speednode_0046
   - NL_speednode_0048
   - NL_speednode_0049
   - NL_speednode_0050
@@ -6638,6 +6439,7 @@ proxy-groups:
   - SG_speednode_0147
   - SG_speednode_0149
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -6745,7 +6547,8 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
-  - 🇯🇵JP_1|5.0MB/s
+  - 🇯🇵JP_1|4.7MB/s
+  - JP_speednode_0046
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -6766,15 +6569,13 @@ proxy-groups:
   - 🇺🇸 美国5|@ripaojiedian
   - 美国5|@ripaojiedian
   - 美国4|@ripaojiedian
-  - 🇺🇸US_1|1000KB/s
   - '🇺🇸 美国 | USA #1'
   - '🇺🇸 美国 | USA #2'
   - '🇺🇸 美国 | USA #3'
   - 🇺🇸 美国 | USA 5
-  - 🇺🇸 美国 | USA 6
   - '🇺🇸 美国 | USA #5'
-  - '🇺🇸 美国 | USA #6'
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0184
   - US_speednode_0185
   - US_speednode_0186
@@ -6917,8 +6718,8 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-  - 🇫🇷 法国 | FRA 2
   - 🇫🇷 法国 | FRA
+  - 🇫🇷 法国 | FRA 2
   - FR_speednode_0016
   - FR_speednode_0017
   - FR_speednode_0018
@@ -6952,8 +6753,6 @@ proxy-groups:
   - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇸🇬 新加坡|@ripaojiedian 2
-  - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #1'
   - SG_speednode_0125
   - SG_speednode_0126
   - SG_speednode_0127
@@ -7013,7 +6812,6 @@ proxy-groups:
   name: 🇷🇺 俄罗斯
   proxies:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
-  - '🇷🇺 俄罗斯 | RUS #1'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7027,15 +6825,13 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
   - JP_speednode_0047
-  - 🇩🇪DE_2|2.3MB/s
-  - US_speednode_0179
+  - 🇩🇪DE_2|3.5MB/s
   - 🇩🇪 德国 | DEU 3
   - 🇩🇪 德国 | DEU 4
   - 🇩🇪 德国 | DEU 5
   - 🇩🇪 德国 | DEU 6
   - 🇩🇪 德国 | DEU 7
   - 🇩🇪 德国 | DEU 8
-  - JP_speednode_0046
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
   - '🇩🇪 德国 | DEU #5'
