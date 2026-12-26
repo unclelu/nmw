@@ -182,11 +182,12 @@ proxies:
       Host: xstack.mahanfixe.workers.dev
     path: /xiron
 - cipher: aes-256-gcm
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
+  name: 🇸🇬 新加坡2|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -211,6 +212,45 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡|@ripaojiedian 2
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: SG_speednode_0139
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_3|1.5MB/s
+  password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  type: socks5
+  username: usereb7d
+- name: 🇸🇬SG_4|2.3MB/s
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -309,13 +349,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0139
-  port: 443
-  server: 154.26.138.186
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0140
   port: 443
   server: 154.26.139.23
@@ -368,13 +401,6 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
