@@ -80,3 +80,10 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇷 法国 | FRA
+  password: rvwD6ST56X0IqCVxinkkz7
+  port: 22
+  server: 54.36.209.221
+  type: ss
+  udp: true
