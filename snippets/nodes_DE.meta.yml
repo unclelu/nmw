@@ -105,9 +105,9 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 2
+  name: 🇩🇪 德国 | DEU 5
   port: 1270
-  server: 64.204.147.251
+  server: 82.153.62.44
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -116,9 +116,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 8
+  name: 🇩🇪 德国 | DEU 6
   port: 1270
-  server: 64.204.147.53
+  server: 64.204.147.161
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -138,7 +138,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_8|2.6MB/s
+  name: 🇩🇪DE_6|1.1MB/s
   network: tcp
   port: 1270
   server: 64.204.147.161
@@ -149,12 +149,25 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: 🇩🇪DE_9|1.1MB/s
+  name: 🇩🇪DE_7|3.3MB/s
   network: tcp
   port: 1270
-  server: 82.153.62.44
+  server: 151.242.31.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪DE_8|3.3MB/s
+  network: tcp
+  port: 1270
+  server: 64.204.147.89
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -169,42 +182,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_11|3.3MB/s
-  port: 1270
-  server: 64.204.147.89
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_12|1.8MB/s
-  port: 1270
-  server: 64.204.147.161
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪DE_13|1.7MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0179
   port: 443
   server: 172.64.68.89
@@ -214,34 +191,41 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_16|2.5MB/s
+  name: 🇩🇪DE_11|2.4MB/s
+  network: tcp
   port: 1270
-  server: 64.204.147.161
-  servername: 64.204.147.161
-  skip-cert-verify: true
+  server: 136.176.125.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_17|1.8MB/s
+  name: 🇩🇪DE_12|3.1MB/s
+  network: tcp
   port: 1270
-  server: 64.204.147.89
-  servername: 64.204.147.89
+  server: 151.242.31.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 2
+  port: 1270
+  server: 64.204.147.251
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪DE_18|3.2MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 4
@@ -255,20 +239,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 5
+  name: 🇩🇪 德国 | DEU 8
   port: 1270
-  server: 82.153.62.44
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 1270
-  server: 64.204.147.161
+  server: 64.204.147.53
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -374,6 +347,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: DE_speednode_0004
   port: 443
   server: 193.233.75.115

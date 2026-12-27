@@ -118,24 +118,14 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- name: FR_speednode_0020
+- name: 🇫🇷FR_4|4.1MB/s
+  password: 'null'
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  auth_str: github.com/Alvin9999-newpac/fanqiang
-  down: 20
-  name: 🇫🇷FR_4|1.3MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: 20
+  username: 'null'
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -148,6 +138,13 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 11
+- name: FR_speednode_0016
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: FR_speednode_0017
   password: None
   port: 23856
@@ -168,6 +165,13 @@ proxies:
 - name: FR_speednode_0019
   port: 19362
   server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0020
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http

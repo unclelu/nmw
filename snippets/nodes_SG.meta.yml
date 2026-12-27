@@ -215,6 +215,26 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇸🇬SG_2|1.1MB/s
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- down: ''
+  fingerprint: ''
+  name: 🇸🇬SG_3|3.3MB/s
+  obfs: salamander
+  obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+  password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  port: 443
+  server: 66.42.62.253
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: hysteria2
+  up: ''
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137

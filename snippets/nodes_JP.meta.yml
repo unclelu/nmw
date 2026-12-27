@@ -125,15 +125,12 @@ proxies:
   port: 5555
   server: 8.216.17.189
   type: ss
-- name: 🇯🇵JP_1|2.9MB/s|R002-260618
-  password: EGJDy5Kg
+- name: 🇯🇵JP_1|1.5MB/s
+  password: J5rM2xL9
   port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
+  server: 103.248.150.238
   type: socks5
-  udp: true
-  username: paZFN3JA
-  x-toolall-mihomo: true
+  username: tB4vN7qP
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
