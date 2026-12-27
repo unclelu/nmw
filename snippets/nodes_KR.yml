@@ -1,5 +1,5 @@
 proxies:
-- name: 🇰🇷 韩国 | KOR 2
+- name: '🇰🇷 韩国 | KOR #2'
   password: 31591f6d-a620-4d78-80c1-a2c1625f8192
   port: 443
   server: 43.200.1.210
@@ -8,7 +8,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇰🇷 韩国 | KOR 3
+  name: '🇰🇷 韩国 | KOR #3'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
   server: 54.180.230.15

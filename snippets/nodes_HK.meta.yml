@@ -29,10 +29,3 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- name: 🇭🇰HK_1|5.3MB/s
-  password: '111'
-  port: 11310
-  server: 47.76.229.132
-  skip-cert-verify: true
-  type: socks5
-  username: '111'

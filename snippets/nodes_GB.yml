@@ -84,6 +84,12 @@ proxies:
   server: 141.98.101.181
   type: ss
 - cipher: aes-128-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+- cipher: aes-128-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-7957...
   password: shadowsocks
   port: 443
@@ -95,10 +101,3 @@ proxies:
   port: 443
   server: 141.98.101.179
   type: ss
-- name: 🇬🇧[www.v2nodes.com] trojan-GB-...
-  password: e2f2d48f-de70-4854-a877-61accde2ede8
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
