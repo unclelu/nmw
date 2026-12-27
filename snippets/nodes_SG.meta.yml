@@ -229,44 +229,6 @@ proxies:
   server: 91.124.168.9
   type: ss
   udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 2053
-  server: 217.142.185.237
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  ws-opts:
-    headers:
-      Host: 217.142.185.237
-    path: /
-- name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  port: 443
-  server: 213.35.126.38
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  ws-opts:
-    headers:
-      Host: 213.35.126.38
-    path: /
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -358,6 +320,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0139
   port: 443
   server: 154.26.138.186
@@ -417,6 +386,13 @@ proxies:
 - name: SG_speednode_0147
   port: 443
   server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
