@@ -125,9 +125,16 @@ proxies:
   port: 5555
   server: 8.216.17.189
   type: ss
-- name: 🇯🇵JP_1|4.7MB/s
+- name: 🇯🇵JP_1|4.8MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
+- cipher: aes-256-gcm
+  name: '🇳🇬 尼日利亚 | NGA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.57.98.9
+  type: ss
+  udp: true
