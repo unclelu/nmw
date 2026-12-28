@@ -1326,7 +1326,6 @@ rules:
 - DOMAIN-SUFFIX,ads.cup.com.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,ads.finance.yahoo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,ads.games.laohu.com,⛔ 广告拦截
-- DOMAIN-SUFFIX,ads.google.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,ads.huan.tv,⛔ 广告拦截
 - DOMAIN-SUFFIX,ads.huantest.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,ads.huawei.com,⛔ 广告拦截
@@ -1380,7 +1379,6 @@ rules:
 - DOMAIN-SUFFIX,adse.wsa.ximalaya.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adse.ximalaya.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adsebs.ximalaya.com,⛔ 广告拦截
-- DOMAIN-SUFFIX,adsense.google.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,adserv.ontek.com.tr,⛔ 广告拦截
 - DOMAIN-SUFFIX,adserver.html.it,⛔ 广告拦截
 - DOMAIN-SUFFIX,adservice.aiyouaiyou.cn,⛔ 广告拦截
@@ -1563,6 +1561,7 @@ rules:
 - DOMAIN-SUFFIX,analytics.rayjump.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,analytics.s3.amazonaws.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,analytics.tiktok.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,analytics.us.tiktok.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,analytics.woozooo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,analytics.yahoo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,analyticsengine.s3.amazonaws.com,⛔ 广告拦截
