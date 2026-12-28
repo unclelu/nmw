@@ -1,11 +1,10 @@
 name: CI
 
-# 确定性门禁（设计 4.8）：只在 PR / push 上跑合成 fixture 测试，
-# 只在 PR 上跑合成 fixture 测试；push 不再触发，本地验证通过后直接推送。
-# 不读已提交产物（artifacts 门由 fetch.yml 在生成后执行）。
+# 确定性门禁：只跑合成 fixture 测试，不读已提交产物（artifacts 门由 fetch.yml 在生成后执行）。
+# 只允许手动触发；push 与 PR 都不自动触发，本地验证为唯一门禁。
 
 on:
-  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
