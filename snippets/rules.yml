@@ -1405,6 +1405,7 @@ rules:
 - DOMAIN-SUFFIX,adstats.tencentmusic.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adstore-1252524079.file.myqcloud.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adstore-index-1252524079.file.myqcloud.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,adstrategy.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adstudio-assets.scdn.co,⛔ 广告拦截
 - DOMAIN-SUFFIX,adt.xdrig.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,adtago.s3.amazonaws.com,⛔ 广告拦截
@@ -1842,7 +1843,6 @@ rules:
 - DOMAIN-SUFFIX,bistoury55.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,biuisz9ss.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,biz.gexing.com,⛔ 广告拦截
-- DOMAIN-SUFFIX,biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bj-td-menta-01-callback.advlion.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bj.ad.track.66mobi.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bj8g3fso1i.com,⛔ 广告拦截
@@ -1888,6 +1888,7 @@ rules:
 - DOMAIN-SUFFIX,bookshelf07.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,boost-cmp.hismarttv.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bootpreload.uve.weibo.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,bootrealtime.uve.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,boraerzutd.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,borh1pxlp.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bowo666.com,⛔ 广告拦截
@@ -1902,6 +1903,7 @@ rules:
 - DOMAIN-SUFFIX,branch20.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,brand.oceanengine.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,brandadsstatic.vivo.com.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,brandvideo.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,brb3mb25zg.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,bridge32.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,briefcase95.com,⛔ 广告拦截
@@ -2105,6 +2107,7 @@ rules:
 - DOMAIN-SUFFIX,cgcg01071ht.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,cgcg01080ht.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,cgihh.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,cheka.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,chemist68.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,chengzijianzhan.cc,⛔ 广告拦截
 - DOMAIN-SUFFIX,chengzijianzhan.cn,⛔ 广告拦截
@@ -3734,6 +3737,7 @@ rules:
 - DOMAIN-SUFFIX,kab201k0xs.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,kaboodle49.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,kacq.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,kadmimage.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,kagxyvk.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,kasgnh7xwl.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,kavxx.com,⛔ 广告拦截
@@ -4713,6 +4717,8 @@ rules:
 - DOMAIN-SUFFIX,prankubg.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,pre-sdk-config.alibaba-inc.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,precipice55.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,preload-click.uve.weibo.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,preload-impression.uve.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,prelude69.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,prescription55.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,prescription64.com,⛔ 广告拦截
@@ -5194,14 +5200,18 @@ rules:
 - DOMAIN-SUFFIX,sdk.hzzfcm.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdk.markmedia.com.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdk.mobads.adwangmai.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,sdkaction.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkapi.richmob.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkapp.uve.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkauth.hpplay.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,sdkclick.biz.weibo.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,sdkclick.uve.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkconf.adbiding.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkconf.avlyun.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkconfig.ad.intl.xiaomi.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com.mshome.net,⛔ 广告拦截
+- DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdnc.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,sdownload.stargame.com,⛔ 广告拦截
@@ -5549,6 +5559,7 @@ rules:
 - DOMAIN-SUFFIX,tobapplog.ctobsnssdk.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,tobjobbnmi.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,toblog.ctobsnssdk.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,toblog.volceapplog.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,tocologist44.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,tofqldmutnvdda.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,tomharrph.com,⛔ 广告拦截
@@ -5983,6 +5994,7 @@ rules:
 - DOMAIN-SUFFIX,vqnvib2h7e.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vrufe4ikql.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vrzuhj.icu,⛔ 广告拦截
+- DOMAIN-SUFFIX,vs.biz.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vsbdvf.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,vsr4jyjpzb.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vtc3rlbjj.com,⛔ 广告拦截
@@ -6091,6 +6103,8 @@ rules:
 - DOMAIN-SUFFIX,waulzelnvh.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,wazqifq.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,wb7i614qen.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,wbapp.mobile.sina.cn,⛔ 广告拦截
+- DOMAIN-SUFFIX,wbapp.uve.weibo.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,wbkar038r.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,wbmbr16tt.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,wbraekvint.com,⛔ 广告拦截

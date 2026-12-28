@@ -128,6 +128,20 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- name: 🇯🇵JP_2|1.2MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇯🇵JP_3|1.8MB/s
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  type: socks5
+  username: x0dM1dTw
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
