@@ -21,13 +21,6 @@ proxies:
   type: vless
   udp: true
   uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-- name: 🇭🇰HK_1|1.3MB/s
-  password: admin
-  port: 8899
-  server: 47.242.19.215
-  skip-cert-verify: true
-  type: socks5
-  username: admin
 - client-fingerprint: chrome
   name: '🇭🇰 香港 | HKG #1'
   network: ws

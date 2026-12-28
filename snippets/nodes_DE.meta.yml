@@ -26,11 +26,11 @@ proxies:
   tls: true
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- cipher: chacha20-ietf-poly1305
+- cipher: 2022-blake3-aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  password: YxcLKKJQXxQYojaF
-  port: 22
-  server: 185.184.128.1
+  password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:CMBMnSP+DiD1uWnX5YetmRLXHuwz5p0vJ5iZTEOjnZM=
+  port: 55315
+  server: dc.goharirad.sbs
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
@@ -66,26 +66,13 @@ proxies:
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.18
+  server: 82.153.62.99
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 64.204.147.216
-  type: ss
-- cipher: aes-256-gcm
-  name: 德国|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.117
+  server: 82.153.62.18
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -103,6 +90,35 @@ proxies:
   type: vless
   udp: true
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
+- cipher: aes-256-gcm
+  name: 德国|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 5
+  port: 11371
+  server: 151.242.31.177
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 7
+  port: 1270
+  server: 64.204.147.233
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 8
@@ -125,50 +141,26 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_3|3.0MB/s
-  network: tcp
-  port: 1270
-  server: 64.204.147.98
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_4|1.8MB/s
-  network: tcp
-  port: 1270
-  server: 64.204.147.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0006
+- name: 🇩🇪DE_5|3.1MB/s
   password: None
   port: 443
-  server: 193.233.75.115
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0009
-  port: 9002
-  server: 158.173.154.2
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_6|3.0MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: DE_speednode_0003
+  port: 443
+  server: 159.69.94.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -180,44 +172,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- client-fingerprint: chrome
-  encryption: none
-  http-opts:
-    headers:
-      Host:
-      - /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    path:
-    - /
-  name: 🇩🇪DE_9|1.6MB/s
-  network: http
-  port: 8080
-  server: inexall.cloudvipgamefall.ir
-  servername: newnexip1.nexvpnfun.com
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 6fcb2fa4-daf7-42d0-ba5b-9158dc06646d
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: 🇩🇪DE_10|2.4MB/s
-  network: xhttp
-  port: 443
-  server: 167.82.66.22
-  servername: cdn.akamai.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 56b7e775-9797-4b72-b89c-f3dbf9db8c81
-  xhttp-opts:
-    host: gage.global.ssl.fastly.net
-    mode: auto
-    path: /
-  xudp: true
-- name: 🇩🇪DE_11|2.4MB/s
+- name: 🇩🇪DE_10|1.4MB/s
   password: 'null'
   port: 9002
   server: 158.173.154.3
@@ -278,31 +240,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 5
-  port: 11371
-  server: 151.242.31.177
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇩🇪 德国 | DEU 6
   port: 1270
   server: 64.204.147.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 7
-  port: 1270
-  server: 64.204.147.233
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -393,14 +333,22 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: DE_speednode_0003
+- name: DE_speednode_0004
   port: 443
-  server: 159.69.94.125
+  server: 193.233.75.115
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DE_speednode_0004
+- name: DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0006
+  password: None
   port: 443
   server: 193.233.75.115
   skip-cert-verify: true

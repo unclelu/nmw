@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   network: tcp
   port: 443
   reality-opts:
@@ -18,7 +18,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   network: grpc
   port: 48115
   server: 138.124.86.230
