@@ -1,7 +1,9 @@
 """Naming, grouping, invariants and artifacts for verified probe output."""
 
 import hashlib
+import logging
 from collections.abc import Mapping, Sequence
+from dataclasses import dataclass
 from typing import Any
 
 from nomorewalls.classify.grouping import fallback_group, url_test_group
@@ -12,6 +14,7 @@ from nomorewalls.domain.constants import (
     AI_STABLE_GROUP_NAME,
     BUILTIN_POLICIES,
     REGION_GROUP_NAME,
+    REJECT_POLICY,
 )
 from nomorewalls.domain.identity import identity_key
 from nomorewalls.infra.encoding import b64encodes
@@ -24,6 +27,8 @@ __all__ = [
     "AI_GROUP_NAME",
     "AI_STABLE_GROUP_NAME",
     "FULL_GROUP_PREFIXES",
+    "GroupExpectation",
+    "InvariantError",
     "OTHER_GROUP_NAME",
     "OUTPUT_CLASH",
     "OUTPUT_META",
@@ -35,6 +40,7 @@ __all__ = [
     "build_names",
     "build_probe_artifacts",
     "build_probe_configs",
+    "build_probe_configs_with_expectations",
     "clash_eligible",
     "filter_clash_indices",
     "rebuild_groups",
@@ -44,9 +50,9 @@ __all__ = [
     "build_txt",
 ]
 
-UNKNOWN_GROUP_NAME = "\U0001F310 未知归属"
-OTHER_GROUP_NAME = "\U0001F310 其他地区"
-FULL_GROUP_PREFIXES = ("\u267B", "\U0001F530", "\u2705")
+UNKNOWN_GROUP_NAME = "\U0001f310 未知归属"
+OTHER_GROUP_NAME = "\U0001f310 其他地区"
+FULL_GROUP_PREFIXES = ("\u267b", "\U0001f530", "\u2705")
 
 OUTPUT_META = "list.verified.meta.yml"
 OUTPUT_CLASH = "list.verified.yml"
@@ -61,7 +67,24 @@ _FULL_GROUP_PREFIXES = FULL_GROUP_PREFIXES
 
 Entry = tuple[Mapping[str, Any], Attribution, str]
 
-_LEGACY_TW_GROUP_NAME = "\U0001F1F9\U0001F1FC 台湾"
+logger = logging.getLogger(__name__)
+
+
+class InvariantError(Exception):
+    """A built artifact violated the recorded group expectations."""
+
+
+@dataclass(frozen=True)
+class GroupExpectation:
+    """Members a group must contain, recorded while the group is built."""
+
+    version: str
+    name: str
+    kind: str
+    members: tuple[str, ...]
+
+
+_LEGACY_TW_GROUP_NAME = "\U0001f1f9\U0001f1fc 台湾"
 
 
 def _opts(data: Mapping[str, Any], key: str) -> Mapping[str, Any]:
@@ -135,13 +158,9 @@ def _sort_tiebreak_key(data: Mapping[str, Any]) -> str:
     return hashlib.sha256(hashstr.encode("utf-8")).hexdigest()
 
 
-def build_names(
-    nodes: Sequence[Mapping[str, Any]], attributions: Sequence[Attribution]
-) -> list[str]:
+def build_names(nodes: Sequence[Mapping[str, Any]], attributions: Sequence[Attribution]) -> list[str]:
     if len(nodes) != len(attributions):
-        raise ValueError(
-            f"nodes/attributions length mismatch: {len(nodes)} != {len(attributions)}"
-        )
+        raise ValueError(f"nodes/attributions length mismatch: {len(nodes)} != {len(attributions)}")
     order = sorted(
         range(len(nodes)),
         key=lambda i: (
@@ -162,21 +181,17 @@ def build_names(
         counters[code] = counters.get(code, 0) + 1
         number = counters[code]
         if attr.source == "unknown" or code is None:
-            names[idx] = f"\U0001F310 未知-{number:03d}\u00B7未测"
+            names[idx] = f"\U0001f310 未知-{number:03d}\u00b7未测"
         elif attr.source == "exit":
             names[idx] = f"{countries.flag_for(code)} {countries.name_zh_for(code)}-{number:03d}"
         else:
-            names[idx] = (
-                f"{countries.flag_for(code)} {countries.name_zh_for(code)}-{number:03d}\u00B7未测"
-            )
+            names[idx] = f"{countries.flag_for(code)} {countries.name_zh_for(code)}-{number:03d}\u00b7未测"
         if names[idx].endswith("-"):
             names[idx] = names[idx].rstrip("-")
     return names
 
 
-def rename_nodes(
-    nodes: Sequence[Mapping[str, Any]], new_names: Sequence[str]
-) -> list[dict[str, Any]]:
+def rename_nodes(nodes: Sequence[Mapping[str, Any]], new_names: Sequence[str]) -> list[dict[str, Any]]:
     if len(nodes) != len(new_names):
         raise ValueError(f"nodes/names length mismatch: {len(nodes)} != {len(new_names)}")
     return [{**node, "name": new_names[i]} for i, node in enumerate(nodes)]
@@ -191,7 +206,10 @@ def filter_clash_indices(nodes: Sequence[Mapping[str, Any]]) -> list[int]:
 
 
 def _threshold(settings: Any) -> int:
-    return int(getattr(settings, "min_country_group_size", 3) or 3) if settings else 3
+    if not settings:
+        return 3
+    value = getattr(settings, "min_country_group_size", 3)
+    return 3 if value is None else int(value)
 
 
 def _code_counts(entries: Sequence[Entry]) -> dict[str | None, int]:
@@ -209,9 +227,7 @@ def _disp_for_code(code: str | None, code_counts: Mapping[str | None, int], thre
     return OTHER_GROUP_NAME
 
 
-def build_country_groups(
-    entries: Sequence[Entry], settings: Settings | Any
-) -> list[dict[str, Any]]:
+def build_country_groups(entries: Sequence[Entry], settings: Settings | Any) -> list[dict[str, Any]]:
     threshold = _threshold(settings)
     excluded = set(getattr(settings, "probe_ai_excluded_countries", ()) or ())
     members: dict[str, list[str]] = {}
@@ -236,53 +252,57 @@ def build_country_groups(
     if unknown_names:
         country_groups.append(url_test_group({}, UNKNOWN_GROUP_NAME, unknown_names))
     ai_members = [
-        name
-        for _n, attr, name in entries
-        if attr.country_code is not None and attr.country_code not in excluded
-    ] or ["REJECT"]
+        name for _n, attr, name in entries if attr.country_code is not None and attr.country_code not in excluded
+    ] or [REJECT_POLICY]
     ai_group = url_test_group({}, AI_GROUP_NAME, ai_members)
     ai_stable_group = fallback_group({}, AI_STABLE_GROUP_NAME, ai_members)
     return [ai_group, ai_stable_group, *country_groups]
 
 
-def rebuild_groups(
+def _rebuild_groups_with_expectations(
     skeleton_groups: Sequence[Mapping[str, Any]],
     entries: Sequence[Entry],
     version_indices: Sequence[int],
     settings: Settings | Any,
-) -> list[dict[str, Any]]:
+) -> tuple[list[dict[str, Any]], list[tuple[str, str, tuple[str, ...]]]]:
     threshold = _threshold(settings)
     version_entries = [entries[i] for i in version_indices]
-    version_index_set = set(version_indices)
     generated = build_country_groups(version_entries, settings)
     ai_generated = next(group for group in generated if group["name"] == AI_GROUP_NAME)
-    ai_stable_generated = next(
-        group for group in generated if group["name"] == AI_STABLE_GROUP_NAME
-    )
-    country_generated = [
-        group
-        for group in generated
-        if group["name"] not in (AI_GROUP_NAME, AI_STABLE_GROUP_NAME)
-    ]
+    ai_stable_generated = next(group for group in generated if group["name"] == AI_STABLE_GROUP_NAME)
+    country_generated = [group for group in generated if group["name"] not in (AI_GROUP_NAME, AI_STABLE_GROUP_NAME)]
     country_names = [str(group["name"]) for group in country_generated]
     country_name_set = set(country_names)
     counts = _code_counts(version_entries)
-    small_codes = {
-        code
-        for code, count in counts.items()
-        if code is not None and count < threshold
-    }
+    small_codes = {code for code, count in counts.items() if code is not None and count < threshold}
     region_members = [AI_GROUP_NAME, AI_STABLE_GROUP_NAME, *country_names]
     version_new_names = [entry[2] for entry in version_entries]
+    expectations: list[tuple[str, str, tuple[str, ...]]] = []
     reverse = countries.reverse_code_map()
+    # The old-name index only registers nodes inside this version subset.
+    # Registering the full entry set instead made a same-named twin outside
+    # the subset steal the mapping (or drop the member entirely), and made
+    # two in-subset twins silently resolve to the first one. Ambiguous old
+    # names are counted, warned about, and dropped from the index.
     old_name_index: dict[str, int] = {}
-    for idx, entry in enumerate(entries):
-        old_name = entry[0].get("name")
-        if isinstance(old_name, str) and old_name not in old_name_index:
+    ambiguous_old_names: dict[str, int] = {}
+    for idx in version_indices:
+        old_name = entries[idx][0].get("name")
+        if not isinstance(old_name, str):
+            continue
+        if old_name in old_name_index:
+            ambiguous_old_names[old_name] = ambiguous_old_names.get(old_name, 0) + 1
+        else:
             old_name_index[old_name] = idx
-    by_name: dict[Any, Mapping[str, Any]] = {
-        group.get("name"): group for group in skeleton_groups
-    }
+    for old_name in ambiguous_old_names:
+        old_name_index.pop(old_name, None)
+    if ambiguous_old_names:
+        logger.warning(
+            "旧名映射重名 %d 组（%s），相关成员引用已丢弃",
+            len(ambiguous_old_names),
+            ambiguous_old_names,
+        )
+    by_name: dict[Any, Mapping[str, Any]] = {group.get("name"): group for group in skeleton_groups}
     discard = set(reverse) | {UNKNOWN_GROUP_NAME, OTHER_GROUP_NAME, AI_GROUP_NAME, AI_STABLE_GROUP_NAME}
     functional: list[dict[str, Any]] = []
     for group in skeleton_groups:
@@ -291,15 +311,17 @@ def rebuild_groups(
             continue
         if name == REGION_GROUP_NAME:
             functional.append({**group, "proxies": list(region_members)})
+            expectations.append((REGION_GROUP_NAME, "region", tuple(region_members)))
         elif isinstance(name, str) and name.startswith(FULL_GROUP_PREFIXES):
             functional.append({**group, "proxies": list(version_new_names)})
+            expectations.append((name, "functional", tuple(version_new_names)))
         else:
             mapped: list[Any] = []
             for member in group.get("proxies") or []:
-                if isinstance(member, str) and member in old_name_index:
-                    idx = old_name_index[member]
-                    if idx in version_index_set:
-                        mapped.append(entries[idx][2])
+                if isinstance(member, str) and member in ambiguous_old_names:
+                    continue  # ambiguous old name: drop instead of guessing
+                elif isinstance(member, str) and member in old_name_index:
+                    mapped.append(entries[old_name_index[member]][2])
                 elif isinstance(member, str) and member in reverse:
                     code = reverse[member]
                     new_disp = countries.group_name(code)
@@ -309,6 +331,13 @@ def rebuild_groups(
                         mapped.append(OTHER_GROUP_NAME)
                 else:
                     mapped.append(member)
+            expectations.append(
+                (
+                    name if isinstance(name, str) else str(name),
+                    "functional",
+                    tuple(str(member) for member in mapped),
+                )
+            )
             functional.append({**group, "proxies": mapped})
     region_idx = next(
         (i for i, group in enumerate(functional) if group.get("name") == REGION_GROUP_NAME),
@@ -333,7 +362,33 @@ def rebuild_groups(
         ai_group: dict[str, Any] = {**ai_skeleton, "proxies": list(ai_generated["proxies"])}
     else:
         ai_group = ai_generated
-    return [*functional, ai_group, ai_stable_generated, *country_generated]
+    expectations.append((AI_GROUP_NAME, "ai", tuple(str(p) for p in ai_group.get("proxies") or [])))
+    expectations.append(
+        (
+            AI_STABLE_GROUP_NAME,
+            "ai_stable",
+            tuple(str(p) for p in ai_stable_generated.get("proxies") or []),
+        )
+    )
+    for country_group in country_generated:
+        expectations.append(
+            (
+                str(country_group.get("name")),
+                "country",
+                tuple(str(p) for p in country_group.get("proxies") or []),
+            )
+        )
+    return [*functional, ai_group, ai_stable_generated, *country_generated], expectations
+
+
+def rebuild_groups(
+    skeleton_groups: Sequence[Mapping[str, Any]],
+    entries: Sequence[Entry],
+    version_indices: Sequence[int],
+    settings: Settings | Any,
+) -> list[dict[str, Any]]:
+    groups, _expectations = _rebuild_groups_with_expectations(skeleton_groups, entries, version_indices, settings)
+    return groups
 
 
 def rule_target(rule: str) -> str:
@@ -345,6 +400,34 @@ def rule_target(rule: str) -> str:
     return fields[2] if len(fields) >= 3 else ""
 
 
+def _check_group_expectations(
+    label: str,
+    groups: Sequence[Mapping[str, Any]],
+    expectations: Sequence[GroupExpectation],
+) -> None:
+    seen: set[Any] = set()
+    for group in groups:
+        group_name = group.get("name")
+        if group_name in seen:
+            raise InvariantError(f"产物不变量违背: {label} 组名重复: {group_name!r}")
+        seen.add(group_name)
+    expected_names = {exp.name for exp in expectations}
+    extra = sorted(str(name) for name in seen - expected_names)
+    if extra:
+        raise InvariantError(f"产物不变量违背: {label} 出现期望之外的组: {extra}")
+    by_name: dict[Any, Mapping[str, Any]] = {group.get("name"): group for group in groups}
+    for exp in expectations:
+        group = by_name.get(exp.name)
+        if group is None:
+            raise InvariantError(f"产物不变量违背: {label} 缺少{exp.kind}组 {exp.name!r}")
+        members = list(group.get("proxies") or [])
+        if list(members) != list(exp.members):
+            raise InvariantError(
+                f"产物不变量违背: {label} {exp.kind}组 {exp.name!r} 成员与构建期望不一致: "
+                f"期望 {sorted(exp.members)} 实际 {sorted(str(m) for m in members)}"
+            )
+
+
 def assert_invariants(
     meta_cfg: Mapping[str, Any],
     clash_cfg: Mapping[str, Any],
@@ -352,17 +435,18 @@ def assert_invariants(
     names: Sequence[str],
     clash_indices: Sequence[int],
     settings: Settings | Any = None,
+    expectations: Sequence[GroupExpectation] | None = None,
 ) -> None:
     threshold = _threshold(settings)
     # 1: source counts
     exit_count = sum(1 for _n, attr, _nm in entries if attr.source == "exit")
     server_count = sum(1 for _n, attr, _nm in entries if attr.source == "server")
     unknown_count = sum(1 for _n, attr, _nm in entries if attr.source == "unknown")
-    assert exit_count + server_count + unknown_count == len(entries) == len(names), (
-        "§5.3 第1条违背: exit+server+unknown != len(entries) 或 != len(names)"
-    )
+    if exit_count + server_count + unknown_count != len(entries) or len(entries) != len(names):
+        raise InvariantError("§5.3 第1条违背: exit+server+unknown != len(entries) 或 != len(names)")
     # 2: names unique
-    assert len(set(names)) == len(names), "§5.3 第2条违背: 重命名后节点名不唯一"
+    if len(set(names)) != len(names):
+        raise InvariantError("§5.3 第2条违背: 重命名后节点名不唯一")
     versions: list[tuple[str, Mapping[str, Any], list[int]]] = [
         ("meta", meta_cfg, list(range(len(entries)))),
         ("clash", clash_cfg, list(clash_indices)),
@@ -376,32 +460,25 @@ def assert_invariants(
         legal = proxy_names | group_names | BUILTIN_POLICIES
         for group in groups:
             for member in group.get("proxies") or []:
-                assert member in legal, (
-                    f"§5.3 第3条违背: {label} 组 {group.get('name')} 成员 {member!r} "
-                    "不属于本版本代理名/组名/DIRECT/REJECT"
-                )
+                if member not in legal:
+                    raise InvariantError(
+                        f"§5.3 第3条违背: {label} 组 {group.get('name')} 成员 {member!r} "
+                        "不属于本版本代理名/组名/DIRECT/REJECT"
+                    )
         # 5: rule targets must resolve
         legal_rules = group_names | BUILTIN_POLICIES
         for rule in cfg.get("rules") or []:
-            assert rule_target(str(rule)) in legal_rules, (
-                f"§5.3 第5条违背: {label} 规则目标未解析: {rule!r}"
-            )
+            if rule_target(str(rule)) not in legal_rules:
+                raise InvariantError(f"§5.3 第5条违背: {label} 规则目标未解析: {rule!r}")
     # 4: clash identity subset meta (by identity_key, never the tiebreak key)
-    meta_identities = {
-        identity_key(p) for p in (meta_cfg.get("proxies") or []) if isinstance(p, Mapping)
-    }
-    clash_identities = {
-        identity_key(p) for p in (clash_cfg.get("proxies") or []) if isinstance(p, Mapping)
-    }
-    assert clash_identities <= meta_identities, "§5.3 第4条违背: clash 身份不属于 meta 身份集合"
+    meta_identities = {identity_key(p) for p in (meta_cfg.get("proxies") or []) if isinstance(p, Mapping)}
+    clash_identities = {identity_key(p) for p in (clash_cfg.get("proxies") or []) if isinstance(p, Mapping)}
+    if not clash_identities <= meta_identities:
+        raise InvariantError("§5.3 第4条违背: clash 身份不属于 meta 身份集合")
     # 6: per-version country partitioning
     possible_country_names = (
         {countries.group_name(code) for code in countries.countries()}
-        | {
-            countries.group_name(code)
-            for code in (attr.country_code for _n, attr, _nm in entries)
-            if code is not None
-        }
+        | {countries.group_name(code) for code in (attr.country_code for _n, attr, _nm in entries) if code is not None}
         | set(countries.reverse_code_map())
         | {UNKNOWN_GROUP_NAME, OTHER_GROUP_NAME}
     )
@@ -410,23 +487,24 @@ def assert_invariants(
         expected_names = {entries[i][2] for i in idxs}
         proxies = list(cfg.get("proxies") or [])
         groups = list(cfg.get("proxy-groups") or [])
-        assert len(proxies) == len(idxs), (
-            f"§5.3 第6条违背: {label} 节点数 {len(proxies)} != 版本条目数 {len(idxs)}"
-        )
-        assert {p.get("name") for p in proxies} == expected_names, (
-            f"§5.3 第6条违背: {label} 代理名集合与本版本新名不一致"
-        )
+        if len(proxies) != len(idxs):
+            raise InvariantError(f"§5.3 第6条违背: {label} 节点数 {len(proxies)} != 版本条目数 {len(idxs)}")
+        if {p.get("name") for p in proxies} != expected_names:
+            raise InvariantError(f"§5.3 第6条违背: {label} 代理名集合与本版本新名不一致")
+        if expectations is not None:
+            version_expectations = [exp for exp in expectations if exp.version == label]
+            # An empty clash version is not published, so it carries no
+            # group expectations to compare against.
+            if version_expectations:
+                _check_group_expectations(label, groups, version_expectations)
+            continue
         counts = _code_counts(version_entries)
-        expected_country_groups = {
-            _disp_for_code(code, counts, threshold) for code in counts
-        }
-        present_country_groups = {
-            g.get("name") for g in groups if g.get("name") in possible_country_names
-        }
-        assert present_country_groups == expected_country_groups, (
-            f"§5.3 第6条违背: {label} 国家组集合 {present_country_groups} "
-            f"!= 期望 {expected_country_groups}"
-        )
+        expected_country_groups = {_disp_for_code(code, counts, threshold) for code in counts}
+        present_country_groups = {g.get("name") for g in groups if g.get("name") in possible_country_names}
+        if present_country_groups != expected_country_groups:
+            raise InvariantError(
+                f"§5.3 第6条违背: {label} 国家组集合 {present_country_groups} != 期望 {expected_country_groups}"
+            )
         by_name = {g.get("name"): g for g in groups}
         seen_names: set[Any] = set()
         for group_name in expected_country_groups:
@@ -435,42 +513,89 @@ def assert_invariants(
             for _n, attr, new_name in version_entries:
                 if _disp_for_code(attr.country_code, counts, threshold) == group_name:
                     expected_members.append(new_name)
-            assert len(members) == len(expected_members) and set(members) == set(expected_members), (
-                f"§5.3 第6条违背: {label} 国家组 {group_name} 成员与期望不一致"
-            )
-            assert seen_names.isdisjoint(members), (
-                f"§5.3 第6条违背: {label} 国家组 {group_name} 与其他国家组成员重叠"
-            )
+            if len(members) != len(expected_members) or set(members) != set(expected_members):
+                raise InvariantError(f"§5.3 第6条违背: {label} 国家组 {group_name} 成员与期望不一致")
+            if not seen_names.isdisjoint(members):
+                raise InvariantError(f"§5.3 第6条违背: {label} 国家组 {group_name} 与其他国家组成员重叠")
             seen_names.update(members)
-        assert seen_names == expected_names, (
-            f"§5.3 第6条违背: {label} 国家组成员并集与本版本节点集合不一致"
-        )
+        if seen_names != expected_names:
+            raise InvariantError(f"§5.3 第6条违背: {label} 国家组成员并集与本版本节点集合不一致")
     # 旧台湾组名不得残留。国家组两两不交已由上面第6条按真实成员保证，
     # 不再为某两个组单列专项检查。
     for label, cfg, _idxs in versions:
         groups = list(cfg.get("proxy-groups") or [])
         group_names = {g.get("name") for g in groups}
-        assert _LEGACY_TW_GROUP_NAME not in group_names, (
-            f"§5.3 额外违背: {label} 不应含旧组名 {_LEGACY_TW_GROUP_NAME!r}"
-        )
+        if _LEGACY_TW_GROUP_NAME in group_names:
+            raise InvariantError(f"§5.3 额外违背: {label} 不应含旧组名 {_LEGACY_TW_GROUP_NAME!r}")
 
 
-def to_share_links(nodes: Sequence[Mapping[str, Any]]) -> tuple[list[str], int]:
+def to_share_links(
+    nodes: Sequence[Mapping[str, Any]],
+) -> tuple[list[str], list[tuple[str, str]]]:
+    """Return (share links, drop detail) for nodes that cannot convert.
+
+    Each drop detail item is ``(node name, failure reason)`` so the probe
+    output can say exactly which node was lost and why.
+    """
     links: list[str] = []
-    dropped = 0
+    dropped: list[tuple[str, str]] = []
     for node in nodes:
         try:
             links.append(to_share_uri(node))
-        except Exception:
-            dropped += 1
+        except Exception as exc:
+            name = str(node.get("name") or "(无名节点)")
+            dropped.append((name, f"{type(exc).__name__}: {exc}"))
     return links, dropped
 
 
-def build_txt(nodes: Sequence[Mapping[str, Any]]) -> tuple[str, int]:
+def build_txt(
+    nodes: Sequence[Mapping[str, Any]],
+) -> tuple[str, list[tuple[str, str]]]:
     links, dropped = to_share_links(nodes)
     if not links:
         return "", dropped
     return b64encodes("\n".join(links)), dropped
+
+
+def build_probe_configs_with_expectations(
+    meta: Mapping[str, Any],
+    clash: Mapping[str, Any],
+    entries: Sequence[Entry],
+    names: Sequence[str],
+    clash_indices: Sequence[int],
+    settings: Settings | Any,
+) -> tuple[dict[str, Any], dict[str, Any], list[GroupExpectation]]:
+    def _build_one(
+        skeleton_cfg: Mapping[str, Any],
+        indices: Sequence[int],
+        version: str,
+    ) -> tuple[dict[str, Any], list[GroupExpectation]]:
+        groups, raw_expectations = _rebuild_groups_with_expectations(
+            list(skeleton_cfg.get("proxy-groups") or []),
+            entries,
+            list(indices),
+            settings,
+        )
+        built: dict[str, Any] = {
+            **skeleton_cfg,
+            "proxies": rename_nodes(
+                [entries[i][0] for i in indices],
+                [names[i] for i in indices],
+            ),
+            "proxy-groups": groups,
+        }
+        # An empty clash version is not published (empty-clash semantics):
+        # it carries no expectations, and the caller must not write it out.
+        if version == "clash" and not indices:
+            return built, []
+        return built, [
+            GroupExpectation(version, exp_name, exp_kind, exp_members)
+            for exp_name, exp_kind, exp_members in raw_expectations
+        ]
+
+    meta_out, meta_expectations = _build_one(meta, list(range(len(entries))), "meta")
+    clash_out, clash_expectations = _build_one(clash, list(clash_indices), "clash")
+    return meta_out, clash_out, [*meta_expectations, *clash_expectations]
 
 
 def build_probe_configs(
@@ -481,30 +606,9 @@ def build_probe_configs(
     clash_indices: Sequence[int],
     settings: Settings | Any,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
-    meta_out: dict[str, Any] = {
-        **meta,
-        "proxies": rename_nodes([entry[0] for entry in entries], names),
-        "proxy-groups": rebuild_groups(
-            list(meta.get("proxy-groups") or []),
-            entries,
-            list(range(len(entries))),
-            settings,
-        ),
-    }
-    clash_entries = [entries[i] for i in clash_indices]
-    clash_out: dict[str, Any] = {
-        **clash,
-        "proxies": rename_nodes(
-            [entry[0] for entry in clash_entries],
-            [names[i] for i in clash_indices],
-        ),
-        "proxy-groups": rebuild_groups(
-            list(clash.get("proxy-groups") or []),
-            entries,
-            list(clash_indices),
-            settings,
-        ),
-    }
+    meta_out, clash_out, _expectations = build_probe_configs_with_expectations(
+        meta, clash, entries, names, clash_indices, settings
+    )
     return meta_out, clash_out
 
 
@@ -516,9 +620,7 @@ def build_probe_artifacts(
     clash_indices: Sequence[int],
     settings: Settings | Any,
 ) -> dict[str, str]:
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     txt_text, _dropped = build_txt(list(meta_out["proxies"]))
     return {
         OUTPUT_META: dump_yaml(meta_out),

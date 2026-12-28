@@ -22,17 +22,20 @@ from nomorewalls.domain.constants import (
     AI_GROUP_NAME,
     AI_STABLE_GROUP_NAME,
     DEFAULT_UUID,
+    DIRECT_POLICY,
     REGION_GROUP_NAME,
+    REJECT_POLICY,
 )
 from nomorewalls.domain.models import Node
 from nomorewalls.infra import fileio as fileio_module
-from nomorewalls.infra.fileio import commit_files_atomically
+from nomorewalls.infra.fileio import PartialCommitError, commit_files_atomically
 from nomorewalls.infra.yamlio import dump_yaml, load_yaml
 from nomorewalls.probe.attribution import Attribution, AttributionResolver, ProbeResult
 from nomorewalls.probe.engine import ProbeEngine, build_mihomo_config, parse_trace
 from nomorewalls.probe.report import (
     OTHER_GROUP_NAME,
     UNKNOWN_GROUP_NAME,
+    InvariantError,
     assert_invariants,
     build_country_groups,
     build_names,
@@ -131,9 +134,7 @@ def _vless(name: str, **extra: Any) -> dict[str, Any]:
 
 
 def test_node_key_ignores_name_only():
-    assert Node(_ss("one", "a.example.com", password="pw")).key == Node(
-        _ss("two", "a.example.com", password="pw")
-    ).key
+    assert Node(_ss("one", "a.example.com", password="pw")).key == Node(_ss("two", "a.example.com", password="pw")).key
 
 
 def test_node_key_sensitive_to_identity_fields():
@@ -206,6 +207,33 @@ def test_probe_engine_empty_nodes_no_subprocess():
     assert spawned == []
 
 
+def test_stop_logs_warning_when_terminate_fails(caplog):
+    class BrokenProc:
+        def poll(self):
+            return None
+
+        def terminate(self):
+            raise RuntimeError("terminate refused")
+
+    with caplog.at_level("WARNING"):
+        ProbeEngine._stop(BrokenProc())
+    assert "残留" in caplog.text
+    assert "terminate refused" in caplog.text
+
+
+def test_probe_config_independent_of_cwd(tmp_path, monkeypatch):
+    node = _ss("cwd-node", "a.example.com")
+    dir_a = tmp_path / "a"
+    dir_b = tmp_path / "b"
+    dir_a.mkdir()
+    dir_b.mkdir()
+    monkeypatch.chdir(dir_a)
+    first = build_mihomo_config([node], 18000)
+    monkeypatch.chdir(dir_b)
+    second = build_mihomo_config([node], 18000)
+    assert first == second
+
+
 # --- clash filter mix -------------------------------------------------------
 
 
@@ -264,12 +292,12 @@ def _t7_fixture():
     entries = list(zip(nodes, attributions, names, strict=True))
     clash_indices = filter_clash_indices(nodes)
     skeleton = [
-        {"name": "🚀 节点选择", "type": "select", "proxies": ["🇹🇼 台湾", "DIRECT"]},
-        {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+        {"name": "🚀 节点选择", "type": "select", "proxies": ["🇹🇼 台湾", DIRECT_POLICY]},
+        {"name": REGION_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         {
             "name": AI_GROUP_NAME,
             "type": "url-test",
-            "proxies": ["REJECT"],
+            "proxies": [REJECT_POLICY],
             "custom-marker": "keep-me",
             "url": "https://www.google.com/",
             "interval": 300,
@@ -285,9 +313,7 @@ def _t7_fixture():
 def test_t7_six_invariants_pass_and_tw_merged_to_other():
     settings, _n, _a, names, entries, clash_indices, skeleton, meta, clash = _t7_fixture()
     snapshot = copy.deepcopy(skeleton)
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     assert_invariants(meta_out, clash_out, entries, names, clash_indices, settings)
     group_names = [g["name"] for g in meta_out["proxy-groups"]]
     assert "🇹🇼 台湾" not in group_names  # legacy group name never survives
@@ -320,36 +346,30 @@ def test_t7_six_invariants_pass_and_tw_merged_to_other():
 
 def test_t7_wrong_country_group_caught_by_invariant6():
     settings, _n, _a, names, entries, clash_indices, _sk, meta, clash = _t7_fixture()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     broken = copy.deepcopy(meta_out)
     tw_name = next(name for name in names if name.startswith("🇹🇼"))
     _by_name(broken["proxy-groups"], OTHER_GROUP_NAME)["proxies"].remove(tw_name)
     _by_name(broken["proxy-groups"], UNKNOWN_GROUP_NAME)["proxies"].append(tw_name)
-    with pytest.raises(AssertionError, match="第6条"):
+    with pytest.raises(InvariantError, match="第6条"):
         assert_invariants(broken, clash_out, entries, names, clash_indices, settings)
 
 
 def test_t7_clash_alien_identity_caught_by_invariant4():
     settings, _n, _a, names, entries, clash_indices, _sk, meta, clash = _t7_fixture()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     broken = copy.deepcopy(clash_out)
     broken["proxies"][0] = {**broken["proxies"][0], "server": "alien.example.com"}
-    with pytest.raises(AssertionError, match="第4条"):
+    with pytest.raises(InvariantError, match="第4条"):
         assert_invariants(meta_out, broken, entries, names, clash_indices, settings)
 
 
 def test_t7_dangling_rule_target_caught_by_invariant5():
     settings, _n, _a, names, entries, clash_indices, _sk, meta, clash = _t7_fixture()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     broken = copy.deepcopy(meta_out)
     broken["rules"] = list(broken["rules"]) + ["MATCH,🗺️ 不存在组"]
-    with pytest.raises(AssertionError, match="第5条"):
+    with pytest.raises(InvariantError, match="第5条"):
         assert_invariants(broken, clash_out, entries, names, clash_indices, settings)
 
 
@@ -380,9 +400,9 @@ def test_t7_ai_empty_keeps_skeleton_with_reject():
     ]
     rebuilt = rebuild_groups(skeleton, entries, [0, 1], settings)
     ai = _by_name(rebuilt, AI_GROUP_NAME)
-    assert ai["proxies"] == ["REJECT"]  # CN excluded + unknown has no code
+    assert ai["proxies"] == [REJECT_POLICY]  # CN excluded + unknown has no code
     assert ai["custom-marker"] == "keep-me"  # skeleton fields survive
-    assert _by_name(rebuilt, AI_STABLE_GROUP_NAME)["proxies"] == ["REJECT"]
+    assert _by_name(rebuilt, AI_STABLE_GROUP_NAME)["proxies"] == [REJECT_POLICY]
 
 
 def test_t7_all_singletons_group_order_and_other_ordering():
@@ -406,9 +426,7 @@ def test_t7_all_singletons_group_order_and_other_ordering():
     assert other["url"] == "https://www.google.com/"
     assert other["interval"] == 300 and other["tolerance"] == 20
     # AI keeps entry order minus excluded CN.
-    assert _by_name(groups, AI_GROUP_NAME)["proxies"] == [
-        name_by_code[c] for c in ["US", "TW", "DE", "NL"]
-    ]
+    assert _by_name(groups, AI_GROUP_NAME)["proxies"] == [name_by_code[c] for c in ["US", "TW", "DE", "NL"]]
 
 
 def test_t7_rebuild_subset_only_generates_its_own_groups():
@@ -430,7 +448,7 @@ def test_t7_rebuild_subset_only_generates_its_own_groups():
         ("MATCH, 🚀 选择代理", "🚀 选择代理"),
         ("MATCH,🚀 选择代理", "🚀 选择代理"),
         ("DOMAIN-SUFFIX,example.com,🚀 节点选择", "🚀 节点选择"),
-        ("IP-CIDR,1.2.3.0/24,DIRECT", "DIRECT"),
+        ("IP-CIDR,1.2.3.0/24,DIRECT", DIRECT_POLICY),
         ("MATCH", ""),
         ("DOMAIN,example.com", ""),
     ],
@@ -444,14 +462,20 @@ def test_rule_target_cases(rule, expected):
 
 def test_txt_drops_anytls_only_node():
     anytls = {"name": "a", "type": "anytls", "server": "x.example.com", "port": 443, "password": "x"}
-    assert build_txt([anytls]) == ("", 1)
-    assert to_share_links([anytls]) == ([], 1)
+    txt, dropped = build_txt([anytls])
+    assert txt == ""
+    assert len(dropped) == 1
+    assert dropped[0][0] == "a"
+    assert dropped[0][1]
+    links, dropped2 = to_share_links([anytls])
+    assert links == []
+    assert dropped2 == dropped
 
 
 def test_txt_http_anonymous_has_no_fragment_or_credentials():
     http_node = {"name": "h", "type": "http", "server": "h.example.com", "port": 8080}
     links, dropped = to_share_links([http_node])
-    assert dropped == 0
+    assert dropped == []
     assert links == ["http://h.example.com:8080"]
     assert "#" not in links[0] and "@" not in links[0]
 
@@ -514,6 +538,31 @@ def test_atomic_commit_replace_failure_leaves_originals(tmp_path, monkeypatch):
     assert _leftover_tmps(tmp_path) == []
 
 
+def test_atomic_commit_second_replace_failure_is_partial(tmp_path, monkeypatch):
+    p1 = tmp_path / "a.yml"
+    p2 = tmp_path / "b.yml"
+    p1.write_text("old-a\n", encoding="utf-8")
+    p2.write_text("old-b\n", encoding="utf-8")
+    real_replace = fileio_module._replace_with_retry
+    calls = {"n": 0}
+
+    def flaky_replace(tmp, target):
+        calls["n"] += 1
+        if calls["n"] == 2:
+            raise OSError("replace denied mid-commit")
+        return real_replace(tmp, target)
+
+    monkeypatch.setattr(fileio_module, "_replace_with_retry", flaky_replace)
+    with pytest.raises(PartialCommitError, match="replace denied mid-commit") as ei:
+        commit_files_atomically({p1: "new-a\n", p2: "new-b\n"})
+    assert ei.value.replaced == [p1]
+    assert ei.value.pending == [p2]
+    assert isinstance(ei.value.original, OSError)
+    assert p1.read_text(encoding="utf-8") == "new-a\n"
+    assert p2.read_text(encoding="utf-8") == "old-b\n"
+    assert _leftover_tmps(tmp_path) == []
+
+
 # --- Task9 run_probe scenarios (new reconciliation format) ------------------
 
 
@@ -545,8 +594,8 @@ def _clock():
 
 def _skeleton():
     return [
-        {"name": "🚀 节点选择", "type": "select", "proxies": ["DIRECT"]},
-        {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+        {"name": "🚀 节点选择", "type": "select", "proxies": [DIRECT_POLICY]},
+        {"name": REGION_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
     ]
 
 
@@ -713,7 +762,7 @@ def test_run_probe_dry_run_mapping_lines_and_no_secrets(tmp_path, capsys):
 
 def test_run_probe_dangling_rule_refuses_write(tmp_path, capsys):
     # Skeleton without the region group: MATCH target never resolves (§5.3 第5条）.
-    skeleton = [{"name": "🚀 节点选择", "type": "select", "proxies": ["DIRECT"]}]
+    skeleton = [{"name": "🚀 节点选择", "type": "select", "proxies": [DIRECT_POLICY]}]
     meta_path, clash_path = _write_case(tmp_path, _t9_nodes(), skeleton=skeleton)
     out_dir = tmp_path / "out"
     rc = run_probe(

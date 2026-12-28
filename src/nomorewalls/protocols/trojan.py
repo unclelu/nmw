@@ -4,15 +4,31 @@ from collections.abc import Mapping
 from typing import Any
 from urllib.parse import quote, unquote
 
-from nomorewalls.protocols.base import ProtocolCodec, ProtocolParseError, compat_urlparse
+from nomorewalls.protocols.base import (
+    ProtocolCodec,
+    ProtocolParseError,
+    build_query,
+    compat_urlparse,
+    format_host,
+    nested_get,
+    parse_query,
+    quote_query_value,
+)
 
 
 class TrojanCodec(ProtocolCodec):
     type_name = "trojan"
     schemes = ("trojan",)
     identity_field_names = (
-        "type", "server", "port", "password", "sni", "network",
-        "ws-opts", "grpc-opts", "alpn",
+        "type",
+        "server",
+        "port",
+        "password",
+        "sni",
+        "network",
+        "ws-opts",
+        "grpc-opts",
+        "alpn",
     )
 
     def parse_uri(self, uri: str) -> dict[str, Any]:
@@ -29,17 +45,13 @@ class TrojanCodec(ProtocolCodec):
             raise ProtocolParseError(f"invalid trojan uri: {exc}", uri=uri) from exc
         if not parsed.query:
             return data
-        for kv in parsed.query.split("&"):
-            try:
-                key, value = kv.split("=", 1)
-            except ValueError:
-                continue
-            if key in ("allowInsecure", "insecure"):
+        for key, value in parse_query(parsed.query).items():
+            if key in ("allowInsecure", "insecure", "skip-cert-verify"):
                 data["skip-cert-verify"] = value != "0"
             elif key == "sni":
                 data["sni"] = value
             elif key == "alpn":
-                data["alpn"] = unquote(value).split(",")
+                data["alpn"] = value.split(",")
             elif key == "type":
                 data["network"] = value
             elif key == "serviceName":
@@ -52,26 +64,24 @@ class TrojanCodec(ProtocolCodec):
         return data
 
     def to_share_uri(self, data: Mapping[str, Any]) -> str:
-        passwd = quote(str(data["password"]))
+        passwd = quote(str(data["password"]), safe="")
         name = quote(str(data["name"]))
-        ret = f"trojan://{passwd}@{data['server']}:{data['port']}?"
+        pairs: list[tuple[str, Any]] = []
         if "skip-cert-verify" in data:
-            ret += f"allowInsecure={int(data['skip-cert-verify'])}&"
+            pairs.append(("allowInsecure", int(data["skip-cert-verify"])))
         if "sni" in data:
-            ret += f"sni={data['sni']}&"
+            pairs.append(("sni", quote_query_value(data["sni"])))
         if "alpn" in data:
-            ret += f"alpn={quote(','.join(data['alpn']))}&"
-        if "network" in data:
-            if data["network"] == "grpc":
-                ret += f"type=grpc&serviceName={data['grpc-opts']['grpc-service-name']}"  # type: ignore[index]
-            elif data["network"] == "ws":
-                ret += "type=ws&"
-                if "ws-opts" in data:
-                    try:
-                        ret += f"host={data['ws-opts']['headers']['Host']}&"  # type: ignore[index]
-                    except KeyError:
-                        pass
-                    if "path" in data["ws-opts"]:  # type: ignore[operator]
-                        ret += f"path={data['ws-opts']['path']}"  # type: ignore[index]
-        ret = ret.rstrip("&") + "#" + name
-        return ret
+            pairs.append(("alpn", quote(",".join(str(item) for item in data["alpn"]))))
+        network = data.get("network")
+        if network == "grpc":
+            pairs.append(("type", "grpc"))
+            pairs.append(("serviceName", quote_query_value(nested_get(data, "grpc-opts", "grpc-service-name"))))
+        elif network == "ws":
+            pairs.append(("type", "ws"))
+            pairs.append(("host", quote_query_value(nested_get(data, "ws-opts", "headers", "Host"))))
+            pairs.append(("path", quote_query_value(nested_get(data, "ws-opts", "path"))))
+        elif network:
+            pairs.append(("type", quote_query_value(network)))
+        query = build_query(pairs)
+        return f"trojan://{passwd}@{format_host(data['server'])}:{data['port']}?{query}#{name}"

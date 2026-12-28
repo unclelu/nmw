@@ -80,19 +80,13 @@ def parse_subscription(text: str) -> SubscriptionParseResult:
             try:
                 decoded = b64decodes_safe(stripped)
             except Exception as second_exc:
-                return SubscriptionParseResult(
-                    items=[], parse_ok=False, raw_count=0, error=str(second_exc)
-                )
+                return SubscriptionParseResult(items=[], parse_ok=False, raw_count=0, error=str(second_exc))
             logger.warning("订阅按 URL-safe base64 解码成功（标准解码失败: %s）", first_exc)
         items = decoded.strip().splitlines() if decoded.strip() else []
-    return SubscriptionParseResult(
-        items=items, parse_ok=True, raw_count=len(items), error=None
-    )
+    return SubscriptionParseResult(items=items, parse_ok=True, raw_count=len(items), error=None)
 
 
-def apply_source_filters(
-    items: Sequence[Any], cfg: Mapping[str, Any]
-) -> tuple[list[Any], str | None]:
+def apply_source_filters(items: Sequence[Any], cfg: Mapping[str, Any]) -> tuple[list[Any], str | None]:
     """Apply fragment ``#max`` / ``#ignore`` filters (porting old parse).
 
     ``max`` uses a strict ``>`` comparison and empties the whole source
@@ -103,28 +97,18 @@ def apply_source_filters(
     """
     item_list = list(items)
     if "max" in cfg and len(item_list) > cfg["max"]:
-        warning = (
-            f"此订阅有 {len(item_list)} 个节点，最大限制为 {cfg['max']} 个，"
-            "忽略此订阅。"
-        )
+        warning = f"此订阅有 {len(item_list)} 个节点，最大限制为 {cfg['max']} 个，忽略此订阅。"
         return [], warning
     if item_list and "ignore" in cfg:
         ignore = cfg["ignore"]
         first = item_list[0]
         if isinstance(first, str):
             filtered = [
-                item
-                for item in item_list
-                if not isinstance(item, str)
-                or item.split("://", 1)[0] not in ignore
+                item for item in item_list if not isinstance(item, str) or item.split("://", 1)[0] not in ignore
             ]
             return filtered, None
         if isinstance(first, dict):
-            filtered = [
-                item
-                for item in item_list
-                if not isinstance(item, dict) or item.get("type", "") not in ignore
-            ]
+            filtered = [item for item in item_list if not isinstance(item, dict) or item.get("type", "") not in ignore]
             return filtered, None
     return item_list, None
 

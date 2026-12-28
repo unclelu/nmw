@@ -1,16 +1,22 @@
 """Region classification engine (v4): precompiled categories + single-pass classify.
 
-Ported from the old ``classifier.py`` with the exact matching rules locked
-by the remediation design 4.5:
+Ported from the old ``classifier.py`` with the matching rules from the
+remediation design 4.5, plus one deliberate change: fullwidth/halfwidth
+folding now applies to keys through the *same* function used for names
+(``normalize`` = NFKC + upper), instead of judging Latin-ness on the raw
+key. Consequences and rules:
 
-- Latin-ness is judged on the *raw* key (``[A-Za-z]`` search), so a
-  fullwidth key such as ``ＵＳ`` is non-Latin and matches as a raw substring.
-- Latin keys compile to ``(?<![A-Z0-9])<re.escape(key.upper())>(?![A-Z0-9])``
-  (the key itself is only ``.upper()``-ed, never NFKC-folded) and are
-  searched on ``norm_name = NFKC(name).upper()``; this is what keeps
+- A Latin key compiles to ``(?<![A-Z0-9])<re.escape(normalize(key))>(?![A-Z0-9])``
+  and is searched on ``norm_name = normalize(name)``; this is what keeps
   ``US`` out of ``RUS`` and ``RU`` out of ``PERU``.
+- A fullwidth key such as ``ＵＳ`` folds to ``US`` and therefore matches a
+  halfwidth name (previously it was non-Latin and only matched raw
+  fullwidth substrings). The detail report still names the original key.
 - Non-Latin keys match as plain substrings of the raw name.
 - The ``OVERALL`` sentinel key never matches.
+- Blank category codes and blank match keys are dropped at compile time;
+  duplicate keys within a tier are deduplicated by folded form (first
+  occurrence wins), so a repeated single-CJK key cannot fire twice.
 - ``_split_tiers`` is ported verbatim, including the single-CJK demotion
   quirk: single CJK chars found in a strong tier are removed from strong
   and appended to the *end* of fuzzy, preserving order.
@@ -29,6 +35,7 @@ conflict — which is what ``build_region_report`` consumes from a
 """
 
 import json
+import logging
 import re
 import unicodedata
 from collections.abc import Iterator, Mapping, Sequence
@@ -36,6 +43,8 @@ from dataclasses import dataclass
 from typing import Any
 
 from nomorewalls.domain.models import NodeView
+
+logger = logging.getLogger(__name__)
 
 __all__ = [
     "OVERALL_SENTINEL",
@@ -49,8 +58,10 @@ __all__ = [
 OVERALL_SENTINEL = "OVERALL"
 
 
-def _is_latin_key(key: str) -> bool:
-    return bool(re.search(r"[A-Za-z]", key))
+def _is_latin_key(folded_key: str) -> bool:
+    # Judged on the folded key (NFKC + upper), the same form names are
+    # normalized to — never on the raw key.
+    return bool(re.search(r"[A-Z]", folded_key))
 
 
 def _is_single_cjk(key: str) -> bool:
@@ -81,8 +92,9 @@ def _compile_key(key: str) -> _CompiledKey | None:
     """Precompile one key; the OVERALL sentinel compiles to nothing."""
     if key == OVERALL_SENTINEL:
         return None
-    if _is_latin_key(key):
-        pattern = r"(?<![A-Z0-9])" + re.escape(key.upper()) + r"(?![A-Z0-9])"
+    folded = normalize(key)
+    if _is_latin_key(folded):
+        pattern = r"(?<![A-Z0-9])" + re.escape(folded) + r"(?![A-Z0-9])"
         return _CompiledKey(key=key, pattern=re.compile(pattern))
     return _CompiledKey(key=key, substring=key)
 
@@ -107,7 +119,7 @@ def _split_tiers(keys: Any) -> tuple[list[str], list[str]]:
         for tier_name, tier_keys in keys.items():
             if not isinstance(tier_keys, list):
                 continue
-            str_keys = [k for k in tier_keys if isinstance(k, str)]
+            str_keys = [k for k in tier_keys if isinstance(k, str) and k.strip()]
             if "fuzzy" in str(tier_name).lower():
                 fuzzy.extend(str_keys)
             else:
@@ -120,10 +132,25 @@ def _split_tiers(keys: Any) -> tuple[list[str], list[str]]:
             strong = [k for k in strong if k not in demoted]
             fuzzy.extend(demoted)
         return strong, fuzzy
-    seq = [k for k in keys if isinstance(k, str)] if isinstance(keys, list) else []
+    seq = [k for k in keys if isinstance(k, str) and k.strip()] if isinstance(keys, list) else []
     strong = [k for k in seq if k != OVERALL_SENTINEL and not _is_single_cjk(k)]
     fuzzy = [k for k in seq if _is_single_cjk(k)]
     return strong, fuzzy
+
+
+def _dedupe_keys(keys: list[str]) -> list[str]:
+    """Drop later duplicates by folded form; first occurrence (and its
+    original spelling) wins. Without this a duplicated single-CJK key
+    fired twice in the detail report."""
+    seen: set[str] = set()
+    kept: list[str] = []
+    for key in keys:
+        folded = normalize(key)
+        if folded in seen:
+            continue
+        seen.add(folded)
+        kept.append(key)
+    return kept
 
 
 class CompiledCategories:
@@ -136,10 +163,14 @@ class CompiledCategories:
     def __init__(self, categories: Mapping[str, Any]) -> None:
         self._by_code: dict[str, tuple[tuple[_CompiledKey, ...], tuple[_CompiledKey, ...]]] = {}
         for ctg, keys in categories.items():
+            code = str(ctg)
+            if not code.strip():
+                logger.warning("classify: blank category code %r dropped at compile time", ctg)
+                continue
             strong_keys, fuzzy_keys = _split_tiers(keys)
-            self._by_code[str(ctg)] = (
-                tuple(c for c in (_compile_key(k) for k in strong_keys) if c is not None),
-                tuple(c for c in (_compile_key(k) for k in fuzzy_keys) if c is not None),
+            self._by_code[code] = (
+                tuple(c for c in (_compile_key(k) for k in _dedupe_keys(strong_keys)) if c is not None),
+                tuple(c for c in (_compile_key(k) for k in _dedupe_keys(fuzzy_keys)) if c is not None),
             )
 
     @property

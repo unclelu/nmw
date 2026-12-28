@@ -39,10 +39,14 @@ def build_parser() -> argparse.ArgumentParser:
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     fetch = subparsers.add_parser("fetch", help="抓取订阅并生成全部产物")
-    fetch.add_argument("--source", action="append", default=None, metavar="URL",
-                       help="定向调试源，可重复；非空时只抓这些源且账本不写回")
-    fetch.add_argument("--include-quarantined", action="store_true",
-                       help="本轮包含隔离中的源")
+    fetch.add_argument(
+        "--source",
+        action="append",
+        default=None,
+        metavar="URL",
+        help="定向调试源，可重复；非空时只抓这些源且账本不写回",
+    )
+    fetch.add_argument("--include-quarantined", action="store_true", help="本轮包含隔离中的源")
     fetch.add_argument("--debug-no-nodes", action="store_true", help="不抓取节点源")
     fetch.add_argument("--debug-no-adblock", action="store_true", help="不抓取 adblock 规则")
     fetch.add_argument("--input-dir", type=Path, default=None)
@@ -139,11 +143,7 @@ def check_artifacts(
             print(f"::error::{rel} 产物 YAML 损坏，阻断发布: {exc}", file=sys.stderr)
             failed = True
             continue
-        baseline_text = (
-            _git_show_head(input_dir, rel)
-            if baseline_texts is None
-            else baseline_texts.get(rel)
-        )
+        baseline_text = _git_show_head(input_dir, rel) if baseline_texts is None else baseline_texts.get(rel)
         old_count: int | None = None
         if baseline_text is None:
             print(f"::warning::{rel} 无上一版基线（git show HEAD 失败），跳过规模对比")
@@ -154,9 +154,7 @@ def check_artifacts(
                 print(f"::warning::{rel} 上一版基线 YAML 损坏，跳过规模对比: {exc}")
         lines.append(f"- {rel}: {old_count if old_count is not None else '-'} -> {new_count}")
         if old_count and new_count < old_count * DROP_THRESHOLD:
-            print(
-                f"::warning::{rel} 节点数下降超过 50%: {old_count} -> {new_count}"
-            )
+            print(f"::warning::{rel} 节点数下降超过 50%: {old_count} -> {new_count}")
     _append_summary(environ, "\n".join(lines) + "\n")
     return 1 if failed else 0
 

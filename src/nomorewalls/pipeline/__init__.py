@@ -14,13 +14,16 @@ from nomorewalls.pipeline.merge import (
     SourceMergeStats,
     build_merge,
 )
+from nomorewalls.pipeline.runner import run_fetch
 from nomorewalls.pipeline.sources import (
     HttpGetter,
+    ResolvedSources,
     SourcePlan,
     SourceSpec,
     extract_star_urls,
     parse_source_lines,
     resolve_sources,
+    resolve_sources_detailed,
     sorted_specs,
 )
 from nomorewalls.pipeline.state import (
@@ -57,6 +60,7 @@ __all__ = [
     "ItemParseResult",
     "MergeContext",
     "MergeResult",
+    "ResolvedSources",
     "SourceMergeStats",
     "SourcePlan",
     "SourceRecord",
@@ -83,5 +87,7 @@ __all__ = [
     "record_outcome",
     "record_skipped_round",
     "resolve_sources",
+    "resolve_sources_detailed",
+    "run_fetch",
     "sorted_specs",
 ]

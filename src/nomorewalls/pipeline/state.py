@@ -61,9 +61,7 @@ class SourceRecord:
     history: tuple[dict[str, Any], ...] = ()
 
     def __post_init__(self) -> None:
-        object.__setattr__(
-            self, "history", tuple(dict(entry) for entry in self.history)
-        )
+        object.__setattr__(self, "history", tuple(dict(entry) for entry in self.history))
 
 
 @dataclass(frozen=True)
@@ -90,15 +88,9 @@ def compute_score(metrics: SourceRoundMetrics, total_new: int) -> float:
     validity = 1.0 if (metrics.parse_ok and metrics.raw_count > 0) else 0.0
     safety = 0.0 if metrics.poison_count > 0 else 1.0
     freshness = 0.5
-    contribution = (
-        min(metrics.new_unique_nodes / total_new, 1.0) if total_new > 0 else 0.0
-    )
+    contribution = min(metrics.new_unique_nodes / total_new, 1.0) if total_new > 0 else 0.0
     return round(
-        0.35 * availability
-        + 0.25 * validity
-        + 0.25 * safety
-        + 0.10 * freshness
-        + 0.05 * contribution,
+        0.35 * availability + 0.25 * validity + 0.25 * safety + 0.10 * freshness + 0.05 * contribution,
         4,
     )
 
@@ -127,9 +119,7 @@ def decide_fetch(
     return True
 
 
-def record_skipped_round(
-    prev: SourceRecord, *, round_seq: int
-) -> SourceRecord:
+def record_skipped_round(prev: SourceRecord, *, round_seq: int) -> SourceRecord:
     """Advance a quarantined source's cooldown counter for a skipped round."""
     assert prev.status == "quarantined", "record_skipped_round requires quarantined"
     return replace(
@@ -216,9 +206,7 @@ def record_outcome(
     )
 
 
-def prune_stale_sources(
-    state: SourceState, keep_keys: Iterable[str]
-) -> SourceState:
+def prune_stale_sources(state: SourceState, keep_keys: Iterable[str]) -> SourceState:
     """Drop ledger entries outside ``keep_keys`` (normal advancing rounds only)."""
     keep = set(keep_keys)
     return SourceState(
@@ -238,9 +226,7 @@ def _as_int(value: Any, field_name: str, path: Path) -> int:
     return value
 
 
-def _record_from_mapping(
-    raw: Any, spec_key: str, path: Path
-) -> SourceRecord:
+def _record_from_mapping(raw: Any, spec_key: str, path: Path) -> SourceRecord:
     if not isinstance(raw, Mapping):
         raise _fail(f"源记录不是映射: {spec_key}", path)
     status_raw = raw.get("status")
@@ -255,9 +241,7 @@ def _record_from_mapping(
     if isinstance(score_raw, bool) or not isinstance(score_raw, (int, float)):
         raise _fail(f"score 不是数值: {spec_key} -> {score_raw!r}", path)
     runs = _as_int(raw.get("runs", 0), f"runs({spec_key})", path)
-    quarantine_rounds = _as_int(
-        raw.get("quarantine_rounds", 0), f"quarantine_rounds({spec_key})", path
-    )
+    quarantine_rounds = _as_int(raw.get("quarantine_rounds", 0), f"quarantine_rounds({spec_key})", path)
     last_run_raw = raw.get("last_run", "")
     if not isinstance(last_run_raw, str):
         raise _fail(f"last_run 不是字符串: {spec_key} -> {last_run_raw!r}", path)

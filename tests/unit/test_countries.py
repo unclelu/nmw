@@ -4,7 +4,18 @@ from nomorewalls.domain import countries
 def test_country_count_and_priority():
     assert len(countries.countries()) == 250
     assert countries.verified_priority() == (
-        "JP", "US", "HK", "TW", "SG", "CA", "FR", "GB", "KR", "DE", "CN", "RU",
+        "JP",
+        "US",
+        "HK",
+        "TW",
+        "SG",
+        "CA",
+        "FR",
+        "GB",
+        "KR",
+        "DE",
+        "CN",
+        "RU",
     )
 
 
@@ -18,7 +29,18 @@ def test_tw_and_cn_display():
 def test_enabled_main_map_has_12():
     enabled = countries.enabled_main_map()
     assert set(enabled) == {
-        "JP", "US", "HK", "TW", "SG", "CA", "FR", "GB", "KR", "DE", "CN", "RU",
+        "JP",
+        "US",
+        "HK",
+        "TW",
+        "SG",
+        "CA",
+        "FR",
+        "GB",
+        "KR",
+        "DE",
+        "CN",
+        "RU",
     }
 
 

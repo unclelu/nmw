@@ -3,6 +3,13 @@
 Expected data/url values below were produced by the old ``fetch.Node``
 (parse then ``.url``) for the same input URIs. Node normalization (port int,
 empty name, http/socks5 empty-drop) is part of the expected ``data``.
+
+Stage-1 codec fixes intentionally changed four vectors: trojan query values
+are now decoded on parse (path %2Fws -> /ws), vless exports its tcp network
+and its reality credentials instead of dropping them, and ssr export emits
+the "/?" separator with name/params in their stored wire form (no
+double-encoding). See the stage-1 acceptance list in
+docs/结构修复方案-2026-12-29.md.
 """
 
 import pytest
@@ -55,7 +62,7 @@ VECTORS = [
             "protocol-param": "cHJvdG92YWw",
             "group": "bXlncm91cA",
         },
-        "ssr://example.com:8388:origin:aes-128-cfb:plaincGFzc3dvcmQ=remarks=VTFOU0lFNXZaR1U=&obfsparam=YjJKbWMzWmhiQQ==&protoparam=Y0hKdmRHOTJZV3c=&group=YlhsbmNtOTFjQQ==",
+        "ssr://example.com:8388:origin:aes-128-cfb:plain:cGFzc3dvcmQ=/?remarks=U1NSIE5vZGU&obfsparam=b2Jmc3ZhbA&protoparam=cHJvdG92YWw&group=bXlncm91cA",
     ),
     (
         "trojan://pass%20word@example.com:443?allowInsecure=1&sni=example.com&alpn=h2%2Chttp%2F1.1&type=ws&host=cdn.example.com&path=%2Fws#Trojan%20Node",
@@ -69,9 +76,9 @@ VECTORS = [
             "sni": "example.com",
             "alpn": ["h2", "http/1.1"],
             "network": "ws",
-            "ws-opts": {"headers": {"Host": "cdn.example.com"}, "path": "%2Fws"},
+            "ws-opts": {"headers": {"Host": "cdn.example.com"}, "path": "/ws"},
         },
-        "trojan://pass%20word@example.com:443?allowInsecure=1&sni=example.com&alpn=h2%2Chttp/1.1&type=ws&host=cdn.example.com&path=%2Fws#Trojan%20Node",
+        "trojan://pass%20word@example.com:443?allowInsecure=1&sni=example.com&alpn=h2%2Chttp/1.1&type=ws&host=cdn.example.com&path=/ws#Trojan%20Node",
     ),
     (
         "vless://11111111-2222-3333-4444-555555555555@example.com:443?security=tls&sni=example.com&flow=xtls-rprx-vision&fp=chrome&type=tcp#VLESS%20Node",
@@ -87,7 +94,7 @@ VECTORS = [
             "client-fingerprint": "chrome",
             "network": "tcp",
         },
-        "vless://11111111-2222-3333-4444-555555555555@example.com:443?sni=example.com&flow=xtls-rprx-vision&fp=chrome&security=tls#VLESS%20Node",
+        "vless://11111111-2222-3333-4444-555555555555@example.com:443?sni=example.com&type=tcp&flow=xtls-rprx-vision&fp=chrome&security=tls#VLESS%20Node",
     ),
     (
         "vless://11111111-2222-3333-4444-555555555555@example.com:443?security=reality&pbk=pubkey123&sid=abcd&type=grpc&serviceName=myservice#Reality%20Node",
@@ -102,7 +109,7 @@ VECTORS = [
             "network": "grpc",
             "grpc-opts": {"grpc-service-name": "myservice"},
         },
-        "vless://11111111-2222-3333-4444-555555555555@example.com:443?type=grpc&serviceName=myservice&security=tls#Reality%20Node",
+        "vless://11111111-2222-3333-4444-555555555555@example.com:443?type=grpc&serviceName=myservice&security=reality&pbk=pubkey123&sid=abcd#Reality%20Node",
     ),
     (
         "hysteria2://pass@example.com:443?insecure=1&sni=example.com&alpn=h3&obfs=salamander&obfs-password=secret#Hy2%20Node",

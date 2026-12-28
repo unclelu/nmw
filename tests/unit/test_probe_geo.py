@@ -100,9 +100,9 @@ def test_unavailable_resolver_returns_none():
 def test_resolve_many_dedups_and_preserves_order():
     resolver, reader = _resolver(
         {"203.0.113.1": "JP", "203.0.113.2": "DE"},
-        getaddrinfo=lambda host, port, *a, **k: _addrinfo(
-            "203.0.113.1" if host == "a.example.com" else "203.0.113.2"
-        )(host, port),
+        getaddrinfo=lambda host, port, *a, **k: _addrinfo("203.0.113.1" if host == "a.example.com" else "203.0.113.2")(
+            host, port
+        ),
     )
     assert resolver.resolve_many([]) == []
     result = resolver.resolve_many(["b.example.com", "a.example.com", "b.example.com"])
