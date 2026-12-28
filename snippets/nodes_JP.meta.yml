@@ -114,6 +114,102 @@ proxies:
   server: 8.209.236.2
   type: ss
 - client-fingerprint: chrome
+  name: 🇯🇵 日本3|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: 🇯🇵 日本2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: 🇯🇵 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  server: 45.63.127.213
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 日本1|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+  server: 107.148.1.50
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: e44d8223-c60d-46bc-a883-582d46c10901
+- client-fingerprint: chrome
+  name: 🇯🇵 日本4|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
+    short-id: a7b8e87d
+  server: 172.105.239.77
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   name: 🇯🇵 日本5|@ripaojiedian
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24160

@@ -110,6 +110,20 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇫🇷 法国 | FRA 3
+  network: tcp
+  port: 5510
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  server: 51.158.54.192
+  servername: asperioresaz.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196

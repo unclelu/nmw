@@ -13,6 +13,19 @@ proxies:
   uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+- client-fingerprint: chrome
+  encryption: none
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  server: c3c488t.de27.hopnode.icu
+  servername: c3c488t.de27.hopnode.icu
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: YxcLKKJQXxQYojaF
@@ -74,6 +87,22 @@ proxies:
   port: 19999
   server: 151.242.31.117
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
+    short-id: ed01ae834922b965
+  server: 47.254.173.61
+  servername: www.ubuntu.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 8
@@ -207,6 +236,20 @@ proxies:
   sni: vpn.local
   type: hysteria2
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | DEU 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  server: de2.lalibobi.online
+  servername: rheinmode.rtxownerez.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
 - alpn:
   - h2
   client-fingerprint: firefox
@@ -281,7 +324,7 @@ proxies:
   obfs: salamander
   obfs-password: salamander
   password: capadm541bb988
-  port: 443
+  port: 8444
   server: 89.163.239.238
   skip-cert-verify: true
   sni: vpn.local

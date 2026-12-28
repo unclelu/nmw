@@ -5,6 +5,22 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港|@ripaojiedian
+  network: tcp
+  port: 24131
+  reality-opts:
+    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
+    short-id: '88112784'
+  server: hk-2.fzvip1.com
+  servername: www.lamer.com.hk
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
 - name: 🇭🇰HK_1|1.3MB/s
   password: admin
   port: 8899

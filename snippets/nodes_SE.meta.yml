@@ -1,5 +1,21 @@
 proxies:
 - client-fingerprint: firefox
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 109.66.98.61
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  ws-opts:
+    headers:
+      Host: 6d0d3ct.se5.h1clayd.shop
+    path: /
+- client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'

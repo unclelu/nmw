@@ -140,6 +140,22 @@ proxies:
       Host: jiangjc.pages.dev
     path: /
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇬 新加坡|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.183
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
+- client-fingerprint: chrome
   name: 🇸🇬 新加坡2|@ripaojiedian
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24200
