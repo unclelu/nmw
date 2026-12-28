@@ -34,9 +34,7 @@ def _load_data() -> Mapping[str, Any]:
 @lru_cache(maxsize=1)
 def _countries() -> Mapping[str, Mapping[str, Any]]:
     raw = _load_data()["countries"]
-    return MappingProxyType(
-        {code: MappingProxyType(dict(entry)) for code, entry in raw.items()}
-    )
+    return MappingProxyType({code: MappingProxyType(dict(entry)) for code, entry in raw.items()})
 
 
 def countries() -> Mapping[str, Mapping[str, Any]]:
@@ -88,11 +86,7 @@ def group_name(code: str) -> str:
 
 
 def enabled_main_map() -> dict[str, str]:
-    return {
-        code: str(entry["display"])
-        for code, entry in _countries().items()
-        if entry["enabled_in_main"]
-    }
+    return {code: str(entry["display"]) for code, entry in _countries().items() if entry["enabled_in_main"]}
 
 
 @lru_cache(maxsize=1)

@@ -13,12 +13,14 @@ from types import MappingProxyType
 from typing import Any
 
 from nomorewalls.domain.constants import BANNED_WORDS as _DEFAULT_BANNED_WORDS
+from nomorewalls.domain.constants import DIRECT_POLICY
 from nomorewalls.infra.yamlio import load_yaml
 
 logger = logging.getLogger(__name__)
 
 __all__ = [
     "DEFAULT_BANNED_WORDS",
+    "DEFAULT_MAIN_AI_EXCLUDE_CTGS",
     "DEFAULT_NAME_MAP",
     "NetworkMode",
     "Settings",
@@ -34,7 +36,7 @@ DEFAULT_NAME_MAP: dict[str, str] = {
     "🚀 选择代理": "proxy",
     "🌐 突破锁区": "region",
     "🚨 病毒网站": "malware",
-    "DIRECT": "direct",
+    DIRECT_POLICY: "direct",
 }
 
 _DEFAULT_FETCH_CONFIG: dict[str, Any] = {
@@ -49,10 +51,40 @@ _DEFAULT_FETCH_CONFIG: dict[str, Any] = {
 }
 
 _PROBE_AI_EXCLUDED = (
-    "AF", "AO", "BY", "CD", "CN", "CU", "EH", "ER", "ET", "GQ",
-    "HK", "HT", "IQ", "IR", "KH", "KP", "LA", "LY", "MM", "MO",
-    "NG", "NI", "PK", "RU", "SO", "SY", "TM", "UZ", "VE",
+    "AF",
+    "AO",
+    "BY",
+    "CD",
+    "CN",
+    "CU",
+    "EH",
+    "ER",
+    "ET",
+    "GQ",
+    "HK",
+    "HT",
+    "IQ",
+    "IR",
+    "KH",
+    "KP",
+    "LA",
+    "LY",
+    "MM",
+    "MO",
+    "NG",
+    "NI",
+    "PK",
+    "RU",
+    "SO",
+    "SY",
+    "TM",
+    "UZ",
+    "VE",
 )
+
+# 主管线 AI 组排除的国家码单点定义：classify.grouping 的缺省值引用这里，
+# 禁止第二处再写字面量元组。
+DEFAULT_MAIN_AI_EXCLUDE_CTGS = ("CN", "HK", "RU")
 
 
 class NetworkMode(str, Enum):
@@ -66,9 +98,7 @@ def convert_source_url(url: str, mode: NetworkMode) -> str:
     """Port of the old ``raw2fastly``: only LOCAL_BARE prefixes ghproxy."""
     if mode is not NetworkMode.LOCAL_BARE:
         return url
-    if url.startswith("https://raw.githubusercontent.com/") or url.startswith(
-        "https://gist.githubusercontent.com/"
-    ):
+    if url.startswith("https://raw.githubusercontent.com/") or url.startswith("https://gist.githubusercontent.com/"):
         return "https://ghproxy.net/" + url
     return url
 
@@ -84,12 +114,8 @@ class Settings:
     name_show_src: bool = False
     abfurls: tuple[str, ...] = ()
     abfwhite: tuple[str, ...] = ()
-    name_map: Mapping[str, str] = dataclasses.field(
-        default_factory=lambda: MappingProxyType(dict(DEFAULT_NAME_MAP))
-    )
-    categories: Mapping[str, Any] = dataclasses.field(
-        default_factory=lambda: MappingProxyType({})
-    )
+    name_map: Mapping[str, str] = dataclasses.field(default_factory=lambda: MappingProxyType(dict(DEFAULT_NAME_MAP)))
+    categories: Mapping[str, Any] = dataclasses.field(default_factory=lambda: MappingProxyType({}))
     banned_words: tuple[str, ...] = DEFAULT_BANNED_WORDS
 
     network_mode: NetworkMode = NetworkMode.REMOTE
@@ -114,7 +140,7 @@ class Settings:
     probe_base_port: int = 18000
     min_country_group_size: int = 3
     probe_ai_excluded_countries: tuple[str, ...] = _PROBE_AI_EXCLUDED
-    main_ai_exclude_ctgs: tuple[str, ...] = ("CN", "HK", "RU")
+    main_ai_exclude_ctgs: tuple[str, ...] = DEFAULT_MAIN_AI_EXCLUDE_CTGS
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "input_dir", Path(self.input_dir))
@@ -128,6 +154,11 @@ class Settings:
             "probe_ai_excluded_countries",
             "main_ai_exclude_ctgs",
         ):
+            value = getattr(self, field_name)
+            # A bare string would otherwise explode into a tuple of
+            # characters (one "url" per letter). Reject it loudly.
+            if isinstance(value, (str, bytes)):
+                raise ValueError(f"Settings.{field_name} must be a sequence of strings, not a bare string: {value!r}")
             object.__setattr__(self, field_name, tuple(getattr(self, field_name)))
         object.__setattr__(self, "name_map", MappingProxyType(dict(self.name_map)))
         object.__setattr__(self, "categories", MappingProxyType(dict(self.categories)))
@@ -135,6 +166,16 @@ class Settings:
         object.__setattr__(self, "read_timeout", float(self.read_timeout))
         object.__setattr__(self, "fetch_budget_seconds", float(self.fetch_budget_seconds))
         object.__setattr__(self, "probe_timeout", float(self.probe_timeout))
+        for field_name, (low, high) in _INT_RANGES.items():
+            int_value = getattr(self, field_name)
+            if isinstance(int_value, bool) or not isinstance(int_value, int):
+                raise ValueError(f"Settings.{field_name} must be an int, got {type(int_value).__name__}")
+            if not low <= int_value <= high:
+                raise ValueError(f"Settings.{field_name} must be in {low}..{high}, got {int_value}")
+        for field_name in _POSITIVE_FLOAT_FIELDS:
+            float_value = float(getattr(self, field_name))
+            if not float_value > 0:
+                raise ValueError(f"Settings.{field_name} must be > 0, got {float_value}")
 
 
 def _resolve(path: Path | None, default_name: str, input_dir: Path) -> Path:
@@ -159,21 +200,57 @@ def _read_config_file(path: Path) -> dict[str, Any]:
 
 
 _BOOL_KEYS = ("stop", "name_show_type", "name_no_flags", "name_show_src")
-_LIST_KEYS = ("abfurls", "abfwhite")
+_LIST_KEYS = (
+    "abfurls",
+    "abfwhite",
+    "banned_words",
+    "include_sources",
+    "probe_ai_excluded_countries",
+    "main_ai_exclude_ctgs",
+)
 _SETTING_FIELDS = {field.name for field in dataclasses.fields(Settings)}
 
+# Numeric gates: workers/attempts must be >= 1, ports must be real ports,
+# timeouts/budgets must be positive. YAML and CLI overrides go through the
+# same checks so a typo fails at load time instead of mid-run.
+_INT_RANGES: dict[str, tuple[int, int]] = {
+    "fetch_workers": (1, 1024),
+    "probe_workers": (1, 1024),
+    "probe_attempts": (1, 100),
+    "probe_base_port": (1, 65535),
+    "quarantine_cooldown_rounds": (0, 100000),
+    "min_country_group_size": (0, 100000),
+}
+_POSITIVE_FLOAT_FIELDS = (
+    "connect_timeout",
+    "read_timeout",
+    "fetch_budget_seconds",
+    "probe_timeout",
+)
 
-def _validate_and_merge(
-    merged: dict[str, Any], overrides: Mapping[str, Any], source_path: Path
-) -> None:
+
+def _validate_value(key: str, value: Any, source: str) -> None:
+    """Reject wrong-typed / out-of-range values for known Settings fields."""
+    if key in _INT_RANGES:
+        low, high = _INT_RANGES[key]
+        if isinstance(value, bool) or not isinstance(value, int):
+            raise ValueError(f"{source}: key {key!r} must be an int, got {type(value).__name__}")
+        if not low <= value <= high:
+            raise ValueError(f"{source}: key {key!r} must be in {low}..{high}, got {value}")
+    elif key in _POSITIVE_FLOAT_FIELDS:
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise ValueError(f"{source}: key {key!r} must be a number, got {type(value).__name__}")
+        if not float(value) > 0:
+            raise ValueError(f"{source}: key {key!r} must be > 0, got {value}")
+
+
+def _validate_and_merge(merged: dict[str, Any], overrides: Mapping[str, Any], source_path: Path) -> None:
     for key, value in overrides.items():
-        if key == "categories_disp":
-            logger.debug(
-                "%s: 'categories_disp' is ignored; country display names live in "
-                "the packaged countries.yml (enabled_in_main).",
-                source_path,
-            )
-            continue
+        # Unknown keys are hard errors: silently dropping a misspelled key
+        # (or a retired one such as categories_disp, whose display names now
+        # live in the packaged countries.yml) hides config mistakes.
+        if key not in _SETTING_FIELDS:
+            raise ValueError(f"{source_path}: unknown key {key!r} (not a Settings field); fix or remove this line")
         if key in _BOOL_KEYS and not isinstance(value, bool):
             raise ValueError(f"{source_path}: key {key!r} must be a bool, got {type(value).__name__}")
         if key in _LIST_KEYS and not isinstance(value, (list, tuple)):
@@ -182,10 +259,7 @@ def _validate_and_merge(
             raise ValueError(f"{source_path}: key 'categories' must be a mapping, got {type(value).__name__}")
         if key == "name_map" and not isinstance(value, Mapping):
             raise ValueError(f"{source_path}: key 'name_map' must be a mapping, got {type(value).__name__}")
-        if key == "banned_words" and not isinstance(value, (list, tuple)):
-            raise ValueError(
-                f"{source_path}: key 'banned_words' must be a list, got {type(value).__name__}"
-            )
+        _validate_value(key, value, str(source_path))
         merged[key] = value
 
 
@@ -237,16 +311,14 @@ def load_settings(
                 continue
             if key not in _SETTING_FIELDS:
                 raise ValueError(f"cli_overrides: unknown Settings field {key!r}")
+            _validate_value(key, value, "cli_overrides")
             kwargs[key] = value
 
     return Settings(**kwargs)
 
 
 def apply_special_period(settings: Settings, today: date) -> Settings:
-    if settings.stop or (
-        (today.month, today.day) in ((6, 4), (7, 1))
-        and settings.network_mode is NetworkMode.REMOTE
-    ):
+    if settings.stop or ((today.month, today.day) in ((6, 4), (7, 1)) and settings.network_mode is NetworkMode.REMOTE):
         return dataclasses.replace(
             settings,
             stop=True,

@@ -5,7 +5,12 @@ from datetime import datetime
 
 import pytest
 
-from nomorewalls.domain.constants import ADBLOCK_GROUP_NAME, REGION_GROUP_NAME
+from nomorewalls.domain.constants import (
+    ADBLOCK_GROUP_NAME,
+    DIRECT_POLICY,
+    REGION_GROUP_NAME,
+    REJECT_POLICY,
+)
 from nomorewalls.domain.models import Node, NodeView
 from nomorewalls.infra.encoding import b64decodes
 from nomorewalls.infra.yamlio import load_yaml
@@ -21,9 +26,9 @@ def _base_conf() -> dict:
         "mixed-port": 7890,
         "proxies": [],
         "proxy-groups": [
-            {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["REJECT"]},
+            {"name": REGION_GROUP_NAME, "type": "select", "proxies": [REJECT_POLICY]},
             {"name": "♻ 自动选择", "type": "url-test", "include-all": True},
-            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         ],
         "dns": {"enable": True, "enhanced-mode": "redir-host"},
         "rules": [
@@ -304,13 +309,7 @@ def test_build_artifacts_list_raw_and_txt_roundtrip():
 
 def test_build_artifacts_csv_exact_shape_and_quoting():
     artifacts = _build(csv_source_rows=[(0, "https://x/a,b", 3), (1, "https://y", 0)])
-    assert artifacts["list_result.csv"] == (
-        "序号,链接,节点数\n"
-        '0,"https://x/a,b",3\n'
-        "1,https://y,0\n"
-        "\n"
-        "总计,,1\n"
-    )
+    assert artifacts["list_result.csv"] == ('序号,链接,节点数\n0,"https://x/a,b",3\n1,https://y,0\n\n总计,,1\n')
 
 
 def test_build_artifacts_no_categories_no_snippet_files():
@@ -384,8 +383,7 @@ def test_build_artifacts_source_report_four_states_no_disabled():
     csv_text = artifacts["snippets/source_metrics.csv"]
     lines = csv_text.splitlines()
     assert lines[0] == (
-        "url,status,score,fetch_ok,raw_count,contributed_nodes,"
-        "new_unique_nodes,poison_count,elapsed_ms"
+        "url,status,score,fetch_ok,raw_count,contributed_nodes,new_unique_nodes,poison_count,elapsed_ms"
     )
     assert "disabled" not in csv_text
 

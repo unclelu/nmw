@@ -14,7 +14,9 @@ from nomorewalls.domain.constants import (
     AI_GROUP_NAME,
     AI_STABLE_GROUP_NAME,
     DEFAULT_UUID,
+    DIRECT_POLICY,
     REGION_GROUP_NAME,
+    REJECT_POLICY,
     SYNTHETIC_UUID,
 )
 from nomorewalls.infra.net import (
@@ -31,6 +33,7 @@ from nomorewalls.probe.engine import ProbeEngine, _classify_reason, build_mihomo
 from nomorewalls.probe.report import (
     OTHER_GROUP_NAME,
     UNKNOWN_GROUP_NAME,
+    InvariantError,
     assert_invariants,
     build_country_groups,
     build_names,
@@ -101,21 +104,21 @@ def _scenario():
     clash_indices = filter_clash_indices(nodes)
     region = REGION_GROUP_NAME
     meta_groups = [
-        {"name": "🚀 节点选择", "type": "select", "proxies": ["DIRECT"]},
-        {"name": region, "type": "select", "proxies": ["DIRECT"]},
-        {"name": "✅ 手动选择", "type": "select", "proxies": ["old-jp-a", "DIRECT"]},
+        {"name": "🚀 节点选择", "type": "select", "proxies": [DIRECT_POLICY]},
+        {"name": region, "type": "select", "proxies": [DIRECT_POLICY]},
+        {"name": "✅ 手动选择", "type": "select", "proxies": ["old-jp-a", DIRECT_POLICY]},
         {
             "name": AI_GROUP_NAME,
             "type": "url-test",
-            "proxies": ["REJECT"],
+            "proxies": [REJECT_POLICY],
             "url": "https://www.google.com/",
             "interval": 300,
             "tolerance": 20,
         },
     ]
     clash_groups = [
-        {"name": "🚀 节点选择", "type": "select", "proxies": ["DIRECT"]},
-        {"name": region, "type": "select", "proxies": ["DIRECT"]},
+        {"name": "🚀 节点选择", "type": "select", "proxies": [DIRECT_POLICY]},
+        {"name": region, "type": "select", "proxies": [DIRECT_POLICY]},
         {"name": "✅ 手动选择", "type": "select", "proxies": ["old-jp-a"]},
     ]
     rules = ["DOMAIN-SUFFIX,example.com,DIRECT", f"MATCH,{region}"]
@@ -178,9 +181,7 @@ def test_rename_nodes_shallow_and_pure():
 
 def test_filter_clash_indices_excludes_vless():
     _s, nodes, _a, _n, _e, clash_indices, _m, _c = _scenario()
-    assert [nodes[i]["name"] for i in clash_indices] == [
-        n["name"] for n in nodes if n["type"] == "ss"
-    ]
+    assert [nodes[i]["name"] for i in clash_indices] == [n["name"] for n in nodes if n["type"] == "ss"]
 
 
 # --- country groups -------------------------------------------------------
@@ -221,7 +222,7 @@ def test_build_country_groups_ai_reject_when_all_excluded():
         (_ss("y", "unk.example.com"), Attribution(None, "unknown"), "🌐 未知-001·未测"),
     ]
     groups = build_country_groups(entries, settings)
-    assert _by_name(groups, AI_GROUP_NAME)["proxies"] == ["REJECT"]
+    assert _by_name(groups, AI_GROUP_NAME)["proxies"] == [REJECT_POLICY]
 
 
 # --- rebuild_groups -------------------------------------------------------
@@ -230,17 +231,17 @@ def test_build_country_groups_ai_reject_when_all_excluded():
 def test_rebuild_groups_region_after_first_full_group():
     settings, _n, _a, _names, entries, _idx, meta, _c = _scenario()
     skeleton = [
-        {"name": "🚀 节点选择", "type": "select", "proxies": ["DIRECT"]},
-        {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+        {"name": "🚀 节点选择", "type": "select", "proxies": [DIRECT_POLICY]},
+        {"name": REGION_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         {"name": "✅ 手动选择", "type": "select", "proxies": []},
-        {"name": "\u267B 自动选择", "type": "url-test", "proxies": []},
+        {"name": "\u267b 自动选择", "type": "url-test", "proxies": []},
     ]
     rebuilt = rebuild_groups(skeleton, entries, list(range(len(entries))), settings)
     names = [g["name"] for g in rebuilt]
     assert names.index(REGION_GROUP_NAME) == names.index("✅ 手动选择") + 1
     region = _by_name(rebuilt, REGION_GROUP_NAME)
     assert region["proxies"][:2] == [AI_GROUP_NAME, AI_STABLE_GROUP_NAME]
-    assert _by_name(rebuilt, "\u267B 自动选择")["proxies"] == [e[2] for e in entries]
+    assert _by_name(rebuilt, "\u267b 自动选择")["proxies"] == [e[2] for e in entries]
     assert "🇹🇼 台湾" not in names
 
 
@@ -254,13 +255,13 @@ def test_rebuild_groups_legacy_tw_remaps_to_other_when_small():
         {
             "name": "🚀 节点选择",
             "type": "select",
-            "proxies": ["🇹🇼 台湾", "old-tw", "old-jp-a", "DIRECT"],
+            "proxies": ["🇹🇼 台湾", "old-tw", "old-jp-a", DIRECT_POLICY],
         }
     ]
     snapshot = copy.deepcopy(skeleton)
     rebuilt = rebuild_groups(skeleton, entries, [0, 1], settings)
     functional = _by_name(rebuilt, "🚀 节点选择")
-    assert functional["proxies"] == [OTHER_GROUP_NAME, names[0], names[1], "DIRECT"]
+    assert functional["proxies"] == [OTHER_GROUP_NAME, names[0], names[1], DIRECT_POLICY]
     assert skeleton == snapshot  # inputs not mutated
 
 
@@ -276,9 +277,7 @@ def test_rebuild_groups_legacy_tw_remaps_to_group_when_built():
 
 def test_assert_invariants_happy_path():
     settings, _n, _a, names, entries, clash_indices, meta, clash = _scenario()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     assert_invariants(meta_out, clash_out, entries, names, clash_indices, settings)
     # Top-level skeleton keys survive the shallow rebuild.
     assert meta_out["custom-meta"] is True
@@ -288,23 +287,19 @@ def test_assert_invariants_happy_path():
 
 def test_assert_invariants_duplicate_names_fails_rule2():
     settings, _n, _a, _names, entries, clash_indices, meta, clash = _scenario()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, list(_names), clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, list(_names), clash_indices, settings)
     bad_names = list(_names)
     bad_names[1] = bad_names[0]
-    with pytest.raises(AssertionError, match="第2条"):
+    with pytest.raises(InvariantError, match="第2条"):
         assert_invariants(meta_out, clash_out, entries, bad_names, clash_indices, settings)
 
 
 def test_assert_invariants_dangling_member_fails_rule3():
     settings, _n, _a, names, entries, clash_indices, meta, clash = _scenario()
-    meta_out, clash_out = build_probe_configs(
-        meta, clash, entries, names, clash_indices, settings
-    )
+    meta_out, clash_out = build_probe_configs(meta, clash, entries, names, clash_indices, settings)
     broken = copy.deepcopy(meta_out)
     _by_name(broken["proxy-groups"], "🚀 节点选择")["proxies"].append("ghost-node")
-    with pytest.raises(AssertionError, match="第3条"):
+    with pytest.raises(InvariantError, match="第3条"):
         assert_invariants(broken, clash_out, entries, names, clash_indices, settings)
 
 
@@ -325,14 +320,16 @@ def test_to_share_links_and_build_txt():
         {"name": "bad", "type": "anytls", "server": "x.example.com", "port": 443, "password": "x"},
     ]
     links, dropped = to_share_links(nodes)
-    assert dropped == 1
+    assert len(dropped) == 1
+    assert dropped[0][0] == "bad"
+    assert dropped[0][1]
     assert len(links) == 2
     assert links[0].startswith("ss://")
     assert links[1] == "http://u:p@h.example.com:8080"
     txt, dropped2 = build_txt(nodes)
-    assert dropped2 == 1
+    assert dropped2 == dropped
     assert base64.b64decode(txt).decode("utf-8") == "\n".join(links)
-    assert build_txt([]) == ("", 0)
+    assert build_txt([]) == ("", [])
 
 
 # --- artifacts ------------------------------------------------------------
@@ -377,9 +374,7 @@ class FakeHttpClient:
 
 
 def _ok_response(loc="jp"):
-    return HttpResponse(
-        200, f"ip=203.0.113.5\nloc={loc}\n".encode(), {}, 1
-    )
+    return HttpResponse(200, f"ip=203.0.113.5\nloc={loc}\n".encode(), {}, 1)
 
 
 def test_build_mihomo_config_substitute_clean_alias_listener():
@@ -442,9 +437,7 @@ def test_probe_port_success_uses_scalar_timeout_and_socks_proxy():
 
 def test_probe_port_http_status_and_attempts_retry():
     settings = Settings(probe_attempts=2)
-    client = FakeHttpClient(
-        [HttpResponse(500, b"err", {}, 1), HttpTimeoutError("t"), _ok_response("tw")]
-    )
+    client = FakeHttpClient([HttpResponse(500, b"err", {}, 1), HttpTimeoutError("t"), _ok_response("tw")])
     engine = ProbeEngine(settings, client)
     # First port burns both attempts (http then timeout) and reports last.
     result = engine._probe_port(18001)
@@ -475,9 +468,7 @@ def test_wait_ready_all_ports(monkeypatch):
 def test_wait_ready_process_exit_includes_log_tail(tmp_path, monkeypatch):
     log = tmp_path / "mihomo.log"
     log.write_text("fatal: bad config\n", encoding="utf-8")
-    monkeypatch.setattr(
-        engine_module.socket, "create_connection", lambda *a, **k: nullcontext()
-    )
+    monkeypatch.setattr(engine_module.socket, "create_connection", lambda *a, **k: nullcontext())
     with pytest.raises(RuntimeError, match="fatal: bad config"):
         ProbeEngine._wait_ready(FakeProc(2), [18000], log, timeout_sec=1.0)
 
@@ -488,9 +479,7 @@ def test_wait_ready_timeout(monkeypatch):
 
     monkeypatch.setattr(engine_module.socket, "create_connection", refused)
     with pytest.raises(RuntimeError, match="not ready"):
-        ProbeEngine._wait_ready(
-            FakeProc(), [18000], None, timeout_sec=0.05, poll_interval=0.01
-        )
+        ProbeEngine._wait_ready(FakeProc(), [18000], None, timeout_sec=0.05, poll_interval=0.01)
 
 
 def test_mihomo_log_tail_seeks_last_64kb(tmp_path):

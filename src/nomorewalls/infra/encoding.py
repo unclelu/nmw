@@ -15,7 +15,9 @@ def b64encodes_safe(s: str) -> str:
 
 
 def b64decodes(s: str) -> str:
-    ss = s + "=" * ((4 - len(s) % 4) % 4)
+    # Accept both alphabets: normalize urlsafe '-'/'_' to '+'/'/' first.
+    normalized = s.replace("-", "+").replace("_", "/")
+    ss = normalized + "=" * ((4 - len(normalized) % 4) % 4)
     try:
         return base64.b64decode(ss.encode("utf-8")).decode("utf-8")
     except UnicodeDecodeError:

@@ -7,7 +7,12 @@ from typing import Any
 
 import pytest
 
-from nomorewalls.domain.constants import ADBLOCK_GROUP_NAME, REGION_GROUP_NAME
+from nomorewalls.domain.constants import (
+    ADBLOCK_GROUP_NAME,
+    DIRECT_POLICY,
+    REGION_GROUP_NAME,
+    REJECT_POLICY,
+)
 from nomorewalls.infra.net import HttpConnectError, HttpResponse
 from nomorewalls.infra.yamlio import dump_yaml, load_yaml
 from nomorewalls.pipeline.runner import run_fetch
@@ -19,6 +24,12 @@ FIXED_NOW = datetime(2026, 12, 22, 12, 0, 0)
 
 def fixed_clock() -> datetime:
     return FIXED_NOW
+
+
+@pytest.fixture(autouse=True)
+def _skip_retry_backoff(monkeypatch):
+    """Fetcher backoff sleeps are stubbed out; timing is covered in fetcher tests."""
+    monkeypatch.setattr("nomorewalls.pipeline.fetcher._retry_sleep", lambda _seconds: None)
 
 
 def _resp(status: int, text: str = "") -> HttpResponse:
@@ -62,9 +73,9 @@ def _write_repo(root: Path, *, sources: str, rules_tail: str = "MATCH,🐟 漏�
         "mixed-port": 7890,
         "proxies": [],
         "proxy-groups": [
-            {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["REJECT"]},
+            {"name": REGION_GROUP_NAME, "type": "select", "proxies": [REJECT_POLICY]},
             {"name": "♻ 自动选择", "type": "url-test", "include-all": True},
-            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         ],
         "dns": {"enable": True, "enhanced-mode": "redir-host"},
         "rules": [
@@ -194,9 +205,7 @@ def test_run_fetch_quarantined_skipped_and_cooldown_increments(tmp_path):
     seeded = SourceState(
         version=2,
         round_seq=5,
-        sources={
-            url: SourceRecord(status="quarantined", score=0.1, runs=3, quarantine_rounds=2)
-        },
+        sources={url: SourceRecord(status="quarantined", score=0.1, runs=3, quarantine_rounds=2)},
     )
     (tmp_path / "source_state.yml").write_text(dump_state(seeded), encoding="utf-8")
     http = FakeHttp({url: _resp(200, _sub_yaml({"name": "JP节点", "server": "q.example.com"}))})
@@ -331,9 +340,7 @@ def test_run_fetch_github_summary_appended(tmp_path):
     summary_path = tmp_path / "summary.md"
     summary_path.write_text("PREV\n", encoding="utf-8")
 
-    code = run_fetch(
-        _settings(tmp_path), http, fixed_clock, {"GITHUB_STEP_SUMMARY": str(summary_path)}
-    )
+    code = run_fetch(_settings(tmp_path), http, fixed_clock, {"GITHUB_STEP_SUMMARY": str(summary_path)})
     assert code == 0
     text = summary_path.read_text(encoding="utf-8")
     assert text.startswith("PREV\n")
@@ -347,9 +354,7 @@ def test_run_fetch_github_summary_unwritable_only_warns(tmp_path):
     http = FakeHttp({url: _resp(200, _sub_yaml({"name": "JP节点", "server": "a.example.com"}))})
     bad_path = tmp_path / "nope" / "summary.md"
 
-    code = run_fetch(
-        _settings(tmp_path), http, fixed_clock, {"GITHUB_STEP_SUMMARY": str(bad_path)}
-    )
+    code = run_fetch(_settings(tmp_path), http, fixed_clock, {"GITHUB_STEP_SUMMARY": str(bad_path)})
     assert code == 0
     assert (tmp_path / "list.yml").exists()
 
@@ -364,3 +369,81 @@ def test_run_fetch_no_categories_no_region_snippets(tmp_path):
     assert not (tmp_path / "snippets" / "nodes_JP.yml").exists()
     assert not (tmp_path / "snippets" / "region_report.yml").exists()
     assert (tmp_path / "snippets" / "nodes.yml").exists()
+
+
+# -- Stage5 resilience: 缺失/为空源表与机场失败不清空账本 -------------------------
+
+
+def _seeded_round_one(tmp_path: Path, sources: str, routes: dict[str, object]) -> None:
+    _write_repo(tmp_path, sources=sources)
+    http = FakeHttp(routes)
+    assert run_fetch(_settings(tmp_path), http, fixed_clock, {}) == 0
+
+
+def test_missing_sources_list_aborts_round_and_preserves_ledger(tmp_path):
+    url = "https://a.example.com/sub"
+    body = _sub_yaml({"name": "JP节点", "server": "a.example.com"})
+    _seeded_round_one(tmp_path, f"{url}\n", {url: _resp(200, body)})
+    ledger_before = (tmp_path / "source_state.yml").read_bytes()
+
+    (tmp_path / "sources.list").unlink()
+    http2 = FakeHttp({url: _resp(200, body)})
+    assert run_fetch(_settings(tmp_path), http2, fixed_clock, {}) == 1
+    assert http2.calls == []
+    assert (tmp_path / "source_state.yml").read_bytes() == ledger_before
+
+
+def test_missing_sources_list_with_empty_ledger_proceeds(tmp_path):
+    _write_repo(tmp_path, sources="https://a.example.com/sub\n")
+    (tmp_path / "sources.list").unlink()
+
+    assert run_fetch(_settings(tmp_path), FakeHttp({}), fixed_clock, {}) == 0
+    assert (tmp_path / "list.yml").exists()
+    assert not (tmp_path / "source_state.yml").exists()
+
+
+def test_empty_sources_list_aborts_round_and_preserves_everything(tmp_path):
+    url = "https://a.example.com/sub"
+    body = _sub_yaml({"name": "JP节点", "server": "a.example.com"})
+    _seeded_round_one(tmp_path, f"{url}\n", {url: _resp(200, body)})
+    ledger_before = (tmp_path / "source_state.yml").read_bytes()
+    list_before = (tmp_path / "list.yml").read_bytes()
+
+    # 源表存在但解析不出任何源、且账本非空: 与源表缺失走同一保护,
+    # 中止本轮且不写任何产物, 不能把已发布 list.yml 清空。
+    (tmp_path / "sources.list").write_text("# nothing left\n", encoding="utf-8")
+    assert run_fetch(_settings(tmp_path), FakeHttp({}), fixed_clock, {}) == 1
+    assert (tmp_path / "source_state.yml").read_bytes() == ledger_before
+    assert (tmp_path / "list.yml").read_bytes() == list_before
+
+
+def test_failed_airport_keeps_its_expanded_ledger_entries(tmp_path):
+    url_a = "https://a.example.com/sub"
+    airport_url = "https://airport.example.com/list"
+    url_c = "https://c.example.com/sub"
+    body_a = _sub_yaml({"name": "JP节点A", "server": "a.example.com"})
+    body_c = _sub_yaml({"name": "JP节点C", "server": "c.example.com"})
+    _seeded_round_one(
+        tmp_path,
+        f"{url_a}\n*{airport_url}\n",
+        {
+            url_a: _resp(200, body_a),
+            airport_url: _resp(200, f"{url_c}\n"),
+            url_c: _resp(200, body_c),
+        },
+    )
+    state1 = load_yaml((tmp_path / "source_state.yml").read_text(encoding="utf-8"))
+    assert url_c in state1["sources"]
+
+    http2 = FakeHttp(
+        {
+            url_a: _resp(200, body_a),
+            airport_url: HttpConnectError("airport down"),
+            url_c: _resp(200, body_c),
+        }
+    )
+    assert run_fetch(_settings(tmp_path), http2, fixed_clock, {}) == 0
+    state2 = load_yaml((tmp_path / "source_state.yml").read_text(encoding="utf-8"))
+    assert state2["round_seq"] == 2
+    assert url_c in state2["sources"]
+    assert state2["sources"][url_a]["runs"] == 2

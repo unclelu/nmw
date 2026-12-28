@@ -1,15 +1,24 @@
 __pycache__/
-local*
+/local*
 # docs/ 整体忽略（含设计文档），暂不入库、不追踪
 docs/
 /_*
 !/_config*
 .vscode/
-*.tmp
+# 原子写的暂存文件命名为 .<文件名>.<随机>.tmp，只忽略这类暂存文件，
+# 不再用 *.tmp 误伤用户自己的临时文件
+.*.tmp
 # 本地触发脚本，不入库，避免误推（明文 token 在本机写死的规矩见 AGENTS.md，勿改）
 trigger_github_actions.py
 # 本地代理指令文件，不入库
 AGENTS.md
+
+# 本地环境与覆盖率产物
+.env
+.env.*
+!.env.example
+.coverage
+htmlcov/
 
 # 用户本地源列表，不入库
 订阅链接.txt

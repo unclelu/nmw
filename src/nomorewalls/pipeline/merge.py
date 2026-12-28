@@ -64,9 +64,7 @@ class MergeContext:
             self.stats[source_id] = stats
         return stats
 
-    def add_parsed(
-        self, source_id: int, parsed: ItemParseResult
-    ) -> SourceMergeStats:
+    def add_parsed(self, source_id: int, parsed: ItemParseResult) -> SourceMergeStats:
         """Merge one source's converted items, carrying its error counts."""
         self.unknown.update(parsed.unknown)
         return self.add_items(
@@ -130,11 +128,7 @@ class MergeContext:
         final nodes' ``data['name']`` with a sorted-source prefix.
         """
         total_new = sum(stats.new_unique_nodes for stats in self.stats.values())
-        poisoned = frozenset(
-            source_id
-            for source_id, stats in self.stats.items()
-            if stats.poison_count > 0
-        )
+        poisoned = frozenset(source_id for source_id, stats in self.stats.items() if stats.poison_count > 0)
         if poisoned:
             for key in list(self.merged):
                 contributors = self.used.get(key, {})
@@ -171,9 +165,7 @@ class MergeContext:
         )
 
 
-def build_merge(
-    settings: Settings, entries: Iterable[tuple[int, ItemParseResult]]
-) -> MergeResult:
+def build_merge(settings: Settings, entries: Iterable[tuple[int, ItemParseResult]]) -> MergeResult:
     """One-shot convenience: merge ``(source_id, parsed)`` entries and finalize."""
     context = MergeContext(settings)
     for source_id, parsed in entries:

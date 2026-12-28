@@ -3,6 +3,7 @@ from pathlib import Path
 
 import pytest
 
+from nomorewalls.domain.constants import DIRECT_POLICY
 from nomorewalls.settings import (
     NetworkMode,
     Settings,
@@ -35,7 +36,7 @@ def test_defaults():
     assert settings.min_country_group_size == 3
     assert len(settings.probe_ai_excluded_countries) == 29
     assert settings.main_ai_exclude_ctgs == ("CN", "HK", "RU")
-    assert settings.name_map["DIRECT"] == "direct"
+    assert settings.name_map[DIRECT_POLICY] == "direct"
     assert len(settings.banned_words) == 20
     with pytest.raises(AttributeError):
         settings.stop = True  # type: ignore[misc]
@@ -43,13 +44,9 @@ def test_defaults():
 
 def test_convert_source_url_only_local_bare():
     url = "https://raw.githubusercontent.com/a/b"
-    assert convert_source_url(url, NetworkMode.LOCAL_BARE) == (
-        "https://ghproxy.net/" + url
-    )
+    assert convert_source_url(url, NetworkMode.LOCAL_BARE) == ("https://ghproxy.net/" + url)
     gist = "https://gist.githubusercontent.com/a/b"
-    assert convert_source_url(gist, NetworkMode.LOCAL_BARE) == (
-        "https://ghproxy.net/" + gist
-    )
+    assert convert_source_url(gist, NetworkMode.LOCAL_BARE) == ("https://ghproxy.net/" + gist)
     for mode in (NetworkMode.REMOTE, NetworkMode.LOCAL_NO_PROXY, NetworkMode.LOCAL_PROXY):
         assert convert_source_url(url, mode) == url
 
@@ -68,7 +65,7 @@ def test_load_settings_local_bare(tmp_path):
 
 def test_load_settings_local_no_proxy_strict(tmp_path):
     _write(tmp_path / "local_proxy.conf", "NONE\n")
-    _write(tmp_path / "local_fetch_config.yml", "none: 1\n")
+    _write(tmp_path / "local_fetch_config.yml", "name_show_type: true\n")
     settings = load_settings(input_dir=tmp_path)
     assert settings.network_mode is NetworkMode.LOCAL_NO_PROXY
     assert settings.http_proxy is None
@@ -84,7 +81,7 @@ def test_load_settings_local_proxy(tmp_path):
 def test_load_settings_shallow_merge_and_local_wins(tmp_path):
     _write(
         tmp_path / "fetch_config.yml",
-        "name_show_type: true\ncategories_disp:\n  JP: 日本\nstop: false\n",
+        "name_show_type: true\nstop: false\n",
     )
     _write(tmp_path / "local_fetch_config.yml", "name_show_type: false\n")
     settings = load_settings(input_dir=tmp_path)
@@ -104,9 +101,7 @@ def test_load_settings_empty_yaml_is_defaults(tmp_path):
 
 
 def test_cli_overrides_skip_none(tmp_path):
-    settings = load_settings(
-        input_dir=tmp_path, cli_overrides={"fetch_workers": 4, "stop": None}
-    )
+    settings = load_settings(input_dir=tmp_path, cli_overrides={"fetch_workers": 4, "stop": None})
     assert settings.fetch_workers == 4
     assert settings.stop is False
 

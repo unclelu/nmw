@@ -1,3 +1,5 @@
+from typing import Any, cast
+
 import pytest
 
 from nomorewalls.domain.capabilities import (
@@ -89,8 +91,14 @@ def test_isfake_rules():
     assert isfake(_ss(server="www.google.com")) is True
     assert isfake(_ss(port=10)) is True
     vmess = {
-        "name": "V", "type": "vmess", "server": "example.com", "port": 443,
-        "uuid": DEFAULT_UUID, "alterId": 0, "cipher": "auto", "network": "tcp",
+        "name": "V",
+        "type": "vmess",
+        "server": "example.com",
+        "port": 443,
+        "uuid": DEFAULT_UUID,
+        "alterId": 0,
+        "cipher": "auto",
+        "network": "tcp",
         "tls": False,
     }
     assert isfake(vmess) is True
@@ -106,28 +114,48 @@ def test_supports_clash_cipher_and_types():
     assert supports_clash(trojan) is True
     assert supports_meta(trojan) is True
     hysteria2 = {
-        "name": "H", "type": "hysteria2", "server": "example.com", "port": 443,
+        "name": "H",
+        "type": "hysteria2",
+        "server": "example.com",
+        "port": 443,
         "password": "p",
     }
     assert supports_clash(hysteria2) is False
 
 
-def test_supports_reality_len43_bug_preserved():
+def test_supports_reality_public_key_validation():
     vless = {
-        "name": "V", "type": "vless", "server": "example.com", "port": 443,
-        "uuid": "11111111-2222-3333-4444-555555555555", "tls": True,
+        "name": "V",
+        "type": "vless",
+        "server": "example.com",
+        "port": 443,
+        "uuid": "11111111-2222-3333-4444-555555555555",
+        "tls": True,
         "reality-opts": {"public-key": "abc", "short-id": "ab"},
     }
-    # old fetch.py:902 compares len(dict) != 43 -> always False here.
+    # Non-meta vless is always False (type gate). The reality gate itself is
+    # exercised via meta: the public-key string must be 43-char base64url.
     assert supports_clash(vless) is False
-    assert supports_clash(dict(vless, **{"reality-opts": {}})) is False
+    assert supports_meta(vless) is False
+    assert supports_meta(dict(vless, **{"reality-opts": {}})) is False
+    assert supports_meta(dict(vless, **{"reality-opts": {"public-key": "A" * 43, "short-id": "ab"}})) is True
+    # A 43-entry dict with a short public-key must not pass (old len() bug).
+    bogus: dict[str, Any] = {f"k{i}": i for i in range(42)}
+    bogus["public-key"] = "abc"
+    assert supports_meta(dict(vless, **{"reality-opts": bogus})) is False
 
 
 def test_supports_ssr_obfs_protocol():
     ssr = {
-        "name": "S", "type": "ssr", "server": "example.com", "port": 8388,
-        "protocol": "origin", "cipher": "aes-256-gcm", "obfs": "plain",
-        "obfs-password": "pw", "password": "pw",
+        "name": "S",
+        "type": "ssr",
+        "server": "example.com",
+        "port": 8388,
+        "protocol": "origin",
+        "cipher": "aes-256-gcm",
+        "obfs": "plain",
+        "obfs-password": "pw",
+        "password": "pw",
     }
     assert supports_clash(ssr) is True
     assert supports_clash(dict(ssr, obfs="bogus")) is False
@@ -135,7 +163,10 @@ def test_supports_ssr_obfs_protocol():
 
 def test_supports_ray_socks5_tls():
     socks = {
-        "name": "S", "type": "socks5", "server": "example.com", "port": 1080,
+        "name": "S",
+        "type": "socks5",
+        "server": "example.com",
+        "port": 1080,
         "tls": True,
     }
     assert supports_ray(socks) is False
@@ -158,9 +189,7 @@ def test_substitute_placeholder_uuid():
 
 # --- migrated from tests/test_poison_gate.py (deduped, new APIs) ---
 
-POISON_URL = (
-    "vmess://eyJ2IjogIjIiLCJwcyI6ICJcdTk2MzJcdTgzMDNcdTU4ODNcdTU5MTZcdTUyQkZcdTUyOUJcdTZFMTdcdTkwMEYiLCJhZGQiOiAiMTI3LjAuMC41MyIsInBvcnQiOiAiODAiLCJpZCI6ICI4ODg4ODg4OC04ODg4LTg4ODgtODg4ODg4ODg4ODg4IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIndlYi41MS5sYSIsDQogICJhbHBuIjogImh0dHAvMS4xIiwNCiAgImZwIjogImNocm9tZSINCn0="
-)  # noqa: E501
+POISON_URL = "vmess://eyJ2IjogIjIiLCJwcyI6ICJcdTk2MzJcdTgzMDNcdTU4ODNcdTU5MTZcdTUyQkZcdTUyOUJcdTZFMTdcdTkwMEYiLCJhZGQiOiAiMTI3LjAuMC41MyIsInBvcnQiOiAiODAiLCJpZCI6ICI4ODg4ODg4OC04ODg4LTg4ODgtODg4ODg4ODg4ODg4IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiIiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIndlYi41MS5sYSIsDQogICJhbHBuIjogImh0dHAvMS4xIiwNCiAgImZwIjogImNocm9tZSINCn0="  # noqa: E501
 
 
 def test_full_poison_vmess_url_is_fake():
@@ -173,7 +202,10 @@ def test_loopback_variants_rejected():
     assert is_non_routable_server("127.0.0.53") is True
     assert is_non_routable_server("::1") is True
     vmess = {
-        "name": "probe", "type": "vmess", "server": "127.0.0.53", "port": 80,
+        "name": "probe",
+        "type": "vmess",
+        "server": "127.0.0.53",
+        "port": 80,
         "uuid": DEFAULT_UUID,
     }
     assert isfake(vmess) is True
@@ -191,7 +223,10 @@ def test_non_routable_ranges_rejected(server):
 def test_routable_servers_pass(server):
     assert is_non_routable_server(server) is False
     vmess = {
-        "name": "probe", "type": "vmess", "server": server, "port": 443,
+        "name": "probe",
+        "type": "vmess",
+        "server": server,
+        "port": 443,
         "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
     }
     assert isfake(vmess) is False
@@ -202,7 +237,10 @@ def test_placeholder_uuid_rejected_for_vmess_vless():
     assert is_placeholder_uuid("a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d") is False
     for ntype in ("vmess", "vless"):
         data = {
-            "name": "probe", "type": ntype, "server": "1.2.3.4", "port": 443,
+            "name": "probe",
+            "type": ntype,
+            "server": "1.2.3.4",
+            "port": 443,
             "uuid": DEFAULT_UUID,
         }
         assert isfake(data) is True
@@ -217,10 +255,15 @@ def test_stop_fake_nodes_still_rejected():
 def test_node_drops_non_string_string_fields_keeps_strings():
     node = Node(
         {
-            "type": "vless", "name": "probe", "server": "1.2.3.4", "port": 443,
+            "type": "vless",
+            "name": "probe",
+            "server": "1.2.3.4",
+            "port": 443,
             "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
-            "servername": True, "fingerprint": 123,
-            "sni": "example.com", "client-fingerprint": "chrome",
+            "servername": True,
+            "fingerprint": 123,
+            "sni": "example.com",
+            "client-fingerprint": "chrome",
         }
     )
     assert "servername" not in node.data
@@ -242,25 +285,35 @@ def test_node_view_caches():
 
 def test_trojan_never_gets_forced_tls():
     trojan = {
-        "name": "T", "type": "trojan", "server": "example.com", "port": 443,
-        "password": "pw", "network": "grpc",
+        "name": "T",
+        "type": "trojan",
+        "server": "example.com",
+        "port": 443,
+        "password": "pw",
+        "network": "grpc",
     }
     out = clash_output_for(trojan, meta=False)
     assert out is not None
     assert "tls" not in out
     reality = {
-        "name": "T2", "type": "trojan", "server": "example.com", "port": 443,
-        "password": "pw", "reality-opts": {"public-key": "k" * 43},
+        "name": "T2",
+        "type": "trojan",
+        "server": "example.com",
+        "port": 443,
+        "password": "pw",
+        "reality-opts": {"public-key": "k" * 43},
     }
     out2 = clash_output_for(reality, meta=False)
     assert out2 is not None
     assert "tls" not in out2
 
 
-def test_node_data_is_readonly_view():
+def test_node_data_mutation_does_not_leak():
+    # .data hands out a deepcopy: mutating the returned mapping (even
+    # nested dicts) must never corrupt the frozen node's own data.
     node = Node(_ss())
-    with pytest.raises(TypeError):
-        node.data["password"] = "mutated"  # pyright: ignore[reportIndexIssue]
+    leaked = cast(dict[str, Any], node.data)
+    leaked["password"] = "mutated"
     assert node.data["password"] == "pw"
 
 
@@ -268,8 +321,11 @@ def test_wireguard_private_key_distinguishes_identity():
     from nomorewalls.domain.identity import identity_key
 
     base = {
-        "type": "wireguard", "server": "example.com", "port": 51820,
-        "public-key": "PUB", "private-key": "PRIV1",
+        "type": "wireguard",
+        "server": "example.com",
+        "port": 51820,
+        "public-key": "PUB",
+        "private-key": "PRIV1",
     }
     other = dict(base, **{"private-key": "PRIV2"})
     assert identity_key(base) != identity_key(other)
@@ -280,8 +336,11 @@ def test_vmess_alterid_str_int_same_identity_output_untouched():
     from nomorewalls.domain.identity import identity_key
 
     base = {
-        "type": "vmess", "server": "example.com", "port": 443,
-        "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d", "alterId": "0",
+        "type": "vmess",
+        "server": "example.com",
+        "port": 443,
+        "uuid": "a09f5c3e-8b5b-4f2e-9c1d-7e6f5a4b3c2d",
+        "alterId": "0",
         "cipher": "auto",
     }
     as_int = dict(base, alterId=0)

@@ -41,14 +41,10 @@ def identity_fields(data: Mapping[str, Any]) -> tuple[Any, ...]:
     except UnsupportedProtocolError:
         # Types without a codec (hysteria/anytls/wireguard dicts kept for the
         # meta list): fall back to generic identifying fields that are present.
-        return tuple(
-            data[field] for field in _GENERIC_IDENTITY_FIELDS if field in data
-        )
+        return tuple(data[field] for field in _GENERIC_IDENTITY_FIELDS if field in data)
     return codec.identity_fields(data)
 
 
 def identity_key(data: Mapping[str, Any]) -> tuple[Any, ...]:
     """Hashable identity of a node dict: (type, frozen identity fields...)."""
-    return (str(data.get("type", "")),) + tuple(
-        freeze_value(value) for value in identity_fields(data)
-    )
+    return (str(data.get("type", "")),) + tuple(freeze_value(value) for value in identity_fields(data))

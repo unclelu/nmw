@@ -106,10 +106,7 @@ def parse_adblock_rules(
             if line[:2] == "@@":
                 unblock.add(line.split("^")[0].strip("@|^"))
             elif (
-                line[:2] == "||"
-                and "/" not in line
-                and "?" not in line
-                and (line[-1] == "^" or line.endswith("$all"))
+                line[:2] == "||" and "/" not in line and "?" not in line and (line[-1] == "^" or line.endswith("$all"))
             ):
                 blocked.add(line.strip("al").strip("|^$"))
     for text in white_texts:
@@ -142,12 +139,8 @@ def parse_adblock_rules(
     for domain in unblock:
         domain_root.remove(domain)
 
-    rules: list[tuple[str, str]] = [
-        (rule_key, adblock_policy) for rule_key in dict.fromkeys(sorted(ip_rules))
-    ]
-    rules.extend(
-        (f"DOMAIN-KEYWORD,{key}", adblock_policy) for key in sorted(domain_keys)
-    )
+    rules: list[tuple[str, str]] = [(rule_key, adblock_policy) for rule_key in dict.fromkeys(sorted(ip_rules))]
+    rules.extend((f"DOMAIN-KEYWORD,{key}", adblock_policy) for key in sorted(domain_keys))
     for domain in sorted(domain_root.get()):
         if any(key in domain for key in domain_keys):
             continue
@@ -319,9 +312,7 @@ def build_artifacts(
         return conf
 
     conf_clash = _build_conf(proxies, names_clash, region_groups, region_selects, clash_dns=True)
-    conf_meta = _build_conf(
-        proxies_meta, names_meta, meta_region_groups, meta_region_selects, clash_dns=False
-    )
+    conf_meta = _build_conf(proxies_meta, names_meta, meta_region_groups, meta_region_selects, clash_dns=False)
 
     header = now.strftime("# Update: %Y-%m-%d %H:%M\n")
     artifacts: dict[str, str] = {
@@ -329,11 +320,9 @@ def build_artifacts(
         "list.meta.yml": header + dump_yaml(conf_meta),
     }
 
-    list_raw = "".join(
-        view.share_uri + "\n"
-        for view in views
-        if view.ray_ok and view.share_uri is not None
-    ) + "".join(item + "\n" for item in sorted(unknown))
+    list_raw = "".join(view.share_uri + "\n" for view in views if view.ray_ok and view.share_uri is not None) + "".join(
+        item + "\n" for item in sorted(unknown)
+    )
     artifacts["list_raw.txt"] = list_raw
     artifacts["list.txt"] = b64encodes(list_raw)
 
@@ -351,9 +340,7 @@ def build_artifacts(
         for ctg in ctg_nodes:
             artifacts[f"snippets/nodes_{ctg}.yml"] = dump_yaml({"proxies": ctg_nodes[ctg]})
         for ctg in ctg_nodes_meta:
-            artifacts[f"snippets/nodes_{ctg}.meta.yml"] = dump_yaml(
-                {"proxies": ctg_nodes_meta[ctg]}
-            )
+            artifacts[f"snippets/nodes_{ctg}.meta.yml"] = dump_yaml({"proxies": ctg_nodes_meta[ctg]})
         meta_views = [v for v in views if v.meta_out is not None]
         artifacts["snippets/region_report.yml"] = dump_yaml(build_region_report(meta_views))
 
@@ -367,9 +354,7 @@ def build_artifacts(
 
         template = copy.deepcopy(dict(example_template))
         rules_online = {
-            key: template[key]
-            for key in ("dns", "proxy-groups", "rule-providers", "rules")
-            if key in template
+            key: template[key] for key in ("dns", "proxy-groups", "rule-providers", "rules") if key in template
         }
         for group in rules_online.get("proxy-groups") or []:
             if isinstance(group, dict) and "use" in group:
@@ -392,9 +377,7 @@ def build_artifacts(
         "round_seq": next_state.round_seq,
         "state_round_advanced": state_round_advanced,
     }
-    artifacts["snippets/source_report.yml"] = dump_yaml(
-        {"summary": summary, "sources": report_rows}
-    )
+    artifacts["snippets/source_report.yml"] = dump_yaml({"summary": summary, "sources": report_rows})
     metrics_rows: list[list[Any]] = [
         [
             "url",

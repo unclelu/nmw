@@ -1,5 +1,6 @@
 """Probe engine: mihomo subprocess listeners + trace requests via HttpClient."""
 
+import logging
 import socket
 import subprocess
 import tempfile
@@ -32,6 +33,8 @@ READY_TIMEOUT_SEC = 30.0
 _LOG_TAIL_BYTES = 64 * 1024
 _LOG_TAIL_CHARS = 2000
 
+logger = logging.getLogger(__name__)
+
 Requester = Callable[[str, int, float], str]
 
 
@@ -50,9 +53,7 @@ def _mihomo_log_tail(log_path: str | Path | None, limit: int = _LOG_TAIL_CHARS) 
     return text[-limit:] if text else ""
 
 
-def build_mihomo_config(
-    nodes: Sequence[Mapping[str, Any]], base_port: int
-) -> dict[str, Any]:
+def build_mihomo_config(nodes: Sequence[Mapping[str, Any]], base_port: int) -> dict[str, Any]:
     """Build a fresh mihomo config dict aliasing nodes to probe-NNNN listeners."""
     proxies: list[dict[str, Any]] = []
     listeners: list[dict[str, Any]] = []
@@ -205,6 +206,8 @@ class ProbeEngine:
 
     @staticmethod
     def _stop(proc: Any) -> None:
+        # Best-effort shutdown: never raise into probe_all, but failures are
+        # logged instead of swallowed so a leaked mihomo process is visible.
         try:
             if proc.poll() is not None:
                 return
@@ -214,8 +217,8 @@ class ProbeEngine:
             except Exception:
                 proc.kill()
                 proc.wait(timeout=5)
-        except Exception:
-            pass
+        except Exception as exc:
+            logger.warning("停止 mihomo 子进程失败（进程可能残留）: %r", exc)
 
     def probe_all(self, nodes: Sequence[Mapping[str, Any]]) -> list[ProbeResult]:
         if not nodes:
@@ -223,6 +226,8 @@ class ProbeEngine:
         base_port = int(getattr(self.settings, "probe_base_port", 18000))
         config = build_mihomo_config(nodes, base_port)
         ports = [base_port + index for index in range(len(nodes))]
+        # 所有路径均由系统临时目录派生（绝对路径），全程不调用 os.chdir，
+        # 因此调用方的工作目录不影响探针结果。
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
             config_path = tmp_path / "config.yml"

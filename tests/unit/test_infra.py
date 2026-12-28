@@ -61,9 +61,7 @@ def test_render_csv_lf_only():
 def test_normalize_local_url(tmp_path):
     expected = "file:///" + str(tmp_path.resolve()).replace("\\", "/").lstrip("/") + "/x.txt"
     assert normalize_local_url("file:///./x.txt", tmp_path) == expected
-    assert normalize_local_url("https://example.com/./x", "/base") == (
-        "https://example.com/./x"
-    )
+    assert normalize_local_url("https://example.com/./x", "/base") == ("https://example.com/./x")
 
 
 def test_decode_subscription_bytes():
@@ -91,9 +89,7 @@ class _FakeSession:
         self.mounted[prefix] = adapter
 
     def get(self, url, timeout=None, proxies=None, headers=None, stream=False):
-        self.calls.append(
-            {"url": url, "timeout": timeout, "proxies": proxies, "headers": headers, "stream": stream}
-        )
+        self.calls.append({"url": url, "timeout": timeout, "proxies": proxies, "headers": headers, "stream": stream})
         if isinstance(self.outcome, Exception):
             raise self.outcome
         return self.outcome
@@ -124,14 +120,10 @@ def test_http_client_timeout_validation():
 
 
 def test_http_client_maps_timeout_before_connect():
-    timeout_client = HttpClient(
-        session=_FakeSession(requests.exceptions.ConnectTimeout("slow"))
-    )
+    timeout_client = HttpClient(session=_FakeSession(requests.exceptions.ConnectTimeout("slow")))
     with pytest.raises(HttpTimeoutError):
         timeout_client.get("https://example.com")
-    connect_client = HttpClient(
-        session=_FakeSession(requests.exceptions.ConnectionError("down"))
-    )
+    connect_client = HttpClient(session=_FakeSession(requests.exceptions.ConnectionError("down")))
     with pytest.raises(HttpConnectError):
         connect_client.get("https://example.com")
 

@@ -13,7 +13,7 @@ from pathlib import Path
 import pytest
 
 from nomorewalls.domain import countries
-from nomorewalls.domain.constants import BUILTIN_POLICIES
+from nomorewalls.domain.constants import BUILTIN_POLICIES, REJECT_POLICY
 from nomorewalls.infra.yamlio import load_yaml
 from nomorewalls.probe.report import (
     OTHER_GROUP_NAME,
@@ -50,10 +50,7 @@ def _assert_country_groups_disjoint(data: dict, label: str) -> None:
             continue
         members = set(group.get("proxies") or []) - BUILTIN_POLICIES
         for member in members:
-            assert member not in owner, (
-                f"{label}: 节点 {member!r} 同时出现在国家组 "
-                f"{owner[member]!r} 与 {group_name!r}"
-            )
+            assert member not in owner, f"{label}: 节点 {member!r} 同时出现在国家组 {owner[member]!r} 与 {group_name!r}"
             owner[member] = group_name
 
 
@@ -67,9 +64,7 @@ def _assert_pair(meta_path: Path, clash_path: Path) -> None:
 
     expected_names = [meta_proxies[i]["name"] for i in filter_clash_indices(meta_proxies)]
     actual_names = [p["name"] for p in clash_proxies]
-    assert actual_names == expected_names, (
-        f"{clash_path.name} proxy names != filter_clash_indices({meta_path.name})"
-    )
+    assert actual_names == expected_names, f"{clash_path.name} proxy names != filter_clash_indices({meta_path.name})"
     assert len(clash_proxies) >= DISASTER_FLOOR, (
         f"{clash_path.name} has only {len(clash_proxies)} proxies (< disaster floor)"
     )
@@ -86,8 +81,8 @@ def test_country_groups_disjoint_ignores_builtin_placeholders():
     # 两组同为拒绝占位不构成重叠：内置策略不是节点。
     data = {
         "proxy-groups": [
-            {"name": countries.group_name("TW"), "proxies": ["REJECT"]},
-            {"name": countries.group_name("CN"), "proxies": ["REJECT"]},
+            {"name": countries.group_name("TW"), "proxies": [REJECT_POLICY]},
+            {"name": countries.group_name("CN"), "proxies": [REJECT_POLICY]},
         ]
     }
     _assert_country_groups_disjoint(data, "synthetic.yml")
@@ -109,6 +104,73 @@ def test_generated_pair_consistent(repo_root: Path):
 
 
 def test_verified_pair_consistent(repo_root: Path):
-    _assert_pair(
-        repo_root / "list.verified.meta.yml", repo_root / "list.verified.yml"
+    _assert_pair(repo_root / "list.verified.meta.yml", repo_root / "list.verified.yml")
+
+
+def test_generated_artifacts_classified():
+    """生成物归类断言(变体 B 的 fail-open 兜底)。
+
+    以构建代码实际写出的输出键集为比对对象: 每个生成文件必须恰好属于
+    「发布集」(根固定表 + snippets 固定件 + snippets 国家码动态件)或
+    「排除集」(两份含源地址诊断报告)之一。新代码新增写出文件若忘了归类,
+    本测试立刻变红, 不会静默漏发或误发。
+    """
+    from datetime import datetime
+
+    from nomorewalls.domain.constants import REGION_GROUP_NAME as _REGION_NAME
+    from nomorewalls.pipeline.report import build_artifacts
+    from nomorewalls.pipeline.state import SourceState
+    from nomorewalls.probe.report import OUTPUT_CLASH, OUTPUT_META, OUTPUT_TXT
+    from nomorewalls.settings import Settings
+
+    categories = {"JP": [], "US": []}
+    settings = Settings(categories=categories)
+    artifacts = build_artifacts(
+        settings=settings,
+        views=[],
+        source_metrics=[],
+        csv_source_rows=[],
+        unknown=[],
+        next_state=SourceState(version=2, round_seq=1, sources={}),
+        state_round_advanced=True,
+        base_conf={
+            "proxies": [],
+            "proxy-groups": [{"name": _REGION_NAME, "type": "select", "proxies": [REJECT_POLICY]}],
+            "rules": ["MATCH,🐟 漏网之鱼"],
+        },
+        example_template={},
+        adblock_rules=[],
+        now=datetime(2026, 12, 29, 12, 0, 0),
+    )
+    generated = set(artifacts) | {OUTPUT_META, OUTPUT_CLASH, OUTPUT_TXT}
+
+    root_published = {
+        "source_state.yml",
+        "list.yml",
+        "list.meta.yml",
+        "list.txt",
+        "list_raw.txt",
+        "list_result.csv",
+        OUTPUT_META,
+        OUTPUT_CLASH,
+        OUTPUT_TXT,
+    }
+    snippets_fixed = {
+        "snippets/nodes.yml",
+        "snippets/nodes.meta.yml",
+        "snippets/region_report.yml",
+        "snippets/rules.yml",
+        "snippets/rules_online.yml",
+    } | {f"snippets/{fname}.yml" for fname in settings.name_map.values()}
+    snippets_dynamic = {f"snippets/nodes_{ctg}.yml" for ctg in categories} | {
+        f"snippets/nodes_{ctg}.meta.yml" for ctg in categories
+    }
+    excluded = {"snippets/source_report.yml", "snippets/source_metrics.csv"}
+
+    published = root_published | snippets_fixed | snippets_dynamic
+    parts = (root_published, snippets_fixed, snippets_dynamic, excluded)
+    assert sum(len(part) for part in parts) == len(set().union(*parts)), "归类集合之间重叠"
+    assert generated == published | excluded, (
+        f"生成文件未归类或归类过期: 未归类={sorted(generated - published - excluded)}, "
+        f"多余登记={sorted((published | excluded) - generated)}"
     )

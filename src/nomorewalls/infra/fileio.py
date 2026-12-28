@@ -9,6 +9,7 @@ from collections.abc import Mapping, Sequence
 from pathlib import Path
 
 __all__ = [
+    "PartialCommitError",
     "atomic_write",
     "commit_files_atomically",
     "render_csv",
@@ -16,6 +17,34 @@ __all__ = [
 
 _REPLACE_RETRIES = 5
 _REPLACE_DELAY_SECONDS = 0.05
+
+
+class PartialCommitError(OSError):
+    """A batch commit died after some targets were already replaced.
+
+    Carries the exact split: ``replaced`` targets hold new content,
+    ``pending`` targets still hold old content, and ``original`` is the
+    exception that stopped the commit.  Raised only when at least one
+    target was replaced before the failure; a failure on the very first
+    target re-raises the original exception unchanged.
+    """
+
+    def __init__(
+        self,
+        replaced: Sequence[Path],
+        pending: Sequence[Path],
+        original: BaseException,
+    ) -> None:
+        self.replaced = list(replaced)
+        self.pending = list(pending)
+        self.original = original
+        super().__init__(
+            "批量提交中途失败：已替换 ["
+            + ", ".join(str(p) for p in self.replaced)
+            + "]；未替换 ["
+            + ", ".join(str(p) for p in self.pending)
+            + f"]；原异常: {original!r}"
+        )
 
 
 def _to_bytes(content: str | bytes) -> bytes:
@@ -66,8 +95,11 @@ def commit_files_atomically(files: Mapping[Path, str | bytes]) -> None:
 
     If staging fails, all staged temp files are removed and no target file
     is modified. If the OS fails mid-commit, already-replaced files keep
-    their new content and not-yet-replaced files keep the old content; the
-    exception propagates so the process exits nonzero.
+    their new content and not-yet-replaced files keep the old content.
+    A failure before the first replacement re-raises the original
+    exception; a failure after at least one replacement raises
+    :class:`PartialCommitError` naming both sides of the split. Either
+    way the exception propagates so the process exits nonzero.
     """
     staged: list[tuple[Path, Path]] = []
     try:
@@ -77,13 +109,18 @@ def commit_files_atomically(files: Mapping[Path, str | bytes]) -> None:
         for tmp, _target in staged:
             tmp.unlink(missing_ok=True)
         raise
-    for tmp, target in staged:
+    replaced: list[Path] = []
+    for index, (tmp, target) in enumerate(staged):
         try:
             _replace_with_retry(tmp, target)
-        except BaseException:
-            for remaining, _t in staged:
+        except BaseException as exc:
+            for remaining, _t in staged[index:]:
                 remaining.unlink(missing_ok=True)
+            if replaced and isinstance(exc, Exception):
+                pending = [t for _tmp, t in staged[index:]]
+                raise PartialCommitError(replaced, pending, exc) from exc
             raise
+        replaced.append(target)
 
 
 def render_csv(rows: Sequence[Sequence[object]]) -> str:

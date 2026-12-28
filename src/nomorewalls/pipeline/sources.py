@@ -30,8 +30,7 @@ class HttpGetter(Protocol):
         timeout: tuple[float, float] = (6.0, 5.0),
         proxies: Any = None,
         headers: Any = None,
-    ) -> HttpResponse:
-        ...
+    ) -> HttpResponse: ...
 
 
 def _split_fragment(url: str) -> tuple[str, dict[str, Any]]:
@@ -62,9 +61,7 @@ def _split_fragment(url: str) -> tuple[str, dict[str, Any]]:
     if "ignore" in cfg:
         raw_ignore = cfg["ignore"]
         if isinstance(raw_ignore, str):
-            cfg["ignore"] = tuple(
-                token.strip() for token in raw_ignore.split(",") if token.strip()
-            )
+            cfg["ignore"] = tuple(token.strip() for token in raw_ignore.split(",") if token.strip())
     return request_url, cfg
 
 
@@ -89,9 +86,7 @@ class SourceSpec:
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "tags", tuple(self.tags))
-        object.__setattr__(
-            self, "fragment_cfg", MappingProxyType(dict(self.fragment_cfg))
-        )
+        object.__setattr__(self, "fragment_cfg", MappingProxyType(dict(self.fragment_cfg)))
 
     def __hash__(self) -> int:
         return hash(self.spec_key)
@@ -105,9 +100,7 @@ class SourcePlan:
     airport_specs: tuple[SourceSpec, ...] = ()
 
 
-def _spec_from_url_token(
-    url_token: str, *, tags: tuple[str, ...] = ()
-) -> SourceSpec:
+def _spec_from_url_token(url_token: str, *, tags: tuple[str, ...] = ()) -> SourceSpec:
     """Build a spec from a converted URL token (fragment still attached)."""
     request_url, cfg = _split_fragment(url_token)
     spec_key = " ".join((*tags, url_token)) if tags else url_token
@@ -163,9 +156,7 @@ def parse_source_lines(text: str, mode: NetworkMode) -> SourcePlan:
             spec = _spec_from_url_token(convert_source_url(sub, mode))
         target = airports if is_airport else ordinary
         target.setdefault(spec.spec_key, spec)
-    return SourcePlan(
-        sources=tuple(ordinary.values()), airport_specs=tuple(airports.values())
-    )
+    return SourcePlan(sources=tuple(ordinary.values()), airport_specs=tuple(airports.values()))
 
 
 def extract_star_urls(text: str, airport_url: str) -> list[str]:
@@ -184,9 +175,54 @@ def extract_star_urls(text: str, airport_url: str) -> list[str]:
     return result
 
 
-def resolve_sources(
-    plan: SourcePlan, http_client: HttpGetter, settings: Settings
-) -> list[SourceSpec]:
+@dataclass(frozen=True)
+class ResolvedSources:
+    """Result of :func:`resolve_sources_detailed`.
+
+    ``specs`` is the merged fetchable list; ``failed_airports`` holds the
+    ``spec_key`` of every airport (``*`` line) whose list fetch failed
+    (transport error or non-200), so callers can protect ledger entries
+    that may belong to the missing expansions.
+    """
+
+    specs: list[SourceSpec]
+    failed_airports: tuple[str, ...] = ()
+
+
+def resolve_sources_detailed(plan: SourcePlan, http_client: HttpGetter, settings: Settings) -> ResolvedSources:
+    """Fetch airport specs and merge expansions into a sorted spec list.
+
+    Airport specs are visited in ``sorted(spec_key)`` order.  Non-200
+    responses and :class:`HttpError` failures warn, skip that airport,
+    and record its ``spec_key`` in ``failed_airports``.  Expanded URLs
+    are merged by ``spec_key`` *without* a second
+    :func:`convert_source_url` call.  The final list is sorted by
+    ``spec_key``.
+    """
+    by_key: dict[str, SourceSpec] = {spec.spec_key: spec for spec in plan.sources}
+    failed: list[str] = []
+    for spec in sorted(plan.airport_specs, key=lambda s: s.spec_key):
+        url = normalize_local_url(spec.request_url, settings.input_dir)
+        try:
+            response = http_client.get(url, timeout=(settings.connect_timeout, settings.read_timeout))
+        except HttpError as exc:
+            logger.warning("机场列表抓取失败，跳过: %s (%s)", spec.spec_key, exc)
+            failed.append(spec.spec_key)
+            continue
+        if response.status_code != 200:
+            logger.warning("机场列表非 200，跳过: %s (status=%s)", spec.spec_key, response.status_code)
+            failed.append(spec.spec_key)
+            continue
+        for expanded in extract_star_urls(response.text, spec.spec_key):
+            expanded_spec = _spec_from_url_token(expanded)
+            by_key.setdefault(expanded_spec.spec_key, expanded_spec)
+    return ResolvedSources(
+        specs=[by_key[key] for key in sorted(by_key)],
+        failed_airports=tuple(failed),
+    )
+
+
+def resolve_sources(plan: SourcePlan, http_client: HttpGetter, settings: Settings) -> list[SourceSpec]:
     """Fetch airport specs and merge expansions into a sorted spec list.
 
     Airport specs are visited in ``sorted(spec_key)`` order.  Non-200
@@ -195,25 +231,7 @@ def resolve_sources(
     :func:`convert_source_url` call.  The final list is sorted by
     ``spec_key``.
     """
-    by_key: dict[str, SourceSpec] = {spec.spec_key: spec for spec in plan.sources}
-    for spec in sorted(plan.airport_specs, key=lambda s: s.spec_key):
-        url = normalize_local_url(spec.request_url, settings.input_dir)
-        try:
-            response = http_client.get(
-                url, timeout=(settings.connect_timeout, settings.read_timeout)
-            )
-        except HttpError as exc:
-            logger.warning("机场列表抓取失败，跳过: %s (%s)", spec.spec_key, exc)
-            continue
-        if response.status_code != 200:
-            logger.warning(
-                "机场列表非 200，跳过: %s (status=%s)", spec.spec_key, response.status_code
-            )
-            continue
-        for expanded in extract_star_urls(response.text, spec.spec_key):
-            expanded_spec = _spec_from_url_token(expanded)
-            by_key.setdefault(expanded_spec.spec_key, expanded_spec)
-    return [by_key[key] for key in sorted(by_key)]
+    return resolve_sources_detailed(plan, http_client, settings).specs
 
 
 def sorted_specs(specs: Sequence[SourceSpec]) -> list[SourceSpec]:
