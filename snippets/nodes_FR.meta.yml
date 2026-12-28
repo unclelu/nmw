@@ -125,15 +125,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0018
-  password: 'null'
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: FR_speednode_0019
   port: 19362
   server: 51.159.225.197

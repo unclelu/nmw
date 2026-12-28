@@ -95,9 +95,9 @@ proxies:
   port: 443
   server: 141.98.101.182
   type: ss
-- name: 🇬🇧GB_1|2.1MB/s
-  port: 9443
-  server: 37.221.113.162
+- name: 🇬🇧GB_1|2.4MB/s
+  port: 443
+  server: 212.102.63.1
   skip-cert-verify: true
   tls: true
   type: http
