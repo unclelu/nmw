@@ -1,33 +1,29 @@
-"""Artifacts gate (design 4.8): consistency checks over *generated* files.
+"""产物自洽门禁：对已生成文件做一致性检查。
 
-Migrated from the old ``tests/test_probe_exits.py::test_generated_pair_consistent``
-(@artifacts) plus the D8 conditional Taiwan assertions:
-
-- Clash proxy names must equal ``filter_clash_indices(meta)`` names, in order
-  (the clash file is exactly the meta file minus clash-ineligible nodes),
-  with a >=10 disaster floor so an empty/truncated generation fails loudly.
-- D8: in Clash files an independent Taiwan group must be ``🇨🇳 台湾`` —
-  never the legacy ``🇹🇼 台湾`` group name — and, when both Taiwan and China
-  groups exist, their members must be disjoint. Below the group-size
-  threshold Taiwan nodes simply live in ``🌐 其他地区`` (asserted in the
-  synthetic unit tests; here we only check the conditional form).
-  The committed baseline ``list.meta.yml`` predates v4 and still carries a
-  legacy ``🇹🇼 台湾`` meta group, so the legacy-name ban applies to Clash
-  files; the disjointness condition applies wherever ``🇨🇳 台湾`` appears.
+- Clash 文件的节点名必须等于 ``filter_clash_indices(meta)`` 的结果（同顺序），
+  且不少于灾难下限 10 个，避免空文件/截断生成蒙混过关。
+- 旧台湾组名 ``🇹🇼 台湾`` 不得出现在 Clash 文件里（独立台湾组必须叫
+  ``🇨🇳 台湾``）。已提交的历史基线 meta 可能还带旧组名，所以禁令只管 Clash。
+- 所有国家组的真实成员必须两两不交：内置策略 ``DIRECT``/``REJECT`` 不是
+  节点，判定前统一排除。空国家组不再生成（生成侧规则），这里只做校验。
 """
 
 from pathlib import Path
 
 import pytest
 
+from nomorewalls.domain import countries
+from nomorewalls.domain.constants import BUILTIN_POLICIES
 from nomorewalls.infra.yamlio import load_yaml
-from nomorewalls.probe.report import filter_clash_indices
+from nomorewalls.probe.report import (
+    OTHER_GROUP_NAME,
+    UNKNOWN_GROUP_NAME,
+    filter_clash_indices,
+)
 
 pytestmark = pytest.mark.artifacts
 
 LEGACY_TW_GROUP = "🇹🇼 台湾"
-TW_GROUP = "🇨🇳 台湾"
-CN_GROUP = "🇨🇳 中国"
 DISASTER_FLOOR = 10
 
 
@@ -37,11 +33,28 @@ def _load(path: Path) -> dict:
     return data
 
 
-def _group(data: dict, name: str):
+def _country_group_names() -> set[str]:
+    return (
+        {countries.group_name(code) for code in countries.countries()}
+        | set(countries.reverse_code_map())
+        | {OTHER_GROUP_NAME, UNKNOWN_GROUP_NAME}
+    )
+
+
+def _assert_country_groups_disjoint(data: dict, label: str) -> None:
+    names = _country_group_names()
+    owner: dict[str, str] = {}
     for group in data.get("proxy-groups") or []:
-        if group.get("name") == name:
-            return group
-    return None
+        group_name = group.get("name")
+        if group_name not in names:
+            continue
+        members = set(group.get("proxies") or []) - BUILTIN_POLICIES
+        for member in members:
+            assert member not in owner, (
+                f"{label}: 节点 {member!r} 同时出现在国家组 "
+                f"{owner[member]!r} 与 {group_name!r}"
+            )
+            owner[member] = group_name
 
 
 def _assert_pair(meta_path: Path, clash_path: Path) -> None:
@@ -61,17 +74,34 @@ def _assert_pair(meta_path: Path, clash_path: Path) -> None:
         f"{clash_path.name} has only {len(clash_proxies)} proxies (< disaster floor)"
     )
 
-    # D8 conditional: legacy TW group name must never appear in a Clash file.
+    # 旧台湾组名不得出现在 Clash 文件里。
     clash_group_names = [g["name"] for g in clash.get("proxy-groups") or []]
     assert LEGACY_TW_GROUP not in clash_group_names
 
-    # D8 conditional disjointness wherever the 🇨🇳 台湾 group exists.
     for label, data in ((meta_path.name, meta), (clash_path.name, clash)):
-        tw_group = _group(data, TW_GROUP)
-        cn_group = _group(data, CN_GROUP)
-        if tw_group is not None and cn_group is not None:
-            overlap = set(tw_group.get("proxies") or []) & set(cn_group.get("proxies") or [])
-            assert not overlap, f"{label}: {TW_GROUP} and {CN_GROUP} members overlap: {overlap}"
+        _assert_country_groups_disjoint(data, label)
+
+
+def test_country_groups_disjoint_ignores_builtin_placeholders():
+    # 两组同为拒绝占位不构成重叠：内置策略不是节点。
+    data = {
+        "proxy-groups": [
+            {"name": countries.group_name("TW"), "proxies": ["REJECT"]},
+            {"name": countries.group_name("CN"), "proxies": ["REJECT"]},
+        ]
+    }
+    _assert_country_groups_disjoint(data, "synthetic.yml")
+
+
+def test_country_groups_disjoint_rejects_shared_real_node():
+    data = {
+        "proxy-groups": [
+            {"name": countries.group_name("TW"), "proxies": ["node-1"]},
+            {"name": countries.group_name("CN"), "proxies": ["node-1"]},
+        ]
+    }
+    with pytest.raises(AssertionError):
+        _assert_country_groups_disjoint(data, "synthetic.yml")
 
 
 def test_generated_pair_consistent(repo_root: Path):

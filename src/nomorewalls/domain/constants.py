@@ -125,3 +125,6 @@ ADBLOCK_GROUP_NAME = '⛔ 广告拦截'
 AI_GROUP_NAME = '🤖 AI'
 AI_STABLE_GROUP_NAME = '🤖 AI稳定'
 
+# 内置策略不是节点：成员集合判定（相等、相交、并集）统一排除这两个名字。
+# 全仓只在此处定义，禁止各处再硬编码 {"DIRECT", "REJECT"}。
+BUILTIN_POLICIES = frozenset({"DIRECT", "REJECT"})

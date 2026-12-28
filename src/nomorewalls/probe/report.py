@@ -10,6 +10,7 @@ from nomorewalls.domain.capabilities import clash_eligible as _capabilities_clas
 from nomorewalls.domain.constants import (
     AI_GROUP_NAME,
     AI_STABLE_GROUP_NAME,
+    BUILTIN_POLICIES,
     REGION_GROUP_NAME,
 )
 from nomorewalls.domain.identity import identity_key
@@ -372,7 +373,7 @@ def assert_invariants(
         proxy_names = {p.get("name") for p in proxies}
         group_names = {g.get("name") for g in groups}
         # 3: group members must resolve
-        legal = proxy_names | group_names | {"DIRECT", "REJECT"}
+        legal = proxy_names | group_names | BUILTIN_POLICIES
         for group in groups:
             for member in group.get("proxies") or []:
                 assert member in legal, (
@@ -380,7 +381,7 @@ def assert_invariants(
                     "不属于本版本代理名/组名/DIRECT/REJECT"
                 )
         # 5: rule targets must resolve
-        legal_rules = group_names | {"DIRECT", "REJECT"}
+        legal_rules = group_names | BUILTIN_POLICIES
         for rule in cfg.get("rules") or []:
             assert rule_target(str(rule)) in legal_rules, (
                 f"§5.3 第5条违背: {label} 规则目标未解析: {rule!r}"
@@ -444,21 +445,14 @@ def assert_invariants(
         assert seen_names == expected_names, (
             f"§5.3 第6条违背: {label} 国家组成员并集与本版本节点集合不一致"
         )
-    # Extra: legacy TW display group name must never survive; TW/CN disjoint.
+    # 旧台湾组名不得残留。国家组两两不交已由上面第6条按真实成员保证，
+    # 不再为某两个组单列专项检查。
     for label, cfg, _idxs in versions:
         groups = list(cfg.get("proxy-groups") or [])
         group_names = {g.get("name") for g in groups}
         assert _LEGACY_TW_GROUP_NAME not in group_names, (
             f"§5.3 额外违背: {label} 不应含旧组名 {_LEGACY_TW_GROUP_NAME!r}"
         )
-        by_name = {g.get("name"): g for g in groups}
-        tw_group = by_name.get(countries.group_name("TW"))
-        cn_group = by_name.get(countries.group_name("CN"))
-        if tw_group is not None and cn_group is not None:
-            overlap = set(tw_group.get("proxies") or []) & set(cn_group.get("proxies") or [])
-            assert not overlap, (
-                f"§5.3 额外违背: {label} 🇨🇳 台湾 与 🇨🇳 中国 组成员重叠"
-            )
 
 
 def to_share_links(nodes: Sequence[Mapping[str, Any]]) -> tuple[list[str], int]:

@@ -45,28 +45,46 @@ def test_nonempty_country_group_is_url_test():
     assert us["proxies"] == ["a", "b"]
 
 
-def test_empty_country_bucket_becomes_reject_select():
+def test_empty_country_bucket_emits_no_group():
     groups, selects = build_category_groups({"CN": []}, DISP, BASE, [])
-    # AI 两组前置于所有国家组之前，下拉顺序与列表顺序镜像
-    assert [g["name"] for g in groups] == ["🤖 AI", "🤖 AI稳定", "🇨🇳 中国"]
-    cn = _by_name(groups, "🇨🇳 中国")
-    assert cn["proxies"] == ["REJECT"]
-    assert cn["type"] == "select"  # base template type kept
-    assert "url" not in cn and "interval" not in cn and "tolerance" not in cn
-    assert selects == ["🤖 AI", "🤖 AI稳定", "🇨🇳 中国"]
-    assert _by_name(groups, "🤖 AI")["proxies"] == ["REJECT"]  # AI with no nodes
+    # 空桶不发国家组：国家组只在有真实成员时存在，选择器列表同步省略
+    assert [g["name"] for g in groups] == ["🤖 AI", "🤖 AI稳定"]
+    assert selects == ["🤖 AI", "🤖 AI稳定"]
+    assert "🇨🇳 中国" not in [g["name"] for g in groups]
+
+
+def test_empty_ai_group_still_reject_placeholder():
+    groups, _selects = build_category_groups({"CN": []}, DISP, BASE, [])
+    ai = _by_name(groups, "🤖 AI")
+    assert ai["proxies"] == ["REJECT"]  # AI 是功能组，无节点时仍以拒绝占位保留
+    assert ai["type"] == "select"  # base template type kept
+    assert "url" not in ai and "interval" not in ai and "tolerance" not in ai
     stable = _by_name(groups, "🤖 AI稳定")
     assert stable["proxies"] == ["REJECT"]
     assert stable["type"] == "fallback" and stable["url"] == "https://www.google.com/"
     assert stable["interval"] == 300 and "tolerance" not in stable
 
 
-def test_empty_group_strips_probe_keys_from_base():
+def test_all_empty_country_buckets_emit_no_groups():
+    # 台湾与中国同时为空时两组都不出现，不产生同为拒绝占位的成员重叠
+    groups, selects = build_category_groups(
+        {"TW": [], "CN": [], "US": ["us1"]},
+        countries.enabled_main_map(),
+        BASE,
+        ["us1"],
+    )
+    assert [g["name"] for g in groups] == ["🤖 AI", "🤖 AI稳定", "🇺🇸 美国"]
+    assert selects == ["🤖 AI", "🤖 AI稳定", "🇺🇸 美国"]
+    assert countries.group_name("TW") not in selects
+    assert countries.group_name("CN") not in selects
+
+
+def test_empty_ai_group_strips_probe_keys_from_base():
     base = {"name": "template", "type": "select", "url": "https://x/", "interval": 1, "tolerance": 9, "proxies": []}
     groups, _selects = build_category_groups({"CN": []}, DISP, base, [])
-    cn = _by_name(groups, "🇨🇳 中国")
-    assert cn["type"] == "select" and cn["proxies"] == ["REJECT"]
-    assert "url" not in cn and "interval" not in cn and "tolerance" not in cn
+    ai = _by_name(groups, "🤖 AI")
+    assert ai["type"] == "select" and ai["proxies"] == ["REJECT"]
+    assert "url" not in ai and "interval" not in ai and "tolerance" not in ai
 
 
 def test_ai_excludes_cn_hk_ru_dedups_and_keeps_unclassified():

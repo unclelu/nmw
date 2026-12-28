@@ -9,9 +9,9 @@ Ported from the old ``grouping.py`` with the design 4.5 contract:
 - ``build_category_groups`` iterates ``ctg_nodes_map`` keys in order and
   emits a group only for codes present in ``enabled_main_map`` (code ->
   display name; buckets are always keyed by code, never by display name).
-  A non-empty bucket becomes a url-test group; an empty bucket keeps the
-  base template's type (select) with ``proxies=["REJECT"]`` and no
-  url/interval/tolerance keys.
+  A non-empty bucket becomes a url-test group; an empty bucket emits no
+  group at all and is omitted from the selector list too. Country groups
+  exist only when they hold real members.
 - The two AI groups always lead: ``🤖 AI`` (url-test, or the same
   REJECT/select shape when empty) over ``all_names`` deduplicated via
   ``dict.fromkeys`` minus every member of the excluded buckets
@@ -80,7 +80,12 @@ def fallback_group(
 
 
 def _empty_group(base: Mapping[str, Any], name: str) -> dict[str, Any]:
-    """REJECT placeholder keeping the base type; no probe keys at all."""
+    """REJECT placeholder for the AI functional group when it has no nodes.
+
+    Only functional groups that must always exist use this. Country groups
+    never do: an empty country bucket simply emits no group (see
+    ``build_category_groups``).
+    """
     group = dict(base)
     for key in _TEST_ONLY_KEYS:
         group.pop(key, None)
@@ -107,12 +112,11 @@ def build_category_groups(
     for ctg, members in ctg_nodes_map.items():
         if ctg not in enabled_main_map:
             continue
-        disp_name = enabled_main_map[ctg]
         member_list = list(members)
-        if member_list:
-            group = url_test_group(ctg_base, disp_name, member_list)
-        else:
-            group = _empty_group(ctg_base, disp_name)
+        if not member_list:
+            continue
+        disp_name = enabled_main_map[ctg]
+        group = url_test_group(ctg_base, disp_name, member_list)
         country_groups.append(group)
         country_names.append(disp_name)
 
