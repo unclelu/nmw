@@ -11,7 +11,12 @@ from pathlib import Path
 
 import pytest
 
-from nomorewalls.domain.constants import ADBLOCK_GROUP_NAME, REGION_GROUP_NAME
+from nomorewalls.domain.constants import (
+    ADBLOCK_GROUP_NAME,
+    DIRECT_POLICY,
+    REGION_GROUP_NAME,
+    REJECT_POLICY,
+)
 from nomorewalls.infra.net import HttpResponse
 from nomorewalls.infra.yamlio import dump_yaml
 from nomorewalls.pipeline.runner import run_fetch
@@ -57,9 +62,9 @@ def _seed_repo(root: Path) -> None:
         "mixed-port": 7890,
         "proxies": [],
         "proxy-groups": [
-            {"name": REGION_GROUP_NAME, "type": "select", "proxies": ["REJECT"]},
+            {"name": REGION_GROUP_NAME, "type": "select", "proxies": [REJECT_POLICY]},
             {"name": "♻ 自动选择", "type": "url-test", "include-all": True},
-            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": ["DIRECT"]},
+            {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         ],
         "dns": {"enable": True, "enhanced-mode": "redir-host"},
         "rules": ["GEOIP,CN,❓ 疑似国内", "MATCH,🐟 漏网之鱼"],

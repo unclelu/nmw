@@ -101,12 +101,15 @@ def test_main_fetch_passes_overrides_environ_clock(monkeypatch, tmp_path):
     rc = cli_module.main(
         [
             "fetch",
-            "--source", "a.json",
-            "--source", "b.json",
+            "--source",
+            "a.json",
+            "--source",
+            "b.json",
             "--include-quarantined",
             "--debug-no-nodes",
             "--debug-no-adblock",
-            "--input-dir", str(tmp_path),
+            "--input-dir",
+            str(tmp_path),
         ]
     )
     assert rc == 0
@@ -238,9 +241,7 @@ def test_check_missing_baseline_only_warns(tmp_path, capsys):
 def test_check_corrupt_baseline_only_warns(tmp_path, capsys):
     _write_artifacts(tmp_path / "out", meta_count=2, clash_count=2)
     baseline = {"list.meta.yml": "proxies: [broken\n", "list.yml": _proxies_yaml(2)}
-    rc = cli_module.check_artifacts(
-        _check_settings(tmp_path), environ={}, baseline_texts=baseline
-    )
+    rc = cli_module.check_artifacts(_check_settings(tmp_path), environ={}, baseline_texts=baseline)
     assert rc == 0
     assert "基线 YAML 损坏" in capsys.readouterr().out
 
@@ -248,9 +249,7 @@ def test_check_corrupt_baseline_only_warns(tmp_path, capsys):
 def test_check_growth_is_quiet_success(tmp_path, capsys):
     _write_artifacts(tmp_path / "out", meta_count=5, clash_count=5)
     baseline = {"list.meta.yml": _proxies_yaml(2), "list.yml": _proxies_yaml(2)}
-    rc = cli_module.check_artifacts(
-        _check_settings(tmp_path), environ={}, baseline_texts=baseline
-    )
+    rc = cli_module.check_artifacts(_check_settings(tmp_path), environ={}, baseline_texts=baseline)
     assert rc == 0
     assert "::warning::" not in capsys.readouterr().out
 
@@ -258,9 +257,7 @@ def test_check_growth_is_quiet_success(tmp_path, capsys):
 def test_main_check_dispatch(monkeypatch, tmp_path, capsys):
     _write_artifacts(tmp_path / "out", meta_count=2, clash_count=2)
     _captured, _holder, _settings = _install(monkeypatch, tmp_path)
-    monkeypatch.setattr(
-        cli_module, "_git_show_head", lambda _dir, _rel: _proxies_yaml(2)
-    )
+    monkeypatch.setattr(cli_module, "_git_show_head", lambda _dir, _rel: _proxies_yaml(2))
     monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(tmp_path / "summary.md"))
     assert cli_module.main(["check"]) == 0
     assert "- list.meta.yml: 2 -> 2" in (tmp_path / "summary.md").read_text(encoding="utf-8")

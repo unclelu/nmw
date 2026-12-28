@@ -61,6 +61,15 @@ class FetchFailure:
 FetchOutcome = FetchOk | FetchFailure
 
 
+_MAX_ATTEMPTS = 3
+_BACKOFF_BASE_SECONDS = 0.5
+
+
+def _retry_sleep(seconds: float) -> None:
+    """Sleep between attempts (module-level so tests can stub it)."""
+    time.sleep(seconds)
+
+
 def _elapsed_ms(started: float) -> int:
     return int(round((time.monotonic() - started) * 1000))
 
@@ -96,17 +105,24 @@ def fetch_one(
     *,
     clock: Callable[[], datetime],
 ) -> FetchOutcome:
-    """Fetch one source with up to 3 attempts on non-200 (depth 2).
+    """Fetch one source with up to 3 attempts, symmetric across failures.
 
-    ``HttpError`` subclasses are not retried: timeout maps to
-    ``reason="timeout"``, :class:`HttpStatusError` to ``"http_error"`` with
-    its status code, and any other :class:`HttpError` (or unexpected
+    Non-200 responses and transport errors share the same budget: the
+    ``+date`` cursor walks D, D-1, D-2 across attempts and a short
+    backoff (0.5s, then 1.0s) separates them.  When attempts run out the
+    last failure wins: timeout maps to ``reason="timeout"``,
+    :class:`HttpStatusError` (or a non-200 response) to ``"http_error"``
+    with its status code, and any other :class:`HttpError` (or unexpected
     exception, for robustness) to ``"network_error"``.
     """
     started = time.monotonic()
     cursor = _clock_date(clock)
-    depth = 2
-    while True:
+    last_reason: FetchReason = "network_error"
+    last_status: int | None = None
+    last_detail = ""
+    for attempt in range(_MAX_ATTEMPTS):
+        if attempt > 0:
+            _retry_sleep(_BACKOFF_BASE_SECONDS * (2 ** (attempt - 1)))
         url, cursor = _generate_url(spec, cursor)
         request_url = normalize_local_url(url, settings.input_dir)
         try:
@@ -115,22 +131,22 @@ def fetch_one(
                 timeout=(settings.connect_timeout, settings.read_timeout),
             )
         except HttpTimeoutError as exc:
-            return FetchFailure(
-                spec, "timeout", None, str(exc), _elapsed_ms(started)
-            )
+            last_reason, last_status, last_detail = "timeout", None, str(exc)
+            continue
         except HttpStatusError as exc:
-            return FetchFailure(
-                spec, "http_error", exc.status_code, str(exc), _elapsed_ms(started)
+            last_reason, last_status, last_detail = (
+                "http_error",
+                exc.status_code,
+                str(exc),
             )
+            continue
         except HttpError as exc:
-            return FetchFailure(
-                spec, "network_error", None, str(exc), _elapsed_ms(started)
-            )
+            last_reason, last_status, last_detail = "network_error", None, str(exc)
+            continue
         except Exception as exc:  # defensive: every source gets an outcome
             logger.warning("抓取源时出现未预期异常: %s (%r)", spec.spec_key, exc)
-            return FetchFailure(
-                spec, "network_error", None, repr(exc), _elapsed_ms(started)
-            )
+            last_reason, last_status, last_detail = "network_error", None, repr(exc)
+            continue
         if response.status_code == 200:
             text = decode_subscription_bytes(response.content)
             return FetchOk(
@@ -140,16 +156,12 @@ def fetch_one(
                 _elapsed_ms(started),
                 len(text.encode("utf-8")),
             )
-        if depth > 0:
-            depth -= 1
-            continue
-        return FetchFailure(
-            spec,
+        last_reason, last_status, last_detail = (
             "http_error",
             response.status_code,
             f"HTTP {response.status_code}",
-            _elapsed_ms(started),
         )
+    return FetchFailure(spec, last_reason, last_status, last_detail, _elapsed_ms(started))
 
 
 def fetch_all(
@@ -173,13 +185,8 @@ def fetch_all(
     futures = []
     done: set[Future[FetchOutcome]] = set()
     try:
-        futures = [
-            executor.submit(fetch_one, spec, http_client, settings, clock=clock)
-            for spec in spec_list
-        ]
-        remaining = max(
-            0.0, settings.fetch_budget_seconds - (time.monotonic() - started)
-        )
+        futures = [executor.submit(fetch_one, spec, http_client, settings, clock=clock) for spec in spec_list]
+        remaining = max(0.0, settings.fetch_budget_seconds - (time.monotonic() - started))
         done, _pending = futures_wait(futures, timeout=remaining)
     finally:
         executor.shutdown(wait=False, cancel_futures=True)
@@ -191,16 +198,8 @@ def fetch_all(
                 continue
             except Exception as exc:  # worker raised despite fetch_one guards
                 logger.warning("抓取 worker 异常: %s (%r)", spec.spec_key, exc)
-                outcomes.append(
-                    FetchFailure(
-                        spec, "network_error", None, repr(exc), _elapsed_ms(started)
-                    )
-                )
+                outcomes.append(FetchFailure(spec, "network_error", None, repr(exc), _elapsed_ms(started)))
                 continue
         future.cancel()
-        outcomes.append(
-            FetchFailure(
-                spec, "timeout", None, "超过本轮抓取总预算", _elapsed_ms(started)
-            )
-        )
+        outcomes.append(FetchFailure(spec, "timeout", None, "超过本轮抓取总预算", _elapsed_ms(started)))
     return outcomes

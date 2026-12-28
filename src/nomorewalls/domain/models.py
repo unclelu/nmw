@@ -11,7 +11,6 @@ import copy
 import dataclasses
 import re
 from collections.abc import Iterable, Mapping
-from types import MappingProxyType
 from typing import Any
 
 from nomorewalls.domain import capabilities
@@ -62,26 +61,20 @@ def _format_base(
     banned_words: Iterable[str] = BANNED_WORDS,
 ) -> str:
     codes = [ord(char) for char in name]
-    for ch in (
-        "\N{MATHEMATICAL BOLD CAPITAL A}\N{MATHEMATICAL SANS-SERIF BOLD CAPITAL A}"
-    ):
-        codes = [
-            code - ord(ch) + ord("A") if ord(ch) <= code < ord(ch) + 26 else code
-            for code in codes
-        ]
+    for ch in "\N{MATHEMATICAL BOLD CAPITAL A}\N{MATHEMATICAL SANS-SERIF BOLD CAPITAL A}":
+        codes = [code - ord(ch) + ord("A") if ord(ch) <= code < ord(ch) + 26 else code for code in codes]
     no_flag_trick = _RI_A * (1 if name_no_flags else 0)
-    for ch in (
-        "\N{MATHEMATICAL BOLD SMALL A}\N{MATHEMATICAL SANS-SERIF BOLD SMALL A}"
-        + no_flag_trick
-    ):
-        codes = [
-            code - ord(ch) + ord("a") if ord(ch) <= code < ord(ch) + 26 else code
-            for code in codes
-        ]
+    for ch in "\N{MATHEMATICAL BOLD SMALL A}\N{MATHEMATICAL SANS-SERIF BOLD SMALL A}" + no_flag_trick:
+        codes = [code - ord(ch) + ord("a") if ord(ch) <= code < ord(ch) + 26 else code for code in codes]
     formatted = "".join(chr(code) for code in codes)
     formatted = formatted.replace(chr(10144), "->")
+    # Banned words are plain text, not regexes: a word like "a+b" or "C++"
+    # must match literally (and can never be a regex syntax error).
     for word in banned_words:
-        formatted = re.sub(word, "*" * len(word), formatted, flags=re.IGNORECASE)
+        text_word = str(word)
+        if not text_word:
+            continue
+        formatted = re.sub(re.escape(text_word), "*" * len(text_word), formatted, flags=re.IGNORECASE)
     if len(formatted) > max_len:
         formatted = formatted[:max_len]
         if _RLM in formatted:
@@ -212,9 +205,7 @@ class Node:
         normalized["port"] = int(normalized["port"])
         object.__setattr__(self, "_data", normalized)
         display = str(normalized.get("name") or "未命名")
-        object.__setattr__(
-            self, "_names", frozenset(names) if names is not None else frozenset({display})
-        )
+        object.__setattr__(self, "_names", frozenset(names) if names is not None else frozenset({display}))
         raw_name = raw.get("name")
         object.__setattr__(
             self,
@@ -233,8 +224,13 @@ class Node:
 
     @property
     def data(self) -> Mapping[str, Any]:
-        """Read-only view of the owned data (Node is frozen; rename via a new Node)."""
-        return MappingProxyType(self._data)
+        """Deep copy of the owned data (Node is frozen; rename via a new Node).
+
+        A shallowMappingProxy view let nested dicts (ws-opts, reality-opts)
+        be mutated through the "read-only" accessor, corrupting the node.
+        Returning a deepcopy keeps the frozen contract honest.
+        """
+        return copy.deepcopy(self._data)
 
     @property
     def type(self) -> str:
@@ -322,29 +318,21 @@ class NodeView:
         data = node.data
         stop = bool(getattr(settings, "stop", False)) if settings is not None else False
         object.__setattr__(self, "node", node)
-        object.__setattr__(
-            self, "classify_name", node.classify_name if classify_name is None else classify_name
-        )
+        object.__setattr__(self, "classify_name", node.classify_name if classify_name is None else classify_name)
         object.__setattr__(
             self,
             "clash_out",
-            capabilities.clash_output_for(data, stop=stop)
-            if clash_out is None
-            else clash_out,
+            capabilities.clash_output_for(data, stop=stop) if clash_out is None else clash_out,
         )
         object.__setattr__(
             self,
             "meta_out",
-            capabilities.meta_output_for(data, stop=stop)
-            if meta_out is None
-            else meta_out,
+            capabilities.meta_output_for(data, stop=stop) if meta_out is None else meta_out,
         )
         object.__setattr__(
             self,
             "ray_ok",
-            capabilities.supports_ray(data, stop=stop)
-            if ray_ok is None
-            else ray_ok,
+            capabilities.supports_ray(data, stop=stop) if ray_ok is None else ray_ok,
         )
         if share_uri is None:
             try:

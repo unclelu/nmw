@@ -6,15 +6,40 @@ from typing import Any
 
 from nomorewalls.domain.constants import CLASH2VMESS, VMESS2CLASH, VMESS_TEMPLATE
 from nomorewalls.infra.encoding import b64decodes, b64encodes
-from nomorewalls.protocols.base import ProtocolCodec, ProtocolParseError, normalize_common
+from nomorewalls.protocols.base import (
+    ProtocolCodec,
+    ProtocolParseError,
+    nested_get,
+    normalize_common,
+)
+
+
+def _coerce_int(value: Any) -> Any:
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return value
 
 
 class VmessCodec(ProtocolCodec):
     type_name = "vmess"
     schemes = ("vmess",)
     identity_field_names = (
-        "type", "server", "port", "uuid", "alterId", "cipher", "network",
-        "tls", "servername", "sni", "ws-opts", "h2-opts", "grpc-opts",
+        "type",
+        "server",
+        "port",
+        "uuid",
+        "alterId",
+        "cipher",
+        "network",
+        "tls",
+        "servername",
+        "sni",
+        "ws-opts",
+        "h2-opts",
+        "grpc-opts",
+        "alpn",
+        "client-fingerprint",
     )
 
     def parse_uri(self, uri: str) -> dict[str, Any]:
@@ -28,6 +53,15 @@ class VmessCodec(ProtocolCodec):
         for key, val in template.items():
             if key in VMESS2CLASH:
                 data[VMESS2CLASH[key]] = val
+        alpn_raw = data.get("alpn")
+        if isinstance(alpn_raw, str):
+            alpn_values = [part for part in alpn_raw.split(",") if part]
+            if alpn_values:
+                data["alpn"] = alpn_values
+            else:
+                data.pop("alpn", None)
+        if data.get("client-fingerprint") == "":
+            data.pop("client-fingerprint", None)
         data["tls"] = template["tls"] == "tls"
         data["alterId"] = int(data["alterId"])
         data["port"] = int(data["port"])
@@ -64,9 +98,7 @@ class VmessCodec(ProtocolCodec):
                 coerced = int(raw_alter)
             except (TypeError, ValueError):
                 return fields
-            fields = (
-                fields[:position] + (coerced,) + fields[position + 1 :]
-            )
+            fields = fields[:position] + (coerced,) + fields[position + 1 :]
         except (TypeError, ValueError):
             pass
         return fields
@@ -82,24 +114,32 @@ class VmessCodec(ProtocolCodec):
         for key, val in data.items():
             if key in CLASH2VMESS:
                 v[CLASH2VMESS[key]] = val
+        # Dict-origin alterId/port may arrive as strings; the wire form
+        # (and parse_uri's output) uses ints.
+        v["aid"] = _coerce_int(v.get("aid"))
+        v["port"] = _coerce_int(v.get("port"))
+        if isinstance(v.get("alpn"), (list, tuple)):
+            v["alpn"] = ",".join(str(item) for item in v["alpn"])
         if v["net"] == "ws":
-            if "ws-opts" in data:
-                try:
-                    v["host"] = data["ws-opts"]["headers"]["Host"]  # type: ignore[index]
-                except KeyError:
-                    pass
-                if "path" in data["ws-opts"]:
-                    v["path"] = data["ws-opts"]["path"]  # type: ignore[index]
+            host = nested_get(data, "ws-opts", "headers", "Host")
+            if host is not None:
+                v["host"] = host
+            path = nested_get(data, "ws-opts", "path")
+            if path is not None:
+                v["path"] = path
         elif v["net"] == "h2":
-            if "h2-opts" in data:
-                if "host" in data["h2-opts"]:  # type: ignore[operator]
-                    v["host"] = ",".join(data["h2-opts"]["host"])  # type: ignore[index]
-                if "path" in data["h2-opts"]:  # type: ignore[operator]
-                    v["path"] = data["h2-opts"]["path"]  # type: ignore[index]
+            host_values = nested_get(data, "h2-opts", "host")
+            if isinstance(host_values, (list, tuple)):
+                v["host"] = ",".join(str(item) for item in host_values)
+            elif host_values is not None:
+                v["host"] = host_values
+            path = nested_get(data, "h2-opts", "path")
+            if path is not None:
+                v["path"] = path
         elif v["net"] == "grpc":
-            if "grpc-opts" in data:
-                if "grpc-service-name" in data["grpc-opts"]:  # type: ignore[operator]
-                    v["path"] = data["grpc-opts"]["grpc-service-name"]  # type: ignore[index]
+            service_name = nested_get(data, "grpc-opts", "grpc-service-name")
+            if service_name is not None:
+                v["path"] = service_name
         if data.get("tls"):
             v["tls"] = "tls"
         return "vmess://" + b64encodes(json.dumps(v, ensure_ascii=False))

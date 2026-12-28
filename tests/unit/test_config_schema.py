@@ -18,9 +18,7 @@ from nomorewalls.classify.engine import CompiledCategories, classify
 from nomorewalls.domain import countries
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-FETCH_CONFIG = yaml.safe_load(
-    (REPO_ROOT / "fetch_config.yml").read_text(encoding="utf-8")
-)
+FETCH_CONFIG = yaml.safe_load((REPO_ROOT / "fetch_config.yml").read_text(encoding="utf-8"))
 CATEGORIES: dict[str, Any] = FETCH_CONFIG["categories"]
 
 STRONG_TIERS = ("flags", "iso", "en", "zh")
@@ -75,9 +73,7 @@ def test_no_duplicate_strong_keys_across_categories():
         for tier in STRONG_TIERS:
             for key in spec.get(tier) or []:
                 folded = str(key).upper()
-                assert folded not in seen, (
-                    f"strong key {key!r} duplicated: {seen.get(folded)} vs {code} ({tier})"
-                )
+                assert folded not in seen, f"strong key {key!r} duplicated: {seen.get(folded)} vs {code} ({tier})"
                 seen[folded] = code
 
 

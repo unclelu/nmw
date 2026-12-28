@@ -117,10 +117,11 @@ _CASES = [
     ({"RU": ["RU"], "PE": ["PE"]}, "PERU 01", [], {}),
     # CHINA must not hit CH; full word China hits CN.
     ({"CN": ["China"], "CH": ["CH"]}, "CHINA-telecom", ["CN"], {"CN": ["China"]}),
-    # Fullwidth key is non-Latin: raw substring of the raw name.
+    # Fullwidth keys fold through the same normalize() as names: ＵＳ -> US,
+    # so a fullwidth key matches a halfwidth name (detail keeps the raw key).
     ({"US": ["ＵＳ"]}, "node ＵＳ x", ["US"], {"US": ["ＵＳ"]}),
-    ({"US": ["ＵＳ"]}, "US node", [], {}),
-    # Fullwidth name folds to US via NFKC+upper norm_name for Latin keys.
+    ({"US": ["ＵＳ"]}, "US node", ["US"], {"US": ["ＵＳ"]}),
+    # Fullwidth name folds to US via the same normalize() for Latin keys.
     ({"US": ["US"]}, "ＵＳ node", ["US"], {"US": ["US"]}),
     # Single CJK in a strong tier is demoted to fuzzy: strong US wins.
     ({"JP": {"zh": ["日", "日本"]}, "US": {"en": ["US"]}}, "US 日", ["US"], {"US": ["US"]}),
@@ -216,9 +217,7 @@ def test_report_fuzzy_conflict_view():
     compiled = CompiledCategories({"TW": {"fuzzy_zh": ["台"]}, "JP": {"fuzzy_zh": ["日"]}})
     report = build_region_report([_view("台日 x", compiled)])
     assert report["summary"] == {"total": 1, "single": 0, "conflict": 1, "none": 0}
-    assert report["conflicts"] == [
-        {"name": "台日 x", "matched": ["TW", "JP"], "detail": {"TW": ["台"], "JP": ["日"]}}
-    ]
+    assert report["conflicts"] == [{"name": "台日 x", "matched": ["TW", "JP"], "detail": {"TW": ["台"], "JP": ["日"]}}]
 
 
 def test_report_views_without_detail():

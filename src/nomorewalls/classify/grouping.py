@@ -22,7 +22,8 @@ Ported from the old ``grouping.py`` with the design 4.5 contract:
 from collections.abc import Mapping, Sequence
 from typing import Any
 
-from nomorewalls.domain.constants import AI_GROUP_NAME, AI_STABLE_GROUP_NAME
+from nomorewalls.domain.constants import AI_GROUP_NAME, AI_STABLE_GROUP_NAME, REJECT_POLICY
+from nomorewalls.settings import DEFAULT_MAIN_AI_EXCLUDE_CTGS
 
 __all__ = [
     "AI_EXCLUDE_CTGS",
@@ -34,7 +35,9 @@ __all__ = [
     "url_test_group",
 ]
 
-AI_EXCLUDE_CTGS = ("CN", "HK", "RU")
+# 单点定义在 settings.DEFAULT_MAIN_AI_EXCLUDE_CTGS，此处仅引用做缺省值，
+# 保证函数缺省与 Settings.main_ai_exclude_ctgs 缺省永远一致。
+AI_EXCLUDE_CTGS = DEFAULT_MAIN_AI_EXCLUDE_CTGS
 DEFAULT_GROUP_URL = "https://www.google.com/"
 
 _TEST_ONLY_KEYS = ("url", "interval", "tolerance")
@@ -90,7 +93,7 @@ def _empty_group(base: Mapping[str, Any], name: str) -> dict[str, Any]:
     for key in _TEST_ONLY_KEYS:
         group.pop(key, None)
     group["name"] = name
-    group["proxies"] = ["REJECT"]
+    group["proxies"] = [REJECT_POLICY]
     return group
 
 

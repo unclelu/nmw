@@ -4,16 +4,37 @@ from collections.abc import Mapping
 from typing import Any
 from urllib.parse import quote, unquote
 
-from nomorewalls.protocols.base import ProtocolCodec, ProtocolParseError, compat_urlparse
+from nomorewalls.protocols.base import (
+    ProtocolCodec,
+    ProtocolParseError,
+    build_query,
+    compat_urlparse,
+    format_host,
+    nested_get,
+    parse_query,
+    quote_query_value,
+)
 
 
 class VlessCodec(ProtocolCodec):
     type_name = "vless"
     schemes = ("vless",)
     identity_field_names = (
-        "type", "server", "port", "uuid", "flow", "tls", "servername", "sni",
-        "network", "ws-opts", "grpc-opts", "reality-opts", "alpn",
-        "client-fingerprint", "encryption",
+        "type",
+        "server",
+        "port",
+        "uuid",
+        "flow",
+        "tls",
+        "servername",
+        "sni",
+        "network",
+        "ws-opts",
+        "grpc-opts",
+        "reality-opts",
+        "alpn",
+        "client-fingerprint",
+        "encryption",
     )
 
     def parse_uri(self, uri: str) -> dict[str, Any]:
@@ -31,17 +52,13 @@ class VlessCodec(ProtocolCodec):
         data["tls"] = False
         if not parsed.query:
             return data
-        for kv in unquote(parsed.query).split("&"):
-            try:
-                key, value = kv.split("=", 1)
-            except ValueError:
-                continue
+        for key, value in parse_query(parsed.query).items():
             if key in ("allowInsecure", "insecure", "skip-cert-verify"):
                 data["skip-cert-verify"] = value != "0"
             elif key == "sni":
                 data["servername"] = value
             elif key == "alpn":
-                data["alpn"] = unquote(value).split(",")
+                data["alpn"] = value.split(",")
             elif key == "type":
                 data["network"] = value
             elif key == "serviceName":
@@ -71,46 +88,37 @@ class VlessCodec(ProtocolCodec):
         return data
 
     def to_share_uri(self, data: Mapping[str, Any]) -> str:
-        passwd = quote(str(data["uuid"]))
+        passwd = quote(str(data["uuid"]), safe="")
         name = quote(str(data["name"]))
-        ret = f"vless://{passwd}@{data['server']}:{data['port']}?"
+        pairs: list[tuple[str, Any]] = []
         if "skip-cert-verify" in data:
-            ret += f"allowInsecure={int(data['skip-cert-verify'])}&"
+            pairs.append(("allowInsecure", int(data["skip-cert-verify"])))
         if "servername" in data:
-            ret += f"sni={data['servername']}&"
+            pairs.append(("sni", quote_query_value(data["servername"])))
         if "alpn" in data:
-            ret += f"alpn={quote(','.join(data['alpn']))}&"
-        if "network" in data:
-            if data["network"] == "grpc":
-                ret += "type=grpc&"
-                try:
-                    ret += f"serviceName={data['grpc-opts']['grpc-service-name']}&"  # type: ignore[index]
-                except KeyError:
-                    pass
-            elif data["network"] == "ws":
-                ret += "type=ws&"
-                if "ws-opts" in data:
-                    try:
-                        ret += f"host={data['ws-opts']['headers']['Host']}&"  # type: ignore[index]
-                    except KeyError:
-                        pass
-                    if "path" in data["ws-opts"]:  # type: ignore[operator]
-                        ret += f"path={data['ws-opts']['path']}"  # type: ignore[index]
+            pairs.append(("alpn", quote(",".join(str(item) for item in data["alpn"]))))
+        network = data.get("network")
+        if network == "grpc":
+            pairs.append(("type", "grpc"))
+            pairs.append(("serviceName", quote_query_value(nested_get(data, "grpc-opts", "grpc-service-name"))))
+        elif network == "ws":
+            pairs.append(("type", "ws"))
+            pairs.append(("host", quote_query_value(nested_get(data, "ws-opts", "headers", "Host"))))
+            pairs.append(("path", quote_query_value(nested_get(data, "ws-opts", "path"))))
+        elif network:
+            pairs.append(("type", quote_query_value(network)))
         if "flow" in data:
             flow = str(data["flow"])
-            if flow.endswith("!"):
-                ret += f"flow={flow[:-1]}&"
-            else:
-                ret += f"flow={flow}-udp443&"
+            pairs.append(("flow", quote_query_value(flow[:-1] if flow.endswith("!") else flow + "-udp443")))
         if "client-fingerprint" in data:
-            ret += f"fp={data['client-fingerprint']}&"
-        if data.get("tls"):
-            ret += "security=tls&"
-        elif "reality-opts" in data:
-            opts = data["reality-opts"]
-            ret += (
-                f"security=reality&pbk={opts.get('public-key', '')}"
-                f"&sid={opts.get('short-id', '')}&"
-            )
-        ret = ret.rstrip("&") + "#" + name
-        return ret
+            pairs.append(("fp", quote_query_value(data["client-fingerprint"])))
+        if "reality-opts" in data:
+            pairs.append(("security", "reality"))
+            pairs.append(("pbk", quote_query_value(nested_get(data, "reality-opts", "public-key"))))
+            pairs.append(("sid", quote_query_value(nested_get(data, "reality-opts", "short-id"))))
+        elif data.get("tls"):
+            pairs.append(("security", "tls"))
+        if "encryption" in data:
+            pairs.append(("encryption", quote_query_value(data["encryption"])))
+        query = build_query(pairs)
+        return f"vless://{passwd}@{format_host(data['server'])}:{data['port']}?{query}#{name}"

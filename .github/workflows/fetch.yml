@@ -1,7 +1,7 @@
 name: Fetch
 
 # 手动触发的抓取发布流水线（设计 4.8）：门禁测试 -> 抓取 -> 产物自洽验证 ->
-# 规模告警 -> 固定名单 git add -> 提交 -> 变基 -> 原生 push -> CDN 清缓存。
+# 规模告警 -> snippets 通配+根固定名单 git add -> 提交 -> 变基 -> 原生 push -> CDN 清缓存。
 # 发布与抓取串行化（cancel-in-progress: false），避免并发推送互相覆盖。
 
 on:
@@ -56,35 +56,32 @@ jobs:
           import subprocess
           from pathlib import Path
 
-          # 固定名单（设计 4.8）：只加入抓取产物，禁止 snippets/*.yml 一类通配，
-          # 避免误提交手工片段（如 example.yml）。被 .gitignore 排除的 2 份报告
-          # （snippets/source_report.yml、snippets/source_metrics.csv）不在名单内。
-          # categories 与 fetch_config.yml 的 categories 一一对应（16 个）。
-          categories = [
-              "JP", "US", "TW", "CN", "HK", "CA", "FR", "SG", "GB",
-              "KR", "RU", "DE", "SE", "CH", "EE", "redir",
-          ]
-          paths = [
+          # 变体 B 单源发布（设计 4.8 修订）：snippets/ 下的国家/分类文件全部
+          # 由程序按配置动态生成，整目录通配即单一真相源，不再手工维护文件名
+          # 与国家码清单；根目录产物不随配置变化，用固定小名单显式列出。
+          # 含源地址的 2 份诊断报告（snippets/source_report.yml、
+          # snippets/source_metrics.csv）靠 .gitignore 排除，git add -A 天然
+          # 尊重忽略规则；手工示例片段 snippets/example.yml 用 pathspec
+          # exclude 排除、不发布。生成物归类由产物自洽测试兜底把守。
+          root_paths = [
               "source_state.yml",
               "list.yml", "list.meta.yml", "list.txt", "list_raw.txt", "list_result.csv",
               "list.verified.yml", "list.verified.meta.yml", "list.verified.txt",
-              "snippets/nodes.yml", "snippets/nodes.meta.yml",
-              "snippets/region_report.yml", "snippets/rules.yml", "snippets/rules_online.yml",
-              "snippets/adblock.yml", "snippets/proxy.yml", "snippets/region.yml",
-              "snippets/malware.yml", "snippets/direct.yml",
           ]
-          paths += [f"snippets/nodes_{c}.yml" for c in categories]
-          paths += [f"snippets/nodes_{c}.meta.yml" for c in categories]
           tracked = set(
               subprocess.run(
-                  ["git", "ls-files", "--", *paths],
+                  ["git", "ls-files", "--", *root_paths],
                   capture_output=True, text=True, check=True,
               ).stdout.splitlines()
           )
-          # 已存在的文件正常加入；已被跟踪但本轮被删的文件也要纳入，
-          # 否则 git add 永远见不到删除，过期产物会一直留在仓库里。
-          selected = [p for p in paths if Path(p).is_file() or p in tracked]
+          # 已存在的文件正常加入；已被跟踪但本轮被删的根目录文件也要纳入，
+          # 否则 git add 永远见不到删除。snippets/ 内的增删由目录通配处理。
+          selected = [p for p in root_paths if Path(p).is_file() or p in tracked]
           subprocess.run(["git", "add", "-A", "--", *selected], check=True)
+          subprocess.run(
+              ["git", "add", "-A", "--", "snippets/", ":(exclude)snippets/example.yml"],
+              check=True,
+          )
           PY
           if git diff --cached --quiet; then
             echo "committed=false" >> "$GITHUB_OUTPUT"

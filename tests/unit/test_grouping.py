@@ -18,8 +18,9 @@ from nomorewalls.classify.grouping import (
     url_test_group,
 )
 from nomorewalls.domain import countries
+from nomorewalls.domain.constants import REJECT_POLICY
 
-BASE = {"name": "template", "type": "select", "proxies": ["REJECT"]}
+BASE = {"name": "template", "type": "select", "proxies": [REJECT_POLICY]}
 DISP = {"US": "🇺🇸 美国", "RU": "🇷🇺 俄罗斯", "CN": "🇨🇳 中国", "HK": "🇭🇰 香港"}
 
 
@@ -56,11 +57,11 @@ def test_empty_country_bucket_emits_no_group():
 def test_empty_ai_group_still_reject_placeholder():
     groups, _selects = build_category_groups({"CN": []}, DISP, BASE, [])
     ai = _by_name(groups, "🤖 AI")
-    assert ai["proxies"] == ["REJECT"]  # AI 是功能组，无节点时仍以拒绝占位保留
+    assert ai["proxies"] == [REJECT_POLICY]  # AI 是功能组，无节点时仍以拒绝占位保留
     assert ai["type"] == "select"  # base template type kept
     assert "url" not in ai and "interval" not in ai and "tolerance" not in ai
     stable = _by_name(groups, "🤖 AI稳定")
-    assert stable["proxies"] == ["REJECT"]
+    assert stable["proxies"] == [REJECT_POLICY]
     assert stable["type"] == "fallback" and stable["url"] == "https://www.google.com/"
     assert stable["interval"] == 300 and "tolerance" not in stable
 
@@ -83,7 +84,7 @@ def test_empty_ai_group_strips_probe_keys_from_base():
     base = {"name": "template", "type": "select", "url": "https://x/", "interval": 1, "tolerance": 9, "proxies": []}
     groups, _selects = build_category_groups({"CN": []}, DISP, base, [])
     ai = _by_name(groups, "🤖 AI")
-    assert ai["type"] == "select" and ai["proxies"] == ["REJECT"]
+    assert ai["type"] == "select" and ai["proxies"] == [REJECT_POLICY]
     assert "url" not in ai and "interval" not in ai and "tolerance" not in ai
 
 
@@ -98,8 +99,7 @@ def test_ai_excludes_cn_hk_ru_dedups_and_keeps_unclassified():
     stable = _by_name(groups, "🤖 AI稳定")
     assert stable["type"] == "fallback" and "tolerance" not in stable
     assert stable["proxies"] == ["us1", "mystery"]
-    assert [g["name"] for g in groups] == [
-        "🤖 AI", "🤖 AI稳定", "🇺🇸 美国", "🇷🇺 俄罗斯", "🇨🇳 中国", "🇭🇰 香港"]
+    assert [g["name"] for g in groups] == ["🤖 AI", "🤖 AI稳定", "🇺🇸 美国", "🇷🇺 俄罗斯", "🇨🇳 中国", "🇭🇰 香港"]
     assert selects == ["🤖 AI", "🤖 AI稳定", "🇺🇸 美国", "🇷🇺 俄罗斯", "🇨🇳 中国", "🇭🇰 香港"]
     assert AI_EXCLUDE_CTGS == ("CN", "HK", "RU")
     assert AI_GROUP_NAME == "🤖 AI"

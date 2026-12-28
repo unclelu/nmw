@@ -28,6 +28,7 @@ from nomorewalls.pipeline.sources import (
     SourceSpec,
     parse_source_lines,
     resolve_sources,
+    resolve_sources_detailed,
 )
 from nomorewalls.pipeline.state import (
     SourceRoundMetrics,
@@ -79,9 +80,7 @@ def _fetch_adblock_texts(
     texts: list[str] = []
     timeout = (settings.connect_timeout, settings.read_timeout)
     for url in urls:
-        request_url = normalize_local_url(
-            convert_source_url(url, settings.network_mode), settings.input_dir
-        )
+        request_url = normalize_local_url(convert_source_url(url, settings.network_mode), settings.input_dir)
         try:
             response = http_client.get(request_url, timeout=timeout)
         except HttpError as exc:
@@ -115,14 +114,10 @@ def _write_github_summary(
         "",
         f"- 轮次: {round_seq}（{'已推进' if advanced else '未推进账本'}）",
         f"- 节点数: {node_count}",
-        "- 源状态: "
-        + ", ".join(f"{name}={count}" for name, count in counts.items()),
+        "- 源状态: " + ", ".join(f"{name}={count}" for name, count in counts.items()),
     ]
     if counts["candidate_remove"]:
-        lines.append(
-            f"- ⚠ candidate_remove 源 {counts['candidate_remove']} 个，"
-            "建议人工从 sources.list 清理"
-        )
+        lines.append(f"- ⚠ candidate_remove 源 {counts['candidate_remove']} 个，建议人工从 sources.list 清理")
     text = "\n".join(lines) + "\n"
     try:
         with Path(target).open("a", encoding="utf-8", newline="\n") as handle:
@@ -152,9 +147,7 @@ def run_fetch(
 
     base_conf = _load_mapping(input_dir / "config.yml", required=True)
     if settings.categories:
-        example_template = _load_mapping(
-            input_dir / "snippets" / "example.yml", required=True
-        )
+        example_template = _load_mapping(input_dir / "snippets" / "example.yml", required=True)
     else:
         example_template = {}
     prev_state = load_state(input_dir / "source_state.yml")
@@ -162,25 +155,43 @@ def run_fetch(
     fetching = False
     all_specs: list[SourceSpec] = []
     participation: dict[str, bool] = {}
+    failed_airports: tuple[str, ...] = ()
     if not settings.stop and settings.fetch_sources:
         fetching = True
         if settings.include_sources:
             # 定向调试轮：只解析 include_sources 里指定的 URL，跳过账本过滤
-            plan = parse_source_lines(
-                "\n".join(settings.include_sources), settings.network_mode
-            )
+            plan = parse_source_lines("\n".join(settings.include_sources), settings.network_mode)
             all_specs = resolve_sources(plan, http_client, settings)
             participation = {spec.spec_key: True for spec in all_specs}
         else:
             sources_path = input_dir / "sources.list"
             if sources_path.exists():
-                plan = parse_source_lines(
-                    sources_path.read_text(encoding="utf-8"), settings.network_mode
-                )
+                plan = parse_source_lines(sources_path.read_text(encoding="utf-8"), settings.network_mode)
             else:
                 logger.warning("sources.list 不存在，本轮无源可抓: %s", sources_path)
+                if prev_state.sources:
+                    # 源表缺失但账本非空：多半是挂载/同步事故，继续推进会
+                    # 把整个账本剪空；响亮中止且不写任何产物。
+                    logger.error(
+                        "sources.list 缺失但账本有 %s 个源条目，中止本轮且不写入任何文件: %s",
+                        len(prev_state.sources),
+                        sources_path,
+                    )
+                    return 1
                 plan = parse_source_lines("", settings.network_mode)
-            all_specs = resolve_sources(plan, http_client, settings)
+            resolved = resolve_sources_detailed(plan, http_client, settings)
+            all_specs = resolved.specs
+            failed_airports = resolved.failed_airports
+            if not all_specs and prev_state.sources:
+                # 源表文件存在但解析不出任何可抓源（多半被清空/写坏），且账本
+                # 非空: 继续推进会写出一份空产物覆盖已发布 list.yml。镜像
+                # 源表缺失保护，响亮中止且不写任何文件。
+                logger.error(
+                    "sources.list 存在但解析不出任何源，账本有 %s 个条目，中止本轮且不写入任何文件: %s",
+                    len(prev_state.sources),
+                    sources_path,
+                )
+                return 1
             for spec in all_specs:
                 prev = prev_state.sources.get(spec.spec_key)
                 participation[spec.spec_key] = decide_fetch(
@@ -284,8 +295,9 @@ def run_fetch(
         else:
             views.append(NodeView(node, settings))
 
-    # 状态机推进: 正常轮才推进并清理陈旧源; 定向/保护/不抓源轮账本原样
-    advanced = bool(fetching and not settings.include_sources)
+    # 状态机推进: 正常轮才推进并清理陈旧源; 定向/保护/不抓源轮账本原样;
+    # 解析出零源时也不推进（防源表被清空导致账本被剪光）
+    advanced = bool(fetching and not settings.include_sources and all_specs)
     if advanced:
         new_round = prev_state.round_seq + 1
         now_iso = now.isoformat()
@@ -302,21 +314,31 @@ def run_fetch(
                     total_new=merge_result.total_new,
                 )
             else:
-                assert prev is not None
+                if prev is None:
+                    raise ValueError(f"跳过轮次但账本中无此源条目: {spec.spec_key}")
                 new_sources[spec.spec_key] = record_skipped_round(prev, round_seq=new_round)
         keep_keys = {spec.spec_key for spec in all_specs} | set(settings.include_sources)
-        next_state = prune_stale_sources(
-            SourceState(version=2, round_seq=new_round, sources=new_sources), keep_keys
-        )
+        if failed_airports:
+            # 账本没有机场归属字段，无法精确知道哪些条目来自失败机场的
+            # 展开源；保守保留：本轮未出现的上轮条目一律原样带过一轮，
+            # 下一轮若机场恢复正常仍不在册则照常剪除。
+            rescued = [key for key in prev_state.sources if key not in keep_keys]
+            for key in rescued:
+                new_sources[key] = prev_state.sources[key]
+            keep_keys |= set(rescued)
+            logger.warning(
+                "机场列表抓取失败 %s 个，本轮保留其展开源账本条目 %s 个不剪除",
+                len(failed_airports),
+                len(rescued),
+            )
+        next_state = prune_stale_sources(SourceState(version=2, round_seq=new_round, sources=new_sources), keep_keys)
     else:
         next_state = prev_state
 
     if settings.fetch_adblock:
         block_texts = _fetch_adblock_texts(settings, http_client, settings.abfurls)
         white_texts = _fetch_adblock_texts(settings, http_client, settings.abfwhite)
-        adblock_rules = parse_adblock_rules(
-            block_texts, white_texts, _adblock_policy(base_conf)
-        )
+        adblock_rules = parse_adblock_rules(block_texts, white_texts, _adblock_policy(base_conf))
     else:
         adblock_rules = []
 
@@ -337,10 +359,7 @@ def run_fetch(
         # 不推进轮次: 磁盘上的 source_state.yml 字节级零改动
         artifacts.pop("source_state.yml", None)
 
-    files = {
-        output_dir.joinpath(*PurePosixPath(rel).parts): text
-        for rel, text in artifacts.items()
-    }
+    files = {output_dir.joinpath(*PurePosixPath(rel).parts): text for rel, text in artifacts.items()}
     commit_files_atomically(files)
 
     _write_github_summary(

@@ -139,9 +139,7 @@ def test_record_skipped_round_requires_quarantined():
 
 
 def outcome(prev, **metrics_overrides):
-    return record_outcome(
-        prev, make_metrics(**metrics_overrides), round_seq=42, now_iso=NOW, total_new=10
-    )
+    return record_outcome(prev, make_metrics(**metrics_overrides), round_seq=42, now_iso=NOW, total_new=10)
 
 
 def test_outcome_poison_quarantines_from_active():
@@ -373,10 +371,7 @@ def test_load_corrupt_raises_state_file_error(tmp_path, content):
 
 
 def test_load_v1_migration(tmp_path):
-    history_lines = "".join(
-        f"    - {{round_seq: {i}, fetch_ok: true, new_unique_nodes: 0}}\n"
-        for i in range(1, 13)
-    )
+    history_lines = "".join(f"    - {{round_seq: {i}, fetch_ok: true, new_unique_nodes: 0}}\n" for i in range(1, 13))
     content = (
         "version: 1\n"
         "sources:\n"
@@ -386,8 +381,7 @@ def test_load_v1_migration(tmp_path):
         "    runs: 7\n"
         "    last_run: '2026-01-01T00:00:00'\n"
         "    enabled: true\n"
-        "    history:\n"
-        + history_lines
+        "    history:\n" + history_lines
     )
     path = tmp_path / "source_state.yml"
     path.write_text(content, encoding="utf-8")
