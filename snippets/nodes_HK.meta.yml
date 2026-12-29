@@ -7,7 +7,7 @@ proxies:
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰HK_1|2.6MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -47,7 +47,7 @@ proxies:
   type: vless
   udp: true
   uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- name: 🇭🇰HK_1|1.9MB/s
+- name: 🇭🇰HK_2|2.1MB/s
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
