@@ -5,18 +5,18 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- client-fingerprint: chrome
-  name: 🇭🇰HK_1|3.7MB/s
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #2'
   network: ws
-  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
-  port: 443
-  server: hk3.wuotanz.xyz
-  skip-cert-verify: false
-  sni: hk3.wuotanz.xyz
-  type: trojan
+  port: 80
+  server: 47.86.198.75
+  skip-cert-verify: true
+  tls: false
+  type: vmess
   udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/47.0.2526.106 Safari/537.36
-    path: ''
+      Host: realname.chinatelecomhk.com
+    path: /spn.html

@@ -35,15 +35,9 @@ proxies:
   port: 19999
   server: 82.153.62.99
   type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 2
+  name: 🇩🇪 德国 | DEU 7
   port: 1270
   server: 151.242.31.35
   servername: xmfhlpy.com
@@ -54,7 +48,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 7
+  name: 🇩🇪 德国 | DEU 11
   port: 1270
   server: 64.204.147.62
   servername: xmfhlpy.com
@@ -65,7 +59,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #7'
   network: tcp
   port: 1270
   server: 151.242.31.35
@@ -74,7 +68,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
+  name: '🇩🇪 德国 | DEU #11'
   network: tcp
   port: 1270
   server: 64.204.147.62

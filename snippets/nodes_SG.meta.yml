@@ -1,5 +1,5 @@
 proxies:
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -14,7 +14,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   port: 443
   server: specialforces.asia
   servername: m.zoom.us
@@ -24,7 +24,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 443
   server: 172.66.214.132
@@ -39,7 +39,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 443
   server: 104.17.139.125
@@ -51,7 +51,7 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   network: ws
   port: 45119
   server: 138.2.102.168
@@ -62,6 +62,18 @@ proxies:
     headers:
       Host: 138.2.102.168
     path: /
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  port: 443
+  server: 163.128.99.186
+  tls: false
+  type: vless
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
+  port: 443
+  server: 5.34.177.164
+  tls: false
+  type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
 - name: 🇸🇬[www.v2nodes.com] vless-SG-2...
   network: ws
   port: 2052
@@ -159,21 +171,7 @@ proxies:
       Host: 129.150.32.12
     path: /
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | SGP
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  server: 47.131.250.162
-  servername: vn.homeden.kr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: '🇸🇬 新加坡 | SGP #2'
+- name: '🇸🇬 新加坡 | SGP #1'
   network: ws
   packet-encoding: xudp
   port: 20499
