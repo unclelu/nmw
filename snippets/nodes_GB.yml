@@ -77,3 +77,37 @@ proxies:
   port: 19999
   server: 185.176.206.9
   type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧GB_1|2.2MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.241
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR 7
+  port: 1270
+  server: 149.7.16.241
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧 英国 | GBR #10'
+  password: Cq1eYw7bUou7Yyq5wKCTTVAKf15iH3gX
+  port: 3030
+  server: 185.156.51.10
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #7'
+  network: tcp
+  port: 1270
+  server: 149.7.16.241
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

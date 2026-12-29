@@ -50,21 +50,46 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: 🇸🇪 瑞典 | SWE
-  network: tcp
+- client-fingerprint: edge
+  encryption: none
+  name: 🇸🇪SE_1|1.9MB/s
+  network: xhttp
   port: 8443
-  server: sw3.abyssguard.online
-  servername: sw3.abyssguard.online
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
   udp: true
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
-- name: SE_speednode_0124
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇪SE_2|3.4MB/s
+  network: xhttp
   port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r8.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
   tls: true
-  type: http
+  type: vless
   udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: r8.pythonmakemigreat.wiki
+    mode: packet-up
+    path: /
+    reuse-settings:
+      max-connections: '3'
+    x-padding-bytes: 100-500
+  xudp: true

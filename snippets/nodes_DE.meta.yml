@@ -90,16 +90,22 @@ proxies:
   type: vless
   udp: true
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-- cipher: aes-256-gcm
-  name: 德国|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国|@ripaojiedian
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
   udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 5
+  name: 🇩🇪DE_1|3.6MB/s
   port: 11371
   server: 151.242.31.177
   servername: xmfhlpy.com
@@ -110,7 +116,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 7
+  name: 🇩🇪 德国 | DEU 9
   port: 1270
   server: 64.204.147.233
   servername: xmfhlpy.com
@@ -121,7 +127,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 8
+  name: 🇩🇪 德国 | DEU 14
   port: 1270
   server: 64.204.147.80
   servername: xmfhlpy.com
@@ -134,6 +140,17 @@ proxies:
   cipher: auto
   name: 🇩🇪 德国 | DEU 10
   port: 1270
+  server: 64.204.147.98
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_5|1.3MB/s
+  port: 1270
   server: 82.153.62.171
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -141,23 +158,68 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪DE_5|3.1MB/s
-  password: None
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_6|1.2MB/s
+  network: xhttp
   port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
+  server: 185.132.55.139
+  servername: 185.132.55.139
   tls: true
-  type: http
+  type: vless
   udp: true
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_6|3.0MB/s
-  password: 'null'
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  xhttp-opts:
+    host: 185.132.55.139
+    mode: packet-up
+    path: /api/v4/media/session/poll
+    reuse-settings:
+      c-max-reuse-times: 128-256
+      h-keep-alive-period: 30
+      h-max-request-times: 600-1000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 8-16
+      max-connections: '0'
+    seq-key: offset
+    seq-placement: query
+    session-key: media_sid
+    session-placement: path
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 48-320
+    x-padding-key: q
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_7|4.7MB/s
+  network: tcp
+  port: 11371
+  server: 151.242.31.177
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: US_speednode_0170
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125
@@ -172,14 +234,47 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0011
+- name: DK_speednode_0012
   port: 9002
-  server: 158.173.154.1
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_10|1.4MB/s
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.random.0rtt.100-111-1111.75-0-111.50-0-3333.mdSQTZfHpeJwWktn1pQYlqSNWCTFRAckkllAh7zAnzxxAEVlXVAw76ZANNeCc_GyNSaKiiYl_9yV8uNrBrg-9-hxoElTxsGj6ehJgsgNWXUApvF66shXkUy1lLec34PJRby5a_JQComUGyCLPPkNIUqaAsyprcF-48uX4KWWtde0HtGFaZjPSApTREWFcwak9yiuSTabdtVeB9BBaqDPXFBMuFg9cLmbNUmhfaGX6fl45YgTu6pT0lo7wrXJ6dom9JM6EipinBFOZ0lyxfXJl-WprPhCngrI78NPQnwVypi6bnWWpOyXnlF7fLIxSJZcvGRhYPNfaxi9yShPqdgI5YpCrNIBjnkjleMpDQehk0FUo7ys6Fd5FRCUlXIcmXVKMMFvy5dU4PBsP-TId5wzZ2Wjj_ae1EOg32w5nYRADyZQHZlIdlWxEhdYXjlsY7VKJ7yMjbEvs2p_XcyGQ8fCMVCu0ktcJhohd3Y18osaDpyVuVklvMW6SKwB2cNvnJYTF-YhcaF--7NZCOIpVAW6AnVGUlMj-5yMNETF_rtOeAhn1gjKhFGAUsEy1TIC2bZqqzacqIFnbzpKc8hF7UxnjiVnyRURpMVTUgGWOnMf53qCYsC7eve5X-Q8cryWYJhRWYrK42whamexghKx3opDIanDBva3qByu8EyZThCJlLFMyPrM7ceJB0d3S3TNXIByJhGYHiiKw6cykXACipjAfzwX1rbBA3w2oJAAswXPM4k9WEJw6ot8ORNJ-JBgQNa6juudQOMwaqGPatWrG7qEiPQChdEi2oBF73vJisyooxjJ-XFv-nRFNQDOiDSnaYEclkRpg7VQ8aFoUdKKsTJuDKV1z9ywJsUywdlRKARMmKpdXHM9ExYiGzQe8TuRfWzEx3EGxBByyjW4MdHFWFFjOVps4qrLj4M8JqtyWZpHr9GqO-qj-1rHfrap_pGqDdseHiqFdHC5AGiDctUcX0cUslO2yKYRPxnPq4dw6_jLeSJd0BqMgnlMHCY3dgywmytR-bmFLNknkSxxN9ySXXJxARaU5JWI1UpKX5PPiTzNzDi-OCeZmEsDZmFoJAEm9QM4vTdWFqeMOpOcCZypO3yMOyqBaHJKJaArU8RGTZLBqbMOgfpuj8vI7jySrTdWBXhjqzFNcnUEpkM3UgoS0WqfPsY-wCll5wu1-vmv3cm3TtqANMFT1DdQvoBdleKhIOUv5cBL5kx5aXcXVICsuHOU38xnrzFyBCgKurV6m7gInXimq2VsyahWrcpvZnd_Y7AfixVPxDmCbDcNQzRvCdKH1AOOHPmlL2i2EtJOsPusIRwa2gW0dwiYaNq8GjabugXIGMNE39wcSKRa7gQaTaQZsEqnwlbBvVDO9RBggKhY2Uiqpcoz7inFJtRveaooStqd_JRzVuVy28PKzjY0HzGVlCOK2mQCevKaPaUdV6DJyNhKMppj8RW_lXQv-ox7ZhpDWesv7zzOJKsfYYyz9HFNDuKUuQFwCcadswAXJ5oIiXFkHCeUFaOZ4HmXkwevWQCWZBJOVqDC7UBqkrxJJTBwNhZk7cLBxbpeVlzhqfJu8Pg
+  fingerprint: ce509ef48f418c2034b481cd6d75056b033f398846e8459e147de4ad3ed59a9d
+  name: 🇩🇪 德国 | DEU 7
+  network: xhttp
+  port: 443
+  server: 208.103.161.98
+  servername: static.zeduium.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  xhttp-opts:
+    mode: auto
+    path: /assets/v3/k9Tq4mZx7Lp2
+    uplink-http-method: POST
+    x-padding-bytes: 30-950
+    x-padding-key: stream-id
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+  xudp: true
+- name: 🇩🇪DE_15|2.5MB/s
   password: 'null'
   port: 9002
   server: 158.173.154.3
@@ -187,35 +282,128 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  name: 🇩🇪 德国 | DEU
-  obfs: salamander
-  obfs-password: 3EVwb0oCVHdstdqF
-  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  port: 8444
-  server: 89.163.239.238
-  skip-cert-verify: true
-  sni: vpn.local
-  type: hysteria2
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU 2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  server: de2.lalibobi.online
-  servername: rheinmode.rtxownerez.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
 - alpn:
   - h2
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #3'
+  name: '🇩🇪 德国 | DEU #1'
+  network: xhttp
+  port: 443
+  server: 196.240.6.128
+  servername: bc28780a.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  xhttp-opts:
+    host: bc28780a.ferrin.uk
+    mode: stream-one
+    path: /fi
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #2'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r9.pythonmakemigreat.wiki
+  servername: stream.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: stream.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 3
+  port: 1270
+  server: 151.242.31.125
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 4
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #5'
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 35.180.134.33
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #6'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.245.167.223
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+  name: 🇩🇪 德国 | DEU 8
+  network: ws
+  port: 443
+  server: zhenti.zalize.com
+  servername: ded1.ircdn.lat
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+  ws-opts:
+    headers:
+      Host: ded1.ircdn.lat
+    path: /30262/api
+    v2ray-http-upgrade: true
+- alpn:
+  - h3
+  auth: 1Bao3iudBk7TXRea
+  name: 🇩🇪 德国 | DEU 11
+  password: 1Bao3iudBk7TXRea
+  port: 8443
+  server: 45.92.160.85
+  skip-cert-verify: true
+  sni: ru4-selfsni-node.nekopass.ru
+  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 12
+  port: 1270
+  server: 64.204.147.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #13'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 43.114.187.182
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #15'
   network: xhttp
   port: 443
   server: 196.240.5.36
@@ -227,79 +415,65 @@ proxies:
   xhttp-opts:
     mode: stream-one
     path: /fi
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | DEU 16
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  server: de2.lalibobi.online
+  servername: rheinmode.rtxownerez.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 4
+  name: '🇩🇪 德国 | DEU #3'
+  network: tcp
   port: 1270
   server: 151.242.31.125
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 1270
-  server: 64.204.147.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 9
-  port: 1270
-  server: 64.204.147.98
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇩🇪 德国 | DEU #1'
-  obfs: salamander
-  obfs-password: salamander
-  password: capadm541bb988
-  port: 8444
-  server: 89.163.239.238
-  skip-cert-verify: true
-  sni: vpn.local
+- name: '🇩🇪 德国 | DEU #4'
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
   tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #4'
-  network: tcp
-  port: 1270
-  server: 151.242.31.125
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #5'
-  network: tcp
-  port: 11371
-  server: 151.242.31.177
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
-  port: 1270
-  server: 64.204.147.134
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
   name: '🇩🇪 德国 | DEU #7'
+  network: xhttp
+  port: 443
+  server: 208.103.161.98
+  servername: static.zeduium.com
+  tls: true
+  type: vless
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+- client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #8'
+  network: ws
+  port: 443
+  server: zhenti.zalize.com
+  servername: ded1.ircdn.lat
+  tls: true
+  type: vless
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+  ws-opts:
+    headers:
+      Host: ded1.ircdn.lat
+    path: /30262/api
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #9'
   network: tcp
   port: 1270
   server: 64.204.147.233
@@ -308,28 +482,36 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #8'
-  network: tcp
-  port: 1270
-  server: 64.204.147.80
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #9'
+  name: '🇩🇪 德国 | DEU #10'
   network: tcp
   port: 1270
   server: 64.204.147.98
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇩🇪 德国 | DEU #11'
+  password: 1Bao3iudBk7TXRea
+  port: 8443
+  server: 45.92.160.85
+  skip-cert-verify: true
+  sni: ru4-selfsni-node.nekopass.ru
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #10'
+  name: '🇩🇪 德国 | DEU #12'
   network: tcp
   port: 1270
-  server: 82.153.62.171
+  server: 64.204.147.134
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #14'
+  network: tcp
+  port: 1270
+  server: 64.204.147.80
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

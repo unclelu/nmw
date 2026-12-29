@@ -65,22 +65,3 @@ proxies:
   port: 19999
   server: 23.166.88.63
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | CHE
-  port: 11371
-  server: 178.83.209.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 瑞士 | CHE #1'
-  network: tcp
-  port: 11371
-  server: 178.83.209.69
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

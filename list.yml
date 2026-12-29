@@ -1,4 +1,4 @@
-# Update: 2026-12-29 06:05
+# Update: 2026-12-29 09:07
 allow-lan: false
 dns:
   enable: true
@@ -996,24 +996,19 @@ proxies:
   sni: qwec35.sadmartini.com
   type: trojan
   udp: true
-- cipher: aes-256-gcm
-  name: 德国|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国4|@ripaojiedian
-  port: 1270
-  server: 173.232.186.35
-  servername: xmfhlpy.com
+- name: 台湾2|@ripaojiedian
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
 - name: 美国5|@ripaojiedian
   network: tcp
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
@@ -1024,17 +1019,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 美国4|@ripaojiedian
-  network: tcp
-  port: 1270
-  server: 173.232.186.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 5
+  name: 🇩🇪DE_1|3.6MB/s
   port: 11371
   server: 151.242.31.177
   servername: xmfhlpy.com
@@ -1045,7 +1030,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 7
+  name: 🇩🇪 德国 | DEU 9
   port: 1270
   server: 64.204.147.233
   servername: xmfhlpy.com
@@ -1056,7 +1041,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 8
+  name: 🇩🇪 德国 | DEU 14
   port: 1270
   server: 64.204.147.80
   servername: xmfhlpy.com
@@ -1069,49 +1054,6 @@ proxies:
   cipher: auto
   name: 🇩🇪 德国 | DEU 10
   port: 1270
-  server: 82.153.62.171
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | CHE
-  port: 11371
-  server: 178.83.209.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 4
-  port: 1270
-  server: 151.242.31.125
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 6
-  port: 1270
-  server: 64.204.147.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 9
-  port: 1270
   server: 64.204.147.98
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -1121,55 +1063,148 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇭 瑞士 | CHE #1'
-  network: tcp
-  port: 11371
-  server: 178.83.209.69
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #4'
-  network: tcp
+  name: 🇩🇪DE_5|1.3MB/s
   port: 1270
-  server: 151.242.31.125
+  server: 82.153.62.171
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇬🇧GB_1|2.2MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.241
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #5'
+  name: 🇩🇪DE_7|4.7MB/s
   network: tcp
   port: 11371
   server: 151.242.31.177
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.149
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 3
+  port: 1270
+  server: 151.242.31.125
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #6'
-  network: tcp
+  name: 🇩🇪 德国 | DEU 12
   port: 1270
   server: 64.204.147.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸 西班牙 | ESP
+  port: 11371
+  server: 151.247.78.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
+  name: 🇬🇧 英国 | GBR 7
   port: 1270
-  server: 64.204.147.233
+  server: 149.7.16.241
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: '🇬🇧 英国 | GBR #10'
+  password: Cq1eYw7bUou7Yyq5wKCTTVAKf15iH3gX
+  port: 3030
+  server: 185.156.51.10
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 2
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇰🇿 哈萨克斯坦 | KAZ
+  network: ws
+  port: 443
+  server: 89.44.193.52
+  servername: zhongya.glnyhlgc.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  ws-opts:
+    path: /7788/secret
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 8
+  network: ws
+  port: 8880
+  server: 69.63.214.118
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #8'
+  name: '🇩🇪 德国 | DEU #3'
   network: tcp
   port: 1270
-  server: 64.204.147.80
+  server: 151.242.31.125
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1178,7 +1213,7 @@ proxies:
   name: '🇩🇪 德国 | DEU #9'
   network: tcp
   port: 1270
-  server: 64.204.147.98
+  server: 64.204.147.233
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1187,10 +1222,83 @@ proxies:
   name: '🇩🇪 德国 | DEU #10'
   network: tcp
   port: 1270
-  server: 82.153.62.171
+  server: 64.204.147.98
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #12'
+  network: tcp
+  port: 1270
+  server: 64.204.147.134
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #14'
+  network: tcp
+  port: 1270
+  server: 64.204.147.80
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇪🇸 西班牙 | ESP #1'
+  network: tcp
+  port: 11371
+  server: 151.247.78.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #7'
+  network: tcp
+  port: 1270
+  server: 149.7.16.241
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- alterId: 0
+  cipher: auto
+  name: '🇰🇿 哈萨克斯坦 | KAZ #1'
+  network: ws
+  port: 443
+  server: 89.44.193.52
+  tls: true
+  type: vmess
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  ws-opts:
+    path: /7788/secret
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #3'
+  network: ws
+  port: 8880
+  server: 69.63.214.118
+  tls: false
+  type: vmess
+  uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -1377,26 +1485,34 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇺🇸 美国5|@ripaojiedian
-  - 德国|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
+  - 台湾2|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇨🇭 瑞士 | CHE #1'
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - 🇪🇸 西班牙 | ESP
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - 🇭🇰 香港 | HKG 2
+  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇺🇸 美国 | USA 8
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
+  - '🇪🇸 西班牙 | ESP #1'
+  - '🇬🇧 英国 | GBR #7'
+  - '🇭🇰 香港 | HKG #2'
+  - '🇰🇿 哈萨克斯坦 | KAZ #1'
+  - '🇺🇸 美国 | USA #3'
   - JP_speednode_0046
   - JP_speednode_0047
   type: fallback
@@ -1564,26 +1680,34 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇺🇸 美国5|@ripaojiedian
-  - 德国|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
+  - 台湾2|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇨🇭 瑞士 | CHE #1'
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - 🇪🇸 西班牙 | ESP
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - 🇭🇰 香港 | HKG 2
+  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇺🇸 美国 | USA 8
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
+  - '🇪🇸 西班牙 | ESP #1'
+  - '🇬🇧 英国 | GBR #7'
+  - '🇭🇰 香港 | HKG #2'
+  - '🇰🇿 哈萨克斯坦 | KAZ #1'
+  - '🇺🇸 美国 | USA #3'
   - JP_speednode_0046
   - JP_speednode_0047
   tolerance: 20
@@ -1751,26 +1875,34 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇺🇸 美国5|@ripaojiedian
-  - 德国|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
+  - 台湾2|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇨🇭 瑞士 | CHE #1'
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - 🇪🇸 西班牙 | ESP
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - 🇭🇰 香港 | HKG 2
+  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇺🇸 美国 | USA 8
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
+  - '🇪🇸 西班牙 | ESP #1'
+  - '🇬🇧 英国 | GBR #7'
+  - '🇭🇰 香港 | HKG #2'
+  - '🇰🇿 哈萨克斯坦 | KAZ #1'
+  - '🇺🇸 美国 | USA #3'
   - JP_speednode_0046
   - JP_speednode_0047
   type: select
@@ -1780,6 +1912,7 @@ proxy-groups:
   - 🤖 AI稳定
   - 🇯🇵 日本
   - 🇺🇸 美国
+  - 🇨🇳 台湾
   - 🇭🇰 香港
   - 🇨🇦 加拿大
   - 🇫🇷 法国
@@ -1976,26 +2109,32 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇺🇸 美国5|@ripaojiedian
-  - 德国|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
+  - 台湾2|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇨🇭 瑞士 | CHE #1'
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - 🇪🇸 西班牙 | ESP
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇺🇸 美国 | USA 8
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
+  - '🇪🇸 西班牙 | ESP #1'
+  - '🇬🇧 英国 | GBR #7'
+  - '🇰🇿 哈萨克斯坦 | KAZ #1'
+  - '🇺🇸 美国 | USA #3'
   - JP_speednode_0046
   - JP_speednode_0047
   tolerance: 20
@@ -2163,26 +2302,32 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇺🇸 美国5|@ripaojiedian
-  - 德国|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
+  - 台湾2|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇨🇭 瑞士 | CHE
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇨🇭 瑞士 | CHE #1'
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - 🇪🇸 西班牙 | ESP
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇺🇸 美国 | USA 8
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
+  - '🇪🇸 西班牙 | ESP #1'
+  - '🇬🇧 英国 | GBR #7'
+  - '🇰🇿 哈萨克斯坦 | KAZ #1'
+  - '🇺🇸 美国 | USA #3'
   - JP_speednode_0046
   - JP_speednode_0047
   type: fallback
@@ -2234,9 +2379,16 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
   - 🇺🇸 美国5|@ripaojiedian
-  - 🇺🇸 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 美国4|@ripaojiedian
+  - 🇺🇸 美国 | USA 8
+  - '🇺🇸 美国 | USA #3'
+  tolerance: 20
+  type: url-test
+  url: https://www.google.com/
+- interval: 300
+  name: 🇨🇳 台湾
+  proxies:
+  - 台湾2|@ripaojiedian
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2244,6 +2396,8 @@ proxy-groups:
   name: 🇭🇰 香港
   proxies:
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇭🇰 香港 | HKG 2
+  - '🇭🇰 香港 | HKG #2'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2279,6 +2433,7 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷 法国 | FRA #1'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2310,6 +2465,10 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1602...
+  - 🇬🇧GB_1|2.2MB/s
+  - 🇬🇧 英国 | GBR 7
+  - '🇬🇧 英国 | GBR #10'
+  - '🇬🇧 英国 | GBR #7'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2323,21 +2482,19 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
-  - 德国|@ripaojiedian
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 7
-  - 🇩🇪 德国 | DEU 8
-  - 🇩🇪 德国 | DEU 10
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 6
+  - 🇩🇪DE_1|3.6MB/s
   - 🇩🇪 德国 | DEU 9
-  - '🇩🇪 德国 | DEU #4'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #7'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇩🇪 德国 | DEU 14
+  - 🇩🇪 德国 | DEU 10
+  - 🇩🇪DE_5|1.3MB/s
+  - 🇩🇪DE_7|4.7MB/s
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 12
+  - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #10'
+  - '🇩🇪 德国 | DEU #12'
+  - '🇩🇪 德国 | DEU #14'
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -6117,6 +6274,7 @@ rules:
 - DOMAIN-SUFFIX,l6906qxga.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l6h17ybxe.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l7n5uc7at.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,l83ag8vxw.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l8opsdgim.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l8rbwdji18.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l9moubljmc.com,⛔ 广告拦截
