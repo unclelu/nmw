@@ -79,7 +79,7 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇬🇧 英国 | GBR 7
+  name: 🇬🇧 英国 | GBR 2
   port: 1270
   server: 149.7.16.241
   servername: xmfhlpy.com
@@ -88,16 +88,9 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #10'
-  password: Cq1eYw7bUou7Yyq5wKCTTVAKf15iH3gX
-  port: 3030
-  server: 185.156.51.10
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇬🇧 英国 | GBR #7'
+  name: '🇬🇧 英国 | GBR #2'
   network: tcp
   port: 1270
   server: 149.7.16.241

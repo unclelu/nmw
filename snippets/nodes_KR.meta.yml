@@ -1,7 +1,16 @@
 proxies:
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_3|3.1MB/s
+  name: 🇰🇷 韩国 | KOR 2
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -28,10 +37,17 @@ proxies:
   type: vless
   udp: true
   uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷KR_1|1017KB/s
-  password: NGmZZD-VDMrdpAkaML3pxBfL
-  port: 2056
-  server: 177.2.185.199
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国 | KOR
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  server: 43.202.57.152
+  servername: awp-viewer.dtsolution.io
+  tls: true
+  type: vless
   udp: true
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043

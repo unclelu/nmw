@@ -1,4 +1,19 @@
 proxies:
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇭🇰[www.v2nodes.com] vless-HK-1...
+  network: ws
+  port: 443
+  server: tool.toolfable.com
+  servername: tool.toolfable.com
+  tls: true
+  type: vless
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  ws-opts:
+    headers:
+      Host: tool.toolfable.com
+    path: /70079ed6b1a3
 - cipher: aes-256-gcm
   name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -7,7 +22,7 @@ proxies:
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰HK_1|2.6MB/s
+  name: 🇭🇰 香港2|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -20,7 +35,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港|@ripaojiedian
+  name: 🇭🇰HK_1|1.2MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -47,56 +62,57 @@ proxies:
   type: vless
   udp: true
   uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- name: 🇭🇰HK_2|2.1MB/s
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
+- name: 🇭🇰 香港 | HKG
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51305
+  server: hk.huidu51.com
   skip-cert-verify: true
-  type: socks5
-  username: socks
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #1'
-  network: ws
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港 | HKG 2
+  network: tcp
   port: 443
-  server: tool.toolfable.com
-  servername: tool.toolfable.com
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
   tls: true
   type: vless
   udp: true
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  ws-opts:
-    headers:
-      Host: tool.toolfable.com
-    path: /70079ed6b1a3
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | HKG 2
-  network: ws
-  port: 80
-  server: 47.86.198.75
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+- name: 🇭🇰 香港 | HKG 3
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51310
+  server: hk.huidu51.com
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: huiduzl892.com
+  type: anytls
   udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
+- name: 🇭🇰 香港 | HKG 4
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51306
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 5
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51308
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 6
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51307
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true

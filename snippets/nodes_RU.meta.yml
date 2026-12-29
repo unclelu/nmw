@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯|@ripaojiedian
+  name: 🇸🇪SE_2|1.7MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -18,10 +18,10 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  server: 104.171.135.229
+    public-key: Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0
+  server: 72.56.4.84
   servername: absolute-disaster.org
   tls: true
   type: vless
   udp: true
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
