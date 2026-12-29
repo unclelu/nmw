@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯|@ripaojiedian
+  name: 🇯🇵 日本 | JPN 4
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -12,16 +12,3 @@ proxies:
   type: vless
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯 | RUS
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0
-  server: 72.56.4.84
-  servername: absolute-disaster.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200

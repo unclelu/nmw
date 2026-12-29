@@ -62,57 +62,34 @@ proxies:
   type: vless
   udp: true
   uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- name: 🇭🇰 香港 | HKG
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51305
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港 | HKG 2
-  network: tcp
+  name: 🇭🇰HK_1|3.7MB/s
+  network: ws
+  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
   port: 443
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  server: 8.210.92.38
-  servername: www.ebay.com
-  tls: true
-  type: vless
+  server: hk3.wuotanz.xyz
+  skip-cert-verify: false
+  sni: hk3.wuotanz.xyz
+  type: trojan
   udp: true
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-- name: 🇭🇰 香港 | HKG 3
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51310
-  server: hk.huidu51.com
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: ''
+- name: 🇭🇰 香港 | HKG
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8445
+  server: hk2.ztjcloud.org
   skip-cert-verify: true
-  sni: huiduzl892.com
+  sni: hk2.ztjcloud.org
   type: anytls
   udp: true
-- name: 🇭🇰 香港 | HKG 4
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51306
-  server: hk.huidu51.com
+- name: 🇭🇰 香港 | HKG 2
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8444
+  server: hk4.ztjcloud.org
   skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
-- name: 🇭🇰 香港 | HKG 5
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51308
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
-- name: 🇭🇰 香港 | HKG 6
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51307
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
+  sni: hk4.ztjcloud.org
   type: anytls
   udp: true

@@ -233,12 +233,41 @@ proxies:
   type: vless
   udp: true
   uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
-- name: 🇯🇵JP_1|5.3MB/s
+- name: 🇯🇵JP_1|4.8MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
+- alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 443
+  server: JP032009.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: f12e8414-948e-4ef4-93b6-96ea49883461
+  ws-opts:
+    headers:
+      Host: JP032009.ssgreen.org
+    path: /wes
+- client-fingerprint: chrome
+  name: '🇯🇵 日本 | JPN #5'
+  network: ws
+  port: 21467
+  server: 132.145.119.56
+  servername: 132.145.119.56
+  tls: false
+  type: vless
+  udp: true
+  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+  ws-opts:
+    headers:
+      Host: 132.145.119.56
+    path: /
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

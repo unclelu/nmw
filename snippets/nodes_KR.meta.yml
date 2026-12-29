@@ -10,7 +10,7 @@ proxies:
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR 2
+  name: 🇯🇵JP_2|1.0MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -37,15 +37,22 @@ proxies:
   type: vless
   udp: true
   uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+- cipher: chacha20-ietf-poly1305
+  name: '🇰🇷 韩国 | KOR #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 3.38.97.5
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR
+  name: 🇰🇷 韩国 | KOR 2
   network: tcp
   port: 443
   reality-opts:
     public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
     short-id: e04a526b0b09c765
-  server: 43.202.57.152
+  server: 3.38.97.5
   servername: awp-viewer.dtsolution.io
   tls: true
   type: vless

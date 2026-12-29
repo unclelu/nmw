@@ -131,6 +131,21 @@ proxies:
   port: 5555
   server: 8.209.253.213
   type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 443
+  server: JP032009.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: f12e8414-948e-4ef4-93b6-96ea49883461
+  ws-opts:
+    headers:
+      Host: JP032009.ssgreen.org
+    path: /wes
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

@@ -1,12 +1,4 @@
 proxies:
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.212.57.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 8080
@@ -175,12 +167,25 @@ proxies:
   reality-opts:
     public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
     short-id: 819a87bf1651bf44
-  server: 13.229.234.36
+  server: 47.131.250.162
   servername: vn.homeden.kr
   tls: true
   type: vless
   udp: true
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  packet-encoding: xudp
+  port: 20499
+  server: 129.150.32.12
+  tls: false
+  type: vless
+  udp: true
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  ws-opts:
+    headers:
+      Host: 129.150.32.12
+    path: /
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
