@@ -133,17 +133,6 @@ proxies:
   sni: fr.static-s3.org
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_3|1006KB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 🇫🇷 法国 | FRA 3

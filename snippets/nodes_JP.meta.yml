@@ -173,7 +173,7 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_3|1.1MB/s
+  name: 🇯🇵 日本2|@ripaojiedian
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -233,7 +233,7 @@ proxies:
   type: vless
   udp: true
   uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
-- name: 🇯🇵JP_2|4.9MB/s
+- name: 🇯🇵JP_1|5.3MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
