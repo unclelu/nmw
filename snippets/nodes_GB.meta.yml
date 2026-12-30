@@ -1,12 +1,13 @@
 proxies:
 - client-fingerprint: chrome
-  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  name: '🇷🇺 俄罗斯 | RUS #2'
   network: ws
   port: 7443
   server: 201.24.113.15
   servername: rockdash113.argonaft2.online
   tls: true
   type: vless
+  udp: true
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   ws-opts:
     headers:
@@ -54,14 +55,8 @@ proxies:
   port: 19999
   server: 172.99.190.64
   type: ss
-- cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.191
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
@@ -78,23 +73,40 @@ proxies:
   port: 19999
   server: 198.244.202.215
   type: ss
-- client-fingerprint: chrome
+- cipher: aes-256-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
+- client-fingerprint: firefox
   name: '🇬🇧 英国 | GBR #1'
   network: xhttp
   port: 443
-  reality-opts:
-    public-key: EM3TFxHQDvtfqGvIu6kb2wbeS80v3Q3lPbWumxcy4Tw
-    short-id: dca16da5e86cdf99
-  server: 60ff28x.uk1.hopnode.icu
-  servername: 60ff28x.uk1.hopnode.icu
+  server: media.lumenassets.top
+  servername: media.lumenassets.top
   tls: true
   type: vless
   udp: true
-  uuid: 7a9f0a33-72d4-4aa9-9bf2-d1f7698600bd
+  uuid: ce93f248-c943-497e-800d-670bdaf40366
   xhttp-opts:
-    host: 60ff28x.uk1.hopnode.icu
+    host: media.lumenassets.top
     mode: auto
-    path: /
+    path: /assets/2d7fabfa0608cc00
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇬🇧 英国 | GBR 2
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 172.99.190.111
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

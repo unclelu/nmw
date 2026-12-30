@@ -1,1 +1,14 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: xhttp
+  port: 443
+  server: 45.142.44.227
+  servername: api-bl.data-media-social.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  xhttp-opts:
+    mode: auto
+    path: /data/d1a6ca

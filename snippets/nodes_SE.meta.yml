@@ -56,35 +56,20 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - ttse.sublinkplas.ir
-    method: GET
-    path:
-    - /
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: 🇸🇪 瑞典 | SWE
-  network: http
-  port: 37703
-  server: ttse.sublinkplas.ir
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  server: 82.41.162.192
+  servername: ad3b88t.se5.h1clayd.shop
+  tls: true
+  type: vless
   udp: true
-  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
-- alterId: 0
-  cipher: auto
-  name: '🇸🇪 瑞典 | SWE #1'
-  network: http
-  port: 37703
-  server: ttse.sublinkplas.ir
-  tls: false
-  type: vmess
-  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
