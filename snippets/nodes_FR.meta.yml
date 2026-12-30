@@ -128,15 +128,26 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
+  name: 🇫🇷 法国 | FRA 3
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
   name: 🇫🇷 法国 | FRA
   port: 36699
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
   up: 11
-  x-toolall-mihomo: true
 - alpn:
   - h2
   - http/1.1
@@ -155,19 +166,6 @@ proxies:
     mode: auto
     path: /
     sc-max-each-post-bytes: 524288
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 3
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196

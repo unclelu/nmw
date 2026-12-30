@@ -1,4 +1,4 @@
-# Update: 2026-12-30 15:06
+# Update: 2026-12-30 18:05
 allow-lan: false
 dns:
   enable: true
@@ -992,110 +992,12 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_3|2.8MB/s
+  name: 🇳🇱NL_1|1.2MB/s
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA 3
-  port: 11371
-  server: 185.164.175.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_1|4.5MB/s
-  network: ws
-  port: 16632
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_2|4.4MB/s
-  network: ws
-  port: 16622
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵JP_1|4.7MB/s
-  network: ws
-  port: 16617
-  server: u11ou.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇺🇸US_3|1.2MB/s
-  network: ws
-  port: 58739
-  server: x.wee.zategoo.top
-  tls: true
-  type: vmess
-  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
-  ws-opts:
-    path: /resource
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_4|3.2MB/s
-  network: ws
-  port: 16648
-  server: t6c4u.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_1|3.0MB/s
-  network: ws
-  port: 16641
-  server: t6c4u.xiaoyan.io
-  type: vmess
-  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
-  ws-opts:
-    headers:
-      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
-    path: /
-- client-fingerprint: chrome
-  name: ❓Other_1|1.5MB/s
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 172.66.0.118
-  skip-cert-verify: false
-  sni: 666-4sd.pages.dev
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /
 - alpn:
   - ''
   alterId: 0
@@ -1116,6 +1018,16 @@ proxies:
   type: vmess
   udp: true
   uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 意大利 | ITA 3
+  port: 11371
+  server: 185.164.175.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇮🇹 意大利 | ITA 5
@@ -1400,16 +1312,9 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 香港|@ripaojiedian
   - '🇸🇬 新加坡 | SGP #4'
-  - 🇳🇱NL_3|2.8MB/s
-  - 🇮🇹 意大利 | ITA 3
-  - 🇭🇰HK_1|4.5MB/s
-  - 🇭🇰HK_2|4.4MB/s
-  - 🇯🇵JP_1|4.7MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
-  - 🇨🇦CA_1|3.0MB/s
-  - ❓Other_1|1.5MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 5
   - '🇮🇹 意大利 | ITA #6'
   - 🇸🇪 瑞典 | SWE
@@ -1586,16 +1491,9 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 香港|@ripaojiedian
   - '🇸🇬 新加坡 | SGP #4'
-  - 🇳🇱NL_3|2.8MB/s
-  - 🇮🇹 意大利 | ITA 3
-  - 🇭🇰HK_1|4.5MB/s
-  - 🇭🇰HK_2|4.4MB/s
-  - 🇯🇵JP_1|4.7MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
-  - 🇨🇦CA_1|3.0MB/s
-  - ❓Other_1|1.5MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 5
   - '🇮🇹 意大利 | ITA #6'
   - 🇸🇪 瑞典 | SWE
@@ -1772,16 +1670,9 @@ proxy-groups:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 香港|@ripaojiedian
   - '🇸🇬 新加坡 | SGP #4'
-  - 🇳🇱NL_3|2.8MB/s
-  - 🇮🇹 意大利 | ITA 3
-  - 🇭🇰HK_1|4.5MB/s
-  - 🇭🇰HK_2|4.4MB/s
-  - 🇯🇵JP_1|4.7MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
-  - 🇨🇦CA_1|3.0MB/s
-  - ❓Other_1|1.5MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 5
   - '🇮🇹 意大利 | ITA #6'
   - 🇸🇪 瑞典 | SWE
@@ -1995,14 +1886,9 @@ proxy-groups:
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇸🇬 新加坡 | SGP #4'
-  - 🇳🇱NL_3|2.8MB/s
-  - 🇮🇹 意大利 | ITA 3
-  - 🇯🇵JP_1|4.7MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
-  - 🇨🇦CA_1|3.0MB/s
-  - ❓Other_1|1.5MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 5
   - '🇮🇹 意大利 | ITA #6'
   - 🇸🇪 瑞典 | SWE
@@ -2178,14 +2064,9 @@ proxy-groups:
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇸🇬 新加坡 | SGP #4'
-  - 🇳🇱NL_3|2.8MB/s
-  - 🇮🇹 意大利 | ITA 3
-  - 🇯🇵JP_1|4.7MB/s
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
-  - 🇨🇦CA_1|3.0MB/s
-  - ❓Other_1|1.5MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 5
   - '🇮🇹 意大利 | ITA #6'
   - 🇸🇪 瑞典 | SWE
@@ -2225,7 +2106,6 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
-  - 🇯🇵JP_1|4.7MB/s
   - JP_speednode_0046
   - JP_speednode_0047
   tolerance: 20
@@ -2244,8 +2124,6 @@ proxy-groups:
   - 🇺🇸[www.v2nodes.com] ss-US-1626...
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
-  - 🇺🇸US_3|1.2MB/s
-  - 🇺🇸US_4|3.2MB/s
   - 🇺🇸 美国 | USA 2
   - '🇺🇸 美国 | USA #7'
   - '🇺🇸 美国 | USA #2'
@@ -2257,8 +2135,6 @@ proxy-groups:
   proxies:
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - 香港|@ripaojiedian
-  - 🇭🇰HK_1|4.5MB/s
-  - 🇭🇰HK_2|4.4MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2274,7 +2150,6 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 🇨🇦CA_1|3.0MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2336,7 +2211,7 @@ proxy-groups:
   - 🇩🇪[www.v2nodes.com] ss-DE-1626...
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
-  - 🇳🇱NL_3|2.8MB/s
+  - 🇳🇱NL_1|1.2MB/s
   - 🇩🇪 德国 | DEU 8
   - '🇩🇪 德国 | DEU #8'
   tolerance: 20
@@ -2364,6 +2239,7 @@ rules:
 - DOMAIN-SUFFIX,03in08p3r1.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,03mhpavj25.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,03mnj87wir.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,03stxs0k92.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,049bv1hdzn.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,051ss3usg.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,063rpyn37z.com,⛔ 广告拦截
