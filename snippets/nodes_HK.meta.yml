@@ -14,12 +14,6 @@ proxies:
     headers:
       Host: tool.toolfable.com
     path: /70079ed6b1a3
-- cipher: aes-256-gcm
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 香港|@ripaojiedian
   password: '428873705822'
@@ -43,22 +37,6 @@ proxies:
   type: vless
   udp: true
   uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_1|1.1MB/s
-  password: lengyue!
-  port: 8313
-  server: vpn.ruby-chatgpt.cn
-  type: ss
-  udp: true
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_2|1.9MB/s
-  password: FZh5icSzB5JbuesNccpBP7LL
-  port: 8388
-  server: vpn.ruby-chatgpt.cn
-  type: ss
-  udp: true
-  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇭🇰 香港 | HKG
