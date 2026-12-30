@@ -245,19 +245,72 @@ proxies:
   type: vless
   udp: true
   uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
-- name: 🇯🇵JP_1|1.6MB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-- name: 🇯🇵JP_2|2.0MB/s
+- name: 🇯🇵JP_1|4.3MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇯🇵JP_2|1.7MB/s
   password: ZWCdC3C1
   port: 42000
   server: 103.248.150.166
   skip-cert-verify: true
   type: socks5
   username: x0dM1dTw
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_3|2.2MB/s
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+  server: 129.225.216.246
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  xudp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇯🇵 日本 | JPN
+  network: ws
+  port: 80
+  server: 8.211.163.140
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- cipher: aes-256-gcm
+  name: '🇯🇵 日本 | JPN #2'
+  password: Asd1234567@
+  port: 443
+  server: 43.130.226.85
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 80
+  server: 8.211.163.140
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

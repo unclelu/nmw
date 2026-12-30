@@ -16,13 +16,14 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
-  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  name: '🇬🇧 英国 | GBR #1'
   network: ws
   port: 7443
   server: 201.24.113.15
   servername: rockdash113.argonaft2.online
   tls: true
   type: vless
+  udp: true
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   ws-opts:
     headers:
@@ -108,58 +109,21 @@ proxies:
   udp: true
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
 - client-fingerprint: chrome
-  encryption: none
   name: 🇬🇧GB_1|2.3MB/s
   network: xhttp
   port: 443
   reality-opts:
-    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
-    short-id: 3c139a393c813a
-    support-x25519mlkem768: true
-  server: uk.soonteam.online
-  servername: mongodb.com
+    public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc
+    short-id: f441b1afebbdf5bc
+  server: 109.107.190.45
+  servername: cloudflarestatus.com
   tls: true
   type: vless
   udp: true
-  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
   xhttp-opts:
-    host: www.speedtest.net
-    mode: auto
-    path: /e@SoonTeam
-    x-padding-bytes: 100-1000
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #1'
-  network: xhttp
-  port: 2053
-  server: 179.253.95.183
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇬🇧 英国 | GBR #2'
-  network: xhttp
-  port: 2053
-  server: 179.253.95.179
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
+    host: cloudflarestatus.com
+    path: /data/import
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
