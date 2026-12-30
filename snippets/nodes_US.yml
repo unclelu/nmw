@@ -41,36 +41,3 @@ proxies:
   port: 19999
   server: 216.122.186.45
   type: ss
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇺🇸US_1|3.0MB/s
-  network: ws
-  port: 58739
-  server: x.wee.zategoo.top
-  tls: true
-  type: vmess
-  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
-  ws-opts:
-    path: /resource
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 4
-  port: 1270
-  server: 38.86.135.127
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #1'
-  network: tcp
-  port: 1270
-  server: 38.86.135.127
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

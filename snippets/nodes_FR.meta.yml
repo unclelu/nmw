@@ -124,11 +124,27 @@ proxies:
   type: hysteria
   up: 11
 - alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  xhttp-opts:
+    host: drdrqex.omegagr.online
+    mode: stream-up
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
+- alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA 2
+  name: 🇫🇷 法国 | FRA 3
   port: 24667
   protocol: udp
   server: 62.210.70.191

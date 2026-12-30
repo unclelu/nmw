@@ -255,54 +255,6 @@ proxies:
   type: vless
   udp: true
   uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
-- name: 🇯🇵JP_1|5.0MB/s
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #1'
-  network: ws
-  port: 443
-  server: joyfuller-altruists.quick-cdn.net
-  servername: joyfuller-altruists.quick-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: e6eb0be3-3573-4d02-b940-72f4d3b11830
-  ws-opts:
-    headers:
-      Host: joyfuller-altruists.quick-cdn.net
-    path: /ws
-- client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #2'
-  network: ws
-  port: 443
-  server: ridding-dreary.video-streams.org
-  servername: ridding-dreary.video-streams.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: e6eb0be3-3573-4d02-b940-72f4d3b11830
-  ws-opts:
-    headers:
-      Host: ridding-dreary.video-streams.org
-    path: /ws
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵 日本 | JPN 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.14
-  servername: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1b1f21d8-33ec-45c5-8337-d17fc2803ed8
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
