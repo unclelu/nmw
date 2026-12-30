@@ -1,4 +1,4 @@
-# Update: 2026-12-31 03:05
+# Update: 2026-12-31 06:07
 allow-lan: false
 dns:
   enable: true
@@ -24,7 +24,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 'https://a*******9.com #2'
+  name: 🇫🇷FR_4|1.1MB/s
   port: 33221
   protocol: udp
   server: 62.210.70.191
@@ -32,16 +32,6 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11 Mbps
-- name: vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -103,6 +93,16 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
+- name: vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
 - name: Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -121,6 +121,16 @@ proxies:
   server: 128.140.7.223
   skip-cert-verify: false
   sni: dash.mahdighofran.xyz
+  tls: false
+  type: hysteria2
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #2'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 46.137.197.140
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 🚹100@v2ray_configs_pools
@@ -192,12 +202,20 @@ proxies:
 - name: '@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: true
+  sni: ma2.freeguard.org
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #6'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
   server: 23.82.99.162
   skip-cert-verify: true
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
+- name: '@OutlineReleasedKey #7'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
@@ -241,52 +259,12 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: 🇳🇱254010 | ⚡️Telegram = t.me/S...
+- name: '@meliproxyy'
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
   password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
   port: 47751
   server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.94
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.164.147
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.182.106
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 🇳🇱254046 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.239.237.61
   skip-cert-verify: true
   sni: api.push.apple.com
   tls: false
@@ -2017,71 +1995,19 @@ proxies:
   type: vless
   udp: true
   uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- client-fingerprint: qq
-  name: '🇧🇪 比利时 | BEL #1'
-  network: xhttp
-  port: 443
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | CHE
+  network: tcp
+  port: 52014
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  server: 164.37.224.249
-  servername: 80cb66x.nl13.h1clayd.click
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.16
+  servername: cloudflare.com
   tls: true
   type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-    path: /d610f026b146
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- client-fingerprint: safari
-  name: '🇩🇪 德国 | DEU #6'
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  server: r7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #8'
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  server: r8.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇩🇪 德国 | DEU 10
@@ -2112,39 +2038,6 @@ proxies:
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- client-fingerprint: safari
-  name: '🇩🇪 德国 | DEU #16'
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  server: r9.pythonmakemigreat.wiki
-  servername: stream.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 19
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2155,26 +2048,8 @@ proxies:
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
   up: 11
-  x-toolall-mihomo: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 8443
-  server: drdrqex.omegagr.online
-  servername: drdrqex.omegagr.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
-  xhttp-opts:
-    host: drdrqex.omegagr.online
-    mode: stream-up
-    path: /orbit/23eeb53b95f6d87647c427f667c60530
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -2188,84 +2063,76 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 意大利 | ITA
+  port: 11371
+  server: 202.50.253.60
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #2'
+  name: '🇳🇱 荷兰 | NLD #7'
   network: xhttp
   port: 443
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  server: 13.141.36.33
-  servername: 80cb66x.nl13.h1clayd.click
+    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+    short-id: b89bbfb5ea84da89
+  server: 50.7.41.78
+  servername: cloudflarestatus.com
   tls: true
   type: vless
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
   xhttp-opts:
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-    path: /d610f026b146
+    host: cloudflarestatus.com
+    path: /account/verify
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #3'
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: j25wlmu826IoiE_phKxTGbIaCAsqW6G4_MrI9zf34Hw
-    short-id: 57aab0a6af9c3f4b
-  server: 50.7.41.145
-  servername: github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 23364fdf-72c7-4304-6e55-7b72c3c03964
-  xhttp-opts:
-    host: github.com
-    path: /sitemap/main
-- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | NLD 5
+  name: 🇳🇱 荷兰 | NLD 8
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.160
+  server: 95.155.131.133
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇵🇱 波兰 | POL 2
-  network: tcp
-  port: 7382
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.89.179
-  servername: nonhr.info
-  tls: true
-  type: vless
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA
+  port: 45678
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
   udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇵🇱 波兰 | POL 3
-  network: tcp
-  port: 7252
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.96.26
-  servername: odiome.biz
-  tls: true
-  type: vless
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 2
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
   udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  up: 20
 - client-fingerprint: chrome
   encryption: none
-  name: 🇬🇧GB_1|1.3MB/s
+  name: 🇬🇧GB_1|2.3MB/s
   network: xhttp
   port: 443
   reality-opts:
@@ -2284,70 +2151,50 @@ proxies:
     path: /e@SoonTeam
     x-padding-bytes: 100-1000
   xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇹IT_1|1.8MB/s
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇹IT_2|3.1MB/s
-  network: tcp
-  port: 11371
-  server: 185.164.175.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: NL_speednode_0059
+- name: NL_speednode_0058
   password: 'null'
   port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.147
   skip-cert-verify: true
+  sni: 84.17.47.147
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0179
+- name: US_speednode_0170
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_2|2.7MB/s|K001-260618
-  port: 443
-  server: 167.88.60.242
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: NL_speednode_0051
+- name: 🇻🇳VN_1|1.6MB/s
+  password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.195
+  skip-cert-verify: true
+  type: socks5
+  username: KUs4xRXd
+- name: FR_speednode_0017
+  password: None
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0063
   password: None
   port: 9002
-  server: 84.17.47.149
+  server: 84.17.47.125
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0061
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  sni: 84.17.47.150
   tls: true
   type: http
   udp: true
@@ -2359,97 +2206,19 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0197
-  password: None
-  port: 9002
-  server: 138.199.35.205
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸US_4|1.0MB/s
+  port: 20022
+  protocol: udp
+  server: 137.175.82.42
   skip-cert-verify: true
-  tls: true
-  type: http
+  type: hysteria
   udp: true
-- name: US_speednode_0281
-  password: None
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0263
-  password: None
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇨🇿CZ_1|2.2MB/s
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_6|2.5MB/s
-  port: 443
-  server: 149.34.248.65
-  skip-cert-verify: true
-  sni: 149.34.248.65
-  tls: true
-  type: http
-- name: 🇬🇷GR_1|2.4MB/s
-  port: 443
-  server: 149.22.85.78
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇨🇦CA_1|2.8MB/s
-  port: 443
-  server: 181.215.52.11
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇨🇭CH_1|1.5MB/s
-  port: 9443
-  server: 169.150.197.247
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_6|3.5MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_7|2.2MB/s
-  port: 9443
-  server: 23.161.192.97
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_8|2.8MB/s
-  port: 443
-  server: 198.44.135.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹IT_3|1.8MB/s
-  port: 11371
-  server: 185.164.175.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  up: 20
 - name: DK_speednode_0009
   port: 9002
   server: 158.173.154.2
@@ -2464,15 +2233,47 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0018
-  password: 'null'
+- name: DK_speednode_0014
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: NL_speednode_0050
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
   username: 'null'
+- name: NL_speednode_0053
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: NL_speednode_0054
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: NL_speednode_0055
   password: None
   port: 9002
@@ -2488,24 +2289,40 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0064
+- name: NL_speednode_0062
+  password: 'null'
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: NL_speednode_0067
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0077
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0083
   password: None
   port: 9002
-  server: 84.17.47.146
+  server: 193.176.84.38
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0065
+- name: RO_speednode_0098
   port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0066
-  port: 9002
-  server: 84.17.47.149
+  server: 193.176.84.31
   skip-cert-verify: true
   tls: true
   type: http
@@ -2519,6 +2336,45 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: RO_speednode_0105
+  password: None
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0107
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0110
+  password: None
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0116
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0121
+  password: 'null'
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
@@ -2526,57 +2382,30 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0126
+- name: SG_speednode_0129
   port: 443
-  server: 154.26.139.29
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0134
+- name: SG_speednode_0138
   port: 443
-  server: 154.26.138.253
+  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0185
-  password: 'null'
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0186
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0191
+- name: SG_speednode_0143
   port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US_speednode_0195
-  port: 9002
-  server: 138.199.35.197
+  server: 154.26.138.246
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0205
-  password: None
-  port: 9002
-  server: 138.199.35.207
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
@@ -2589,30 +2418,24 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0210
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0213
   password: 'null'
   port: 9002
   server: 138.199.35.214
   skip-cert-verify: true
-  sni: 138.199.35.214
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-  x-toolall-mihomo: true
-- name: US_speednode_0215
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
 - name: US_speednode_0219
   port: 9002
   server: 138.199.35.202
@@ -2639,23 +2462,15 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0230
+- name: US_speednode_0229
   password: 'null'
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.210
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0233
-  password: None
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0237
   password: None
   port: 9002
@@ -2671,13 +2486,47 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0245
+- name: US_speednode_0239
+  password: 'null'
   port: 9002
-  server: 138.199.35.207
+  server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: US_speednode_0249
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0250
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US_speednode_0251
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0256
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0257
   password: None
   port: 9002
@@ -2686,9 +2535,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0259
+- name: US_speednode_0265
   port: 9002
-  server: 138.199.35.208
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0266
+  password: None
+  port: 9002
+  server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
@@ -2711,38 +2568,13 @@ proxies:
   udp: true
   username: 'null'
 - alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇪🇪EE_1|2.3MB/s
-  network: xhttp
-  port: 8443
-  server: 31.77.30.239
-  servername: ee1.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- name: 🇹🇼TW_1|3.0MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸US_29|1022KB/s
+  name: 🇺🇸US_23|1014KB/s
   password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.43
+  port: 25671
+  server: 137.175.82.42
   servername: bing.com
   skip-cert-verify: true
   sni: bing.com
@@ -2750,38 +2582,35 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- name: 🇺🇸US_31|3.2MB/s|R002-260618
-  password: 'null'
-  port: 9002
-  server: 138.199.35.199
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_24|1.6MB/s
+  password: dongtaiwang.com
+  port: 25671
+  server: 137.175.82.41
+  servername: bing.com
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sni: bing.com
   tls: true
-  type: http
-  udp: true
-  username: 'null'
+  type: hysteria
+  up: '11'
   x-toolall-mihomo: true
-- name: US_speednode_0258
-  password: 'null'
-  port: 9002
-  server: 138.199.35.195
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_26|1.7MB/s
+  password: dongtaiwang.com
+  port: 45678
+  server: 137.175.82.41
+  servername: bing.com
   skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
+  sni: bing.com
   tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: US_speednode_0241
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
+  type: hysteria
+  up: '11'
   x-toolall-mihomo: true
 - name: US_speednode_0247
   port: 9002
@@ -2793,17 +2622,32 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇨🇦CA_2|2.3MB/s
-  obfs: salamander
-  obfs-password: KCxd7iT2uwrrWvLM
-  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
-  port: 8444
-  server: 66.70.179.198
-  servername: vpn.local
+- name: 🇳🇱NL_14|1.5MB/s
+  port: 443
+  server: 51.158.243.91
   skip-cert-verify: true
-  sni: vpn.local
+  sni: 51.158.243.91
   tls: true
-  type: hysteria2
+  type: http
+- name: NL_speednode_0061
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  sni: 84.17.47.150
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_28|1.1MB/s|R002-260618
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
   x-toolall-mihomo: true
 - name: US_speednode_0253
   port: 9002
@@ -2815,7 +2659,26 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇳🇱NL_16|2.9MB/s
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_31|2.5MB/s|R002-260618
+  port: 443
+  server: 149.22.88.65
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇳🇱NL_17|2.9MB/s
   password: 'null'
   port: 443
   server: 5.255.118.82
@@ -2823,9 +2686,23 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸US_39|2.6MB/s
+- name: 🇷🇴RO_11|1.6MB/s
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇺🇸US_32|2.6MB/s
   port: 443
   server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇪🇨EC_1|2.4MB/s
+  port: 9443
+  server: 38.165.231.71
   skip-cert-verify: true
   tls: true
   type: http
@@ -2835,59 +2712,67 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸US_40|1.0MB/s
-  port: 35678
-  server: 204.202.24.22
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: 🇪🇨EC_1|2.5MB/s
-  port: 9443
-  server: 38.165.231.71
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇩🇪DE_9|4.1MB/s
-  password: 'null'
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 🇺🇸US_41|1.4MB/s
+  name: 🇺🇸US_33|1.5MB/s
   password: dongtaiwang.com
   port: 35678
-  server: 204.202.24.20
+  server: 204.202.24.22
   servername: www.bing.com
   skip-cert-verify: true
   sni: www.bing.com
   tls: true
   type: hysteria
-  up: '100'
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇨🇦CA_1|2.8MB/s|P002-260618
+  port: 9443
+  server: 181.215.52.6
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
   x-toolall-mihomo: true
 - alpn:
   - h3
-  auth-str: dongtaiwang.com
+  auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '55'
-  name: 🇫🇷FR_5|1.2MB/s
-  password: dongtaiwang.com
-  port: 33221
-  server: 62.210.70.191
-  servername: bing.com
+  name: 🇺🇸US_34|1000KB/s
+  port: 22335
+  server: 198.200.57.142
   skip-cert-verify: true
-  sni: bing.com
-  tls: true
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- name: 🇺🇸US_35|2.6MB/s|R002-260618
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇹🇼TW_1|2.7MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇸🇬SG_5|1.7MB/s
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇯🇵JP_1|1.2MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
 - name: RO_speednode_0078
   password: 'null'
   port: 9002
@@ -2898,67 +2783,112 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇯🇵JP_1|2.5MB/s
-  password: ZWCdC3C1
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_36|1.4MB/s
+  port: 20022
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true
+- name: 🇹🇭TH_1|1.7MB/s
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
-  server: 103.248.150.166
+  server: 103.14.164.202
   type: socks5
-  username: x0dM1dTw
-- ip: 172.16.0.2/32
-  mtu: 1280
-  name: ❓Other_1|1.2MB/s
-  port: 500
-  presharedkey: ''
-  private-key: 2D+QMolgGWVRVGdJJvsQ4VBDCcZTym0c1sFN00PeMUs=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 213
-  - 74
-  - 19
-  server: 162.159.192.3
-  type: wireguard
-  udp: true
-- name: 🇳🇱NL_17|3.3MB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇵🇱PL_3|2.9MB/s
-  password: 'null'
-  port: 443
-  server: 91.92.250.33
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
+  username: route164JIa2CBPxfy
 - down: ''
   fingerprint: ''
-  name: 🇮🇹IT_4|1.8MB/s
+  name: 🇮🇹IT_2|2.6MB/s
   obfs: salamander
   obfs-password: 38db7215428a2328ac66f512b3782c7d
   password: 28b48446ccb714a831ed40b9dbd845e9
   port: 52446
-  server: 172.238.225.199
+  server: 104.105.95.80
   skip-cert-verify: true
   sni: api.push.apple.com
   type: hysteria2
   up: ''
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | CHE
-  network: tcp
-  port: 52014
+- name: 🇦🇺AU_1|1.7MB/s
+  port: 443
+  server: 103.62.50.130
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇲🇽MX_1|1.3MB/s
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.106
+  skip-cert-verify: true
+  type: socks5
+  username: DJy1T0dt
+- name: 🇹🇭TH_2|1.8MB/s
+  password: zku3Z7LD
+  port: 42000
+  server: 151.246.90.253
+  skip-cert-verify: true
+  type: socks5
+  username: q0LB0jjF
+- name: 🇫🇷FR_5|1.5MB/s
+  password: 'null'
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_38|1.8MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: RO_speednode_0122
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0085
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0075
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: qq
+  name: '🇧🇪 比利时 | BEL #1'
+  network: xhttp
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.16
-  servername: cloudflare.com
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  server: 164.37.224.249
+  servername: 80cb66x.nl13.h1clayd.click
   tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+    path: /d610f026b146
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -2994,6 +2924,37 @@ proxies:
   server: 47.87.181.176
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #6'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - alpn:
   - ''
   alterId: 0
@@ -3006,6 +2967,23 @@ proxies:
   type: vmess
   udp: true
   uuid: e265efc4-9000-4167-9641-151bf3876f2d
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #8'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r8.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #9'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -3060,6 +3038,23 @@ proxies:
   server: 47.254.130.164
   type: ss
   udp: true
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #16'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r9.pythonmakemigreat.wiki
+  servername: stream.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: stream.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #17'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -3074,6 +3069,38 @@ proxies:
   server: 47.87.179.3
   type: ss
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 19
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
+  port: 8443
+  server: drdrqex.omegagr.online
+  servername: drdrqex.omegagr.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  xhttp-opts:
+    host: drdrqex.omegagr.online
+    mode: stream-up
+    path: /orbit/23eeb53b95f6d87647c427f667c60530
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -3156,17 +3183,6 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇮🇹 意大利 | ITA 2
   port: 11371
   server: 202.50.253.87
@@ -3216,6 +3232,39 @@ proxies:
   xhttp-opts:
     host: github.com
     path: /sitemap/main
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #2'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  server: 13.141.36.33
+  servername: 80cb66x.nl13.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+    path: /d610f026b146
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #3'
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: j25wlmu826IoiE_phKxTGbIaCAsqW6G4_MrI9zf34Hw
+    short-id: 57aab0a6af9c3f4b
+  server: 50.7.41.145
+  servername: github.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23364fdf-72c7-4304-6e55-7b72c3c03964
+  xhttp-opts:
+    host: github.com
+    path: /sitemap/main
 - client-fingerprint: firefox
   name: '🇳🇱 荷兰 | NLD #4'
   network: xhttp
@@ -3233,31 +3282,15 @@ proxies:
     host: e60833x.nl7.h1clayd.click
     mode: auto
     path: /d20896a4ce30
-- client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #7'
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
-    short-id: b89bbfb5ea84da89
-  server: 50.7.41.78
-  servername: cloudflarestatus.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
-  xhttp-opts:
-    host: cloudflarestatus.com
-    path: /account/verify
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | NLD 8
+  name: 🇳🇱 荷兰 | NLD 5
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.133
+  server: 95.155.131.160
   servername: cloudflare.com
   tls: true
   type: vless
@@ -3273,6 +3306,34 @@ proxies:
     short-id: 8c01e365
   server: 151.115.89.11
   servername: utpn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 波兰 | POL 2
+  network: tcp
+  port: 7382
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  server: 151.115.89.179
+  servername: nonhr.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱 波兰 | POL 3
+  network: tcp
+  port: 7252
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  server: 151.115.96.26
+  servername: odiome.biz
   tls: true
   type: vless
   udp: true
@@ -3319,16 +3380,6 @@ proxies:
   type: vless
   udp: true
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #2'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 46.137.197.140
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: '🇹🇷 土耳其 | TUR #1'
   network: xhttp
@@ -3347,28 +3398,15 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA
-  port: 45678
+  down: 50
+  name: 🇺🇸 美国 | USA 3
+  port: 25673
   protocol: udp
   server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 2
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
+  up: 10
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3477,19 +3515,6 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 12
-  port: 25674
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3603,13 +3628,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0011
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DK_speednode_0012
   port: 9002
   server: 158.173.154.4
@@ -3617,29 +3635,15 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0014
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FR_speednode_0016
+- name: FR_speednode_0018
+  password: 'null'
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0017
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  username: 'null'
 - name: FR_speednode_0019
   port: 19362
   server: 51.159.225.197
@@ -3710,35 +3714,17 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: NL_speednode_0050
-  password: 'null'
+- name: NL_speednode_0051
+  password: None
   port: 9002
-  server: 84.17.47.125
+  server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
 - name: NL_speednode_0052
   port: 9002
   server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0053
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: NL_speednode_0054
-  password: None
-  port: 9002
-  server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
@@ -3750,10 +3736,10 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0058
+- name: NL_speednode_0059
   password: 'null'
   port: 9002
-  server: 84.17.47.147
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
@@ -3768,26 +3754,24 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: NL_speednode_0062
-  password: 'null'
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: NL_speednode_0063
+- name: NL_speednode_0064
   password: None
   port: 9002
-  server: 84.17.47.125
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0067
+- name: NL_speednode_0065
   port: 9002
-  server: 84.17.47.147
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0066
+  port: 9002
+  server: 84.17.47.149
   skip-cert-verify: true
   tls: true
   type: http
@@ -3855,23 +3839,9 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: RO_speednode_0075
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0076
   port: 9002
   server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0077
-  port: 9002
-  server: 193.176.84.33
   skip-cert-verify: true
   tls: true
   type: http
@@ -3909,14 +3879,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0083
-  password: None
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0084
   password: 'null'
   port: 9002
@@ -3926,13 +3888,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: RO_speednode_0085
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0086
   password: 'null'
   port: 9002
@@ -4022,13 +3977,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0098
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0099
   password: None
   port: 9002
@@ -4068,25 +4016,10 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0105
-  password: None
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0106
   password: None
   port: 9002
   server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0107
-  port: 9002
-  server: 193.176.84.18
   skip-cert-verify: true
   tls: true
   type: http
@@ -4102,14 +4035,6 @@ proxies:
 - name: RO_speednode_0109
   port: 9002
   server: 193.176.84.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0110
-  password: None
-  port: 9002
-  server: 193.176.84.23
   skip-cert-verify: true
   tls: true
   type: http
@@ -4152,13 +4077,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0116
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0117
   password: 'null'
   port: 9002
@@ -4193,25 +4111,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: RO_speednode_0121
-  password: 'null'
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: RO_speednode_0122
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0126
+  port: 443
+  server: 154.26.139.29
   skip-cert-verify: true
   tls: true
   type: http
@@ -4226,13 +4135,6 @@ proxies:
 - name: SG_speednode_0128
   port: 443
   server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
@@ -4265,6 +4167,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0134
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0135
   port: 443
   server: 154.26.138.244
@@ -4282,13 +4191,6 @@ proxies:
 - name: SG_speednode_0137
   port: 443
   server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0138
-  port: 443
-  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
@@ -4321,13 +4223,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0143
-  port: 443
-  server: 154.26.138.246
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0144
   port: 443
   server: 154.26.138.229
@@ -4356,13 +4251,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0149
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: chrome
   name: TH_speednode_0150
   network: tcp
@@ -4377,9 +4265,9 @@ proxies:
   type: vless
   udp: true
   uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-- name: US_speednode_0170
+- name: US_speednode_0179
   port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -4407,6 +4295,22 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0185
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US_speednode_0186
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   name: US_speednode_0187
   network: tcp
@@ -4452,6 +4356,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0195
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0196
   password: None
   port: 9002
@@ -4461,6 +4372,14 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0197
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0198
   port: 9002
   server: 138.199.35.203
@@ -4509,6 +4428,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0205
+  password: None
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0207
   password: None
   port: 9002
@@ -4517,15 +4444,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0210
-  password: 'null'
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: US_speednode_0211
   password: 'null'
   port: 9002
@@ -4543,6 +4461,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0215
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0216
   port: 9002
   server: 138.199.35.205
@@ -4592,10 +4519,10 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0229
+- name: US_speednode_0230
   password: 'null'
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
@@ -4616,6 +4543,14 @@ proxies:
   type: http
   udp: true
   username: bnVsbDpudWxs
+- name: US_speednode_0233
+  password: None
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0234
   port: 9002
   server: 138.199.35.217
@@ -4630,15 +4565,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0239
-  password: 'null'
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: US_speednode_0240
   password: 'null'
   port: 9002
@@ -4648,6 +4574,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0241
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0242
   password: None
   port: 9002
@@ -4665,6 +4598,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0245
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0246
   port: 9002
   server: 138.199.35.200
@@ -4676,29 +4616,6 @@ proxies:
   password: None
   port: 9002
   server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0249
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0250
-  password: 'null'
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0251
-  port: 9002
-  server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
@@ -4720,15 +4637,22 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0256
+- name: US_speednode_0258
   password: 'null'
   port: 9002
-  server: 138.199.35.218
+  server: 138.199.35.195
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0259
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0260
   password: None
   port: 9002
@@ -4753,25 +4677,18 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0263
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0264
   password: None
   port: 9002
   server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0265
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0266
-  password: None
-  port: 9002
-  server: 138.199.35.213
   skip-cert-verify: true
   tls: true
   type: http
@@ -4813,6 +4730,15 @@ proxies:
   type: http
   udp: true
   username: testuser1
+- name: US_speednode_0281
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0283
   password: None
   port: 9002
@@ -4861,8 +4787,7 @@ proxy-groups:
 - interval: 300
   name: ♻ 自动选择
   proxies:
-  - 'https://a*******9.com #2'
-  - vpnbaz
+  - 🇫🇷FR_4|1.1MB/s
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #1'
@@ -4870,8 +4795,10 @@ proxy-groups:
   - '@monix_shop8 🇰🇿'
   - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - '🇸🇬 新加坡 | SGP #2'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - 'vpnbaz #1'
@@ -4881,15 +4808,12 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
+  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - 🎅35@oneclickvpnkeys
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - 🇳🇱254010 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254046 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -5102,132 +5026,143 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - '🇧🇪 比利时 | BEL #1'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #16'
-  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇵🇱 波兰 | POL 2
-  - 🇵🇱 波兰 | POL 3
-  - 🇬🇧GB_1|1.3MB/s
-  - 🇮🇹IT_1|1.8MB/s
-  - 🇮🇹IT_2|3.1MB/s
-  - NL_speednode_0059
-  - US_speednode_0179
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - NL_speednode_0051
-  - NL_speednode_0061
+  - 🇮🇹 意大利 | ITA
+  - '🇳🇱 荷兰 | NLD #7'
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇬🇧GB_1|2.3MB/s
+  - NL_speednode_0058
+  - US_speednode_0170
+  - DK_speednode_0011
+  - 🇻🇳VN_1|1.6MB/s
+  - FR_speednode_0017
+  - NL_speednode_0063
   - RO_speednode_0094
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇨🇿CZ_1|2.2MB/s
-  - 🇺🇸US_6|2.5MB/s
-  - 🇬🇷GR_1|2.4MB/s
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇭CH_1|1.5MB/s
-  - 🇩🇪DE_6|3.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - 🇮🇹IT_3|1.8MB/s
+  - 🇺🇸US_4|1.0MB/s
   - DK_speednode_0009
   - DK_speednode_0013
-  - FR_speednode_0018
+  - DK_speednode_0014
+  - FR_speednode_0016
+  - NL_speednode_0050
+  - NL_speednode_0053
+  - NL_speednode_0054
   - NL_speednode_0055
   - NL_speednode_0056
-  - NL_speednode_0064
-  - NL_speednode_0065
-  - NL_speednode_0066
+  - NL_speednode_0062
+  - NL_speednode_0067
+  - RO_speednode_0077
+  - RO_speednode_0083
+  - RO_speednode_0098
   - RO_speednode_0102
+  - RO_speednode_0105
+  - RO_speednode_0107
+  - RO_speednode_0110
+  - RO_speednode_0116
+  - RO_speednode_0121
   - SE_speednode_0124
-  - SG_speednode_0126
-  - SG_speednode_0134
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
+  - US_speednode_0266
   - US_speednode_0267
   - US_speednode_0287
-  - 🇪🇪EE_1|2.3MB/s
-  - 🇹🇼TW_1|3.0MB/s
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇳🇱NL_14|1.5MB/s
+  - NL_speednode_0061
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇳🇱NL_16|2.9MB/s
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇪🇨EC_1|2.5MB/s
-  - 🇩🇪DE_9|4.1MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇫🇷FR_5|1.2MB/s
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇳🇱NL_17|2.9MB/s
+  - 🇷🇴RO_11|1.6MB/s
+  - 🇺🇸US_32|2.6MB/s
+  - 🇪🇨EC_1|2.4MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇹🇼TW_1|2.7MB/s
+  - 🇸🇬SG_5|1.7MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - RO_speednode_0078
-  - 🇯🇵JP_1|2.5MB/s
-  - ❓Other_1|1.2MB/s
-  - 🇳🇱NL_17|3.3MB/s
-  - 🇵🇱PL_3|2.9MB/s
-  - 🇮🇹IT_4|1.8MB/s
-  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸US_36|1.4MB/s
+  - 🇹🇭TH_1|1.7MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - 🇦🇺AU_1|1.7MB/s
+  - 🇲🇽MX_1|1.3MB/s
+  - 🇹🇭TH_2|1.8MB/s
+  - 🇫🇷FR_5|1.5MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - RO_speednode_0122
+  - RO_speednode_0085
+  - RO_speednode_0075
+  - '🇧🇪 比利时 | BEL #1'
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
+  - '🇫🇷 法国 | FRA #1'
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #3'
   - 🇭🇰 香港 | HKG
   - 🇭🇰 香港 | HKG 2
   - '🇭🇰 香港 | HKG #3'
-  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
   - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR 2
   - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇳🇱 荷兰 | NLD #3'
   - '🇳🇱 荷兰 | NLD #4'
-  - '🇳🇱 荷兰 | NLD #7'
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇳🇱 荷兰 | NLD 5
   - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
   - 🇷🇺 俄罗斯 | RUS
   - 🇸🇪 瑞典 | SWE
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '🇹🇷 土耳其 | TUR #1'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -5236,7 +5171,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
@@ -5251,11 +5185,8 @@ proxy-groups:
   - DE_speednode_0007
   - DE_speednode_0008
   - DK_speednode_0010
-  - DK_speednode_0011
   - DK_speednode_0012
-  - DK_speednode_0014
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -5265,16 +5196,14 @@ proxy-groups:
   - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
-  - NL_speednode_0050
+  - NL_speednode_0051
   - NL_speednode_0052
-  - NL_speednode_0053
-  - NL_speednode_0054
   - NL_speednode_0057
-  - NL_speednode_0058
+  - NL_speednode_0059
   - NL_speednode_0060
-  - NL_speednode_0062
-  - NL_speednode_0063
-  - NL_speednode_0067
+  - NL_speednode_0064
+  - NL_speednode_0065
+  - NL_speednode_0066
   - NL_speednode_0068
   - NL_speednode_0069
   - RO_speednode_0070
@@ -5282,16 +5211,12 @@ proxy-groups:
   - RO_speednode_0072
   - RO_speednode_0073
   - RO_speednode_0074
-  - RO_speednode_0075
   - RO_speednode_0076
-  - RO_speednode_0077
   - RO_speednode_0079
   - RO_speednode_0080
   - RO_speednode_0081
   - RO_speednode_0082
-  - RO_speednode_0083
   - RO_speednode_0084
-  - RO_speednode_0085
   - RO_speednode_0086
   - RO_speednode_0087
   - RO_speednode_0088
@@ -5303,105 +5228,101 @@ proxy-groups:
   - RO_speednode_0095
   - RO_speednode_0096
   - RO_speednode_0097
-  - RO_speednode_0098
   - RO_speednode_0099
   - RO_speednode_0100
   - RO_speednode_0101
   - RO_speednode_0103
   - RO_speednode_0104
-  - RO_speednode_0105
   - RO_speednode_0106
-  - RO_speednode_0107
   - RO_speednode_0108
   - RO_speednode_0109
-  - RO_speednode_0110
   - RO_speednode_0111
   - RO_speednode_0112
   - RO_speednode_0113
   - RO_speednode_0114
   - RO_speednode_0115
-  - RO_speednode_0116
   - RO_speednode_0117
   - RO_speednode_0118
   - RO_speednode_0119
   - RO_speednode_0120
-  - RO_speednode_0121
-  - RO_speednode_0122
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   - TH_speednode_0150
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -5412,8 +5333,7 @@ proxy-groups:
 - interval: 300
   name: 🔰 延迟最低
   proxies:
-  - 'https://a*******9.com #2'
-  - vpnbaz
+  - 🇫🇷FR_4|1.1MB/s
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #1'
@@ -5421,8 +5341,10 @@ proxy-groups:
   - '@monix_shop8 🇰🇿'
   - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - '🇸🇬 新加坡 | SGP #2'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - 'vpnbaz #1'
@@ -5432,15 +5354,12 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
+  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - 🎅35@oneclickvpnkeys
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - 🇳🇱254010 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254046 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -5653,132 +5572,143 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - '🇧🇪 比利时 | BEL #1'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #16'
-  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇵🇱 波兰 | POL 2
-  - 🇵🇱 波兰 | POL 3
-  - 🇬🇧GB_1|1.3MB/s
-  - 🇮🇹IT_1|1.8MB/s
-  - 🇮🇹IT_2|3.1MB/s
-  - NL_speednode_0059
-  - US_speednode_0179
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - NL_speednode_0051
-  - NL_speednode_0061
+  - 🇮🇹 意大利 | ITA
+  - '🇳🇱 荷兰 | NLD #7'
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇬🇧GB_1|2.3MB/s
+  - NL_speednode_0058
+  - US_speednode_0170
+  - DK_speednode_0011
+  - 🇻🇳VN_1|1.6MB/s
+  - FR_speednode_0017
+  - NL_speednode_0063
   - RO_speednode_0094
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇨🇿CZ_1|2.2MB/s
-  - 🇺🇸US_6|2.5MB/s
-  - 🇬🇷GR_1|2.4MB/s
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇭CH_1|1.5MB/s
-  - 🇩🇪DE_6|3.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - 🇮🇹IT_3|1.8MB/s
+  - 🇺🇸US_4|1.0MB/s
   - DK_speednode_0009
   - DK_speednode_0013
-  - FR_speednode_0018
+  - DK_speednode_0014
+  - FR_speednode_0016
+  - NL_speednode_0050
+  - NL_speednode_0053
+  - NL_speednode_0054
   - NL_speednode_0055
   - NL_speednode_0056
-  - NL_speednode_0064
-  - NL_speednode_0065
-  - NL_speednode_0066
+  - NL_speednode_0062
+  - NL_speednode_0067
+  - RO_speednode_0077
+  - RO_speednode_0083
+  - RO_speednode_0098
   - RO_speednode_0102
+  - RO_speednode_0105
+  - RO_speednode_0107
+  - RO_speednode_0110
+  - RO_speednode_0116
+  - RO_speednode_0121
   - SE_speednode_0124
-  - SG_speednode_0126
-  - SG_speednode_0134
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
+  - US_speednode_0266
   - US_speednode_0267
   - US_speednode_0287
-  - 🇪🇪EE_1|2.3MB/s
-  - 🇹🇼TW_1|3.0MB/s
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇳🇱NL_14|1.5MB/s
+  - NL_speednode_0061
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇳🇱NL_16|2.9MB/s
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇪🇨EC_1|2.5MB/s
-  - 🇩🇪DE_9|4.1MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇫🇷FR_5|1.2MB/s
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇳🇱NL_17|2.9MB/s
+  - 🇷🇴RO_11|1.6MB/s
+  - 🇺🇸US_32|2.6MB/s
+  - 🇪🇨EC_1|2.4MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇹🇼TW_1|2.7MB/s
+  - 🇸🇬SG_5|1.7MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - RO_speednode_0078
-  - 🇯🇵JP_1|2.5MB/s
-  - ❓Other_1|1.2MB/s
-  - 🇳🇱NL_17|3.3MB/s
-  - 🇵🇱PL_3|2.9MB/s
-  - 🇮🇹IT_4|1.8MB/s
-  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸US_36|1.4MB/s
+  - 🇹🇭TH_1|1.7MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - 🇦🇺AU_1|1.7MB/s
+  - 🇲🇽MX_1|1.3MB/s
+  - 🇹🇭TH_2|1.8MB/s
+  - 🇫🇷FR_5|1.5MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - RO_speednode_0122
+  - RO_speednode_0085
+  - RO_speednode_0075
+  - '🇧🇪 比利时 | BEL #1'
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
+  - '🇫🇷 法国 | FRA #1'
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #3'
   - 🇭🇰 香港 | HKG
   - 🇭🇰 香港 | HKG 2
   - '🇭🇰 香港 | HKG #3'
-  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
   - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR 2
   - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇳🇱 荷兰 | NLD #3'
   - '🇳🇱 荷兰 | NLD #4'
-  - '🇳🇱 荷兰 | NLD #7'
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇳🇱 荷兰 | NLD 5
   - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
   - 🇷🇺 俄罗斯 | RUS
   - 🇸🇪 瑞典 | SWE
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '🇹🇷 土耳其 | TUR #1'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -5787,7 +5717,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
@@ -5802,11 +5731,8 @@ proxy-groups:
   - DE_speednode_0007
   - DE_speednode_0008
   - DK_speednode_0010
-  - DK_speednode_0011
   - DK_speednode_0012
-  - DK_speednode_0014
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -5816,16 +5742,14 @@ proxy-groups:
   - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
-  - NL_speednode_0050
+  - NL_speednode_0051
   - NL_speednode_0052
-  - NL_speednode_0053
-  - NL_speednode_0054
   - NL_speednode_0057
-  - NL_speednode_0058
+  - NL_speednode_0059
   - NL_speednode_0060
-  - NL_speednode_0062
-  - NL_speednode_0063
-  - NL_speednode_0067
+  - NL_speednode_0064
+  - NL_speednode_0065
+  - NL_speednode_0066
   - NL_speednode_0068
   - NL_speednode_0069
   - RO_speednode_0070
@@ -5833,16 +5757,12 @@ proxy-groups:
   - RO_speednode_0072
   - RO_speednode_0073
   - RO_speednode_0074
-  - RO_speednode_0075
   - RO_speednode_0076
-  - RO_speednode_0077
   - RO_speednode_0079
   - RO_speednode_0080
   - RO_speednode_0081
   - RO_speednode_0082
-  - RO_speednode_0083
   - RO_speednode_0084
-  - RO_speednode_0085
   - RO_speednode_0086
   - RO_speednode_0087
   - RO_speednode_0088
@@ -5854,105 +5774,101 @@ proxy-groups:
   - RO_speednode_0095
   - RO_speednode_0096
   - RO_speednode_0097
-  - RO_speednode_0098
   - RO_speednode_0099
   - RO_speednode_0100
   - RO_speednode_0101
   - RO_speednode_0103
   - RO_speednode_0104
-  - RO_speednode_0105
   - RO_speednode_0106
-  - RO_speednode_0107
   - RO_speednode_0108
   - RO_speednode_0109
-  - RO_speednode_0110
   - RO_speednode_0111
   - RO_speednode_0112
   - RO_speednode_0113
   - RO_speednode_0114
   - RO_speednode_0115
-  - RO_speednode_0116
   - RO_speednode_0117
   - RO_speednode_0118
   - RO_speednode_0119
   - RO_speednode_0120
-  - RO_speednode_0121
-  - RO_speednode_0122
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   - TH_speednode_0150
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -5963,8 +5879,7 @@ proxy-groups:
   url: https://www.google.com/
 - name: ✅ 手动选择
   proxies:
-  - 'https://a*******9.com #2'
-  - vpnbaz
+  - 🇫🇷FR_4|1.1MB/s
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #1'
@@ -5972,8 +5887,10 @@ proxy-groups:
   - '@monix_shop8 🇰🇿'
   - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - '🇸🇬 新加坡 | SGP #2'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - 'vpnbaz #1'
@@ -5983,15 +5900,12 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
+  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - 🎅35@oneclickvpnkeys
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - 🇳🇱254010 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254046 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -6204,132 +6118,143 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - '🇧🇪 比利时 | BEL #1'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #16'
-  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇵🇱 波兰 | POL 2
-  - 🇵🇱 波兰 | POL 3
-  - 🇬🇧GB_1|1.3MB/s
-  - 🇮🇹IT_1|1.8MB/s
-  - 🇮🇹IT_2|3.1MB/s
-  - NL_speednode_0059
-  - US_speednode_0179
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - NL_speednode_0051
-  - NL_speednode_0061
+  - 🇮🇹 意大利 | ITA
+  - '🇳🇱 荷兰 | NLD #7'
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇬🇧GB_1|2.3MB/s
+  - NL_speednode_0058
+  - US_speednode_0170
+  - DK_speednode_0011
+  - 🇻🇳VN_1|1.6MB/s
+  - FR_speednode_0017
+  - NL_speednode_0063
   - RO_speednode_0094
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇨🇿CZ_1|2.2MB/s
-  - 🇺🇸US_6|2.5MB/s
-  - 🇬🇷GR_1|2.4MB/s
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇭CH_1|1.5MB/s
-  - 🇩🇪DE_6|3.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - 🇮🇹IT_3|1.8MB/s
+  - 🇺🇸US_4|1.0MB/s
   - DK_speednode_0009
   - DK_speednode_0013
-  - FR_speednode_0018
+  - DK_speednode_0014
+  - FR_speednode_0016
+  - NL_speednode_0050
+  - NL_speednode_0053
+  - NL_speednode_0054
   - NL_speednode_0055
   - NL_speednode_0056
-  - NL_speednode_0064
-  - NL_speednode_0065
-  - NL_speednode_0066
+  - NL_speednode_0062
+  - NL_speednode_0067
+  - RO_speednode_0077
+  - RO_speednode_0083
+  - RO_speednode_0098
   - RO_speednode_0102
+  - RO_speednode_0105
+  - RO_speednode_0107
+  - RO_speednode_0110
+  - RO_speednode_0116
+  - RO_speednode_0121
   - SE_speednode_0124
-  - SG_speednode_0126
-  - SG_speednode_0134
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
+  - US_speednode_0266
   - US_speednode_0267
   - US_speednode_0287
-  - 🇪🇪EE_1|2.3MB/s
-  - 🇹🇼TW_1|3.0MB/s
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇳🇱NL_14|1.5MB/s
+  - NL_speednode_0061
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇳🇱NL_16|2.9MB/s
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇪🇨EC_1|2.5MB/s
-  - 🇩🇪DE_9|4.1MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇫🇷FR_5|1.2MB/s
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇳🇱NL_17|2.9MB/s
+  - 🇷🇴RO_11|1.6MB/s
+  - 🇺🇸US_32|2.6MB/s
+  - 🇪🇨EC_1|2.4MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇹🇼TW_1|2.7MB/s
+  - 🇸🇬SG_5|1.7MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - RO_speednode_0078
-  - 🇯🇵JP_1|2.5MB/s
-  - ❓Other_1|1.2MB/s
-  - 🇳🇱NL_17|3.3MB/s
-  - 🇵🇱PL_3|2.9MB/s
-  - 🇮🇹IT_4|1.8MB/s
-  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸US_36|1.4MB/s
+  - 🇹🇭TH_1|1.7MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - 🇦🇺AU_1|1.7MB/s
+  - 🇲🇽MX_1|1.3MB/s
+  - 🇹🇭TH_2|1.8MB/s
+  - 🇫🇷FR_5|1.5MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - RO_speednode_0122
+  - RO_speednode_0085
+  - RO_speednode_0075
+  - '🇧🇪 比利时 | BEL #1'
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
+  - '🇫🇷 法国 | FRA #1'
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #3'
   - 🇭🇰 香港 | HKG
   - 🇭🇰 香港 | HKG 2
   - '🇭🇰 香港 | HKG #3'
-  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
   - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR 2
   - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇳🇱 荷兰 | NLD #3'
   - '🇳🇱 荷兰 | NLD #4'
-  - '🇳🇱 荷兰 | NLD #7'
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇳🇱 荷兰 | NLD 5
   - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
   - 🇷🇺 俄罗斯 | RUS
   - 🇸🇪 瑞典 | SWE
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '🇹🇷 土耳其 | TUR #1'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -6338,7 +6263,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
@@ -6353,11 +6277,8 @@ proxy-groups:
   - DE_speednode_0007
   - DE_speednode_0008
   - DK_speednode_0010
-  - DK_speednode_0011
   - DK_speednode_0012
-  - DK_speednode_0014
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -6367,16 +6288,14 @@ proxy-groups:
   - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
-  - NL_speednode_0050
+  - NL_speednode_0051
   - NL_speednode_0052
-  - NL_speednode_0053
-  - NL_speednode_0054
   - NL_speednode_0057
-  - NL_speednode_0058
+  - NL_speednode_0059
   - NL_speednode_0060
-  - NL_speednode_0062
-  - NL_speednode_0063
-  - NL_speednode_0067
+  - NL_speednode_0064
+  - NL_speednode_0065
+  - NL_speednode_0066
   - NL_speednode_0068
   - NL_speednode_0069
   - RO_speednode_0070
@@ -6384,16 +6303,12 @@ proxy-groups:
   - RO_speednode_0072
   - RO_speednode_0073
   - RO_speednode_0074
-  - RO_speednode_0075
   - RO_speednode_0076
-  - RO_speednode_0077
   - RO_speednode_0079
   - RO_speednode_0080
   - RO_speednode_0081
   - RO_speednode_0082
-  - RO_speednode_0083
   - RO_speednode_0084
-  - RO_speednode_0085
   - RO_speednode_0086
   - RO_speednode_0087
   - RO_speednode_0088
@@ -6405,105 +6320,101 @@ proxy-groups:
   - RO_speednode_0095
   - RO_speednode_0096
   - RO_speednode_0097
-  - RO_speednode_0098
   - RO_speednode_0099
   - RO_speednode_0100
   - RO_speednode_0101
   - RO_speednode_0103
   - RO_speednode_0104
-  - RO_speednode_0105
   - RO_speednode_0106
-  - RO_speednode_0107
   - RO_speednode_0108
   - RO_speednode_0109
-  - RO_speednode_0110
   - RO_speednode_0111
   - RO_speednode_0112
   - RO_speednode_0113
   - RO_speednode_0114
   - RO_speednode_0115
-  - RO_speednode_0116
   - RO_speednode_0117
   - RO_speednode_0118
   - RO_speednode_0119
   - RO_speednode_0120
-  - RO_speednode_0121
-  - RO_speednode_0122
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   - TH_speednode_0150
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -6556,8 +6467,7 @@ proxy-groups:
 - interval: 300
   name: 🤖 AI
   proxies:
-  - 'https://a*******9.com #2'
-  - vpnbaz
+  - 🇫🇷FR_4|1.1MB/s
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #1'
@@ -6565,8 +6475,10 @@ proxy-groups:
   - '@monix_shop8 🇰🇿'
   - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - '🇸🇬 新加坡 | SGP #2'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - 'vpnbaz #1'
@@ -6576,15 +6488,12 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
+  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - 🎅35@oneclickvpnkeys
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - 🇳🇱254010 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254046 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -6794,128 +6703,139 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - '🇧🇪 比利时 | BEL #1'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #16'
-  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇵🇱 波兰 | POL 2
-  - 🇵🇱 波兰 | POL 3
-  - 🇬🇧GB_1|1.3MB/s
-  - 🇮🇹IT_1|1.8MB/s
-  - 🇮🇹IT_2|3.1MB/s
-  - NL_speednode_0059
-  - US_speednode_0179
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - NL_speednode_0051
-  - NL_speednode_0061
+  - 🇮🇹 意大利 | ITA
+  - '🇳🇱 荷兰 | NLD #7'
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇬🇧GB_1|2.3MB/s
+  - NL_speednode_0058
+  - US_speednode_0170
+  - DK_speednode_0011
+  - 🇻🇳VN_1|1.6MB/s
+  - FR_speednode_0017
+  - NL_speednode_0063
   - RO_speednode_0094
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇨🇿CZ_1|2.2MB/s
-  - 🇺🇸US_6|2.5MB/s
-  - 🇬🇷GR_1|2.4MB/s
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇭CH_1|1.5MB/s
-  - 🇩🇪DE_6|3.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - 🇮🇹IT_3|1.8MB/s
+  - 🇺🇸US_4|1.0MB/s
   - DK_speednode_0009
   - DK_speednode_0013
-  - FR_speednode_0018
+  - DK_speednode_0014
+  - FR_speednode_0016
+  - NL_speednode_0050
+  - NL_speednode_0053
+  - NL_speednode_0054
   - NL_speednode_0055
   - NL_speednode_0056
-  - NL_speednode_0064
-  - NL_speednode_0065
-  - NL_speednode_0066
+  - NL_speednode_0062
+  - NL_speednode_0067
+  - RO_speednode_0077
+  - RO_speednode_0083
+  - RO_speednode_0098
   - RO_speednode_0102
+  - RO_speednode_0105
+  - RO_speednode_0107
+  - RO_speednode_0110
+  - RO_speednode_0116
+  - RO_speednode_0121
   - SE_speednode_0124
-  - SG_speednode_0126
-  - SG_speednode_0134
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
+  - US_speednode_0266
   - US_speednode_0267
   - US_speednode_0287
-  - 🇪🇪EE_1|2.3MB/s
-  - 🇹🇼TW_1|3.0MB/s
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇳🇱NL_14|1.5MB/s
+  - NL_speednode_0061
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇳🇱NL_16|2.9MB/s
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇪🇨EC_1|2.5MB/s
-  - 🇩🇪DE_9|4.1MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇫🇷FR_5|1.2MB/s
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇳🇱NL_17|2.9MB/s
+  - 🇷🇴RO_11|1.6MB/s
+  - 🇺🇸US_32|2.6MB/s
+  - 🇪🇨EC_1|2.4MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇹🇼TW_1|2.7MB/s
+  - 🇸🇬SG_5|1.7MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - RO_speednode_0078
-  - 🇯🇵JP_1|2.5MB/s
-  - ❓Other_1|1.2MB/s
-  - 🇳🇱NL_17|3.3MB/s
-  - 🇵🇱PL_3|2.9MB/s
-  - 🇮🇹IT_4|1.8MB/s
-  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸US_36|1.4MB/s
+  - 🇹🇭TH_1|1.7MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - 🇦🇺AU_1|1.7MB/s
+  - 🇲🇽MX_1|1.3MB/s
+  - 🇹🇭TH_2|1.8MB/s
+  - 🇫🇷FR_5|1.5MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - RO_speednode_0122
+  - RO_speednode_0085
+  - RO_speednode_0075
+  - '🇧🇪 比利时 | BEL #1'
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
+  - '🇫🇷 法国 | FRA #1'
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #3'
-  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
   - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR 2
   - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇳🇱 荷兰 | NLD #3'
   - '🇳🇱 荷兰 | NLD #4'
-  - '🇳🇱 荷兰 | NLD #7'
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇳🇱 荷兰 | NLD 5
   - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
   - 🇸🇪 瑞典 | SWE
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '🇹🇷 土耳其 | TUR #1'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -6924,7 +6844,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
@@ -6939,11 +6858,8 @@ proxy-groups:
   - DE_speednode_0007
   - DE_speednode_0008
   - DK_speednode_0010
-  - DK_speednode_0011
   - DK_speednode_0012
-  - DK_speednode_0014
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -6953,16 +6869,14 @@ proxy-groups:
   - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
-  - NL_speednode_0050
+  - NL_speednode_0051
   - NL_speednode_0052
-  - NL_speednode_0053
-  - NL_speednode_0054
   - NL_speednode_0057
-  - NL_speednode_0058
+  - NL_speednode_0059
   - NL_speednode_0060
-  - NL_speednode_0062
-  - NL_speednode_0063
-  - NL_speednode_0067
+  - NL_speednode_0064
+  - NL_speednode_0065
+  - NL_speednode_0066
   - NL_speednode_0068
   - NL_speednode_0069
   - RO_speednode_0070
@@ -6970,16 +6884,12 @@ proxy-groups:
   - RO_speednode_0072
   - RO_speednode_0073
   - RO_speednode_0074
-  - RO_speednode_0075
   - RO_speednode_0076
-  - RO_speednode_0077
   - RO_speednode_0079
   - RO_speednode_0080
   - RO_speednode_0081
   - RO_speednode_0082
-  - RO_speednode_0083
   - RO_speednode_0084
-  - RO_speednode_0085
   - RO_speednode_0086
   - RO_speednode_0087
   - RO_speednode_0088
@@ -6991,105 +6901,101 @@ proxy-groups:
   - RO_speednode_0095
   - RO_speednode_0096
   - RO_speednode_0097
-  - RO_speednode_0098
   - RO_speednode_0099
   - RO_speednode_0100
   - RO_speednode_0101
   - RO_speednode_0103
   - RO_speednode_0104
-  - RO_speednode_0105
   - RO_speednode_0106
-  - RO_speednode_0107
   - RO_speednode_0108
   - RO_speednode_0109
-  - RO_speednode_0110
   - RO_speednode_0111
   - RO_speednode_0112
   - RO_speednode_0113
   - RO_speednode_0114
   - RO_speednode_0115
-  - RO_speednode_0116
   - RO_speednode_0117
   - RO_speednode_0118
   - RO_speednode_0119
   - RO_speednode_0120
-  - RO_speednode_0121
-  - RO_speednode_0122
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   - TH_speednode_0150
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -7101,8 +7007,7 @@ proxy-groups:
 - interval: 300
   name: 🤖 AI稳定
   proxies:
-  - 'https://a*******9.com #2'
-  - vpnbaz
+  - 🇫🇷FR_4|1.1MB/s
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
   - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #1'
@@ -7110,8 +7015,10 @@ proxy-groups:
   - '@monix_shop8 🇰🇿'
   - '@OutlineReleasedKey #3'
   - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - vpnbaz
   - Telegram:@v2rayng3
   - '@EXPRESSVPN_420'
+  - '🇸🇬 新加坡 | SGP #2'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
   - 'vpnbaz #1'
@@ -7121,15 +7028,12 @@ proxy-groups:
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
+  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - 🎅35@oneclickvpnkeys
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - 🇳🇱254010 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254012 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254045 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254053 | ⚡️Telegram = t.me/S...
-  - 🇳🇱254046 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -7339,128 +7243,139 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - '🇧🇪 比利时 | BEL #1'
-  - '🇩🇪 德国 | DEU #5'
-  - '🇩🇪 德国 | DEU #6'
-  - '🇩🇪 德国 | DEU #8'
+  - 🇨🇭 瑞士 | CHE
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - '🇩🇪 德国 | DEU #16'
-  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - '🇳🇱 荷兰 | NLD #2'
-  - '🇳🇱 荷兰 | NLD #3'
-  - 🇳🇱 荷兰 | NLD 5
-  - 🇵🇱 波兰 | POL 2
-  - 🇵🇱 波兰 | POL 3
-  - 🇬🇧GB_1|1.3MB/s
-  - 🇮🇹IT_1|1.8MB/s
-  - 🇮🇹IT_2|3.1MB/s
-  - NL_speednode_0059
-  - US_speednode_0179
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - NL_speednode_0051
-  - NL_speednode_0061
+  - 🇮🇹 意大利 | ITA
+  - '🇳🇱 荷兰 | NLD #7'
+  - 🇳🇱 荷兰 | NLD 8
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇬🇧GB_1|2.3MB/s
+  - NL_speednode_0058
+  - US_speednode_0170
+  - DK_speednode_0011
+  - 🇻🇳VN_1|1.6MB/s
+  - FR_speednode_0017
+  - NL_speednode_0063
   - RO_speednode_0094
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇨🇿CZ_1|2.2MB/s
-  - 🇺🇸US_6|2.5MB/s
-  - 🇬🇷GR_1|2.4MB/s
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇭CH_1|1.5MB/s
-  - 🇩🇪DE_6|3.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - 🇮🇹IT_3|1.8MB/s
+  - 🇺🇸US_4|1.0MB/s
   - DK_speednode_0009
   - DK_speednode_0013
-  - FR_speednode_0018
+  - DK_speednode_0014
+  - FR_speednode_0016
+  - NL_speednode_0050
+  - NL_speednode_0053
+  - NL_speednode_0054
   - NL_speednode_0055
   - NL_speednode_0056
-  - NL_speednode_0064
-  - NL_speednode_0065
-  - NL_speednode_0066
+  - NL_speednode_0062
+  - NL_speednode_0067
+  - RO_speednode_0077
+  - RO_speednode_0083
+  - RO_speednode_0098
   - RO_speednode_0102
+  - RO_speednode_0105
+  - RO_speednode_0107
+  - RO_speednode_0110
+  - RO_speednode_0116
+  - RO_speednode_0121
   - SE_speednode_0124
-  - SG_speednode_0126
-  - SG_speednode_0134
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
+  - US_speednode_0266
   - US_speednode_0267
   - US_speednode_0287
-  - 🇪🇪EE_1|2.3MB/s
-  - 🇹🇼TW_1|3.0MB/s
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇳🇱NL_14|1.5MB/s
+  - NL_speednode_0061
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇳🇱NL_16|2.9MB/s
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇪🇨EC_1|2.5MB/s
-  - 🇩🇪DE_9|4.1MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇫🇷FR_5|1.2MB/s
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇳🇱NL_17|2.9MB/s
+  - 🇷🇴RO_11|1.6MB/s
+  - 🇺🇸US_32|2.6MB/s
+  - 🇪🇨EC_1|2.4MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇹🇼TW_1|2.7MB/s
+  - 🇸🇬SG_5|1.7MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - RO_speednode_0078
-  - 🇯🇵JP_1|2.5MB/s
-  - ❓Other_1|1.2MB/s
-  - 🇳🇱NL_17|3.3MB/s
-  - 🇵🇱PL_3|2.9MB/s
-  - 🇮🇹IT_4|1.8MB/s
-  - 🇨🇭 瑞士 | CHE
+  - 🇺🇸US_36|1.4MB/s
+  - 🇹🇭TH_1|1.7MB/s
+  - 🇮🇹IT_2|2.6MB/s
+  - 🇦🇺AU_1|1.7MB/s
+  - 🇲🇽MX_1|1.3MB/s
+  - 🇹🇭TH_2|1.8MB/s
+  - 🇫🇷FR_5|1.5MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - RO_speednode_0122
+  - RO_speednode_0085
+  - RO_speednode_0075
+  - '🇧🇪 比利时 | BEL #1'
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
+  - '🇫🇷 法国 | FRA #1'
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
   - '🇬🇧 英国 | GBR #3'
-  - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
   - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR 2
   - '🇳🇱 荷兰 | NLD #1'
+  - '🇳🇱 荷兰 | NLD #2'
+  - '🇳🇱 荷兰 | NLD #3'
   - '🇳🇱 荷兰 | NLD #4'
-  - '🇳🇱 荷兰 | NLD #7'
-  - 🇳🇱 荷兰 | NLD 8
+  - 🇳🇱 荷兰 | NLD 5
   - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL 2
+  - 🇵🇱 波兰 | POL 3
   - 🇸🇪 瑞典 | SWE
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '🇹🇷 土耳其 | TUR #1'
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -7469,7 +7384,6 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
@@ -7484,11 +7398,8 @@ proxy-groups:
   - DE_speednode_0007
   - DE_speednode_0008
   - DK_speednode_0010
-  - DK_speednode_0011
   - DK_speednode_0012
-  - DK_speednode_0014
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -7498,16 +7409,14 @@ proxy-groups:
   - JP_speednode_0047
   - NL_speednode_0048
   - NL_speednode_0049
-  - NL_speednode_0050
+  - NL_speednode_0051
   - NL_speednode_0052
-  - NL_speednode_0053
-  - NL_speednode_0054
   - NL_speednode_0057
-  - NL_speednode_0058
+  - NL_speednode_0059
   - NL_speednode_0060
-  - NL_speednode_0062
-  - NL_speednode_0063
-  - NL_speednode_0067
+  - NL_speednode_0064
+  - NL_speednode_0065
+  - NL_speednode_0066
   - NL_speednode_0068
   - NL_speednode_0069
   - RO_speednode_0070
@@ -7515,16 +7424,12 @@ proxy-groups:
   - RO_speednode_0072
   - RO_speednode_0073
   - RO_speednode_0074
-  - RO_speednode_0075
   - RO_speednode_0076
-  - RO_speednode_0077
   - RO_speednode_0079
   - RO_speednode_0080
   - RO_speednode_0081
   - RO_speednode_0082
-  - RO_speednode_0083
   - RO_speednode_0084
-  - RO_speednode_0085
   - RO_speednode_0086
   - RO_speednode_0087
   - RO_speednode_0088
@@ -7536,105 +7441,101 @@ proxy-groups:
   - RO_speednode_0095
   - RO_speednode_0096
   - RO_speednode_0097
-  - RO_speednode_0098
   - RO_speednode_0099
   - RO_speednode_0100
   - RO_speednode_0101
   - RO_speednode_0103
   - RO_speednode_0104
-  - RO_speednode_0105
   - RO_speednode_0106
-  - RO_speednode_0107
   - RO_speednode_0108
   - RO_speednode_0109
-  - RO_speednode_0110
   - RO_speednode_0111
   - RO_speednode_0112
   - RO_speednode_0113
   - RO_speednode_0114
   - RO_speednode_0115
-  - RO_speednode_0116
   - RO_speednode_0117
   - RO_speednode_0118
   - RO_speednode_0119
   - RO_speednode_0120
-  - RO_speednode_0121
-  - RO_speednode_0122
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   - TH_speednode_0150
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -7671,7 +7572,7 @@ proxy-groups:
   - 🇯🇵 日本3|@ripaojiedian
   - 🇯🇵 日本5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇯🇵JP_1|2.5MB/s
+  - 🇯🇵JP_1|1.2MB/s
   - JP_speednode_0046
   - JP_speednode_0047
   tolerance: 20
@@ -7697,44 +7598,42 @@ proxy-groups:
   - 🇺🇸 美国2|@ripaojiedian
   - 🇺🇸 美国3|@ripaojiedian
   - 🇺🇸 美国1|@ripaojiedian
-  - 🇺🇸US_2|2.7MB/s|K001-260618
-  - US_speednode_0197
-  - US_speednode_0281
-  - US_speednode_0263
-  - 🇺🇸US_6|2.5MB/s
-  - 🇺🇸US_7|2.2MB/s
-  - 🇺🇸US_8|2.8MB/s
-  - US_speednode_0185
-  - US_speednode_0186
-  - US_speednode_0191
-  - US_speednode_0195
-  - US_speednode_0205
+  - 🇺🇸 美国 | USA
+  - 🇺🇸 美国 | USA 2
+  - 🇺🇸US_4|1.0MB/s
   - US_speednode_0206
+  - US_speednode_0210
   - US_speednode_0213
-  - US_speednode_0215
   - US_speednode_0219
   - US_speednode_0223
   - US_speednode_0226
-  - US_speednode_0230
-  - US_speednode_0233
+  - US_speednode_0229
   - US_speednode_0237
   - US_speednode_0238
-  - US_speednode_0245
+  - US_speednode_0239
+  - US_speednode_0249
+  - US_speednode_0250
+  - US_speednode_0251
+  - US_speednode_0256
   - US_speednode_0257
-  - US_speednode_0259
+  - US_speednode_0265
   - US_speednode_0267
   - US_speednode_0287
-  - 🇺🇸US_29|1022KB/s
-  - 🇺🇸US_31|3.2MB/s|R002-260618
-  - US_speednode_0258
-  - US_speednode_0241
+  - 🇺🇸US_23|1014KB/s
+  - 🇺🇸US_24|1.6MB/s
+  - 🇺🇸US_26|1.7MB/s
   - US_speednode_0247
+  - 🇺🇸US_28|1.1MB/s|R002-260618
   - US_speednode_0253
-  - 🇺🇸US_39|2.6MB/s
-  - 🇺🇸US_40|1.0MB/s
-  - 🇺🇸US_41|1.4MB/s
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 2
+  - US_speednode_0191
+  - 🇺🇸US_31|2.5MB/s|R002-260618
+  - 🇺🇸US_32|2.6MB/s
+  - 🇺🇸US_33|1.5MB/s
+  - 🇺🇸US_34|1000KB/s
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇺🇸US_36|1.4MB/s
+  - 🇺🇸US_38|1.8MB/s
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 6
@@ -7743,60 +7642,64 @@ proxy-groups:
   - 🇺🇸 美国 | USA 9
   - 🇺🇸 美国 | USA 10
   - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
-  - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
+  - US_speednode_0185
+  - US_speednode_0186
   - US_speednode_0187
   - US_speednode_0189
   - US_speednode_0190
   - US_speednode_0193
   - US_speednode_0194
+  - US_speednode_0195
   - US_speednode_0196
+  - US_speednode_0197
   - US_speednode_0198
   - US_speednode_0199
   - US_speednode_0200
   - US_speednode_0201
   - US_speednode_0203
   - US_speednode_0204
+  - US_speednode_0205
   - US_speednode_0207
-  - US_speednode_0210
   - US_speednode_0211
   - US_speednode_0214
+  - US_speednode_0215
   - US_speednode_0216
   - US_speednode_0220
   - US_speednode_0222
   - US_speednode_0224
   - US_speednode_0225
   - US_speednode_0228
-  - US_speednode_0229
+  - US_speednode_0230
   - US_speednode_0231
   - US_speednode_0232
+  - US_speednode_0233
   - US_speednode_0234
   - US_speednode_0235
-  - US_speednode_0239
   - US_speednode_0240
+  - US_speednode_0241
   - US_speednode_0242
   - US_speednode_0244
+  - US_speednode_0245
   - US_speednode_0246
   - US_speednode_0248
-  - US_speednode_0249
-  - US_speednode_0250
-  - US_speednode_0251
   - US_speednode_0252
   - US_speednode_0254
-  - US_speednode_0256
+  - US_speednode_0258
+  - US_speednode_0259
   - US_speednode_0260
   - US_speednode_0261
   - US_speednode_0262
+  - US_speednode_0263
   - US_speednode_0264
-  - US_speednode_0265
-  - US_speednode_0266
   - US_speednode_0269
   - US_speednode_0273
   - US_speednode_0277
   - US_speednode_0279
+  - US_speednode_0281
   - US_speednode_0283
   - US_speednode_0286
   - US_speednode_0289
@@ -7809,7 +7712,7 @@ proxy-groups:
   name: 🇨🇳 台湾
   proxies:
   - 🇹🇼 台湾|@ripaojiedian
-  - 🇹🇼TW_1|3.0MB/s
+  - 🇹🇼TW_1|2.7MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7838,8 +7741,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 🇨🇦CA_1|2.8MB/s
-  - 🇨🇦CA_2|2.3MB/s
+  - 🇨🇦CA_1|2.8MB/s|P002-260618
   - CA_speednode_0001
   tolerance: 20
   type: url-test
@@ -7863,11 +7765,10 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
-  - 🇫🇷FR_5|1.2MB/s
-  - FR_speednode_0016
-  - FR_speednode_0017
+  - 🇫🇷FR_5|1.5MB/s
+  - '🇫🇷 法国 | FRA #1'
+  - FR_speednode_0018
   - FR_speednode_0019
   - FR_speednode_0020
   - FR_speednode_0021
@@ -7877,6 +7778,7 @@ proxy-groups:
 - interval: 300
   name: 🇸🇬 新加坡
   proxies:
+  - '🇸🇬 新加坡 | SGP #2'
   - '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
@@ -7893,32 +7795,32 @@ proxy-groups:
   - 🇸🇬[www.v2nodes.com] trojan-SG
   - 新加坡|@ripaojiedian
   - 🇸🇬 新加坡2|@ripaojiedian
-  - SG_speednode_0126
-  - SG_speednode_0134
+  - SG_speednode_0129
+  - SG_speednode_0138
+  - SG_speednode_0143
+  - SG_speednode_0149
+  - 🇸🇬SG_5|1.7MB/s
   - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - SG_speednode_0125
+  - SG_speednode_0126
   - SG_speednode_0127
   - SG_speednode_0128
-  - SG_speednode_0129
   - SG_speednode_0130
   - SG_speednode_0131
   - SG_speednode_0132
   - SG_speednode_0133
+  - SG_speednode_0134
   - SG_speednode_0135
   - SG_speednode_0136
   - SG_speednode_0137
-  - SG_speednode_0138
   - SG_speednode_0139
   - SG_speednode_0140
   - SG_speednode_0141
   - SG_speednode_0142
-  - SG_speednode_0143
   - SG_speednode_0144
   - SG_speednode_0145
   - SG_speednode_0146
   - SG_speednode_0147
-  - SG_speednode_0149
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7937,7 +7839,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
   - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 🇬🇧GB_1|1.3MB/s
+  - 🇬🇧GB_1|2.3MB/s
   - SE_speednode_0124
   - '🇬🇧 英国 | GBR #1'
   - 🇬🇧 英国 | GBR 2
@@ -7967,7 +7869,6 @@ proxy-groups:
 - interval: 300
   name: 🇩🇪 德国
   proxies:
-  - vpnbaz
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
@@ -7975,27 +7876,30 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
   - 🇩🇪[www.v2nodes.com] ss-DE-1626...
-  - '🇩🇪 德国 | DEU #5'
   - 🇩🇪 德国 | DEU 10
   - 🇩🇪 德国 | DEU 14
-  - 🇩🇪 德国 | DEU 19
-  - US_speednode_0179
-  - 🇩🇪DE_6|3.5MB/s
+  - US_speednode_0170
+  - DK_speednode_0011
   - DK_speednode_0009
   - DK_speednode_0013
-  - 🇩🇪DE_9|4.1MB/s
+  - DK_speednode_0014
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
   - '🇩🇪 德国 | DEU #4'
+  - '🇩🇪 德国 | DEU #5'
+  - '🇩🇪 德国 | DEU #6'
   - 🇩🇪 德国 | DEU 7
+  - '🇩🇪 德国 | DEU #8'
   - '🇩🇪 德国 | DEU #9'
   - '🇩🇪 德国 | DEU #11'
   - '🇩🇪 德国 | DEU #12'
   - '🇩🇪 德国 | DEU #13'
   - '🇩🇪 德国 | DEU #15'
+  - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
   - '🇩🇪 德国 | DEU #19'

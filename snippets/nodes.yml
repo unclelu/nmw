@@ -861,41 +861,16 @@ proxies:
   server: 172.104.52.204
   type: ss
   udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇹IT_1|1.8MB/s
-  network: tcp
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇮🇹IT_2|3.1MB/s
-  network: tcp
-  port: 11371
-  server: 185.164.175.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇮🇹IT_3|1.8MB/s
+  name: 🇮🇹 意大利 | ITA
   port: 11371
-  server: 185.164.175.33
+  server: 202.50.253.60
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - ''
@@ -917,17 +892,6 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA
-  port: 11371
-  server: 202.50.253.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇮🇹 意大利 | ITA 2

@@ -249,12 +249,12 @@ proxies:
   type: vless
   udp: true
   uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
-- name: 🇯🇵JP_1|2.5MB/s
-  password: ZWCdC3C1
+- name: 🇯🇵JP_1|1.2MB/s
+  password: EGJDy5Kg
   port: 42000
-  server: 103.248.150.166
+  server: 103.248.150.50
   type: socks5
-  username: x0dM1dTw
+  username: paZFN3JA
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

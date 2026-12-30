@@ -1,14 +1,4 @@
 proxies:
-- name: vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: ws
@@ -70,19 +60,6 @@ proxies:
   port: 19999
   server: 82.153.62.54
   type: ss
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇩🇪 德国 | DEU 10
@@ -113,38 +90,20 @@ proxies:
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 19
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: US_speednode_0179
+- name: US_speednode_0170
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_6|3.5MB/s
-  password: None
-  port: 443
-  server: 149.36.50.1
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
 - name: DK_speednode_0009
   port: 9002
   server: 158.173.154.2
@@ -159,14 +118,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_9|4.1MB/s
-  password: 'null'
+- name: DK_speednode_0014
+  password: None
   port: 9002
-  server: 158.173.154.2
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -202,6 +161,37 @@ proxies:
   server: 47.87.181.176
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #5'
+  network: xhttp
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #6'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - alpn:
   - ''
   alterId: 0
@@ -214,6 +204,23 @@ proxies:
   type: vmess
   udp: true
   uuid: e265efc4-9000-4167-9641-151bf3876f2d
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #8'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r8.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #9'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -268,6 +275,23 @@ proxies:
   server: 47.254.130.164
   type: ss
   udp: true
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #16'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+  server: r9.pythonmakemigreat.wiki
+  servername: stream.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: stream.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #17'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -282,6 +306,22 @@ proxies:
   server: 47.87.179.3
   type: ss
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 19
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alterId: 0
   cipher: auto
   name: '🇩🇪 德国 | DEU #7'
