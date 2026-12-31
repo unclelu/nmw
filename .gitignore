@@ -12,6 +12,8 @@ docs/
 trigger_github_actions.py
 trigger_github_actions_backup.py
 autorun.py
+# 依赖本地未入库文件（如 autorun.py）的测试只放这里，整目录不入库；否则 Actions 干净迁出后会因缺文件收集失败
+tests/local/
 # 本地部署包 dist/（整目录拷机双击用：部署/迁移/启动批处理与资产副本全在此），不入库
 dist/
 # 本地代理指令文件，不入库
