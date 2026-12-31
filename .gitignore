@@ -10,6 +10,10 @@ docs/
 .*.tmp
 # 本地触发脚本，不入库，避免误推（明文 token 在本机写死的规矩见 AGENTS.md，勿改）
 trigger_github_actions.py
+trigger_github_actions_backup.py
+autorun.py
+# 本地部署包 dist/（整目录拷机双击用：部署/迁移/启动批处理与资产副本全在此），不入库
+dist/
 # 本地代理指令文件，不入库
 AGENTS.md
 
