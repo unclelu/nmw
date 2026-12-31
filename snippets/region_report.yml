@@ -818,30 +818,9 @@ nodes:
   - JP
   name: 🇯🇵 日本6|@ripaojiedian
   status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_1|1.1MB/s
-  status: single
-- chosen:
-  - TW
-  name: 🇹🇼TW_1|1.2MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_2|2.9MB/s
-  status: single
-- chosen:
-  - DE
-  name: 🇩🇪DE_3|1.2MB/s
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_1|1.4MB/s|K001-260618
-  status: single
-- chosen:
-  - US
-  name: 🇺🇸US_2|1.4MB/s
-  status: single
+- chosen: []
+  name: 🇳🇱NL_1|1.1MB/s
+  status: none
 - chosen: []
   name: 🇧🇪 比利时 | BEL
   status: none
@@ -920,6 +899,10 @@ nodes:
 - chosen:
   - DE
   name: 🇩🇪 德国 | DEU 18
+  status: single
+- chosen:
+  - DE
+  name: 🇩🇪 德国 | DEU 19
   status: single
 - chosen:
   - FR
@@ -1509,6 +1492,10 @@ nodes:
   status: single
 - chosen:
   - US
+  name: US_speednode_0179
+  status: single
+- chosen:
+  - US
   name: US_speednode_0183
   status: single
 - chosen:
@@ -1841,9 +1828,9 @@ nodes:
   status: single
 summary:
   conflict: 0
-  none: 217
-  single: 297
-  total: 514
+  none: 218
+  single: 293
+  total: 511
 unclassified:
 - https://alvin9999.com
 - '@OutlineReleasedKey'
@@ -1963,6 +1950,7 @@ unclassified:
 - 🇿🇦[www.v2nodes.com] ss-ZA-13367935
 - 🏳[www.v2nodes.com] trojan-
 - 🇳🇴[www.v2nodes.com] trojan-NO-16267171
+- 🇳🇱NL_1|1.1MB/s
 - 🇧🇪 比利时 | BEL
 - 🇮🇹 意大利 | ITA
 - 🇮🇹 意大利 | ITA 2

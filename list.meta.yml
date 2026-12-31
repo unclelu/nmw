@@ -1,4 +1,4 @@
-# Update: 2026-12-31 21:04
+# Update: 2027-01-01 01:24
 allow-lan: false
 dns:
   enable: true
@@ -1971,63 +1971,13 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 19
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 🇹🇼TW_1|1.2MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: US_speednode_0179
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL_1|1.1MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
+  server: 130.78.27.172
+  type: ss
   udp: true
-- name: 🇩🇪DE_3|1.2MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_1|1.4MB/s|K001-260618
-  port: 443
-  server: 167.88.60.242
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- fingerprint: ''
-  name: 🇺🇸US_2|1.4MB/s
-  password: e20a6fda-ef1e-4523-8e04-4d67d5560f04
-  port: 2033
-  server: us1.wmcdn.top
-  skip-cert-verify: true
-  sni: ''
-  type: anytls
-  udp: true
-  username: e20a6fda-ef1e-4523-8e04-4d67d5560f04
 - client-fingerprint: qq
   name: '🇧🇪 比利时 | BEL #1'
   network: xhttp
@@ -2268,6 +2218,22 @@ proxies:
   server: 47.87.179.3
   type: ss
   udp: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 19
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3838,6 +3804,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   name: US_speednode_0183
   network: tcp
@@ -4762,12 +4735,7 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - 🇹🇼TW_1|1.2MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
+  - 🇳🇱NL_1|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
@@ -4788,6 +4756,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
   - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
@@ -4959,6 +4928,7 @@ proxy-groups:
   - SG_speednode_0149
   - TH_speednode_0150
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -5281,12 +5251,7 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - 🇹🇼TW_1|1.2MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
+  - 🇳🇱NL_1|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
@@ -5307,6 +5272,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
   - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
@@ -5478,6 +5444,7 @@ proxy-groups:
   - SG_speednode_0149
   - TH_speednode_0150
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -5800,12 +5767,7 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - 🇹🇼TW_1|1.2MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
+  - 🇳🇱NL_1|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
@@ -5826,6 +5788,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
   - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
@@ -5997,6 +5960,7 @@ proxy-groups:
   - SG_speednode_0149
   - TH_speednode_0150
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -6356,12 +6320,7 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - 🇹🇼TW_1|1.2MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
+  - 🇳🇱NL_1|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
@@ -6382,6 +6341,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
   - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
@@ -6549,6 +6509,7 @@ proxy-groups:
   - SG_speednode_0149
   - TH_speednode_0150
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -6867,12 +6828,7 @@ proxy-groups:
   - 🇸🇬 新加坡|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
   - 🇯🇵 日本6|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - 🇹🇼TW_1|1.2MB/s
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
+  - 🇳🇱NL_1|1.1MB/s
   - '🇧🇪 比利时 | BEL #1'
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
@@ -6893,6 +6849,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - 🇫🇷 法国 | FRA
   - '🇫🇷 法国 | FRA #1'
   - 🇫🇷 法国 | FRA 3
@@ -7060,6 +7017,7 @@ proxy-groups:
   - SG_speednode_0149
   - TH_speednode_0150
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -7199,8 +7157,6 @@ proxy-groups:
   - 🇺🇸 美国1|@ripaojiedian
   - 美国4|@ripaojiedian
   - 🇺🇸 美国5|@ripaojiedian
-  - 🇺🇸US_1|1.4MB/s|K001-260618
-  - 🇺🇸US_2|1.4MB/s
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - 🇺🇸 美国 | USA 3
@@ -7215,6 +7171,7 @@ proxy-groups:
   - 🇺🇸 美国 | USA 12
   - 🇺🇸 美国 | USA 13
   - US_speednode_0170
+  - US_speednode_0179
   - US_speednode_0183
   - US_speednode_0184
   - US_speednode_0185
@@ -7306,7 +7263,6 @@ proxy-groups:
   proxies:
   - 🇹🇼 台湾|@ripaojiedian
   - 台湾2|@ripaojiedian
-  - 🇹🇼TW_1|1.2MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -7465,9 +7421,6 @@ proxy-groups:
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - 🇩🇪 德国2|@ripaojiedian
-  - 🇩🇪 德国 | DEU 19
-  - US_speednode_0179
-  - 🇩🇪DE_3|1.2MB/s
   - '🇩🇪 德国 | DEU #1'
   - 🇩🇪 德国 | DEU 2
   - '🇩🇪 德国 | DEU #3'
@@ -7486,6 +7439,7 @@ proxy-groups:
   - '🇩🇪 德国 | DEU #16'
   - '🇩🇪 德国 | DEU #17'
   - '🇩🇪 德国 | DEU #18'
+  - 🇩🇪 德国 | DEU 19
   - '🇩🇪 德国 | DEU #7'
   - '🇩🇪 德国 | DEU #14'
   - '🇩🇪 德国 | DEU #19'
@@ -12349,6 +12303,7 @@ rules:
 - DOMAIN-SUFFIX,qsjdi1vyq.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qsne.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,qt4wieces3.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,qtcqacxq.cc,⛔ 广告拦截
 - DOMAIN-SUFFIX,qtevriko.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qttroiey.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qty00vcqh8.com,⛔ 广告拦截
@@ -12737,6 +12692,7 @@ rules:
 - DOMAIN-SUFFIX,slz99md2o.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sm-cloud.yunsafe.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,smad.ms.zhangyue.net,⛔ 广告拦截
+- DOMAIN-SUFFIX,smartrecoedge.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smashing64.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smetrics.samsung.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smkqwa.icu,⛔ 广告拦截
@@ -14104,6 +14060,7 @@ rules:
 - DOMAIN-SUFFIX,zgcuq93h5s.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgisp.net,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgm1.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,zgqqdllqu.cc,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgqsc3shr.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgttfnkcztzpjc.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgzxm.weathercn.com,⛔ 广告拦截

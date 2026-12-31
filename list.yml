@@ -1,4 +1,4 @@
-# Update: 2026-12-31 21:04
+# Update: 2027-01-01 01:24
 allow-lan: false
 dns:
   enable: true
@@ -899,6 +899,13 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL_1|1.1MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: 130.78.27.172
+  type: ss
+  udp: true
 - alpn:
   - ''
   alterId: 0
@@ -1135,6 +1142,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 台湾2|@ripaojiedian
   - 美国4|@ripaojiedian
+  - 🇳🇱NL_1|1.1MB/s
   - 🇩🇪 德国 | DEU 7
   - '🇭🇰 香港 | HKG #3'
   - 🇮🇹 意大利 | ITA
@@ -1290,6 +1298,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 台湾2|@ripaojiedian
   - 美国4|@ripaojiedian
+  - 🇳🇱NL_1|1.1MB/s
   - 🇩🇪 德国 | DEU 7
   - '🇭🇰 香港 | HKG #3'
   - 🇮🇹 意大利 | ITA
@@ -1445,6 +1454,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 台湾2|@ripaojiedian
   - 美国4|@ripaojiedian
+  - 🇳🇱NL_1|1.1MB/s
   - 🇩🇪 德国 | DEU 7
   - '🇭🇰 香港 | HKG #3'
   - 🇮🇹 意大利 | ITA
@@ -1639,6 +1649,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 台湾2|@ripaojiedian
   - 美国4|@ripaojiedian
+  - 🇳🇱NL_1|1.1MB/s
   - 🇩🇪 德国 | DEU 7
   - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
@@ -1792,6 +1803,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 台湾2|@ripaojiedian
   - 美国4|@ripaojiedian
+  - 🇳🇱NL_1|1.1MB/s
   - 🇩🇪 德国 | DEU 7
   - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 2
@@ -6787,6 +6799,7 @@ rules:
 - DOMAIN-SUFFIX,qsjdi1vyq.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qsne.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,qt4wieces3.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,qtcqacxq.cc,⛔ 广告拦截
 - DOMAIN-SUFFIX,qtevriko.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qttroiey.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,qty00vcqh8.com,⛔ 广告拦截
@@ -7175,6 +7188,7 @@ rules:
 - DOMAIN-SUFFIX,slz99md2o.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,sm-cloud.yunsafe.top,⛔ 广告拦截
 - DOMAIN-SUFFIX,smad.ms.zhangyue.net,⛔ 广告拦截
+- DOMAIN-SUFFIX,smartrecoedge.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smashing64.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smetrics.samsung.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,smkqwa.icu,⛔ 广告拦截
@@ -8542,6 +8556,7 @@ rules:
 - DOMAIN-SUFFIX,zgcuq93h5s.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgisp.net,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgm1.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,zgqqdllqu.cc,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgqsc3shr.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgttfnkcztzpjc.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,zgzxm.weathercn.com,⛔ 广告拦截

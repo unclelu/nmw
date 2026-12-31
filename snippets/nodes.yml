@@ -878,6 +878,13 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL_1|1.1MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: 130.78.27.172
+  type: ss
+  udp: true
 - alpn:
   - ''
   alterId: 0
