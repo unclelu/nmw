@@ -53,6 +53,13 @@ proxies:
       Host: firefly04.pages.dev
     path: /FireflyIsTrue
     v2ray-http-upgrade: false
+- name: 🇭🇰HK_1|2.6MB/s
+  password: <password>
+  port: 8443
+  server: 61711f60-tdups0-tf8z9r-1pr35.hkt.cdnhuawei.com
+  tls: true
+  type: http
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇭🇰 香港 | HKG

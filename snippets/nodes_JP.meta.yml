@@ -8,6 +8,12 @@ proxies:
   sni: 156.231.116.252
   tls: false
   type: hysteria2
+- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+  port: 443
+  server: 23.175.24.62
+  tls: false
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
 - cipher: aes-256-gcm
   name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
@@ -127,12 +133,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.209.249.190
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
   type: ss
 - client-fingerprint: chrome
   name: 🇯🇵 日本4|@ripaojiedian
@@ -271,38 +271,29 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
-- name: 🇯🇵JP_1|4.4MB/s
+- name: 🇯🇵JP_1|2.4MB/s
   password: EGJDy5Kg
   port: 42000
-  server: 103.248.150.50
+  server: 103.248.150.66
   type: socks5
   username: paZFN3JA
-- name: 🇯🇵JP_2|1.8MB/s
+- name: 🇯🇵JP_2|1.3MB/s
   port: 443
-  server: fan.587475.xyz
-  sni: fan.587475.xyz
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  sni: fan.571589.xyz
   tls: true
   type: http
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_3|3.8MB/s
-  port: 444
-  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
   udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_4|4.8MB/s
-  port: 21581
-  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
-  skip-cert-verify: true
+  x-toolall-mihomo: true
+- name: 🇯🇵JP_3|3.7MB/s
+  password: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
+  port: 443
+  server: c5f5a67c-tdups0-tf8z9r-1pr35.jp.oshuawei.com
+  sni: c5f5a67c-tdups0-tf8z9r-1pr35.jp.oshuawei.com
   tls: true
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+  type: http
+  username: 6b7c1278-ff9d-11ee-84ca-f23c913c8d2b
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

@@ -28,3 +28,18 @@ proxies:
     headers:
       Host: zephyr-tw1.bpca2026.top
     path: /images
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇹🇼TW_1|2.9MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
+    short-id: afefc2e3
+  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
+  servername: www.blender.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+  xudp: true
