@@ -66,16 +66,23 @@ proxies:
   port: 443
   server: 66.163.117.245
   type: ss
+- name: SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇬🇧GB_1|1.3MB/s
+  name: 🇬🇧GB_2|1.5MB/s
   network: xhttp
   port: 443
   reality-opts:
     public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
     short-id: 3c139a393c813a
     support-x25519mlkem768: true
-  server: uk.soonteam.online
+  server: 85.190.233.247
   servername: mongodb.com
   tls: true
   type: vless
@@ -87,12 +94,23 @@ proxies:
     path: /e@SoonTeam
     x-padding-bytes: 100-1000
   xudp: true
-- name: 🇬🇧GB_2|2.1MB/s
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇬🇧GB_3|3.1MB/s
+  network: xhttp
   port: 443
-  server: 185.164.138.156
-  skip-cert-verify: true
+  server: 18.239.83.73
+  servername: uk.marzex-special.sbs
   tls: true
-  type: http
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
 - alpn:
   - h3
   client-fingerprint: chrome
