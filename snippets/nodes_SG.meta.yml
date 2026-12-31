@@ -62,6 +62,12 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnws
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  port: 443
+  server: 5.34.177.164
+  tls: false
+  type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
 - cipher: aes-256-gcm
   name: 🇸🇬[www.v2nodes.com] ss-SG-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -114,6 +120,21 @@ proxies:
   type: vless
   udp: true
   uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_2|1.9MB/s
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇸🇬 新加坡 | SGP
@@ -162,13 +183,6 @@ proxies:
 - name: SG_speednode_0128
   port: 443
   server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
