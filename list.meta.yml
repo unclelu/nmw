@@ -1,4 +1,4 @@
-# Update: 2026-12-31 18:05
+# Update: 2026-12-31 19:13
 allow-lan: false
 dns:
   enable: true
@@ -40,7 +40,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #2'
+- name: '@OutlineReleasedKey'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
@@ -174,7 +174,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #3'
+- name: '@OutlineReleasedKey #2'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -182,7 +182,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #4'
+- name: '@OutlineReleasedKey #3'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 209.50.228.248
@@ -190,7 +190,7 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
+- name: '@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -198,14 +198,14 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #6'
+- name: '@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
   sni: rs6.freeguard.org
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -240,16 +240,6 @@ proxies:
   server: eu1.px.enzonic.com
   skip-cert-verify: false
   sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: '@meliproxyy'
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -340,6 +330,15 @@ proxies:
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #8'
@@ -4583,7 +4582,7 @@ proxy-groups:
   proxies:
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
   - '@monix_shop8 🇺🇸'
   - '@monix_shop8 🇰🇿'
@@ -4597,15 +4596,14 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -4615,6 +4613,7 @@ proxy-groups:
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 'Telegram@vpnjey #8'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
@@ -5108,7 +5107,7 @@ proxy-groups:
   proxies:
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
   - '@monix_shop8 🇺🇸'
   - '@monix_shop8 🇰🇿'
@@ -5122,15 +5121,14 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -5140,6 +5138,7 @@ proxy-groups:
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 'Telegram@vpnjey #8'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
@@ -5633,7 +5632,7 @@ proxy-groups:
   proxies:
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
   - '@monix_shop8 🇺🇸'
   - '@monix_shop8 🇰🇿'
@@ -5647,15 +5646,14 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -5665,6 +5663,7 @@ proxy-groups:
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 'Telegram@vpnjey #8'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
@@ -6200,7 +6199,7 @@ proxy-groups:
   proxies:
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
   - '@monix_shop8 🇺🇸'
   - '@monix_shop8 🇰🇿'
@@ -6214,15 +6213,14 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -6232,6 +6230,7 @@ proxy-groups:
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 'Telegram@vpnjey #8'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
@@ -6717,7 +6716,7 @@ proxy-groups:
   proxies:
   - 'https://a*******9.com #2'
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
   - '@monix_shop8 🇺🇸'
   - '@monix_shop8 🇰🇿'
@@ -6731,15 +6730,14 @@ proxy-groups:
   - '@prrofile_purple | ViP ⚡'
   - '@KAFING_2'
   - '@KAFING_2 #2'
+  - '@OutlineReleasedKey #2'
   - '@OutlineReleasedKey #3'
   - '@OutlineReleasedKey #4'
   - '@OutlineReleasedKey #5'
   - '@OutlineReleasedKey #6'
-  - '@OutlineReleasedKey #7'
   - '@zyzzzoao'
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  - '@meliproxyy'
   - '@confiig_hub #1'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
@@ -6749,6 +6747,7 @@ proxy-groups:
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 'Telegram@vpnjey #8'
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
@@ -7231,6 +7230,7 @@ proxy-groups:
 - interval: 300
   name: 🇯🇵 日本
   proxies:
+  - 🇯🇵254686 | ⚡️Telegram = t.me/S...
   - 🇯🇵[www.v2nodes.com] vless-JP-1...
   - 🇯🇵[www.v2nodes.com] ss-JP-1625...
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
@@ -7537,6 +7537,7 @@ proxy-groups:
 - interval: 300
   name: 🇩🇪 德国
   proxies:
+  - 'Telegram@vpnjey #16'
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'

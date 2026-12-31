@@ -1,4 +1,13 @@
 proxies:
+- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
+  tls: false
+  type: hysteria2
 - name: 🇯🇵[www.v2nodes.com] vless-JP-1...
   port: 443
   server: 23.175.24.62
