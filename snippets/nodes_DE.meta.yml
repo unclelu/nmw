@@ -12,17 +12,6 @@ proxies:
     headers:
       Host: permskiykray.click
     path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  port: 443
-  server: g-input-1.kryvento.ir
-  servername: g-output-1.kryvento.ir
-  tls: true
-  type: vless
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - cipher: 2022-blake3-aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:CMBMnSP+DiD1uWnX5YetmRLXHuwz5p0vJ5iZTEOjnZM=
@@ -53,6 +42,12 @@ proxies:
   port: 19999
   server: 64.204.147.180
   type: ss
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.99
+  type: ss
 - name: 🇩🇪 德国2|@ripaojiedian
   network: tcp
   port: 2080
@@ -63,31 +58,67 @@ proxies:
   type: vless
   udp: true
   uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_1|1.1MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 51.44.165.15
-  type: ss
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 19
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
   udp: true
-- name: US_speednode_0170
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_3|1.1MB/s
+  password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 🇩🇪DE_3|1.3MB/s|K001-260618
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
   username: 'null'
-  x-toolall-mihomo: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /api/v1/stream
+  name: 🇩🇪DE_4|2.8MB/s
+  network: http
+  packet-encoding: none
+  port: 80
+  server: grs3.camellora1.ir
+  servername: grs3.camellora1.ir
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_5|1.0MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 18.185.16.36
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_6|1.5MB/s
+  password: /8uKX0IjXwPx5O2wY7noT+JBjLDFIvNOSPQJVjZJJGM=
+  port: 443
+  server: 52.209.66.43
+  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -298,22 +329,6 @@ proxies:
   server: 47.87.179.3
   type: ss
   udp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 19
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alterId: 0
   cipher: auto
   name: '🇩🇪 德国 | DEU #7'
