@@ -136,23 +136,6 @@ proxies:
   udp: true
   uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - client-fingerprint: chrome
-  name: 🇸🇬SG_1|3.0MB/s
-  network: ws
-  port: 2096
-  server: 172.64.153.109
-  servername: mohammad38526.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: mohammad38526.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.110 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇸🇬 新加坡 | SGP
   network: tcp

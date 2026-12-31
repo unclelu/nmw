@@ -262,41 +262,6 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 🇯🇵JP_1|3.4MB/s
-  network: ws
-  port: 443
-  server: saas.sin.fan
-  servername: 8a4cf836.ys1.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 649781be-b5c8-431d-ba29-b535542d102c
-  ws-opts:
-    headers:
-      Host: 8a4cf836.ys1.ccwu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/40.0.2214.111 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇯🇵JP_2|1.0MB/s
-  network: ws
-  port: 443
-  server: saas.sin.fan
-  servername: 747c4c2c.vwcc.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba4236db-a072-40ce-b72f-bdd5a226bc5a
-  ws-opts:
-    headers:
-      Host: 747c4c2c.vwcc.ccwu.cc
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/55.0.2883.87 Safari/537.36
-    path: /
-  xudp: true
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
