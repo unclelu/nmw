@@ -147,12 +147,37 @@ def test_seconds_until_due_cases():
     assert mod._seconds_until_due(1000.0 - mod.INTERVAL_SECONDS - 5, 1000.0) == 0.0
     assert mod._seconds_until_due(1000.0, 1000.0) == mod.INTERVAL_SECONDS
 
-def test_round_start_state_roundtrip(tmp_path, monkeypatch):
+def test_next_wake_anchors_to_last_dispatch_after_restart():
+    # 重启场景：本轮启动时刻已经漂移，唤醒时刻应对齐上次派发+间隔（到期时刻）。
+    now = 100_000.0
+    last_dispatch = now - 900.0
+    round_start = now - 18.0
+    assert mod._next_wake_ts(round_start, last_dispatch, now) == last_dispatch + mod.INTERVAL_SECONDS
+
+
+def test_next_wake_after_dispatch_round_anchors_to_dispatch():
+    now = 100_000.0
+    assert mod._next_wake_ts(now - 30.0, now - 5.0, now) == (now - 5.0) + mod.INTERVAL_SECONDS
+
+
+def test_next_wake_without_anchor_falls_back_to_round_start():
+    now = 100_000.0
+    assert mod._next_wake_ts(now - 10.0, None, now) == (now - 10.0) + mod.INTERVAL_SECONDS
+
+
+def test_next_wake_overdue_anchor_does_not_busy_loop():
+    # 派发失败不记锚点、上次派发已过期时到期时刻已过，回退本轮启动+间隔而非立即重试。
+    now = 100_000.0
+    overdue = now - mod.INTERVAL_SECONDS - 60.0
+    assert mod._next_wake_ts(now - 10.0, overdue, now) == (now - 10.0) + mod.INTERVAL_SECONDS
+
+
+def test_dispatch_state_roundtrip(tmp_path, monkeypatch):
     p = tmp_path / "state.txt"
     monkeypatch.setattr(mod, "STATE_PATH", p)
-    assert mod._load_last_round_start() is None
-    mod._save_last_round_start(123.5)
-    assert mod._load_last_round_start() == 123.5
+    assert mod._load_last_dispatch_at() is None
+    mod._save_last_dispatch_at(123.5)
+    assert mod._load_last_dispatch_at() == 123.5
 
 def test_get_token_prefers_hardcoded(monkeypatch):
     monkeypatch.setattr(mod, "HARDCODED_TOKEN", "test-hardcoded-token")
@@ -453,10 +478,10 @@ def test_full_round_without_dispatch_still_verifies_locally(tmp_path, monkeypatc
     assert code == 0
     assert triggered["n"] == 0
     assert len(calls) == 1
-    assert state.dispatch_attempted is False
+    assert state.last_dispatch_at is None
 
 
-def test_full_round_dispatch_attempt_marks_state(tmp_path, monkeypatch):
+def test_full_round_dispatch_success_records_dispatch_time(tmp_path, monkeypatch):
     monkeypatch.setenv("GIT_PROXY", "")
     repos = _build_repos(tmp_path, verified_on_remote=True)
 
@@ -466,7 +491,23 @@ def test_full_round_dispatch_attempt_marks_state(tmp_path, monkeypatch):
     _patch_round_api(monkeypatch, forbidden_probe)
     state = mod.RoundState()
     assert mod.run_one_round(state, repo_dir=repos.dedicated) == 0
-    assert state.dispatch_attempted is True
+    assert state.last_dispatch_at is not None
+    assert abs(state.last_dispatch_at - time.time()) < 60
+
+
+def test_full_round_dispatch_failure_does_not_record_anchor(tmp_path, monkeypatch):
+    monkeypatch.setenv("GIT_PROXY", "")
+    repos = _build_repos(tmp_path, verified_on_remote=True)
+
+    def forbidden_probe(repo_dir):
+        raise AssertionError("probe must not run when skeleton already verified")
+
+    _patch_round_api(monkeypatch, forbidden_probe)
+    monkeypatch.setattr(mod, "trigger_workflow", lambda token: False)
+    state = mod.RoundState()
+    assert mod.run_one_round(state, repo_dir=repos.dedicated) == 0
+    assert state.last_dispatch_at is None
+    assert state.dispatch_failures == 1
 
 
 def _run_main_first_round(monkeypatch, tmp_path, last_dispatch_ts):
@@ -474,7 +515,7 @@ def _run_main_first_round(monkeypatch, tmp_path, last_dispatch_ts):
     monkeypatch.setattr(mod, "LOCK_PATH", tmp_path / "trigger.lock")
     monkeypatch.setattr(mod, "STATE_PATH", tmp_path / "state.txt")
     if last_dispatch_ts is not None:
-        mod._save_last_round_start(last_dispatch_ts)
+        mod._save_last_dispatch_at(last_dispatch_ts)
     monkeypatch.setattr(mod, "get_token", lambda: "fake-token")
     seen = {}
 
