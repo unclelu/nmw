@@ -91,7 +91,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|1.1MB/s
+- name: 🇩🇪DE_3|1.2MB/s
   password: 'null'
   port: 443
   server: 172.64.69.89
@@ -99,36 +99,6 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: 🇩🇪DE_4|2.8MB/s
-  network: http
-  packet-encoding: none
-  port: 80
-  server: grs3.camellora1.ir
-  servername: grs3.camellora1.ir
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_5|1.0MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 18.185.16.36
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|1.5MB/s
-  password: /8uKX0IjXwPx5O2wY7noT+JBjLDFIvNOSPQJVjZJJGM=
-  port: 443
-  server: 52.209.66.43
-  type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=

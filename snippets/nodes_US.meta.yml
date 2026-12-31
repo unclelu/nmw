@@ -196,7 +196,7 @@ proxies:
       Host: firefly-free-nodes-91k.pages.dev
     path: /
     v2ray-http-upgrade: false
-- name: 🇺🇸US_1|1019KB/s|K001-260618
+- name: 🇺🇸US_1|1.4MB/s|K001-260618
   port: 443
   server: 167.88.60.242
   skip-cert-verify: true
@@ -205,12 +205,16 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸US_3|2.4MB/s
-  port: 9443
-  server: 154.47.25.78
+- fingerprint: ''
+  name: 🇺🇸US_2|1.4MB/s
+  password: e20a6fda-ef1e-4523-8e04-4d67d5560f04
+  port: 2033
+  server: us1.wmcdn.top
   skip-cert-verify: true
-  tls: true
-  type: http
+  sni: ''
+  type: anytls
+  udp: true
+  username: e20a6fda-ef1e-4523-8e04-4d67d5560f04
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -224,6 +228,19 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 2
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
 - alpn:
   - h3
   auth-str: dongtaiwang.com
