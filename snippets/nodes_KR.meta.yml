@@ -14,22 +14,40 @@ proxies:
   port: 10099
   server: 115.161.136.145
   type: ss
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
+- client-fingerprint: firefox
+  name: 🇰🇷 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
   name: '🇰🇷 韩国 | KOR #1'

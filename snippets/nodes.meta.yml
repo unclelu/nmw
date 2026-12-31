@@ -3,7 +3,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 🇫🇷FR_4|1.1MB/s
+  name: 'https://a*******9.com #2'
   port: 33221
   protocol: udp
   server: 62.210.70.191
@@ -438,13 +438,25 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
+- name: 🏳[www.v2nodes.com] vless-
+  network: ws
+  port: 22573
+  server: 84.235.244.108
+  servername: uae.unixzone.us
+  tls: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
 - name: 🇳🇱[www.v2nodes.com] vless-NL
   port: 443
   server: 195.206.235.74
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -456,17 +468,18 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🏳[www.v2nodes.com] vless-
-  port: 8443
-  server: arubcheck2.footballfantasyforum.com
-  servername: arubcheck2.footballfantasyforum.com
+- name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+  network: ws
+  port: 443
+  server: 104.17.74.134
+  servername: s2.subs.ccwu.cc
   tls: true
   type: vless
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
+  ws-opts:
+    headers:
+      Host: s2.subs.ccwu.cc
+    path: /?ed=2048fp=chrome
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -506,19 +519,6 @@ proxies:
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- client-fingerprint: chrome
-  encryption: none
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  server: c3c488t.de27.hopnode.icu
-  servername: c3c488t.de27.hopnode.icu
-  tls: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - alpn:
   - h2
   - http/1.1
@@ -553,7 +553,7 @@ proxies:
     headers:
       Host: hub.victoriamet.net
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #3'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -761,29 +761,6 @@ proxies:
   tls: false
   type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-- name: 🇸🇬[www.v2nodes.com] vless-SG-7...
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
-  network: ws
-  port: 443
-  server: 104.17.74.134
-  servername: s2.subs.ccwu.cc
-  tls: true
-  type: vless
-  uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
-  ws-opts:
-    headers:
-      Host: s2.subs.ccwu.cc
-    path: /?ed=2048fp=chrome
 - name: 🇹🇭[www.v2nodes.com] vless-TH-1...
   network: ws
   port: 80
@@ -820,14 +797,14 @@ proxies:
     headers:
       Host: 129.146.20.52
     path: /
-- name: '🏳[www.v2nodes.com] vless- #4'
+- name: '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
   port: 2086
   server: 150.95.109.109
   tls: false
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - cipher: chacha20-ietf-poly1305
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇦🇱[www.v2nodes.com] ss-AL-1490...
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   port: 43558
   server: 130.49.189.158
@@ -839,7 +816,7 @@ proxies:
   server: 152.53.1.57
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.18.9
@@ -851,7 +828,7 @@ proxies:
   server: 158.173.18.209
   type: ss
 - cipher: aes-256-gcm
-  name: 🇧🇪[www.v2nodes.com] ss-BE-1625...
+  name: '🏳[www.v2nodes.com] ss- #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 188.191.111.29
@@ -923,19 +900,19 @@ proxies:
   server: 82.153.233.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.213.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.81
@@ -946,38 +923,32 @@ proxies:
   port: 19999
   server: 152.233.16.130
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
-  password: YxcLKKJQXxQYojaF
-  port: 22
-  server: 185.184.128.1
-  type: ss
 - cipher: 2022-blake3-aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   password: 2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa+4=:CMBMnSP+DiD1uWnX5YetmRLXHuwz5p0vJ5iZTEOjnZM=
   port: 55315
   server: dc.goharirad.sbs
   type: ss
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #3'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.20.235
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 95.177.109.35
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #4'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
@@ -995,7 +966,7 @@ proxies:
   server: 93.177.115.72
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #5'
+  name: '🏳[www.v2nodes.com] ss- #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 93.177.115.99
@@ -1037,7 +1008,7 @@ proxies:
   server: 108.181.121.170
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6'
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   port: 40647
   server: 213.176.92.148
@@ -1109,13 +1080,13 @@ proxies:
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #7'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #8'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -1157,37 +1128,25 @@ proxies:
   server: 149.7.16.66
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.190.64
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.191
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🏳[www.v2nodes.com] ss- #9'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   password: n87cM0Lv7Y3T
   port: 443
   server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #10'
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
@@ -1211,7 +1170,7 @@ proxies:
   server: 158.173.199.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇸[www.v2nodes.com] ss-IS-1625... #1'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 45.133.192.254
@@ -1241,6 +1200,12 @@ proxies:
   server: 202.50.253.36
   type: ss
 - cipher: aes-256-gcm
+  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.56
+  type: ss
+- cipher: aes-256-gcm
   name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
   port: 5555
@@ -1253,67 +1218,67 @@ proxies:
   server: 8.209.245.25
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: '🏳[www.v2nodes.com] ss- #5'
   password: '123456'
   port: 5555
   server: 8.216.16.102
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   password: '123456'
   port: 5555
   server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
   password: '123456'
   port: 5555
   server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   password: '123456'
   port: 5555
   server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
   password: '123456'
   port: 5555
   server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
   password: '123456'
   port: 5555
   server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
   password: '123456'
   port: 5555
   server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
   password: '123456'
   port: 5555
   server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
   password: '123456'
   port: 5555
   server: 8.216.15.30
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
   password: '123456'
   port: 5555
   server: 8.216.6.19
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #11'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
   password: '123456'
   port: 5555
   server: 8.216.18.170
@@ -1337,31 +1302,31 @@ proxies:
   server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #12'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
   password: '123456'
   port: 5555
   server: 8.216.9.217
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
   password: '123456'
   port: 5555
   server: 8.216.14.94
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #13'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
   password: '123456'
   port: 6666
   server: 8.216.7.10
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   password: '123456'
   port: 5555
   server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   password: '123456'
   port: 5555
   server: 8.209.249.190
@@ -1385,7 +1350,7 @@ proxies:
   server: 158.173.196.82
   type: ss
 - cipher: aes-256-gcm
-  name: 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  name: '🏳[www.v2nodes.com] ss- #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.196.73
@@ -1504,12 +1469,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.201
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1099...
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.186
   type: ss
 - cipher: aes-256-gcm
   name: 🇳🇿[www.v2nodes.com] ss-NZ-1626...
@@ -1649,7 +1608,7 @@ proxies:
   port: 443
   server: 102.37.156.224
   type: ss
-- name: 🇸🇬[www.v2nodes.com] trojan-SG
+- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1663,7 +1622,7 @@ proxies:
     path: /
 - alpn:
   - http/1.1
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -1820,20 +1779,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- cipher: chacha20-ietf-poly1305
-  name: 香港|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 新加坡|@ripaojiedian
-  password: '428873705822'
-  port: 30341
-  server: 172.104.52.204
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   name: 🇯🇵 日本3|@ripaojiedian
   network: ws
@@ -1875,22 +1820,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵 日本6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
-- client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
   port: 443
@@ -1910,9 +1839,19 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
+- name: 🇩🇪 德国2|@ripaojiedian
+  network: tcp
+  port: 2080
+  server: 2a01:4f8:1c1b:1635::1
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰 香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -1925,23 +1864,58 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国|@ripaojiedian
-  network: tcp
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: 🇭🇰 香港2|@ripaojiedian
+  network: ws
   port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 🇰🇷 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇹🇼 台湾|@ripaojiedian
@@ -1957,10 +1931,39 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 美国4|@ripaojiedian
+  network: ws
+  port: 443
+  server: guanwang.awsno.com
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡2|@ripaojiedian
+  name: 🇸🇬 新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -1973,34 +1976,59 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇨🇭 瑞士 | CHE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU 10
-  network: tcp
+  name: 🇺🇸 美国5|@ripaojiedian
+  network: ws
   port: 443
-  reality-opts:
-    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
-    short-id: 0ed870f4132c246b
-  server: 178.214.109.32
-  servername: s4z21lap4a.mail.ru
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: 🇯🇵 日本6|@ripaojiedian
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: safari
+  name: '🇩🇪 德国 | DEU #6'
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -2009,10 +2037,10 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 14
+  name: 🇩🇪 德国 | DEU 19
   network: http
   port: 80
-  server: grs2.camellora1.ir
+  server: grs3.camellora1.ir
   tls: false
   type: vless
   udp: true
@@ -2029,19 +2057,6 @@ proxies:
   skip-cert-verify: true
   type: hysteria
   up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷 法国 | FRA 3
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
 - alterId: 0
   cipher: auto
   name: 🇮🇹 意大利 | ITA
@@ -2053,6 +2068,20 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇳🇱 荷兰 | NLD 5
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 95.155.131.160
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   name: '🇳🇱 荷兰 | NLD #7'
   network: xhttp
@@ -2087,11 +2116,37 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA
-  port: 45678
+  down: 50
+  name: 🇺🇸 美国 | USA 3
+  port: 25673
   protocol: udp
   server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 10
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 5
+  port: 25674
+  protocol: udp
+  server: 38.174.184.195
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 9
+  port: 11008
+  protocol: udp
+  server: 38.6.222.131
   skip-cert-verify: true
   type: hysteria
   udp: true
@@ -2100,18 +2155,65 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 2
-  port: 35678
+  down: 55
+  name: 🇺🇸 美国 | USA 13
+  port: 25671
   protocol: udp
-  server: 204.202.24.21
+  server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 20
+  up: 11
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_1|2.0MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇬🇧GB_1|2.3MB/s
+  flow: xtls-rprx-vision
+  name: 🇫🇮FI_1|2.4MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: eb11f7630faaaf60
+  server: ona.cryo-networks.com
+  servername: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
+  xudp: true
+- encryption: mlkem768x25519plus.random.0rtt.100-200-2000.75-0-150.50-0-3333.hdjYClzHrPOHVDpgExHfFCi8hTbAPC_pVqCBiEytQ1U
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /
+  name: 🇩🇪DE_2|1.7MB/s
+  network: http
+  port: 8080
+  server: sv8.speedur.ir
+  type: vless
+  udp: true
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇬🇧GB_1|1.3MB/s
   network: xhttp
   port: 443
   reality-opts:
@@ -2130,88 +2232,191 @@ proxies:
     path: /e@SoonTeam
     x-padding-bytes: 100-1000
   xudp: true
-- name: NL_speednode_0058
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
+- name: 🇺🇸US_6|2.6MB/s|R002-260618
+  port: 443
+  server: 68.235.56.59
   skip-cert-verify: true
-  sni: 84.17.47.147
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: US_speednode_0170
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_3|1.5MB/s
+  password: 'null'
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
+  username: 'null'
+- name: 🇧🇪BE_1|2.3MB/s
+  port: 443
+  server: 146.70.123.98
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-- name: DK_speednode_0011
+  x-toolall-mihomo: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_7|2.3MB/s|K001-260618
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: DK_speednode_0012
   port: 9002
-  server: 158.173.154.1
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇻🇳VN_1|1.6MB/s
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.195
-  skip-cert-verify: true
-  type: socks5
-  username: KUs4xRXd
-- name: FR_speednode_0017
-  password: None
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0063
-  password: None
+- name: NL_speednode_0057
   port: 9002
   server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0094
+- name: US_speednode_0189
+  password: 'null'
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_9|2.7MB/s
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DE_speednode_0006
+  password: None
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0019
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0061
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  sni: 84.17.47.150
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0196
   password: None
   port: 9002
-  server: 193.176.84.34
+  server: 138.199.35.197
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
+- name: US_speednode_0197
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0263
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇨🇿CZ_1|2.5MB/s
+  port: 443
+  server: 185.216.35.66
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇬🇷GR_1|1.5MB/s
+  port: 443
+  server: 149.22.85.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸US_4|1.0MB/s
-  port: 20022
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇪🇪EE_1|4.5MB/s
+  network: xhttp
+  port: 443
+  server: brba.onlinevsegda.com
+  servername: brba.onlinevsegda.com
+  tls: true
+  type: vless
   udp: true
-  up: 20
-- name: DK_speednode_0009
-  port: 9002
-  server: 158.173.154.2
+  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+  xhttp-opts:
+    host: brba.onlinevsegda.com
+    mode: packet-up
+    path: /assets/transport/
+    sc-max-each-post-bytes: 8192
+    seq-key: seq
+    seq-placement: query
+    session-key: session_id
+    session-placement: cookie
+    uplink-chunk-size: 2048
+    uplink-data-key: X-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+  xudp: true
+- name: 🇨🇭CH_1|2.8MB/s
+  port: 9443
+  server: 169.150.197.247
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇩🇪DE_8|3.4MB/s
+  password: None
+  port: 443
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0013
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  x-toolall-mihomo: true
 - name: DK_speednode_0014
   password: None
   port: 9002
@@ -2220,22 +2425,29 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
+- name: FR_speednode_0020
+  port: 443
+  server: 82.66.235.221
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0050
+- name: NL_speednode_0049
   password: 'null'
-  port: 9002
-  server: 84.17.47.125
+  port: 443
+  server: 185.140.209.235
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: NL_speednode_0052
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: NL_speednode_0053
   password: 'null'
   port: 9002
@@ -2253,14 +2465,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0055
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: NL_speednode_0056
   port: 9002
   server: 84.17.47.123
@@ -2268,15 +2472,13 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0062
-  password: 'null'
+- name: NL_speednode_0065
   port: 9002
-  server: 84.17.47.150
+  server: 84.17.47.146
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
 - name: NL_speednode_0067
   port: 9002
   server: 84.17.47.147
@@ -2284,79 +2486,27 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0077
+- name: RO_speednode_0070
   port: 9002
-  server: 193.176.84.33
+  server: 193.176.84.37
   skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0083
-  password: None
+  x-toolall-mihomo: true
+- name: RO_speednode_0091
+  password: 'null'
   port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0098
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0102
-  password: None
-  port: 9002
-  server: 193.176.84.33
+  server: 193.176.84.34
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: RO_speednode_0105
-  password: None
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0107
   port: 9002
   server: 193.176.84.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0110
-  password: None
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0116
-  port: 9002
-  server: 193.176.84.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0121
-  password: 'null'
-  port: 9002
-  server: 193.176.84.39
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
   skip-cert-verify: true
   tls: true
   type: http
@@ -2368,148 +2518,101 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0138
+- name: SG_speednode_0131
   port: 443
-  server: 154.26.138.236
+  server: 194.233.73.140
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0143
+- name: SG_speednode_0134
   port: 443
-  server: 154.26.138.246
+  server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0149
+- name: SG_speednode_0136
   port: 443
-  server: 154.26.138.216
+  server: 154.26.139.14
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0206
-  password: None
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0210
+- name: US_speednode_0185
   password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US_speednode_0186
   port: 9002
   server: 138.199.35.212
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: US_speednode_0213
-  password: 'null'
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0219
+- name: US_speednode_0190
+  password: None
   port: 9002
   server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0223
-  password: 'null'
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sni: 138.199.35.209
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: US_speednode_0226
-  port: 9002
-  server: 138.199.35.198
+- name: US_speednode_0191
+  port: 443
+  server: 23.133.176.14
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0229
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0237
+- name: US_speednode_0203
   password: None
   port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0238
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0239
-  password: 'null'
-  port: 9002
-  server: 138.199.35.197
+  server: 138.199.35.217
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0249
+- name: US_speednode_0216
   port: 9002
-  server: 138.199.35.206
+  server: 138.199.35.205
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0250
+- name: US_speednode_0225
   password: 'null'
   port: 9002
-  server: 138.199.35.196
+  server: 138.199.35.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0251
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0256
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0257
+- name: US_speednode_0233
   password: None
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0245
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0259
+  port: 9002
+  server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
@@ -2521,53 +2624,36 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0266
-  password: None
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇪🇪EE_2|3.7MB/s
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- name: US_speednode_0235
   port: 9002
-  server: 138.199.35.213
+  server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0267
-  password: None
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0287
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸US_23|1014KB/s
+  name: 🇺🇸US_25|1.7MB/s
   password: dongtaiwang.com
-  port: 25671
-  server: 137.175.82.42
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_24|1.6MB/s
-  password: dongtaiwang.com
-  port: 25671
+  port: 25672
   server: 137.175.82.41
   servername: bing.com
   skip-cert-verify: true
@@ -2575,123 +2661,102 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇺🇸US_26|1.7MB/s
-  password: dongtaiwang.com
-  port: 45678
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: US_speednode_0247
-  port: 9002
-  server: 138.199.35.196
-  skip-cert-verify: true
-  sni: 138.199.35.196
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇳🇱NL_14|1.5MB/s
-  port: 443
-  server: 51.158.243.91
-  skip-cert-verify: true
-  sni: 51.158.243.91
-  tls: true
-  type: http
-- name: NL_speednode_0061
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  sni: 84.17.47.150
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_28|1.1MB/s|R002-260618
-  password: 'null'
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: US_speednode_0253
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US_speednode_0191
-  port: 443
-  server: 23.133.176.14
-  skip-cert-verify: true
-  sni: 23.133.176.14
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_31|2.5MB/s|R002-260618
-  port: 443
-  server: 149.22.88.65
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇳🇱NL_17|2.9MB/s
-  password: 'null'
-  port: 443
-  server: 5.255.118.82
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇷🇴RO_11|1.6MB/s
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_32|2.6MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇪🇨EC_1|2.4MB/s
-  port: 9443
-  server: 38.165.231.71
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
   x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸US_33|1.5MB/s
+  name: 🇺🇸US_26|1.3MB/s
+  password: dongtaiwang.com
+  port: 25674
+  server: 38.174.184.195
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: 🇩🇪DE_10|3.0MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_27|2.6MB/s|R002-260618
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sni: 138.199.35.202
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: US_speednode_0254
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇵🇱PL_2|1.8MB/s
+  password: 'null'
+  port: 443
+  server: 151.115.54.133
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: US_speednode_0213
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sni: 138.199.35.214
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇺🇸US_30|2.9MB/s|K001-260618
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_31|1.5MB/s
+  port: 35678
+  server: 204.202.24.22
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_32|1.2MB/s
   password: dongtaiwang.com
   port: 35678
   server: 204.202.24.22
@@ -2702,27 +2767,7 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- name: 🇨🇦CA_1|2.8MB/s|P002-260618
-  port: 9443
-  server: 181.215.52.6
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: 🇺🇸US_34|1000KB/s
-  port: 22335
-  server: 198.200.57.142
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇺🇸US_35|2.6MB/s|R002-260618
+- name: 🇺🇸US_33|2.8MB/s|R002-260618
   port: 9443
   server: 149.102.227.91
   skip-cert-verify: true
@@ -2731,14 +2776,19 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇹🇼TW_1|2.7MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
+- name: US_speednode_0239
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sni: 138.199.35.197
+  sub_tag: R002-260618
   tls: true
   type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇸🇬SG_5|1.7MB/s
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: 🇸🇬SG_5|2.5MB/s
   port: 9443
   server: 149.88.99.209
   skip-cert-verify: true
@@ -2746,103 +2796,176 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇯🇵JP_1|1.2MB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-- name: RO_speednode_0078
-  password: 'null'
-  port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  sni: 193.176.84.33
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇺🇸US_36|1.4MB/s
-  port: 20022
-  server: 137.175.82.41
+  name: 🇺🇸US_35|1.0MB/s
+  port: 11008
+  server: 38.6.222.132
   skip-cert-verify: true
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- name: 🇹🇭TH_1|1.7MB/s
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 🇯🇵JP_1|2.2MB/s
+  password: ZWCdC3C1
   port: 42000
-  server: 103.14.164.202
+  server: 103.248.150.166
   type: socks5
-  username: route164JIa2CBPxfy
-- down: ''
-  fingerprint: ''
-  name: 🇮🇹IT_2|2.6MB/s
-  obfs: salamander
-  obfs-password: 38db7215428a2328ac66f512b3782c7d
-  password: 28b48446ccb714a831ed40b9dbd845e9
-  port: 52446
-  server: 104.105.95.80
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  type: hysteria2
-  up: ''
-- name: 🇦🇺AU_1|1.7MB/s
+  username: x0dM1dTw
+- name: 🇯🇵JP_2|3.7MB/s
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  type: socks5
+  username: tB4vN7qP
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇸🇪SE_2|2.4MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  server: r8.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: safari
+  encryption: none
+  name: 🇸🇪SE_3|1.7MB/s
+  network: xhttp
+  port: 8443
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  server: kx7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  xhttp-opts:
+    mode: packet-up
+    path: /
+    x-padding-bytes: 100-500
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_3|2.2MB/s
+  port: 443
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- ip: 172.16.0.2/32
+  mtu: 1380
+  name: ❓Other_1|1.9MB/s
+  port: 2371
+  presharedkey: ''
+  private-key: CBMxaub4dG7Q9W91x4+lUCqtF9eV1BN+4osBfWZNXHs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 225
+  - 17
+  - 205
+  server: 162.159.195.4
+  type: wireguard
+  udp: true
+- name: 🇦🇺AU_1|1.8MB/s
   port: 443
   server: 103.62.50.130
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇲🇽MX_1|1.3MB/s
-  password: sZnD8GTz
-  port: 42000
-  server: 144.225.47.106
-  skip-cert-verify: true
-  type: socks5
-  username: DJy1T0dt
-- name: 🇹🇭TH_2|1.8MB/s
-  password: zku3Z7LD
-  port: 42000
-  server: 151.246.90.253
-  skip-cert-verify: true
-  type: socks5
-  username: q0LB0jjF
-- name: 🇫🇷FR_5|1.5MB/s
-  password: 'null'
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_38|1.8MB/s
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: RO_speednode_0122
-  port: 9002
-  server: 193.176.84.23
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_11|3.4MB/s
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.38.35.1
+  type: ss
   udp: true
-- name: RO_speednode_0085
-  port: 9002
-  server: 193.176.84.30
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇵🇱PL_4|1.6MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  server: 82.22.41.62
+  servername: usher.ttvnw.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - fast.com
+    path:
+    - /
+  name: 🇺🇸US_41|1.4MB/s
+  network: http
+  port: 443
+  server: 3.128.197.190
+  type: vless
+  udp: true
+  uuid: 40992c2a-513e-4837-9594-23411fd42afd
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇭🇰HK_1|1.1MB/s
+  network: ws
+  port: 443
+  server: copies-prevent-corporate-matt.trycloudflare.com
+  servername: copies-prevent-corporate-matt.trycloudflare.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: copies-prevent-corporate-matt.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_15|4.0MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
+    short-id: 9ed2fa
+  server: nln8.mobileemdad.top
+  servername: delivery.mp.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
+  xudp: true
+- name: 🇬🇧GB_2|2.1MB/s
+  port: 443
+  server: 185.164.138.156
   skip-cert-verify: true
-  sni: www.bing.com
   tls: true
   type: http
-  udp: true
 - name: RO_speednode_0075
   port: 9002
   server: 193.176.84.35
@@ -2868,6 +2991,19 @@ proxies:
     host: 80cb66x.nl13.h1clayd.click
     mode: auto
     path: /d610f026b146
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇭 瑞士 | CHE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -2916,24 +3052,6 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
-- client-fingerprint: safari
-  name: '🇩🇪 德国 | DEU #6'
-  network: xhttp
-  port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  server: r7.pythonmakemigreat.wiki
-  servername: cdn.study.golangwikito.cfd
-  tls: true
-  type: vless
-  udp: true
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
 - alpn:
   - ''
   alterId: 0
@@ -2970,6 +3088,20 @@ proxies:
   server: 47.87.184.200
   type: ss
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国 | DEU 10
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
+    short-id: 0ed870f4132c246b
+  server: 178.214.109.32
+  servername: s4z21lap4a.mail.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
 - alpn:
   - h2
   - http/1.1
@@ -3010,6 +3142,22 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 🇩🇪 德国 | DEU 14
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #15'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -3048,22 +3196,6 @@ proxies:
   server: 47.87.179.3
   type: ss
   udp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: 🇩🇪 德国 | DEU 19
-  network: http
-  port: 80
-  server: grs3.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -3080,6 +3212,19 @@ proxies:
     host: drdrqex.omegagr.online
     mode: stream-up
     path: /orbit/23eeb53b95f6d87647c427f667c60530
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷 法国 | FRA 3
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -3261,20 +3406,6 @@ proxies:
     host: e60833x.nl7.h1clayd.click
     mode: auto
     path: /d20896a4ce30
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | NLD 5
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇵🇱 波兰 | POL
@@ -3377,37 +3508,11 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 50
-  name: 🇺🇸 美国 | USA 3
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 10
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
   down: 20
   name: 🇺🇸 美国 | USA 4
   port: 20022
   protocol: udp
   server: 38.174.184.194
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 5
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
   skip-cert-verify: true
   type: hysteria
   udp: true
@@ -3459,54 +3564,15 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 9
-  port: 11008
-  protocol: udp
-  server: 38.6.222.131
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 10
-  port: 25672
+  down: 20
+  name: 🇺🇸 美国 | USA 12
+  port: 25674
   protocol: udp
   server: 137.175.82.41
   skip-cert-verify: true
   type: hysteria
   udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 11
-  port: 20022
-  protocol: udp
-  server: 137.175.82.44
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇺🇸 美国 | USA 13
-  port: 25671
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
+  up: 20
 - alterId: 0
   cipher: auto
   name: '🇩🇪 德国 | DEU #7'
@@ -3569,21 +3635,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0006
-  password: None
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DE_speednode_0007
   password: e4b72b531a2d10900519
   port: 443
@@ -3600,6 +3651,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: DK_speednode_0010
   port: 9002
   server: 158.173.154.3
@@ -3607,9 +3665,31 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: DK_speednode_0012
+- name: DK_speednode_0011
   port: 9002
-  server: 158.173.154.4
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0016
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: FR_speednode_0017
+  password: None
+  port: 23856
+  server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
@@ -3623,20 +3703,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: FR_speednode_0019
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FR_speednode_0020
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: FR_speednode_0021
   password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
   port: 443
@@ -3684,10 +3750,10 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: NL_speednode_0049
+- name: NL_speednode_0050
   password: 'null'
-  port: 443
-  server: 185.140.209.235
+  port: 9002
+  server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
@@ -3701,20 +3767,23 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0052
+- name: NL_speednode_0055
+  password: None
   port: 9002
-  server: 84.17.47.124
+  server: 84.17.47.123
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0057
+- name: NL_speednode_0058
+  password: 'null'
   port: 9002
-  server: 84.17.47.125
+  server: 84.17.47.147
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: 'null'
 - name: NL_speednode_0059
   password: 'null'
   port: 9002
@@ -3733,15 +3802,25 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: NL_speednode_0064
-  password: None
+- name: NL_speednode_0062
+  password: 'null'
   port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.150
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: NL_speednode_0065
+  username: 'null'
+- name: NL_speednode_0063
+  password: None
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0064
+  password: None
   port: 9002
   server: 84.17.47.146
   skip-cert-verify: true
@@ -3777,13 +3856,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: RO_speednode_0070
-  port: 9002
-  server: 193.176.84.37
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: RO_speednode_0071
   password: 'null'
   port: 9002
@@ -3825,6 +3897,22 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_speednode_0077
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0078
+  password: 'null'
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: RO_speednode_0079
   password: None
   port: 9002
@@ -3858,6 +3946,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_speednode_0083
+  password: None
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO_speednode_0084
   password: 'null'
   port: 9002
@@ -3867,6 +3963,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: RO_speednode_0085
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO_speednode_0086
   password: 'null'
   port: 9002
@@ -3908,15 +4011,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: RO_speednode_0091
-  password: 'null'
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: RO_speednode_0092
   port: 9002
   server: 193.176.84.39
@@ -3927,6 +4021,14 @@ proxies:
 - name: RO_speednode_0093
   port: 9002
   server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0094
+  password: None
+  port: 9002
+  server: 193.176.84.34
   skip-cert-verify: true
   tls: true
   type: http
@@ -3956,6 +4058,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_speednode_0098
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO_speednode_0099
   password: None
   port: 9002
@@ -3979,6 +4088,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_speednode_0102
+  password: None
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: RO_speednode_0103
   password: None
   port: 9002
@@ -3991,6 +4109,14 @@ proxies:
   password: None
   port: 9002
   server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0105
+  password: None
+  port: 9002
+  server: 193.176.84.16
   skip-cert-verify: true
   tls: true
   type: http
@@ -4014,6 +4140,14 @@ proxies:
 - name: RO_speednode_0109
   port: 9002
   server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0110
+  password: None
+  port: 9002
+  server: 193.176.84.23
   skip-cert-verify: true
   tls: true
   type: http
@@ -4056,6 +4190,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: RO_speednode_0116
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: RO_speednode_0117
   password: 'null'
   port: 9002
@@ -4090,6 +4231,29 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: RO_speednode_0121
+  password: 'null'
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: RO_speednode_0122
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -4125,13 +4289,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0131
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0132
   port: 443
   server: 154.26.138.248
@@ -4146,13 +4303,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0134
-  port: 443
-  server: 154.26.138.253
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG_speednode_0135
   port: 443
   server: 154.26.138.244
@@ -4160,16 +4310,16 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0136
+- name: SG_speednode_0137
   port: 443
-  server: 154.26.139.14
+  server: 154.26.139.7
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG_speednode_0137
+- name: SG_speednode_0138
   port: 443
-  server: 154.26.139.7
+  server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
@@ -4202,6 +4352,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0143
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0144
   port: 443
   server: 154.26.138.229
@@ -4230,6 +4387,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   name: TH_speednode_0150
   network: tcp
@@ -4244,9 +4408,9 @@ proxies:
   type: vless
   udp: true
   uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-- name: US_speednode_0179
+- name: US_speednode_0170
   port: 443
-  server: 172.64.68.89
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
@@ -4274,22 +4438,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0185
-  password: 'null'
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0186
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: chrome
   name: US_speednode_0187
   network: tcp
@@ -4304,23 +4452,6 @@ proxies:
   type: vless
   udp: true
   uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-- name: US_speednode_0189
-  password: 'null'
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0190
-  password: None
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0193
   port: 9002
   server: 138.199.35.204
@@ -4338,23 +4469,6 @@ proxies:
 - name: US_speednode_0195
   port: 9002
   server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0196
-  password: None
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: US_speednode_0197
-  password: None
-  port: 9002
-  server: 138.199.35.205
   skip-cert-verify: true
   tls: true
   type: http
@@ -4390,15 +4504,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0203
-  password: None
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: US_speednode_0204
   password: None
   port: 9002
@@ -4415,6 +4520,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0206
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0207
   password: None
   port: 9002
@@ -4423,6 +4536,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0210
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0211
   password: 'null'
   port: 9002
@@ -4449,9 +4571,9 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0216
+- name: US_speednode_0219
   port: 9002
-  server: 138.199.35.205
+  server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
@@ -4473,6 +4595,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0223
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0224
   password: None
   port: 9002
@@ -4481,15 +4612,13 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0225
-  password: 'null'
+- name: US_speednode_0226
   port: 9002
-  server: 138.199.35.216
+  server: 138.199.35.198
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
 - name: US_speednode_0228
   password: None
   port: 9002
@@ -4498,6 +4627,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0229
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0230
   password: 'null'
   port: 9002
@@ -4522,14 +4660,6 @@ proxies:
   type: http
   udp: true
   username: bnVsbDpudWxs
-- name: US_speednode_0233
-  password: None
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0234
   port: 9002
   server: 138.199.35.217
@@ -4537,9 +4667,17 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0235
+- name: US_speednode_0237
+  password: None
   port: 9002
-  server: 138.199.35.220
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0238
+  port: 9002
+  server: 138.199.35.209
   skip-cert-verify: true
   tls: true
   type: http
@@ -4577,16 +4715,16 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0245
+- name: US_speednode_0246
   port: 9002
-  server: 138.199.35.207
+  server: 138.199.35.200
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: US_speednode_0246
+- name: US_speednode_0247
   port: 9002
-  server: 138.199.35.200
+  server: 138.199.35.196
   skip-cert-verify: true
   tls: true
   type: http
@@ -4599,6 +4737,29 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0249
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0250
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: US_speednode_0251
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0252
   password: None
   port: 9002
@@ -4607,15 +4768,30 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0254
+- name: US_speednode_0253
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0256
   password: 'null'
   port: 9002
-  server: 138.199.35.198
+  server: 138.199.35.218
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0257
+  password: None
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: US_speednode_0258
   password: 'null'
   port: 9002
@@ -4625,13 +4801,6 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: US_speednode_0259
-  port: 9002
-  server: 138.199.35.208
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0260
   password: None
   port: 9002
@@ -4656,18 +4825,26 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0263
-  password: None
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: US_speednode_0264
   password: None
   port: 9002
   server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0266
+  password: None
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0267
+  password: None
+  port: 9002
+  server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
@@ -4734,6 +4911,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: US_speednode_0287
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: US_speednode_0289
   port: 443
   server: 3.224.225.34
