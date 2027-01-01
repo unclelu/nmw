@@ -81,3 +81,24 @@ proxies:
   port: 19999
   server: 142.202.51.22
   type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇬🇧GB_1|2.1MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: sXkN3GZh4w2kdsiTrskKEqvZw-CfSIv8M6XHKBzbYj8
+    short-id: 3c139a393c813a
+    support-x25519mlkem768: true
+  server: uk.soonteam.online
+  servername: mongodb.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+  xhttp-opts:
+    host: www.speedtest.net
+    mode: auto
+    path: /e@SoonTeam
+    x-padding-bytes: 100-1000
+  xudp: true
