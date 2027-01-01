@@ -1,4 +1,4 @@
-# Update: 2027-01-01 17:45
+# Update: 2027-01-01 20:45
 allow-lan: false
 dns:
   enable: true
@@ -916,15 +916,23 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- client-fingerprint: chrome
-  name: 🇺🇸US_3|3.2MB/s
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: 443
-  server: 216.167.38.175
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|1.3MB/s
+  network: ws
+  port: 22000
+  server: ca.vpn.guardxvpn.com
   skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
+  ws-opts:
+    headers: {}
+    path: /vynox-ca-vmess-86cc9aaf
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇪🇸 西班牙 | ESP
@@ -1168,21 +1176,6 @@ proxies:
     headers:
       Host: rn.cc1209.sryze.cc
     path: /vmess-argo
-- name: JP_speednode_0046
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
 proxy-groups:
 - name: 🚀 选择代理
   proxies:
@@ -1337,7 +1330,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
+  - 🇨🇦CA_1|1.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1359,8 +1352,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #10'
   - '🇺🇸 美国 | USA #14'
-  - JP_speednode_0046
-  - JP_speednode_0047
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -1509,7 +1500,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
+  - 🇨🇦CA_1|1.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1531,8 +1522,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #10'
   - '🇺🇸 美国 | USA #14'
-  - JP_speednode_0046
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -1681,7 +1670,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
+  - 🇨🇦CA_1|1.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1703,8 +1692,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #10'
   - '🇺🇸 美国 | USA #14'
-  - JP_speednode_0046
-  - JP_speednode_0047
   type: select
 - name: 🗺️ 选择地区
   proxies:
@@ -1891,7 +1878,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
+  - 🇨🇦CA_1|1.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1913,8 +1900,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #10'
   - '🇺🇸 美国 | USA #14'
-  - JP_speednode_0046
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2062,7 +2047,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
+  - 🇨🇦CA_1|1.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -2084,8 +2069,6 @@ proxy-groups:
   - '🇺🇸 美国 | USA #8'
   - '🇺🇸 美国 | USA #10'
   - '🇺🇸 美国 | USA #14'
-  - JP_speednode_0046
-  - JP_speednode_0047
   type: fallback
   url: https://www.google.com/
 - interval: 300
@@ -2112,8 +2095,6 @@ proxy-groups:
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #18'
   - '🇯🇵[www.v2nodes.com] ss-JP-1625... #19'
   - '🇯🇵 日本 | JPN #3'
-  - JP_speednode_0046
-  - JP_speednode_0047
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -2130,7 +2111,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_3|3.2MB/s
   - '🇺🇸 美国 | USA #2'
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 11
@@ -2165,6 +2145,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 🇨🇦CA_1|1.3MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -5767,6 +5748,7 @@ rules:
 - DOMAIN-SUFFIX,j6gi9jgjpb.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,j7kuo30qtn.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,j7kv55pr70.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,j7yfj0pn6.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,j85izots6.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,j8n60aooj.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,jab88.com,⛔ 广告拦截
@@ -6560,6 +6542,7 @@ rules:
 - DOMAIN-SUFFIX,nhu33dnzd.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,nhuk707eex.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,nhwqjyn.icu,⛔ 广告拦截
+- DOMAIN-SUFFIX,nhxtomb39.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,nie8fe9far.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,niljvt71w5.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,nio09091lt.com,⛔ 广告拦截
@@ -6794,6 +6777,7 @@ rules:
 - DOMAIN-SUFFIX,p78vz5tcho.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,p7kgoxrho.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,p7w3bmhmns.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,p86ynzme7.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,p8v8ww8rs.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,p99c3kwxg.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,pa4u6c6lqv.com,⛔ 广告拦截

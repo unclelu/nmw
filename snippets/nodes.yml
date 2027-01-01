@@ -895,15 +895,23 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- client-fingerprint: chrome
-  name: 🇺🇸US_3|3.2MB/s
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: 443
-  server: 216.167.38.175
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|1.3MB/s
+  network: ws
+  port: 22000
+  server: ca.vpn.guardxvpn.com
   skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
+  ws-opts:
+    headers: {}
+    path: /vynox-ca-vmess-86cc9aaf
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇪🇸 西班牙 | ESP
@@ -1147,18 +1155,3 @@ proxies:
     headers:
       Host: rn.cc1209.sryze.cc
     path: /vmess-argo
-- name: JP_speednode_0046
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: JP_speednode_0047
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true

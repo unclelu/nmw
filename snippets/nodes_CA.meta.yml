@@ -53,16 +53,20 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: 🇨🇦CA_1|1.0MB/s
-  port: 9443
-  server: 181.215.52.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: CA_speednode_0001
-  port: 443
-  server: 142.44.210.129
-  skip-cert-verify: true
-  tls: true
-  type: http
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|1.3MB/s
+  network: ws
+  port: 22000
+  server: ca.vpn.guardxvpn.com
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
+  ws-opts:
+    headers: {}
+    path: /vynox-ca-vmess-86cc9aaf
+  xudp: true

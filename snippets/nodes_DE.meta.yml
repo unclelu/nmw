@@ -68,6 +68,13 @@ proxies:
   server: 34.247.66.20
   type: ss
   udp: true
+- name: DK_speednode_0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: edge
   name: 🇩🇪 德国 | DEU 2
   network: tcp
@@ -132,47 +139,16 @@ proxies:
     headers:
       Host: tgju.org
     path: /
-- name: DE_speednode_0003
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0004
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0005
+- name: DE_speednode_0001
   port: 443
   server: 213.109.163.119
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: DE_speednode_0006
-  password: None
+- name: DE_speednode_0002
   port: 443
   server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0007
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 167.172.172.190
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: DE_speednode_0008
-  port: 443
-  server: 176.94.74.21
   skip-cert-verify: true
   tls: true
   type: http
