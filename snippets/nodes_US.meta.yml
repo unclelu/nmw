@@ -177,29 +177,37 @@ proxies:
   skip-cert-verify: true
   sni: 198-44-19-125.sslip.io
   type: hysteria2
-- name: 🇺🇸US_2|1.1MB/s
+- name: 🇺🇸US_2|2.2MB/s
   port: 443
   server: 45.33.55.200
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇺🇸US_3|2.3MB/s
+- client-fingerprint: chrome
+  name: 🇺🇸US_3|3.2MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
   port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
   udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_4|2.9MB/s
-  password: 1b609740-eec2-11ef-8543-f23c93136cb3
-  port: 5443
-  server: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
-  sni: 9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇺🇸US_4|2.5MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 2.27.197.1
+  servername: 1.1.1.1
   tls: true
-  type: http
-  username: 1b609740-eec2-11ef-8543-f23c93136cb3
-- name: 🇺🇸US_6|1.8MB/s
+  type: vless
+  udp: true
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  xudp: true
+- name: 🇺🇸US_5|2.6MB/s
   password: 6286105c-fb6d-11ef-be96-f23c93136cb3
   port: 5443
   server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com

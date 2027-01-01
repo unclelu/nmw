@@ -70,26 +70,11 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #8'
+  encryption: none
+  name: 🇬🇧GB_1|1.1MB/s
   network: xhttp
   port: 443
-  server: 18.239.83.65
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 🇬🇧GB_2|1.9MB/s
-  network: xhttp
-  port: 443
-  server: 18.239.83.34
+  server: 18.239.83.176
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -103,10 +88,11 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🇬🇧GB_3|1.2MB/s
+  encryption: none
+  name: 🇬🇧GB_2|1.4MB/s
   network: xhttp
   port: 443
-  server: 18.239.83.73
+  server: 18.239.83.5
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -116,35 +102,6 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
     path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇬🇧GB_4|1.2MB/s
-  network: xhttp
-  port: 443
-  server: 18.239.83.87
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇬🇧GB_5|1.2MB/s
-  network: xhttp
-  port: 443
-  server: 18.239.83.103
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
   xudp: true
 - alpn:
   - h3

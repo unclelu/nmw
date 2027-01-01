@@ -1,4 +1,4 @@
-# Update: 2027-01-01 14:44
+# Update: 2027-01-01 17:45
 allow-lan: false
 dns:
   enable: true
@@ -916,58 +916,15 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: '0'
-  cipher: auto
-  name: 🇳🇱NL_1|1.7MB/s
-  network: tcp
-  port: 11371
-  server: 82.23.165.33
-  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  name: 🇺🇸US_3|3.2MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: 443
+  server: 216.167.38.175
   skip-cert-verify: false
-  tls: true
-  type: vmess
+  sni: 216-167-38-175.sslip.io
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇪🇸ES_1|1.6MB/s
-  network: tcp
-  port: 1270
-  server: 151.247.78.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇧🇬BG_1|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 82.22.99.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇳🇱NL_2|2.2MB/s
-  network: tcp
-  port: 11371
-  server: 95.155.131.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇪🇸 西班牙 | ESP
@@ -1380,10 +1337,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇪🇸ES_1|1.6MB/s
-  - 🇧🇬BG_1|1.1MB/s
-  - 🇳🇱NL_2|2.2MB/s
+  - 🇺🇸US_3|3.2MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1555,10 +1509,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇪🇸ES_1|1.6MB/s
-  - 🇧🇬BG_1|1.1MB/s
-  - 🇳🇱NL_2|2.2MB/s
+  - 🇺🇸US_3|3.2MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1730,10 +1681,7 @@ proxy-groups:
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇪🇸ES_1|1.6MB/s
-  - 🇧🇬BG_1|1.1MB/s
-  - 🇳🇱NL_2|2.2MB/s
+  - 🇺🇸US_3|3.2MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1943,10 +1891,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇪🇸ES_1|1.6MB/s
-  - 🇧🇬BG_1|1.1MB/s
-  - 🇳🇱NL_2|2.2MB/s
+  - 🇺🇸US_3|3.2MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -2117,10 +2062,7 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇳🇱NL_1|1.7MB/s
-  - 🇪🇸ES_1|1.6MB/s
-  - 🇧🇬BG_1|1.1MB/s
-  - 🇳🇱NL_2|2.2MB/s
+  - 🇺🇸US_3|3.2MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -2188,6 +2130,7 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇺🇸US_3|3.2MB/s
   - '🇺🇸 美国 | USA #2'
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 11

@@ -1,14 +1,4 @@
 proxies:
-- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
-  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
-  port: 31443
-  server: 172.104.203.43
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: unsafe
   name: '🇩🇪 德国 | DEU #1'
   network: ws
@@ -78,38 +68,6 @@ proxies:
   server: 34.247.66.20
   type: ss
   udp: true
-- name: DK_speednode_0009
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_2|1.7MB/s
-  network: xhttp
-  port: 443
-  server: 45.147.159.56
-  servername: mama1a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
-  xhttp-opts:
-    host: mama1a.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      h-keep-alive-period: 30
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-connections: '4'
-    sc-max-each-post-bytes: 524288
-  xudp: true
 - client-fingerprint: edge
   name: 🇩🇪 德国 | DEU 2
   network: tcp

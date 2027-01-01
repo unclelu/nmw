@@ -123,6 +123,12 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- name: 🇫🇷FR_1|1.4MB/s
+  port: 9443
+  server: 213.139.9.129
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alterId: 0
   cipher: auto
   name: 🇫🇷 法国 | FRA
