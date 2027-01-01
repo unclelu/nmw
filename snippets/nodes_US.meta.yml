@@ -167,6 +167,14 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- name: 🇺🇸US_1|1.9MB/s
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  port: 5443
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
 - alpn:
   - h3
   auth-str: dongtaiwang.com

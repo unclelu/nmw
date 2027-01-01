@@ -1,4 +1,4 @@
-# Update: 2027-01-01 23:45
+# Update: 2027-01-02 02:45
 allow-lan: false
 dns:
   enable: true
@@ -114,6 +114,15 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
+- name: 👽8@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: SalamanderNL2026
+  password: NL2026hy
+  port: 8443
+  server: 147.45.149.88
+  sni: nl.nobelchat.ru
+  tls: false
+  type: hysteria2
 - name: '@prrofile_purple | ViP ⚡'
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -127,7 +136,7 @@ proxies:
 - name: Telegram@vpnjey
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: VpnjeY
+  password: VpnjEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -135,6 +144,26 @@ proxies:
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #1'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpnjEY
+  port: 36264
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #2'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: VpnjeY
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #3'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VpnjeY
@@ -246,30 +275,10 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #2'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vPNJEY
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'Telegram@vpnjey #3'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vPNJEY
-  port: 36264
-  server: 2a0f:5707:aaf1:11a6::1
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
 - name: 'Telegram@vpnjey #4'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEy
+  password: vPNJEY
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -279,7 +288,7 @@ proxies:
 - name: 'Telegram@vpnjey #5'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJEy
+  password: vPNJEY
   port: 36264
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
@@ -1842,16 +1851,29 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 🇹🇼TW_2|1.3MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+- name: 🇫🇷 法国 | FRA 3
+  password: dongtaiwang.com
+  port: 55001
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+- name: 🇧🇪BE_1|1.3MB/s
+  port: 443
+  server: 146.70.123.98
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  x-toolall-mihomo: true
+- name: 🇺🇸US_1|1.9MB/s
+  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
+  port: 5443
+  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -2061,13 +2083,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇫🇷 法国 | FRA 3
-  password: dongtaiwang.com
-  port: 55001
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
 - cipher: aes-256-gcm
   name: '🇫🇷 法国 | FRA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -3914,9 +3929,12 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
@@ -3928,8 +3946,6 @@ proxy-groups:
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - '@confiig_hub #1'
-  - 'Telegram@vpnjey #2'
-  - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
@@ -4125,7 +4141,9 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
+  - 🇫🇷 法国 | FRA 3
+  - 🇧🇪BE_1|1.3MB/s
+  - 🇺🇸US_1|1.9MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -4142,7 +4160,6 @@ proxy-groups:
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - 🇭🇰 香港 | HKG
   - '🇯🇵 日本 | JPN #1'
@@ -4353,9 +4370,12 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
@@ -4367,8 +4387,6 @@ proxy-groups:
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - '@confiig_hub #1'
-  - 'Telegram@vpnjey #2'
-  - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
@@ -4564,7 +4582,9 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
+  - 🇫🇷 法国 | FRA 3
+  - 🇧🇪BE_1|1.3MB/s
+  - 🇺🇸US_1|1.9MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -4581,7 +4601,6 @@ proxy-groups:
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - 🇭🇰 香港 | HKG
   - '🇯🇵 日本 | JPN #1'
@@ -4792,9 +4811,12 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
@@ -4806,8 +4828,6 @@ proxy-groups:
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - '@confiig_hub #1'
-  - 'Telegram@vpnjey #2'
-  - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
@@ -5003,7 +5023,9 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
+  - 🇫🇷 法国 | FRA 3
+  - 🇧🇪BE_1|1.3MB/s
+  - 🇺🇸US_1|1.9MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -5020,7 +5042,6 @@ proxy-groups:
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - 🇭🇰 香港 | HKG
   - '🇯🇵 日本 | JPN #1'
@@ -5273,9 +5294,12 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
@@ -5287,8 +5311,6 @@ proxy-groups:
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - '@confiig_hub #1'
-  - 'Telegram@vpnjey #2'
-  - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
@@ -5480,7 +5502,9 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
+  - 🇫🇷 法国 | FRA 3
+  - 🇧🇪BE_1|1.3MB/s
+  - 🇺🇸US_1|1.9MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -5497,7 +5521,6 @@ proxy-groups:
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #1'
   - 🇯🇵 日本 | JPN 2
@@ -5708,9 +5731,12 @@ proxy-groups:
   - '@EXPRESSVPN_420'
   - 🚹100@v2ray_configs_pools
   - 🩵+@Azarakhsh_Proxy+🩷
+  - 👽8@oneclickvpnkeys
   - '@prrofile_purple | ViP ⚡'
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
+  - 'Telegram@vpnjey #2'
+  - 'Telegram@vpnjey #3'
   - '@KAFING_2'
   - '@KAFING_2 #2'
   - '@OutlineReleasedKey #2'
@@ -5722,8 +5748,6 @@ proxy-groups:
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
   - '@WallWeb Enzonic 🇫🇷 France Rou... #1'
   - '@confiig_hub #1'
-  - 'Telegram@vpnjey #2'
-  - 'Telegram@vpnjey #3'
   - 'Telegram@vpnjey #4'
   - 'Telegram@vpnjey #5'
   - 'Telegram@vpnjey #6'
@@ -5915,7 +5939,9 @@ proxy-groups:
   - 🇰🇷 韩国|@ripaojiedian
   - 🇹🇼 台湾|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
+  - 🇫🇷 法国 | FRA 3
+  - 🇧🇪BE_1|1.3MB/s
+  - 🇺🇸US_1|1.9MB/s
   - '🇧🇷 巴西 | BRA #1'
   - '🇧🇷 巴西 | BRA #2'
   - '🇧🇷 巴西 | BRA #3'
@@ -5932,7 +5958,6 @@ proxy-groups:
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #1'
   - 🇯🇵 日本 | JPN 2
@@ -6184,6 +6209,7 @@ proxy-groups:
   - 🇺🇸 美国1|@ripaojiedian
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
+  - 🇺🇸US_1|1.9MB/s
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - '🇺🇸 美国 | USA #1'
@@ -6296,7 +6322,6 @@ proxy-groups:
   name: 🇨🇳 台湾
   proxies:
   - 🇹🇼 台湾|@ripaojiedian
-  - 🇹🇼TW_2|1.3MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -6343,9 +6368,9 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇫🇷 法国 | FRA 3
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
-  - 🇫🇷 法国 | FRA 3
   - '🇫🇷 法国 | FRA #3'
   - '🇫🇷 法国 | FRA #1'
   - '🇫🇷 法国 | FRA #2'
