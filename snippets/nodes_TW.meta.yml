@@ -7,39 +7,21 @@ proxies:
   reality-opts:
     public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
     short-id: 664f6c2dcbea3b3d
-  server: 104.192.82.52
+  server: 104.192.82.14
   servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 🇹🇼TW_1|2.9MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
-    short-id: afefc2e3
-  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
-  servername: www.blender.org
+  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
+- name: 🇹🇼TW_2|2.4MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
-  xudp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
