@@ -6,17 +6,19 @@ proxies:
   server: 158.173.197.18
   type: ss
 - client-fingerprint: chrome
-  name: '🇪🇪 爱沙尼亚 | EST #2'
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
+  flow: xtls-rprx-vision
+  name: 🇪🇪 爱沙尼亚 | EST 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
+    short-id: d27809ab7c93561d
+  server: 141.0.187.119
+  servername: grafana.wetkiss.ru
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    path: /connect
+  uuid: 491819d4-486e-4f7f-83d5-d3b7e3824186
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇪🇪 爱沙尼亚 | EST 3
@@ -31,17 +33,3 @@ proxies:
   type: vless
   udp: true
   uuid: 04ba63b1-be37-4feb-b7b4-d1cba7b94e15
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇪🇪 爱沙尼亚 | EST 4
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
-    short-id: d27809ab7c93561d
-  server: 89.105.212.7
-  servername: metrics.wetkiss.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0

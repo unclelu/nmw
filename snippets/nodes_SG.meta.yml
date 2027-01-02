@@ -104,49 +104,25 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: 7ufEc2nHBrxBugNoPSCPgQ1DXGhq-szSm9Hprtw7KTY
-    short-id: d8b20d21aab3e60c
-  server: 79.108.225.138
-  servername: www.ubuntu.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  server: 107.149.188.43
+  servername: www.17173.com
   tls: true
   type: vless
   udp: true
-  uuid: 6db4d345-bd57-4c36-8561-6a4712023052
-- client-fingerprint: chrome
+  uuid: d43cb5bc-a77d-4f4d-836c-debc0389832e
+- client-fingerprint: random
   flow: xtls-rprx-vision
   name: 🇸🇬 新加坡 | SGP 2
   network: tcp
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  server: 54.254.185.207
-  servername: api-uat.gppsizestream.link
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.7
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #3'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.254.185.207
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | SGP 4
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rK0XMkfOhY0bmtRPMqlYFIdHNp_ykgTGKJak5yh3NCk
-    short-id: 9ac65dd266d4055d
-  server: 153.76.249.188
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5dd77050-4f65-47be-90f8-2d64e69bc47f
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3

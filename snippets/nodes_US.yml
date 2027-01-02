@@ -79,20 +79,45 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA
+  port: 443
+  server: 154.217.247.22
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 4c4e7fd7-491a-446f-9c82-8ac4c1c74693
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.173.217.120
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 5
+  name: 🇺🇸 美国 | USA 8
   port: 1270
-  server: 169.197.141.149
+  server: 38.91.100.209
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: '🇺🇸 美国 | USA #7'
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
+  port: 443
+  server: 186.244.210.86
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 6
+  name: 🇺🇸 美国 | USA 12
   port: 1270
   server: 169.197.141.99
   servername: xmfhlpy.com
@@ -102,72 +127,35 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #8'
-  password: R1SLyU44vHnrdWRV
-  port: 8388
-  server: 38.244.11.194
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 13
-  port: 1270
-  server: 95.173.217.120
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 20
-  port: 1270
-  server: 38.91.100.209
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #15'
+  name: '🇺🇸 美国 | USA #13'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 169.197.141.99
   type: ss
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #4'
+  name: '🇺🇸 美国 | USA #1'
   network: tcp
-  port: 1270
-  server: 169.197.141.149
-  tls: true
+  port: 443
+  server: 154.217.247.22
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 4c4e7fd7-491a-446f-9c82-8ac4c1c74693
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #5'
-  network: tcp
-  port: 1270
-  server: 169.197.141.99
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #10'
-  network: tcp
-  port: 1270
-  server: 95.173.217.120
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #14'
+  name: '🇺🇸 美国 | USA #6'
   network: tcp
   port: 1270
   server: 38.91.100.209
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #9'
+  network: tcp
+  port: 1270
+  server: 169.197.141.99
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

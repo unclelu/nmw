@@ -11,37 +11,71 @@ proxies:
   cipher: auto
   name: 🇭🇰 香港 | HKG
   network: ws
-  port: 20292
-  server: 47.83.171.176
+  port: 8566
+  server: 47.242.90.33
+  servername: ven.spread-dev.com
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
   udp: true
-  uuid: 57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
   ws-opts:
-    path: /
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #2'
+    headers:
+      Host: ven.spread-dev.com
+    path: /b27d73a/
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 2
   network: ws
-  port: 443
-  server: nova28.cf.090227.xyz
-  servername: tabs-monkey-lone-extract.trycloudflare.com
+  port: 8566
+  server: ven.spread-dev.com
+  servername: ven.spread-dev.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
+  ws-opts:
+    headers:
+      Host: ven.spread-dev.com
+    path: /b27d73a/
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港 | HKG 3
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  server: 8.217.1.203
+  servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 89bc4e42-fd8f-48f4-8e7d-d449f1e44f57
-  ws-opts:
-    headers:
-      Host: tabs-monkey-lone-extract.trycloudflare.com
-    path: /58606909191f2088
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
 - alterId: 0
   cipher: auto
   name: '🇭🇰 香港 | HKG #1'
   network: ws
-  port: 20292
-  server: 47.83.171.176
-  tls: false
+  port: 8566
+  server: 47.242.90.33
+  tls: true
   type: vmess
-  uuid: 57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
   ws-opts:
-    path: /
+    headers:
+      Host: ven.spread-dev.com
+    path: /b27d73a/
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 8566
+  server: ven.spread-dev.com
+  tls: true
+  type: vmess
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
+  ws-opts:
+    headers:
+      Host: ven.spread-dev.com
+    path: /b27d73a/
