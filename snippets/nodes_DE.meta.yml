@@ -95,149 +95,59 @@ proxies:
       Host: cascade-va304.axolab.org
     path: /pilot-ws
     v2ray-http-upgrade: false
-- encryption: mlkem768x25519plus.native.0rtt.K8eL5Z_OJxDvZjuhMYqNwVi23FNw-OaR-IeavR5WRhc
-  name: 🇩🇪DE_1|1.3MB/s
-  network: xhttp
-  port: 443
-  server: ww.fervian.ir
-  type: vless
-  udp: true
-  uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
-  xhttp-opts:
-    host: tgju.org
-    mode: auto
-    path: /قیمت-دلار
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_2|3.2MB/s
-  network: xhttp
-  port: 443
-  server: 188.72.112.1
-  servername: de-cdn.uprvpnlisa.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: fb300475-c36e-426c-b099-91c7ca56e7d6
-  xhttp-opts:
-    host: de-cdn.uprvpnlisa.online
-    mode: packet-up
-    path: /api/v4/sync/
-    reuse-settings:
-      c-max-reuse-times: '0'
-      max-concurrency: 16-32
-      max-connections: '0'
-    seq-key: sync_seq
-    seq-placement: cookie
-    session-key: sync_sid
-    session-placement: cookie
-    uplink-data-key: X-Sync-Part
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 100-1000
-    x-padding-header: X-Sync-Token
-    x-padding-key: _st
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-  xudp: true
-- encryption: mlkem768x25519plus.native.0rtt.D14Ko__pI9wsfHgUtWe_pPdOBUNbIMq81c1w1SH2Nw4
-  name: 🇩🇪DE_3|1.2MB/s
-  network: tcp
-  port: 27208
-  server: www.fervian.ir
-  type: vless
-  udp: true
-  uuid: 81dfbb87-8a0a-4e72-b071-c0a30f63bc99
-  xudp: true
 - alpn:
-  - h2
   - http/1.1
   client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_4|1.4MB/s
-  network: xhttp
-  port: 443
-  server: 45.147.159.56
-  servername: mama1a.baklajann.ru
+  name: '🇩🇪 德国 | DEU #1'
+  network: ws
+  port: 8443
+  server: sub2.veylr.org
+  servername: sub2.veylr.org
   tls: true
   type: vless
   udp: true
-  uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
-  xhttp-opts:
-    host: mama1a.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      h-keep-alive-period: 30
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-connections: '4'
-    sc-max-each-post-bytes: 524288
-  xudp: true
-- client-fingerprint: edge
-  name: 🇩🇪 德国 | DEU 2
-  network: tcp
-  port: 6655
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-  server: static5.cnavippanel.com
-  servername: tgju.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  server: 144.31.150.26
-  servername: fi-outgress.cdn.msemse.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.178.184
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国 | DEU 5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  server: 144.31.150.14
-  servername: fi-outgress.cdn.msemse.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-- client-fingerprint: edge
-  name: '🇩🇪 德国 | DEU #2'
-  network: tcp
-  port: 6655
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-  server: static5.cnavippanel.com
-  servername: tgju.org
-  tls: true
-  type: vless
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
   ws-opts:
     headers:
-      Host: tgju.org
+      Host: veylr.org
+    path: /api/v2/updates?ed=2560fp=chrome
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #2'
+  network: ws
+  port: 443
+  server: sos.v4.rnpteam.com
+  servername: force-xn.lorqina.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55952c88-c044-4775-a20b-b50ef86b13f2
+  ws-opts:
+    headers:
+      Host: force-xn.lorqina.ir
+    path: /
+- encryption: mlkem768x25519plus.native.0rtt.FUMpt01TfV8ir8JaKAM5jXU3GKRqT52YtZVrPYH8fG4
+  name: 🇩🇪 德国 | DEU 3
+  network: ws
+  port: 10903
+  server: sub.honorhp.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: 4768a91d-9af0-4879-8d4a-567631af196e
+  ws-opts:
+    headers:
+      Host: sub.honorhp.ir
+    path: /
+- name: '🇩🇪 德国 | DEU #3'
+  network: ws
+  port: 10903
+  server: sub.honorhp.ir
+  tls: false
+  type: vless
+  uuid: 4768a91d-9af0-4879-8d4a-567631af196e
+  ws-opts:
+    headers:
+      Host: sub.honorhp.ir
     path: /
 - name: DE_speednode_0001
   port: 443

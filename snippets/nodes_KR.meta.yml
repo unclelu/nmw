@@ -12,13 +12,12 @@ proxies:
     headers:
       Host: firefly-free-nodes-91k.pages.dev
     path: /flow=fp=firefox
-- name: '🇰🇷 韩国 | KOR #2'
+- name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   network: ws
   port: 443
   server: 8.220.219.254
   tls: false
   type: vless
-  udp: true
   uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
   ws-opts:
     path: /ws
@@ -48,31 +47,3 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-  server: 3.39.252.211
-  servername: weolt.weolbu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ
-    short-id: 5de9fa4747c27016
-  server: 43.202.192.75
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890

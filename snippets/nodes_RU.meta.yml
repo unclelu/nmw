@@ -1,1 +1,30 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  name: 🇷🇺 俄罗斯 | RUS
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+    short-id: 6b9382aaa187f69a
+  server: compass.kedrnet-01.ru
+  servername: compass.kedrnet-01.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: ef0f300c-ea10-42e7-9930-ffecfac0e29c
+- client-fingerprint: firefox
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+    short-id: 6b9382aaa187f69a
+  server: compass.kedrnet-01.ru
+  servername: compass.kedrnet-01.ru
+  tls: true
+  type: vless
+  uuid: ef0f300c-ea10-42e7-9930-ffecfac0e29c
+  ws-opts:
+    headers:
+      Host: compass.kedrnet-01.ru
+    path: /

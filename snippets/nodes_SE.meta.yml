@@ -34,25 +34,28 @@ proxies:
   port: 19999
   server: 45.159.13.9
   type: ss
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇪SE_1|1.1MB/s
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪 瑞典 | SWE
+  port: 11371
   server: 62.93.166.144
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- name: 🇸🇪SE_2|1.3MB/s
-  port: 9443
-  server: 146.70.242.146
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
-  type: http
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇸🇪 瑞典 | SWE #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.93.166.144
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇸🇪 瑞典 | SWE #1'
+  network: tcp
+  port: 11371
+  server: 62.93.166.144
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

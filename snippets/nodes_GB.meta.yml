@@ -1,13 +1,12 @@
 proxies:
 - client-fingerprint: chrome
-  name: '🇧🇷 巴西 | BRA #4'
+  name: 🇬🇧[www.v2nodes.com] vless-GB-1...
   network: ws
   port: 7443
   server: 201.24.113.15
   servername: rockdash113.argonaft2.online
   tls: true
   type: vless
-  udp: true
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   ws-opts:
     headers:
@@ -96,3 +95,49 @@ proxies:
       Host: rockdash113.argonaft2.online
     path: /api
     v2ray-http-upgrade: false
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇬🇧 英国 | GBR #1'
+  network: xhttp
+  port: 2053
+  server: 179.253.95.188
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇬🇧 英国 | GBR #2'
+  network: xhttp
+  port: 2053
+  server: 179.253.95.179
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2b0d507b-34d0-456b-8de4-3a1eb314feb0
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇬🇧 英国 | GBR 3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
+    short-id: d27809ab7c93561d
+  server: 141.0.187.119
+  servername: grafana.wetkiss.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 491819d4-486e-4f7f-83d5-d3b7e3824186

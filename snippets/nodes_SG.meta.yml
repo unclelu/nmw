@@ -86,62 +86,55 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 🇸🇬 新加坡 | SGP
-  network: ws
-  port: 8443
-  server: sg2.spread-dev.com
-  servername: sg2.spread-dev.com
-  skip-cert-verify: true
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7ufEc2nHBrxBugNoPSCPgQ1DXGhq-szSm9Hprtw7KTY
+    short-id: d8b20d21aab3e60c
+  server: 79.108.225.138
+  servername: www.ubuntu.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
-  ws-opts:
-    headers:
-      Host: sg2.spread-dev.com
-    path: /a596c1dbbd730/
+  uuid: 6db4d345-bd57-4c36-8561-6a4712023052
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇸🇬 新加坡 | SGP 2
   network: tcp
   port: 443
   reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  server: sg-sg-003.superfast-vpn.com
-  servername: www.googletagmanager.com
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  server: 54.254.185.207
+  servername: api-uat.gppsizestream.link
   tls: true
   type: vless
   udp: true
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #3'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.254.185.207
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | SGP 3
+  name: 🇸🇬 新加坡 | SGP 4
   network: tcp
   port: 443
   reality-opts:
-    public-key: jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c
-    short-id: 183dc5f4be0abfb8
-  server: 18.136.202.250
-  servername: www.apple.com
+    public-key: rK0XMkfOhY0bmtRPMqlYFIdHNp_ykgTGKJak5yh3NCk
+    short-id: 9ac65dd266d4055d
+  server: 153.76.249.188
+  servername: www.ubuntu.com
   tls: true
   type: vless
   udp: true
-  uuid: 627d2f8b-732f-4089-9288-9eb48b9d3a39
-- alterId: 0
-  cipher: auto
-  name: '🇸🇬 新加坡 | SGP #1'
-  network: ws
-  port: 8443
-  server: sg2.spread-dev.com
-  tls: true
-  type: vmess
-  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
-  ws-opts:
-    headers:
-      Host: sg2.spread-dev.com
-    path: /a596c1dbbd730/
+  uuid: 5dd77050-4f65-47be-90f8-2d64e69bc47f
