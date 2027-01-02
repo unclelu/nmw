@@ -136,7 +136,7 @@ def test_generated_artifacts_classified():
         base_conf={
             "proxies": [],
             "proxy-groups": [{"name": _REGION_NAME, "type": "select", "proxies": [REJECT_POLICY]}],
-            "rules": ["MATCH,🐟 漏网之鱼"],
+            "rules": ["MATCH,🚀 选择代理"],
         },
         example_template={},
         adblock_rules=[],

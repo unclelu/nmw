@@ -37,7 +37,7 @@ def _base_conf() -> dict:
             "DOMAIN-SUFFIX,sub.example.com,🌐 突破锁区",
             "IP-CIDR,1.2.3.0/24,🚨 病毒网站,no-resolve",
             "GEOIP,CN,❓ 疑似国内",
-            "MATCH,🐟 漏网之鱼",
+            "MATCH,🚀 选择代理",
         ],
     }
 
@@ -266,7 +266,7 @@ def test_build_artifacts_clash_dns_fake_ip_meta_keeps_original():
     assert clash["dns"]["enhanced-mode"] == "fake-ip"
     assert meta["dns"]["enhanced-mode"] == "redir-host"
     # rules 两版一致且 MATCH 末尾
-    assert clash["rules"][-1] == "MATCH,🐟 漏网之鱼"
+    assert clash["rules"][-1] == "MATCH,🚀 选择代理"
     assert clash["rules"] == meta["rules"]
 
 
@@ -342,7 +342,7 @@ def test_build_artifacts_categories_snippets_and_rules_files():
     # rules.yml 无 rule-providers 且 rules 为合成表
     rules_yaml = load_yaml(artifacts["snippets/rules.yml"])
     assert "rule-providers" not in rules_yaml
-    assert rules_yaml["rules"][-1] == "MATCH,🐟 漏网之鱼"
+    assert rules_yaml["rules"][-1] == "MATCH,🚀 选择代理"
 
 
 def test_build_artifacts_bucket_rules_meta_only_and_unknown_code():

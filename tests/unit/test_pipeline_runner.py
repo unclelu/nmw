@@ -67,7 +67,7 @@ class FakeHttp:
         return item
 
 
-def _write_repo(root: Path, *, sources: str, rules_tail: str = "MATCH,🐟 漏网之鱼") -> None:
+def _write_repo(root: Path, *, sources: str, rules_tail: str = "MATCH,🚀 选择代理") -> None:
     (root / "snippets").mkdir(parents=True, exist_ok=True)
     config = {
         "mixed-port": 7890,

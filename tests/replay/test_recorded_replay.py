@@ -67,7 +67,7 @@ def _seed_repo(root: Path) -> None:
             {"name": ADBLOCK_GROUP_NAME, "type": "select", "proxies": [DIRECT_POLICY]},
         ],
         "dns": {"enable": True, "enhanced-mode": "redir-host"},
-        "rules": ["GEOIP,CN,❓ 疑似国内", "MATCH,🐟 漏网之鱼"],
+        "rules": ["GEOIP,CN,❓ 疑似国内", "MATCH,🚀 选择代理"],
     }
     (root / "config.yml").write_text(dump_yaml(config), encoding="utf-8")
     example = {
