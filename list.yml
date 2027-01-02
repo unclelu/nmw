@@ -1,4 +1,4 @@
-# Update: 2027-01-02 08:45
+# Update: 2027-01-02 11:46
 allow-lan: false
 dns:
   enable: true
@@ -99,7 +99,7 @@ proxies:
   server: 178.93.212.72
   type: ss
 - cipher: aes-256-gcm
-  name: 🏳[www.v2nodes.com] ss-
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
@@ -231,10 +231,10 @@ proxies:
   server: 108.181.121.170
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷 法国 | FRA #3'
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.134.243
+  server: 172.99.189.26
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
@@ -381,7 +381,7 @@ proxies:
   server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  name: 🏳[www.v2nodes.com] ss-
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
@@ -597,12 +597,11 @@ proxies:
   server: 31.57.98.9
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 德国|@ripaojiedian
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
   type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
@@ -631,34 +630,28 @@ proxies:
   name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.181
+  server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.216
+  server: 82.38.31.207
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.207
+  server: 82.38.31.203
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.203
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
   server: 193.29.139.198
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.213
@@ -680,6 +673,12 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.201
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1099...
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.186
   type: ss
 - cipher: aes-256-gcm
   name: 🇳🇿[www.v2nodes.com] ss-NZ-1626...
@@ -841,7 +840,7 @@ proxies:
     path: /
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -860,13 +859,6 @@ proxies:
   type: trojan
 - name: 🇳🇴[www.v2nodes.com] trojan-NO-...
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
@@ -904,29 +896,9 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: 🇺🇸US_5|3.4MB/s
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇵🇹PT_1|1.7MB/s
+  name: 🇵🇹PT_1|1.5MB/s
   network: tcp
   port: 1270
   server: 185.222.203.17
@@ -937,6 +909,36 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇳🇱NL_2|2.3MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇵🇹PT_2|2.7MB/s
+  port: 1270
+  server: 185.222.203.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇦UA_1|2.8MB/s
+  password: c34c21b6-e9b4-3780-8f30-2c8308877b41
+  port: 20070
+  server: 112.49.58.0
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇪🇸 西班牙 | ESP
@@ -969,6 +971,12 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.134.243
+  type: ss
 - cipher: aes-128-gcm
   name: '🇯🇵 日本 | JPN #3'
   password: hujqk3mw215gsiodv849
@@ -1204,7 +1212,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
@@ -1226,7 +1234,7 @@ proxy-groups:
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -1251,7 +1259,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - 🇮🇱[www.v2nodes.com] ss-IL-1626...
   - 🇮🇱[www.v2nodes.com] ss-IL-1625...
@@ -1287,7 +1295,7 @@ proxy-groups:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
   - 🇳🇬[www.v2nodes.com] ss-NG-1627...
-  - 德国|@ripaojiedian
+  - '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
@@ -1297,10 +1305,10 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1099...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
@@ -1326,17 +1334,19 @@ proxy-groups:
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
-  - 🇵🇹PT_1|1.7MB/s
+  - 🇵🇹PT_1|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇵🇹PT_2|2.7MB/s
+  - 🇺🇦UA_1|2.8MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #3'
   - 🇸🇬 新加坡 | SGP
   - '🇺🇸 美国 | USA #2'
@@ -1373,7 +1383,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
@@ -1395,7 +1405,7 @@ proxy-groups:
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -1420,7 +1430,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - 🇮🇱[www.v2nodes.com] ss-IL-1626...
   - 🇮🇱[www.v2nodes.com] ss-IL-1625...
@@ -1456,7 +1466,7 @@ proxy-groups:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
   - 🇳🇬[www.v2nodes.com] ss-NG-1627...
-  - 德国|@ripaojiedian
+  - '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
@@ -1466,10 +1476,10 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1099...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
@@ -1495,17 +1505,19 @@ proxy-groups:
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
-  - 🇵🇹PT_1|1.7MB/s
+  - 🇵🇹PT_1|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇵🇹PT_2|2.7MB/s
+  - 🇺🇦UA_1|2.8MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #3'
   - 🇸🇬 新加坡 | SGP
   - '🇺🇸 美国 | USA #2'
@@ -1542,7 +1554,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
@@ -1564,7 +1576,7 @@ proxy-groups:
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -1589,7 +1601,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - 🇮🇱[www.v2nodes.com] ss-IL-1626...
   - 🇮🇱[www.v2nodes.com] ss-IL-1625...
@@ -1625,7 +1637,7 @@ proxy-groups:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
   - 🇳🇬[www.v2nodes.com] ss-NG-1627...
-  - 德国|@ripaojiedian
+  - '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
@@ -1635,10 +1647,10 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1099...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
@@ -1664,17 +1676,19 @@ proxy-groups:
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
-  - 🇵🇹PT_1|1.7MB/s
+  - 🇵🇹PT_1|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇵🇹PT_2|2.7MB/s
+  - 🇺🇦UA_1|2.8MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #3'
   - 🇸🇬 新加坡 | SGP
   - '🇺🇸 美国 | USA #2'
@@ -1705,7 +1719,6 @@ proxy-groups:
   - 🇫🇷 法国
   - 🇸🇬 新加坡
   - 🇬🇧 英国
-  - 🇷🇺 俄罗斯
   - 🇩🇪 德国
   type: select
 - name: 🌐 突破锁区
@@ -1751,7 +1764,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
@@ -1773,7 +1786,7 @@ proxy-groups:
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -1798,7 +1811,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇮🇱[www.v2nodes.com] ss-IL-1626...
   - 🇮🇱[www.v2nodes.com] ss-IL-1625...
   - 🇮🇸[www.v2nodes.com] ss-IS-1625...
@@ -1833,7 +1846,7 @@ proxy-groups:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
   - 🇳🇬[www.v2nodes.com] ss-NG-1627...
-  - 德国|@ripaojiedian
+  - '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
@@ -1843,10 +1856,10 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1099...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
@@ -1872,16 +1885,19 @@ proxy-groups:
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
-  - 🇵🇹PT_1|1.7MB/s
+  - 🇵🇹PT_1|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇵🇹PT_2|2.7MB/s
+  - 🇺🇦UA_1|2.8MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #3'
   - 🇸🇬 新加坡 | SGP
   - '🇺🇸 美国 | USA #2'
@@ -1919,7 +1935,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇭[www.v2nodes.com] ss-CH-1626...
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
@@ -1941,7 +1957,7 @@ proxy-groups:
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -1966,7 +1982,7 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - 🏳[www.v2nodes.com] ss-
   - 🇮🇱[www.v2nodes.com] ss-IL-1626...
   - 🇮🇱[www.v2nodes.com] ss-IL-1625...
   - 🇮🇸[www.v2nodes.com] ss-IS-1625...
@@ -2001,7 +2017,7 @@ proxy-groups:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
   - 🇳🇬[www.v2nodes.com] ss-NG-1627...
-  - 德国|@ripaojiedian
+  - '🇳🇱[www.v2nodes.com] ss-NL-1627... #4'
   - '🇳🇱[www.v2nodes.com] ss-NL-1627... #3'
   - 🇳🇱[www.v2nodes.com] ss-NL-1626...
   - '🇳🇱[www.v2nodes.com] ss-NL-1626... #1'
@@ -2011,10 +2027,10 @@ proxy-groups:
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #2'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #3'
   - '🇳🇱[www.v2nodes.com] ss-NL-1452... #4'
-  - '🇳🇱[www.v2nodes.com] ss-NL-1452... #5'
   - 🇳🇱[www.v2nodes.com] ss-NL-1451...
   - 🇳🇱[www.v2nodes.com] ss-NL-1400...
   - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇳🇱[www.v2nodes.com] ss-NL-1099...
   - 🇳🇿[www.v2nodes.com] ss-NZ-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
@@ -2040,16 +2056,19 @@ proxy-groups:
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
-  - 🇵🇹PT_1|1.7MB/s
+  - 🇵🇹PT_1|1.5MB/s
+  - 🇳🇱NL_2|2.3MB/s
+  - 🇵🇹PT_2|2.7MB/s
+  - 🇺🇦UA_1|2.8MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇯🇵 日本 | JPN #3'
   - 🇸🇬 新加坡 | SGP
   - '🇺🇸 美国 | USA #2'
@@ -2111,7 +2130,6 @@ proxy-groups:
   - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_5|3.4MB/s
   - '🇺🇸 美国 | USA #2'
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 11
@@ -2145,6 +2163,7 @@ proxy-groups:
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   tolerance: 20
   type: url-test
@@ -2152,7 +2171,7 @@ proxy-groups:
 - interval: 300
   name: 🇫🇷 法国
   proxies:
-  - '🇫🇷 法国 | FRA #3'
+  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
@@ -2167,9 +2186,10 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
+  - '🇫🇷 法国 | FRA #3'
   - '🇫🇷 法国 | FRA #1'
   - '🇫🇷 法国 | FRA #2'
   tolerance: 20
@@ -2200,14 +2220,6 @@ proxy-groups:
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
   - '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
   - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇷🇺 俄罗斯
-  proxies:
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -5386,6 +5398,7 @@ rules:
 - DOMAIN-SUFFIX,hbfpml.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,hbiaz6xxya.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,hbnygj.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,hbx1hkoqfd.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,hc-ssp.sm.cn,⛔ 广告拦截
 - DOMAIN-SUFFIX,hcf5yqdq3.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,hcirentgh.360doc.cn,⛔ 广告拦截
@@ -6018,6 +6031,7 @@ rules:
 - DOMAIN-SUFFIX,l1y267efmn.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l2qdfaq62o.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l3j3glzp6g.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,l4h6qk1xku.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l4otxc.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l5pv793tm.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,l6906qxga.com,⛔ 广告拦截
@@ -8111,6 +8125,7 @@ rules:
 - DOMAIN-SUFFIX,vegetation67.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vegmiedd.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,vegslb.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,vehhceqruj.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,veldpj.icu,⛔ 广告拦截
 - DOMAIN-SUFFIX,velocity30.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,velocity83.com,⛔ 广告拦截

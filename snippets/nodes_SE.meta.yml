@@ -35,37 +35,20 @@ proxies:
   server: 45.159.13.9
   type: ss
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇪SE_1|2.4MB/s
-  network: tcp
-  port: 2053
+  name: 🇸🇪SE_1|2.9MB/s
+  network: xhttp
+  port: 19154
   reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  server: 144.31.179.135
-  servername: www.samsung.com
+    public-key: pt8hOQZQ9dnTe4N-sNUORAQ-6h_zzjJkRdZTUcKZ3SQ
+    short-id: 08475751fa88a7dd
+  server: c18.u1yb0h3au90a14ybb8ij.premiumhost24.lol
+  servername: www.clashofclans.com
   tls: true
   type: vless
   udp: true
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_2|2.1MB/s
-  network: ws
-  port: 443
-  server: sub.veylr.org
-  servername: sub.veylr.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
-  ws-opts:
-    headers:
-      Host: veylr.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /api/v2/live?ed=2560
+  uuid: a0649788-76ed-4ed2-9fda-b00ec0461252
+  xhttp-opts:
+    host: ie-2srv.dnschecker.cc
+    mode: auto
+    path: /download
   xudp: true

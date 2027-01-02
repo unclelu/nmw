@@ -7,41 +7,6 @@ proxies:
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.205
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-- alpn:
-  - h3
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇭🇰HK_1|3.0MB/s
-  network: xhttp
-  port: 8443
-  server: 162.159.141.236
-  servername: hktk.210z.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
-  xhttp-opts:
-    host: hktk.210z.dev
-    mode: auto
-    path: /tiktok
-  xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: 🇭🇰 香港 | HKG
   network: tcp
   port: 8443
