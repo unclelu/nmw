@@ -127,25 +127,20 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇫🇷FR_1|1.8MB/s
+  name: 🇫🇷FR_1|1.4MB/s
   port: 24667
   server: 62.210.70.191
   skip-cert-verify: true
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_2|1009KB/s
-  port: 55668
-  protocol: udp
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_2|1021KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 57.128.117.185
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇫🇷 法国 | FRA

@@ -1,4 +1,4 @@
-# Update: 2027-01-02 11:46
+# Update: 2027-01-02 14:46
 allow-lan: false
 dns:
   enable: true
@@ -896,49 +896,38 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: '0'
-  cipher: auto
-  name: 🇵🇹PT_1|1.5MB/s
-  network: tcp
-  port: 1270
-  server: 185.222.203.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇳🇱NL_2|2.3MB/s
-  network: tcp
-  port: 11371
-  server: 95.155.131.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇵🇹PT_2|2.7MB/s
-  port: 1270
-  server: 185.222.203.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇺🇦UA_1|2.8MB/s
-  password: c34c21b6-e9b4-3780-8f30-2c8308877b41
-  port: 20070
-  server: 112.49.58.0
+  name: 🇫🇷FR_2|1021KB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 57.128.117.185
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇵🇹PT_1|1.3MB/s
+  port: 1270
+  server: 185.222.203.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇨🇭CH_1|2.3MB/s
+  network: ws
+  password: Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q
+  port: 443
+  server: 104.21.71.115
+  skip-cert-verify: true
+  sni: libredhistoirechinois.nl.eu.org
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.111 Safari/537.36
+    path: /tjwsLhx0SFASG4l9FERJ1g
 - alterId: 0
   cipher: auto
   name: 🇪🇸 西班牙 | ESP
@@ -1339,10 +1328,9 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇳🇱NL_2|2.3MB/s
-  - 🇵🇹PT_2|2.7MB/s
-  - 🇺🇦UA_1|2.8MB/s
+  - 🇫🇷FR_2|1021KB/s
+  - 🇵🇹PT_1|1.3MB/s
+  - 🇨🇭CH_1|2.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1510,10 +1498,9 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇳🇱NL_2|2.3MB/s
-  - 🇵🇹PT_2|2.7MB/s
-  - 🇺🇦UA_1|2.8MB/s
+  - 🇫🇷FR_2|1021KB/s
+  - 🇵🇹PT_1|1.3MB/s
+  - 🇨🇭CH_1|2.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1681,10 +1668,9 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇳🇱NL_2|2.3MB/s
-  - 🇵🇹PT_2|2.7MB/s
-  - 🇺🇦UA_1|2.8MB/s
+  - 🇫🇷FR_2|1021KB/s
+  - 🇵🇹PT_1|1.3MB/s
+  - 🇨🇭CH_1|2.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -1890,10 +1876,9 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇳🇱NL_2|2.3MB/s
-  - 🇵🇹PT_2|2.7MB/s
-  - 🇺🇦UA_1|2.8MB/s
+  - 🇫🇷FR_2|1021KB/s
+  - 🇵🇹PT_1|1.3MB/s
+  - 🇨🇭CH_1|2.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -2061,10 +2046,9 @@ proxy-groups:
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇳🇱NL_2|2.3MB/s
-  - 🇵🇹PT_2|2.7MB/s
-  - 🇺🇦UA_1|2.8MB/s
+  - 🇫🇷FR_2|1021KB/s
+  - 🇵🇹PT_1|1.3MB/s
+  - 🇨🇭CH_1|2.3MB/s
   - 🇪🇸 西班牙 | ESP
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
@@ -2187,6 +2171,7 @@ proxy-groups:
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
+  - 🇫🇷FR_2|1021KB/s
   - 🇫🇷 法国 | FRA
   - 🇫🇷 法国 | FRA 2
   - '🇫🇷 法国 | FRA #3'
@@ -2419,6 +2404,7 @@ rules:
 - DOMAIN-SUFFIX,165tchuang.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,169v9l59i.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,16mzw9gff.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,16semiaoym.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,16xxq8lb4g.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,17.huanqiu.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,1736js66.com,⛔ 广告拦截
@@ -2776,6 +2762,7 @@ rules:
 - DOMAIN-SUFFIX,557ma7bd9.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,558158.xyz,⛔ 广告拦截
 - DOMAIN-SUFFIX,55nw8b63i.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,55rkctdqnl.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,56gwxudcy1.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,56l9o1j3lk.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,56pxywt379.com,⛔ 广告拦截
@@ -7362,6 +7349,7 @@ rules:
 - DOMAIN-SUFFIX,s4fqior1wk.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,s6cfki4v4.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,s6ctxsmoaj.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,s6jjsr6ou4.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,s6ujh3ynv.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,s7jkxkm72.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,s8t.teads.tv,⛔ 广告拦截

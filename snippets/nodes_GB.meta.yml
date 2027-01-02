@@ -96,11 +96,3 @@ proxies:
       Host: rockdash113.argonaft2.online
     path: /api
     v2ray-http-upgrade: false
-- name: 🇬🇧GB_1|2.0MB/s
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
