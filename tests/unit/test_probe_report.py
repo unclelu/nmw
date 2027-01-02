@@ -6,6 +6,7 @@ from contextlib import nullcontext
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import unquote
 
 import pytest
 
@@ -355,6 +356,31 @@ def test_build_probe_artifacts():
     assert len(clash_out["proxies"]) == len(clash_indices)
     assert "!!str" not in artifacts["list.verified.meta.yml"]
     assert artifacts["list.verified.txt"]
+
+
+def test_probe_artifacts_prioritize_exit_verified_nodes():
+    settings, _n, _a, names, entries, clash_indices, meta, clash = _scenario()
+    artifacts = build_probe_artifacts(meta, clash, entries, names, clash_indices, settings)
+    meta_out = load_yaml(artifacts["list.verified.meta.yml"])
+    clash_out = load_yaml(artifacts["list.verified.yml"])
+
+    # 稳定的出口优先：已确认出口的节点保持原相对顺序排前，
+    # 服务器归属和未知归属保持原相对顺序排后。
+    meta_exit_first = [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 3, 8]
+    clash_exit_first = [0, 1, 2, 5, 6, 7, 9, 10, 11, 3, 8]
+    expected_meta = [names[i] for i in meta_exit_first]
+    expected_clash = [names[i] for i in clash_exit_first]
+
+    assert [p["name"] for p in meta_out["proxies"]] == expected_meta
+    assert [p["name"] for p in clash_out["proxies"]] == expected_clash
+    assert _by_name(meta_out["proxy-groups"], "✅ 手动选择")["proxies"] == expected_meta
+    assert _by_name(clash_out["proxy-groups"], "✅ 手动选择")["proxies"] == expected_clash
+    assert _by_name(meta_out["proxy-groups"], AI_GROUP_NAME)["proxies"] == [names[i] for i in [0, 1, 4, 5, 6, 9, 10, 3]]
+    assert _by_name(meta_out["proxy-groups"], countries.group_name("JP"))["proxies"] == [names[i] for i in [0, 4, 5, 9]]
+    assert _by_name(clash_out["proxy-groups"], countries.group_name("JP"))["proxies"] == [names[i] for i in [0, 5, 9]]
+
+    decoded = base64.b64decode(artifacts["list.verified.txt"]).decode("utf-8").splitlines()
+    assert [unquote(line.split("#", 1)[1]) for line in decoded] == expected_meta
 
 
 # --- engine ---------------------------------------------------------------

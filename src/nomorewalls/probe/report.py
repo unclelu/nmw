@@ -570,17 +570,22 @@ def build_probe_configs_with_expectations(
         indices: Sequence[int],
         version: str,
     ) -> tuple[dict[str, Any], list[GroupExpectation]]:
+        # 本地验证版把已确认出口的节点排在前面；其余节点保持原有相对顺序。
+        ordered_indices = sorted(
+            indices,
+            key=lambda i: 0 if entries[i][1].source == "exit" else 1,
+        )
         groups, raw_expectations = _rebuild_groups_with_expectations(
             list(skeleton_cfg.get("proxy-groups") or []),
             entries,
-            list(indices),
+            ordered_indices,
             settings,
         )
         built: dict[str, Any] = {
             **skeleton_cfg,
             "proxies": rename_nodes(
-                [entries[i][0] for i in indices],
-                [names[i] for i in indices],
+                [entries[i][0] for i in ordered_indices],
+                [names[i] for i in ordered_indices],
             ),
             "proxy-groups": groups,
         }
