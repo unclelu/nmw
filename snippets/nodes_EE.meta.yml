@@ -5,15 +5,6 @@ proxies:
   port: 19999
   server: 158.173.197.18
   type: ss
-- auth: 62850eab-7d07-4bba-a589-59a2007d67c9
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  password: 62850eab-7d07-4bba-a589-59a2007d67c9
-  port: 8443
-  server: 141.0.187.113
-  skip-cert-verify: true
-  sni: speedtestmark.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: '🇪🇪 爱沙尼亚 | EST #2'
   network: xhttp

@@ -759,31 +759,19 @@ nodes:
   name: 🇲🇾 马来西亚|@ripaojiedian
   status: none
 - chosen: []
-  name: 🇳🇱NL_1|1.2MB/s
+  name: 🇳🇱NL_1|2.3MB/s
   status: none
 - chosen:
-  - US
-  name: 🇺🇸US_1|1010KB/s|K001-260618
-  status: single
-- chosen:
-  - CH
-  name: 🇨🇭CH_1|2.0MB/s
-  status: single
-- chosen: []
-  name: 🇵🇱PL_1|1.4MB/s
-  status: none
-- chosen:
-  - US
-  name: 🇺🇸US_2|3.1MB/s
+  - JP
+  name: 🇯🇵JP_1|5.3MB/s
   status: single
 - chosen:
   - JP
-  name: 🇯🇵JP_1|2.0MB/s
+  name: 🇯🇵JP_2|1.0MB/s
   status: single
-- chosen:
-  - TW
-  name: 🇹🇼TW_1|1.8MB/s
-  status: single
+- chosen: []
+  name: 🇬🇷GR_1|1.4MB/s
+  status: none
 - chosen: []
   name: 🇦🇺 澳大利亚 | AUS
   status: none
@@ -802,10 +790,6 @@ nodes:
 - chosen:
   - DE
   name: 🇩🇪 德国 | DEU 3
-  status: single
-- chosen:
-  - EE
-  name: 🇪🇪 爱沙尼亚 | EST
   status: single
 - chosen:
   - EE
@@ -857,19 +841,15 @@ nodes:
   status: single
 - chosen:
   - JP
+  name: 🇯🇵 日本 | JPN 3
+  status: single
+- chosen:
+  - JP
   name: 🇯🇵 日本 | JPN 4
   status: single
 - chosen:
   - JP
-  name: 🇯🇵 日本 | JPN 5
-  status: single
-- chosen:
-  - JP
   name: 🇯🇵 日本 | JPN 6
-  status: single
-- chosen:
-  - JP
-  name: 🇯🇵 日本 | JPN 7
   status: single
 - chosen:
   - JP
@@ -1561,8 +1541,8 @@ nodes:
 summary:
   conflict: 0
   none: 170
-  single: 262
-  total: 432
+  single: 257
+  total: 427
 unclassified:
 - https://alvin9999.com
 - '@OutlineReleasedKey'
@@ -1662,8 +1642,8 @@ unclassified:
 - 🇲🇾[www.v2nodes.com] trojan-MY-15491061
 - 🇳🇴[www.v2nodes.com] trojan-NO-16267171
 - 🇲🇾 马来西亚|@ripaojiedian
-- 🇳🇱NL_1|1.2MB/s
-- 🇵🇱PL_1|1.4MB/s
+- 🇳🇱NL_1|2.3MB/s
+- 🇬🇷GR_1|1.4MB/s
 - 🇦🇺 澳大利亚 | AUS
 - 🇳🇱 荷兰 | NLD
 - 🇳🇱 荷兰 | NLD 2

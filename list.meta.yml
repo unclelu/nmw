@@ -1,4 +1,4 @@
-# Update: 2027-01-02 19:02
+# Update: 2027-01-02 22:01
 allow-lan: false
 dns:
   enable: true
@@ -1741,87 +1741,48 @@ proxies:
       Host: barbered-mattocks.video-streams.org
     path: /ws
     v2ray-http-upgrade: false
-- name: 🇳🇱NL_1|1.2MB/s
-  port: 443
-  server: 149.36.51.129
+- auth: 62850eab-7d07-4bba-a589-59a2007d67c9
+  name: '🇪🇪 爱沙尼亚 | EST #1'
+  password: 62850eab-7d07-4bba-a589-59a2007d67c9
+  port: 8443
+  server: 141.0.187.113
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_1|1010KB/s|K001-260618
-  port: 443
-  server: 167.88.60.242
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇨🇭CH_1|2.0MB/s
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.142
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
 - alpn:
   - h2
+  - http/1.1
   client-fingerprint: chrome
-  encryption: none
-  name: 🇵🇱PL_1|1.4MB/s
+  name: '🇯🇵 日本 | JPN #5'
   network: xhttp
-  port: 2053
-  server: 179.253.95.179
-  servername: streamlive.portal-guard.com
+  port: 443
+  server: 13.159.19.63
+  servername: 3x-iu.huanghaha.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  uuid: 260ba68f-e387-4675-95ae-4d03869763cd
   xhttp-opts:
-    host: streamlive.portal-guard.com
+    host: 3x-iu.huanghaha.ccwu.cc
     mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
-- name: 🇺🇸US_2|3.1MB/s
-  password: 6286105c-fb6d-11ef-be96-f23c93136cb3
-  port: 5443
-  server: 3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com
+    path: /xhttp
+- name: 🇯🇵 日本 | JPN 7
+  password: d97d007d55ba3d5ce8184c626c036550
+  port: 8444
+  server: 168.110.45.7
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: anytls
+  udp: true
+- name: 🇬🇷GR_1|1.4MB/s
+  port: 443
+  server: 149.22.85.78
   skip-cert-verify: true
   tls: true
   type: http
-  username: 6286105c-fb6d-11ef-be96-f23c93136cb3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵 日本 | JPN 3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU
-    short-id: e66de2a1721ef7a5
-  server: 54.150.156.5
-  servername: www.microsoft.com
-  tls: true
-  type: vless
   udp: true
-  uuid: bcb0dae5-c1b5-4b81-b703-71ea3566ba9e
-  xudp: true
-- name: 🇹🇼TW_1|1.8MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  x-toolall-mihomo: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇦🇺 澳大利亚 | AUS
@@ -1891,15 +1852,6 @@ proxies:
     headers:
       Host: sub.honorhp.ir
     path: /
-- auth: 62850eab-7d07-4bba-a589-59a2007d67c9
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  password: 62850eab-7d07-4bba-a589-59a2007d67c9
-  port: 8443
-  server: 141.0.187.113
-  skip-cert-verify: true
-  sni: speedtestmark.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: '🇪🇪 爱沙尼亚 | EST #2'
   network: xhttp
@@ -2065,6 +2017,20 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: 🇯🇵 日本 | JPN 3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QMcP5Hzu_two9Hs4gfozn0uB-JugKQnEyrJ_iQD1GFU
+    short-id: e66de2a1721ef7a5
+  server: 54.150.156.5
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bcb0dae5-c1b5-4b81-b703-71ea3566ba9e
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 🇯🇵 日本 | JPN 4
   network: tcp
   port: 443
@@ -2077,23 +2043,6 @@ proxies:
   type: vless
   udp: true
   uuid: bdae1bbb-5c2b-4d6d-8dd7-8604f1721ac0
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #5'
-  network: xhttp
-  port: 443
-  server: 13.159.19.63
-  servername: 3x-iu.huanghaha.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 260ba68f-e387-4675-95ae-4d03869763cd
-  xhttp-opts:
-    host: 3x-iu.huanghaha.ccwu.cc
-    mode: auto
-    path: /xhttp
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇯🇵 日本 | JPN 6
@@ -2108,14 +2057,6 @@ proxies:
   type: vless
   udp: true
   uuid: a680d952-9401-455b-a1c6-a07ff5946b89
-- name: 🇯🇵 日本 | JPN 7
-  password: d97d007d55ba3d5ce8184c626c036550
-  port: 8444
-  server: 168.110.45.7
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: anytls
-  udp: true
 - name: 🇯🇵 日本 | JPN 8
   password: ac57971f6903eabaf989b22d1b149c50
   port: 8444
@@ -4011,19 +3952,15 @@ proxy-groups:
   - 🇨🇦 加拿大|@ripaojiedian
   - 🇬🇧 英国|@ripaojiedian
   - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇳🇱NL_1|1.2MB/s
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇨🇭CH_1|2.0MB/s
-  - 🇵🇱PL_1|1.4MB/s
-  - 🇺🇸US_2|3.1MB/s
-  - 🇯🇵 日本 | JPN 3
-  - 🇹🇼TW_1|1.8MB/s
+  - '🇪🇪 爱沙尼亚 | EST #1'
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
+  - 🇬🇷GR_1|1.4MB/s
   - 🇦🇺 澳大利亚 | AUS
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 3
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇪🇪 爱沙尼亚 | EST 3
   - 🇪🇪 爱沙尼亚 | EST 4
@@ -4036,10 +3973,9 @@ proxy-groups:
   - '🇭🇰 香港 | HKG #2'
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
@@ -4448,19 +4384,15 @@ proxy-groups:
   - 🇨🇦 加拿大|@ripaojiedian
   - 🇬🇧 英国|@ripaojiedian
   - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇳🇱NL_1|1.2MB/s
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇨🇭CH_1|2.0MB/s
-  - 🇵🇱PL_1|1.4MB/s
-  - 🇺🇸US_2|3.1MB/s
-  - 🇯🇵 日本 | JPN 3
-  - 🇹🇼TW_1|1.8MB/s
+  - '🇪🇪 爱沙尼亚 | EST #1'
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
+  - 🇬🇷GR_1|1.4MB/s
   - 🇦🇺 澳大利亚 | AUS
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 3
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇪🇪 爱沙尼亚 | EST 3
   - 🇪🇪 爱沙尼亚 | EST 4
@@ -4473,10 +4405,9 @@ proxy-groups:
   - '🇭🇰 香港 | HKG #2'
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
@@ -4885,19 +4816,15 @@ proxy-groups:
   - 🇨🇦 加拿大|@ripaojiedian
   - 🇬🇧 英国|@ripaojiedian
   - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇳🇱NL_1|1.2MB/s
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇨🇭CH_1|2.0MB/s
-  - 🇵🇱PL_1|1.4MB/s
-  - 🇺🇸US_2|3.1MB/s
-  - 🇯🇵 日本 | JPN 3
-  - 🇹🇼TW_1|1.8MB/s
+  - '🇪🇪 爱沙尼亚 | EST #1'
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
+  - 🇬🇷GR_1|1.4MB/s
   - 🇦🇺 澳大利亚 | AUS
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 3
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇪🇪 爱沙尼亚 | EST 3
   - 🇪🇪 爱沙尼亚 | EST 4
@@ -4910,10 +4837,9 @@ proxy-groups:
   - '🇭🇰 香港 | HKG #2'
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
@@ -5110,7 +5036,6 @@ proxy-groups:
   - 🤖 AI稳定
   - 🇯🇵 日本
   - 🇺🇸 美国
-  - 🇨🇳 台湾
   - 🇭🇰 香港
   - 🇨🇦 加拿大
   - 🇫🇷 法国
@@ -5363,19 +5288,15 @@ proxy-groups:
   - 🇨🇦 加拿大|@ripaojiedian
   - 🇬🇧 英国|@ripaojiedian
   - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇳🇱NL_1|1.2MB/s
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇨🇭CH_1|2.0MB/s
-  - 🇵🇱PL_1|1.4MB/s
-  - 🇺🇸US_2|3.1MB/s
-  - 🇯🇵 日本 | JPN 3
-  - 🇹🇼TW_1|1.8MB/s
+  - '🇪🇪 爱沙尼亚 | EST #1'
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
+  - 🇬🇷GR_1|1.4MB/s
   - 🇦🇺 澳大利亚 | AUS
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 3
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇪🇪 爱沙尼亚 | EST 3
   - 🇪🇪 爱沙尼亚 | EST 4
@@ -5386,10 +5307,9 @@ proxy-groups:
   - 🇬🇧 英国 | GBR 3
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
@@ -5795,19 +5715,15 @@ proxy-groups:
   - 🇨🇦 加拿大|@ripaojiedian
   - 🇬🇧 英国|@ripaojiedian
   - 🇲🇾 马来西亚|@ripaojiedian
-  - 🇳🇱NL_1|1.2MB/s
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇨🇭CH_1|2.0MB/s
-  - 🇵🇱PL_1|1.4MB/s
-  - 🇺🇸US_2|3.1MB/s
-  - 🇯🇵 日本 | JPN 3
-  - 🇹🇼TW_1|1.8MB/s
+  - '🇪🇪 爱沙尼亚 | EST #1'
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
+  - 🇬🇷GR_1|1.4MB/s
   - 🇦🇺 澳大利亚 | AUS
   - 🇨🇭 瑞士 | CHE
   - '🇩🇪 德国 | DEU #1'
   - '🇩🇪 德国 | DEU #2'
   - 🇩🇪 德国 | DEU 3
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - '🇪🇪 爱沙尼亚 | EST #2'
   - 🇪🇪 爱沙尼亚 | EST 3
   - 🇪🇪 爱沙尼亚 | EST 4
@@ -5818,10 +5734,9 @@ proxy-groups:
   - 🇬🇧 英国 | GBR 3
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - 🇳🇱 荷兰 | NLD
   - 🇳🇱 荷兰 | NLD 2
@@ -6038,13 +5953,13 @@ proxy-groups:
   - 🇯🇵 日本2|@ripaojiedian
   - 🇯🇵 日本3|@ripaojiedian
   - 🇯🇵 日本5|@ripaojiedian
-  - 🇯🇵 日本 | JPN 3
+  - '🇯🇵 日本 | JPN #5'
+  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN
   - 🇯🇵 日本 | JPN 2
+  - 🇯🇵 日本 | JPN 3
   - 🇯🇵 日本 | JPN 4
-  - '🇯🇵 日本 | JPN #5'
   - 🇯🇵 日本 | JPN 6
-  - 🇯🇵 日本 | JPN 7
   - 🇯🇵 日本 | JPN 8
   - '🇯🇵 日本 | JPN #1'
   - '🇯🇵 日本 | JPN #2'
@@ -6066,8 +5981,6 @@ proxy-groups:
   - 🇺🇸 美国1|@ripaojiedian
   - 美国4|@ripaojiedian
   - 美国5|@ripaojiedian
-  - 🇺🇸US_1|1010KB/s|K001-260618
-  - 🇺🇸US_2|3.1MB/s
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
   - '🇺🇸 美国 | USA #2'
@@ -6170,13 +6083,6 @@ proxy-groups:
   - US_speednode_0151
   - US_speednode_0152
   - US_speednode_0153
-  tolerance: 20
-  type: url-test
-  url: https://www.google.com/
-- interval: 300
-  name: 🇨🇳 台湾
-  proxies:
-  - 🇹🇼TW_1|1.8MB/s
   tolerance: 20
   type: url-test
   url: https://www.google.com/
@@ -9707,6 +9613,7 @@ rules:
 - DOMAIN-SUFFIX,ii4mju7bta.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,ii632z81q4.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,iia1.pikacn.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,ik01duhp02.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,ikldjra.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,iklparx8i.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,ikr42qvlg.com,⛔ 广告拦截
@@ -11994,6 +11901,7 @@ rules:
 - DOMAIN-SUFFIX,u16d4beu5.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,u1aczgx9so.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,u1g98fo6b.com,⛔ 广告拦截
+- DOMAIN-SUFFIX,u1s5lj1fj2.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,u1x6vx7psj.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,u22011.com,⛔ 广告拦截
 - DOMAIN-SUFFIX,u22066.com,⛔ 广告拦截
